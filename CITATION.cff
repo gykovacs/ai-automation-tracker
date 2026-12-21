@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use or cite this atlas, please cite it as below."
+title: "Someone Has to Check: An Atlas of the Limits of Full Automation by AI"
+type: dataset
+authors:
+  - family-names: Kovacs
+    given-names: Gyorgy
+version: "2026.12"
+date-released: 2026-12-21
+license: CC-BY-4.0
+url: "https://gykovacs.github.io/ai-automation-tracker/"
+repository-code: "https://github.com/gykovacs/ai-automation-tracker"
+keywords:
+  - artificial intelligence
+  - automation
+  - future of work
+  - AI governance
+preferred-citation:
+  type: report
+  title: "Someone Has to Check: An Atlas of the Limits of Full Automation by AI"
+  authors:
+    - family-names: Kovacs
+      given-names: Gyorgy
+  year: 2026
+  month: 12
+  url: "https://gykovacs.github.io/ai-automation-tracker/"

@@ -7,7 +7,7 @@ set -euo pipefail
 ROOT=$(cd "$(dirname "$0")/../.." && pwd)
 PUB=${PUBLIC_REPO_DIR:-$(dirname "$ROOT")/ai-automation-tracker}
 URL=git@github.com:gykovacs/ai-automation-tracker.git
-PATHS=(atlas site read docs literature README.md RESEARCH_PLAN.md LICENSE LICENSE-CODE .gitignore)
+PATHS=(atlas site read docs literature README.md RESEARCH_PLAN.md LICENSE LICENSE-CODE .gitignore .zenodo.json CITATION.cff)
 MSG=${1:-"Update from the working repository"}
 [ -d "$PUB/.git" ] || git clone -q "$URL" "$PUB"
 find "$PUB" -mindepth 1 -maxdepth 1 ! -name .git -exec rm -rf {} +
