@@ -1,0 +1,515 @@
+[
+ {
+  "id": "arxiv:2612.08082",
+  "themes": [
+   "econ-labor",
+   "econ-measurement"
+  ],
+  "title": "Young Workers and Generative-AI-Exposed Occupations: Evidence from the Current Population Survey, 2015-2026",
+  "authors": "Bhardwaj",
+  "year": 2026,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "CPS replication of the ADP 'canaries' result: the within-age employment ratio for ages 22-25 in exposed occupations fell about 9% (CI 1.4-16.9%), about half the payroll gap, concentrated Dec 2025-Oct 2026; not causal."
+ },
+ {
+  "id": "arxiv:2603.09209",
+  "themes": [
+   "econ-labor",
+   "econ-measurement"
+  ],
+  "title": "How Much Labour Displacement Do the Null Results on Generative AI Rule Out?",
+  "authors": "Meng; Chen",
+  "year": 2026,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Shows that the Budget Lab and CPS null results cannot exclude a full-conversion displacement benchmark, so 'no effect yet' is weaker evidence than it looks."
+ },
+ {
+  "id": "url:https://budgetlab.yale.edu/research/evaluating-impact-ai-labor-market-current-state-affairs",
+  "themes": [
+   "econ-labor",
+   "econ-measurement"
+  ],
+  "title": "Evaluating the Impact of AI on the Labor Market: Current State of Affairs",
+  "authors": "Gimbel; Kinder; Kendall; Lee",
+  "year": 2025,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Occupational mix and exposure measures show no discernible labour-market disruption 33 months after ChatGPT; refreshed through early-2026 CPS updates with the same conclusion."
+ },
+ {
+  "id": "url:https://eig.org/ai-and-jobs-the-final-word/",
+  "themes": [
+   "econ-labor"
+  ],
+  "title": "AI and Jobs: The Final Word (Until the Next One)",
+  "authors": "Eckhardt; Goldschlag",
+  "year": 2025,
+  "priority": "frontier",
+  "kind": "empirical",
+  "note": "CPS analysis: unemployment of the most AI-exposed workers rose less than that of the least exposed through mid-2025."
+ },
+ {
+  "id": "url:https://www.census.gov/library/working-papers/2026/adrm/CES-WP-26-25.html",
+  "themes": [
+   "econ-practice",
+   "econ-labor",
+   "econ-measurement"
+  ],
+  "title": "The Microstructure of AI Diffusion: Evidence from Firms, Business Functions, and Worker Tasks",
+  "authors": "Bonney; Breaux; Dinlersoz; Foster; Haltiwanger; Pande",
+  "year": 2026,
+  "priority": "core",
+  "kind": "empirical",
+  "note": "Census BTOS supplement: 18% of firms (32% employment-weighted) use AI, mostly in three or fewer functions; 66% of users only augment, and AI-related headcount cuts occur in just 2% of firms (also NBER w35141)."
+ },
+ {
+  "id": "doi:10.29338/wp2026-03",
+  "themes": [
+   "econ-practice",
+   "econ-labor"
+  ],
+  "title": "Firm Data on AI",
+  "authors": "Yotzov; Barrero; Bloom; Bunn; Davis; Foster; Meyer; Mizen; Thwaites; et al.",
+  "year": 2026,
+  "priority": "core",
+  "kind": "empirical",
+  "note": "Survey of about 6,000 executives in four countries: over 80% of firms report no AI effect on employment or productivity so far, and expect only +1.4% productivity and -0.7% employment over three years (also NBER w34836)."
+ },
+ {
+  "id": "doi:10.2866/6856108",
+  "themes": [
+   "econ-practice",
+   "econ-labor"
+  ],
+  "title": "Adoption and Investment in AI across the Euro Area: Insights from Harmonised Firm-Level Data (ECB Occasional Paper 395)",
+  "authors": "Ferrando; Lamboglia; Rariga; Schmidt",
+  "year": 2026,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "SAFE survey of about 6,000 euro-area firms: 70% report some AI use but only 7% significant use; skills, data/privacy and system incompatibility are the main barriers; no aggregate labour shedding."
+ },
+ {
+  "id": "url:https://www.federalreserve.gov/econres/notes/feds-notes/monitoring-ai-adoption-in-the-u-s-economy-20260403.html",
+  "themes": [
+   "econ-measurement",
+   "econ-practice"
+  ],
+  "title": "Monitoring AI Adoption in the U.S. Economy",
+  "authors": "Allen",
+  "year": 2026,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Reconciles BTOS (about 18% of firms), RPS (41% of workers use GenAI at work, 12% daily) and SBU (78% of workers at adopting firms) and explains why adoption surveys disagree."
+ },
+ {
+  "id": "url:https://ec.europa.eu/eurostat/statistics-explained/index.php/Use_of_artificial_intelligence_in_enterprises",
+  "themes": [
+   "econ-practice",
+   "econ-measurement"
+  ],
+  "title": "Use of artificial intelligence in enterprises (2025 data)",
+  "authors": "Eurostat",
+  "year": 2025,
+  "priority": "frontier",
+  "kind": "empirical",
+  "note": "20.0% of EU enterprises with 10+ employees used AI in 2025 (13.5% in 2024), 55% of large firms; Denmark 42% to Romania 5%."
+ },
+ {
+  "id": "arxiv:2605.14830",
+  "themes": [
+   "econ-practice",
+   "oversight",
+   "human-capacity"
+  ],
+  "title": "Agentic AI and Human-in-the-Loop Interventions: Field Experimental Evidence from Alibaba's Customer Service Operations",
+  "authors": "Wang; Zhu; Feng; Lu; Jia",
+  "year": 2026,
+  "priority": "core",
+  "kind": "empirical",
+  "note": "Randomised field experiment (647 workers, 680k chats): agentic AI cut chat time but lowered ratings on AI-eligible chats; humans rescued technical escalations but disengaged in emotional ones, and late hand-offs hurt."
+ },
+ {
+  "id": "arxiv:2512.04123",
+  "themes": [
+   "econ-practice",
+   "oversight",
+   "verification",
+   "llm-mas"
+  ],
+  "title": "Measuring Agents in Production",
+  "authors": "Pan; Arabzadeh; et al.",
+  "year": 2025,
+  "priority": "core",
+  "kind": "empirical",
+  "note": "Interviews and survey of practitioners with deployed agents: 74% rely mainly on human evaluation, 68% run at most 10 steps before a human intervenes, reliability is the top challenge."
+ },
+ {
+  "id": "arxiv:2510.26787",
+  "themes": [
+   "econ-measurement",
+   "econ-agents"
+  ],
+  "title": "Remote Labor Index: Measuring AI Automation of Remote Work",
+  "authors": "Mazeika; et al.",
+  "year": 2025,
+  "priority": "core",
+  "kind": "empirical",
+  "note": "240 real freelance projects judged by humans: the best agent at release automated 2.5% at client-acceptable quality."
+ },
+ {
+  "id": "url:https://safe.ai/blog/significant-increase-in-digital-labor-automation",
+  "themes": [
+   "econ-measurement",
+   "econ-agents",
+   "verification"
+  ],
+  "title": "A Significant Increase in Digital Labor Automation (Remote Labor Index update)",
+  "authors": "Center for AI Safety",
+  "year": 2026,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "July 2026 RLI update: top automation rate rose to 15.8%; an automated LLM judge overstated the newest models' rates by 2.3-2.9 times relative to human evaluators."
+ },
+ {
+  "id": "arxiv:2601.14242",
+  "themes": [
+   "econ-measurement",
+   "econ-agents"
+  ],
+  "title": "APEX-Agents",
+  "authors": "Vidgen; Mann; Fennelly; et al.",
+  "year": 2026,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "480 long-horizon professional agent tasks; the best of eight agents reached 24% Pass@1 (Jan-Feb 2026 versions)."
+ },
+ {
+  "id": "arxiv:2505.18878",
+  "themes": [
+   "econ-agents",
+   "verification",
+   "econ-practice"
+  ],
+  "title": "CRMArena-Pro: Holistic Assessment of LLM Agents Across Diverse Business Scenarios and Interactions",
+  "authors": "Huang; Prabhakar; Thorat; et al.",
+  "year": 2025,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Business-process agent benchmark: about 58% single-turn success falling to 35% in multi-turn dialogue, with near-zero confidentiality awareness."
+ },
+ {
+  "id": "arxiv:2502.15840",
+  "themes": [
+   "econ-agents",
+   "llm-mas"
+  ],
+  "title": "Vending-Bench: A Benchmark for Long-Term Coherence of Autonomous Agents",
+  "authors": "Backlund; Petersson",
+  "year": 2025,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Simulated vending business over about 2,000 steps: all tested agents struggled to stay coherent over long horizons, with large run-to-run variance; precursor of Project Vend."
+ },
+ {
+  "id": "arxiv:2602.20021",
+  "themes": [
+   "oversight",
+   "llm-mas",
+   "verification"
+  ],
+  "title": "Agents of Chaos",
+  "authors": "Shapira; et al.",
+  "year": 2026,
+  "priority": "core",
+  "kind": "empirical",
+  "note": "Two-week live red-team of tool-using agents with memory, email and shell: sensitive-data disclosure, identity spoofing, cross-agent spread of unsafe practices and false reports of task completion."
+ },
+ {
+  "id": "arxiv:2601.13597",
+  "themes": [
+   "econ-practice",
+   "verification",
+   "coordination"
+  ],
+  "title": "AI IDEs or Autonomous Agents? Measuring the Impact of Coding Agents on Software Development",
+  "authors": "Agarwal; He; Vasilescu",
+  "year": 2026,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Staggered DiD on repositories adopting coding agents: front-loaded velocity gains, but static-analysis warnings (+18%) and cognitive complexity (+39%) persist."
+ },
+ {
+  "id": "arxiv:2410.12944",
+  "themes": [
+   "econ-practice"
+  ],
+  "title": "How much does AI impact development speed? An enterprise-based randomized controlled trial",
+  "authors": "Paradis; Grey; Madison; et al.",
+  "year": 2024,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "RCT with 96 Google engineers: about 21% less time on an enterprise task with AI, with a wide confidence interval."
+ },
+ {
+  "id": "url:https://services.google.com/fh/files/misc/2025_state_of_ai_assisted_software_development.pdf",
+  "themes": [
+   "econ-practice",
+   "verification"
+  ],
+  "title": "2025 State of AI-assisted Software Development (DORA report)",
+  "authors": "Google Cloud DORA",
+  "year": 2025,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Survey of about 5,000 technologists: AI adoption now raises delivery throughput but is still associated with higher delivery instability."
+ },
+ {
+  "id": "url:https://www.anthropic.com/research/how-ai-is-transforming-work-at-anthropic",
+  "themes": [
+   "econ-practice",
+   "human-capacity",
+   "oversight"
+  ],
+  "title": "How AI is transforming work at Anthropic",
+  "authors": "Huang; Seethor; Durmus; Handa; McCain; Stern; Ganguli",
+  "year": 2025,
+  "priority": "core",
+  "kind": "empirical",
+  "note": "Survey, interviews and 200k transcripts: most engineers can fully delegate only 0-20% of work; describes a 'paradox of supervision' where oversight needs the skills that AI use erodes."
+ },
+ {
+  "id": "url:https://www.anthropic.com/research/economic-index-march-2026-report",
+  "themes": [
+   "econ-measurement",
+   "econ-agents"
+  ],
+  "title": "Anthropic Economic Index report (March 2026)",
+  "authors": "Anthropic Economic Research",
+  "year": 2026,
+  "priority": "frontier",
+  "kind": "empirical",
+  "note": "February 2026 usage: measured automation fell in first-party API data as agentic coding splits work into many small calls, showing how agent use complicates task-level measurement."
+ },
+ {
+  "id": "url:https://openai.com/index/the-state-of-enterprise-ai-2025-report/",
+  "themes": [
+   "econ-practice",
+   "econ-measurement"
+  ],
+  "title": "The State of Enterprise AI (2025 report)",
+  "authors": "OpenAI",
+  "year": 2025,
+  "priority": "frontier",
+  "kind": "empirical",
+  "note": "Survey of 9,000 workers in about 100 enterprises: self-reported 40-60 minutes saved per active day; vendor data, self-reports only."
+ },
+ {
+  "id": "url:https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai",
+  "themes": [
+   "econ-practice"
+  ],
+  "title": "The state of AI in 2026: On the road to ROI",
+  "authors": "McKinsey & Company (QuantumBlack)",
+  "year": 2026,
+  "priority": "frontier",
+  "kind": "empirical",
+  "note": "Executive survey: enterprise-level EBIT impact flat at about 37%, high performers flat at about 6%, agent scaling rising mainly in large firms."
+ },
+ {
+  "id": "url:https://metr.org/blog/2026-1-29-time-horizon-1-1",
+  "themes": [
+   "econ-measurement",
+   "econ-agents"
+  ],
+  "title": "Time Horizon 1.1",
+  "authors": "METR",
+  "year": 2026,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Revised task suite: post-2023 doubling time about 131 days (165 under TH1), with upward revisions for recent models."
+ },
+ {
+  "id": "doi:10.1056/aioa2501000",
+  "themes": [
+   "econ-practice",
+   "verification"
+  ],
+  "title": "Ambient AI Scribes in Clinical Practice: A Randomized Trial",
+  "authors": "Lukac; Turner; Vangala; et al.",
+  "year": 2025,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Three-arm RCT with 238 physicians: one scribe cut time-in-note 9.5%, the other had no significant effect; notes occasionally contained clinically significant errors."
+ },
+ {
+  "id": "doi:10.1016/S0140-6736(25)02464-X",
+  "themes": [
+   "econ-practice",
+   "verification",
+   "econ-policy"
+  ],
+  "title": "Interval cancer, sensitivity, and specificity comparing AI-supported mammography screening with standard double reading without AI in the MASAI study",
+  "authors": "Gommers; Hernström; Josefsson; et al.",
+  "year": 2026,
+  "priority": "core",
+  "kind": "empirical",
+  "note": "Population RCT (>100k women): AI-triaged screening was non-inferior on interval cancers (1.55 vs 1.76 per 1,000) with higher sensitivity, after an earlier report of a 44% reading-workload cut; strong evidence of safe partial automation."
+ },
+ {
+  "id": "doi:10.1001/jamanetworkopen.2024.40969",
+  "themes": [
+   "oversight",
+   "econ-human-role"
+  ],
+  "title": "Large Language Model Influence on Diagnostic Reasoning: A Randomized Clinical Trial",
+  "authors": "Goh; Gallo; Hom; et al.",
+  "year": 2024,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Physicians with GPT-4 did no better than without it, while GPT-4 alone scored higher; human-AI combination failed to exploit the AI."
+ },
+ {
+  "id": "doi:10.1080/15389588.2025.2499887",
+  "themes": [
+   "verification",
+   "econ-practice"
+  ],
+  "title": "Comparison of Waymo Rider-Only crash rates by crash type to human benchmarks at 56.7 million miles",
+  "authors": "Kusano; Scanlon; Chen; et al.",
+  "year": 2025,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Retrospective deployment data show significantly lower injury and serious-injury crash rates than human benchmarks: trust built from track record, not pre-deployment testing."
+ },
+ {
+  "id": "doi:10.1111/jels.12413",
+  "themes": [
+   "verification",
+   "econ-practice"
+  ],
+  "title": "Hallucination-Free? Assessing the Reliability of Leading AI Legal Research Tools",
+  "authors": "Magesh; Surani; Dahl; Suzgun; Manning; Ho",
+  "year": 2025,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Preregistered test: commercial RAG legal tools still hallucinate in more than 17% of queries, contrary to vendor claims."
+ },
+ {
+  "id": "doi:10.1177/2755323X261427048",
+  "themes": [
+   "econ-practice",
+   "verification"
+  ],
+  "title": "AI-Powered Lawyering: AI Reasoning Models, Retrieval Augmented Generation, and the Future of Legal Practice",
+  "authors": "Schwarcz; Manning; Prescott; Barry; Cleveland; et al.",
+  "year": 2026,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "RCT with law students: a reasoning model and a RAG tool raised speed and some quality, but the reasoning model introduced hallucinations."
+ },
+ {
+  "id": "arxiv:2610.18921",
+  "themes": [
+   "econ-human-role",
+   "econ-value"
+  ],
+  "title": "Creative destruction: Human-AI competition in an experimental market",
+  "authors": "Conlon; Schwardmann",
+  "year": 2026,
+  "priority": "core",
+  "kind": "empirical",
+  "note": "Three experiments (N=1,025): AI-only games beat those of human producers, producers did not foresee it, and labelling a game human-made did not raise willingness to pay; direct evidence against a human-made premium."
+ },
+ {
+  "id": "arxiv:2507.20410",
+  "themes": [
+   "econ-labor",
+   "econ-strategic"
+  ],
+  "title": "Pay and Beyond: The Evolving Rewards for AI Skills",
+  "authors": "Castaneda; Bone; Stephany",
+  "year": 2025,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Ten million US vacancies 2018-2025: AI-skill wage premia rose after ChatGPT, most at SMEs, with extra non-monetary benefits; a proxy for 'scarce people get dearer'."
+ },
+ {
+  "id": "arxiv:2511.12306",
+  "themes": [
+   "econ-measurement",
+   "oversight"
+  ],
+  "title": "UpBench: A Dynamically Evolving Real-World Labor-Market Agentic Benchmark Framework Built for Human-Centric AI",
+  "authors": "Yi; Liu; Terzolo; Hasson; Sinha; Mendes; Rabinovich",
+  "year": 2025,
+  "priority": "frontier",
+  "kind": "empirical",
+  "note": "Real Upwork jobs graded by expert freelancers with rubric feedback; the related Upwork index reports up to 70% higher completion when humans give feedback to agents on small jobs."
+ },
+ {
+  "id": "url:https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/",
+  "themes": [
+   "econ-value"
+  ],
+  "title": "Google users are less likely to click on links when an AI summary appears in the results",
+  "authors": "Chapekis (Pew Research Center)",
+  "year": 2025,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Browsing data of 900 US adults: link clicks fell from 15% to 8% of visits when an AI summary appeared, a channel that cuts creators' returns."
+ },
+ {
+  "id": "url:https://hai.stanford.edu/ai-index/2026-ai-index-report",
+  "themes": [
+   "econ-measurement",
+   "verification"
+  ],
+  "title": "The 2026 AI Index Report",
+  "authors": "Stanford HAI",
+  "year": 2026,
+  "priority": "important",
+  "kind": "review",
+  "note": "Annual compendium; reports 362 AI Incident Database incidents in 2025 versus 233 in 2024, and declining model transparency."
+ },
+ {
+  "id": "url:https://incidentdatabase.ai/",
+  "themes": [
+   "verification",
+   "econ-measurement"
+  ],
+  "title": "AI Incident Database",
+  "authors": "Responsible AI Collaborative",
+  "year": 2026,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Curated, manually reviewed record of deployed-AI harms (it lists the 2025 Replit/SaaStr database deletion); skewed towards high-profile cases."
+ },
+ {
+  "id": "url:https://oecd.ai/en/incidents",
+  "themes": [
+   "verification",
+   "econ-policy"
+  ],
+  "title": "OECD AI Incidents and Hazards Monitor (AIM)",
+  "authors": "OECD.AI",
+  "year": 2026,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Automated news-based incident monitor; broader but noisier than AIID, so counts are not comparable."
+ },
+ {
+  "id": "url:https://www.damiencharlotin.com/hallucinations/",
+  "themes": [
+   "verification",
+   "econ-practice"
+  ],
+  "title": "AI Hallucination Cases database",
+  "authors": "Charlotin",
+  "year": 2026,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Court decisions addressing AI-hallucinated filings; grew from about 120 entries (May 2025) to more than 1,200 (April 2026, as reported by NPR), and only counts cases where people were caught."
+ }
+]

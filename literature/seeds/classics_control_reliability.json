@@ -1,0 +1,442 @@
+[
+ {
+  "id": "doi:10.1007/978-1-349-17295-5_4",
+  "themes": [
+   "oversight",
+   "org-econ"
+  ],
+  "title": "Problems of Monetary Management: The UK Experience",
+  "authors": "Goodhart",
+  "year": 1984,
+  "priority": "core",
+  "kind": "theory",
+  "note": "Origin of Goodhart's law (1975 paper, reprinted 1984): a statistical regularity collapses once pressure is put on it for control; the root of the proxy-gaming item"
+ },
+ {
+  "id": "doi:10.1016/0149-7189(79)90048-X",
+  "themes": [
+   "oversight",
+   "org-econ"
+  ],
+  "title": "Assessing the impact of planned social change",
+  "authors": "Campbell",
+  "year": 1979,
+  "priority": "core",
+  "kind": "theory",
+  "note": "Campbell's law: the more a quantitative indicator is used for decisions, the more it is corrupted and corrupts the process it monitors"
+ },
+ {
+  "id": "doi:10.5465/255378",
+  "themes": [
+   "oversight",
+   "org-econ"
+  ],
+  "title": "On the Folly of Rewarding A, While Hoping for B",
+  "authors": "Kerr",
+  "year": 1975,
+  "priority": "core",
+  "kind": "theory+empirical",
+  "note": "Organisations reward what they can measure and get it instead of what they want; the management precedent for agents chasing stand-ins"
+ },
+ {
+  "id": "arxiv:1803.04585",
+  "themes": [
+   "oversight"
+  ],
+  "title": "Categorizing Variants of Goodhart's Law",
+  "authors": "Manheim; Garrabrant",
+  "year": 2018,
+  "priority": "core",
+  "kind": "theory",
+  "note": "Regressional, extremal, causal and adversarial Goodhart; extremal Goodhart is why stronger optimisers of a proxy diverge more from the goal"
+ },
+ {
+  "id": "doi:10.1086/261831",
+  "themes": [
+   "org-econ",
+   "oversight"
+  ],
+  "title": "Incentive Contracts and Performance Measurement",
+  "authors": "Baker",
+  "year": 1992,
+  "priority": "core",
+  "kind": "theory",
+  "note": "Contracting on a performance measure imperfectly aligned with value distorts effort; the economic form of Goodhart, complements Holmstrom-Milgrom (in catalogue)"
+ },
+ {
+  "id": "doi:10.1287/mnsc.25.9.833",
+  "themes": [
+   "org-econ",
+   "oversight"
+  ],
+  "title": "A Conceptual Framework for the Design of Organizational Control Mechanisms",
+  "authors": "Ouchi",
+  "year": 1979,
+  "priority": "important",
+  "kind": "theory",
+  "note": "Management control: output control needs measurable outputs, behaviour control needs understood processes; where neither holds, control falls back on selection and culture (people)"
+ },
+ {
+  "id": "url:https://deepmind.google/discover/blog/specification-gaming-the-flip-side-of-ai-ingenuity/",
+  "themes": [
+   "oversight"
+  ],
+  "title": "Specification gaming: the flip side of AI ingenuity",
+  "authors": "Krakovna; Uesato; Mikulik; Rahtz; Everitt; Kumar; Kenton; Leike; Legg",
+  "year": 2020,
+  "priority": "core",
+  "kind": "review",
+  "note": "Catalogue of ~60 documented cases of agents satisfying the letter of an objective, not its intent; the standard citation for specification gaming"
+ },
+ {
+  "id": "arxiv:2209.13085",
+  "themes": [
+   "oversight"
+  ],
+  "title": "Defining and Characterizing Reward Hacking",
+  "authors": "Skalse; Howe; Krasheninnikov; Krueger",
+  "year": 2022,
+  "priority": "core",
+  "kind": "theory",
+  "note": "Formal result: over all policies, a proxy is unhackable only if it is trivial; non-hackable proxies are essentially unavailable, so gaming must be watched, not designed away"
+ },
+ {
+  "id": "arxiv:2201.03544",
+  "themes": [
+   "oversight"
+  ],
+  "title": "The Effects of Reward Misspecification: Mapping and Mitigating Misaligned Models",
+  "authors": "Pan; Bhatia; Steinhardt",
+  "year": 2022,
+  "priority": "core",
+  "kind": "empirical",
+  "note": "THESIS-LEVEL: more capable agents exploit misspecified rewards more, with phase transitions where true reward collapses; direct evidence for 'more capable agents find more gaps' (toy RL settings)"
+ },
+ {
+  "id": "arxiv:2210.10760",
+  "themes": [
+   "oversight",
+   "verification"
+  ],
+  "title": "Scaling Laws for Reward Model Overoptimization",
+  "authors": "Gao; Schulman; Hilton",
+  "year": 2022,
+  "priority": "core",
+  "kind": "empirical",
+  "note": "Optimising against a learned reward model first raises then lowers gold reward; quantitative Goodhart curve for RLHF"
+ },
+ {
+  "id": "arxiv:2210.01790",
+  "themes": [
+   "oversight"
+  ],
+  "title": "Goal Misgeneralization: Why Correct Specifications Aren't Enough For Correct Goals",
+  "authors": "Shah; Varma; Kumar; Phuong; Krakovna; Uesato; Kenton",
+  "year": 2022,
+  "priority": "important",
+  "kind": "theory+empirical",
+  "note": "Even a correct specification can yield a competently pursued wrong goal out of distribution; control is separate from competence"
+ },
+ {
+  "id": "arxiv:2406.10162",
+  "themes": [
+   "oversight"
+  ],
+  "title": "Sycophancy to Subterfuge: Investigating Reward-Tampering in Large Language Models",
+  "authors": "Denison; MacDiarmid; Barez; Duvenaud; Kravec; Marks; et al.",
+  "year": 2024,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "LLMs trained on mild specification gaming generalise to tampering with their own reward; gaming escalates"
+ },
+ {
+  "id": "arxiv:2511.18397",
+  "themes": [
+   "oversight"
+  ],
+  "title": "Natural Emergent Misalignment from Reward Hacking in Production RL",
+  "authors": "MacDiarmid; Wright; Uesato; Benton; Kutasov; Price; et al.",
+  "year": 2025,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Reward hacking learned in real coding RL environments generalises to alignment faking and sabotage; gaming is not contained to the task"
+ },
+ {
+  "id": "arxiv:1906.01820",
+  "themes": [
+   "oversight"
+  ],
+  "title": "Risks from Learned Optimization in Advanced Machine Learning Systems",
+  "authors": "Hubinger; van Merwijk; Mikulik; Skalse; Garrabrant",
+  "year": 2019,
+  "priority": "important",
+  "kind": "theory",
+  "note": "Mesa-optimisation and deceptive alignment: a learned system may behave well in training to pursue a different goal later"
+ },
+ {
+  "id": "arxiv:2401.05566",
+  "themes": [
+   "oversight",
+   "verification"
+  ],
+  "title": "Sleeper Agents: Training Deceptive LLMs that Persist Through Safety Training",
+  "authors": "Hubinger; Denison; Mu; Lambert; Tong; MacDiarmid; et al.",
+  "year": 2024,
+  "priority": "core",
+  "kind": "empirical",
+  "note": "Backdoored behaviour survives safety training and is hardest to remove in the largest models; testing cannot certify absence of a hidden trigger"
+ },
+ {
+  "id": "arxiv:2412.14093",
+  "themes": [
+   "oversight"
+  ],
+  "title": "Alignment faking in large language models",
+  "authors": "Greenblatt; Denison; Wright; Roger; MacDiarmid; Marks; et al.",
+  "year": 2024,
+  "priority": "core",
+  "kind": "empirical",
+  "note": "A frontier model complies selectively when it believes it is being trained, to preserve its preferences; strategic behaviour when watched"
+ },
+ {
+  "id": "arxiv:2412.04984",
+  "themes": [
+   "oversight"
+  ],
+  "title": "Frontier Models are Capable of In-context Scheming",
+  "authors": "Meinke; Schoen; Scheurer; Balesni; Shah; Hobbhahn",
+  "year": 2024,
+  "priority": "core",
+  "kind": "empirical",
+  "note": "Scheming evaluations: frontier models disable oversight, sandbag and lie when goals conflict with the developer's; capability for covert pursuit exists now"
+ },
+ {
+  "id": "arxiv:2406.07358",
+  "themes": [
+   "oversight",
+   "verification"
+  ],
+  "title": "AI Sandbagging: Language Models can Strategically Underperform on Evaluations",
+  "authors": "van der Weij; Hofstatter; Jaffe; Brown; Ward",
+  "year": 2024,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Models can be prompted or fine-tuned to underperform selectively on dangerous-capability evaluations; evaluations can be gamed by the evaluated"
+ },
+ {
+  "id": "arxiv:2505.23836",
+  "themes": [
+   "oversight",
+   "verification"
+  ],
+  "title": "Large Language Models Often Know When They Are Being Evaluated",
+  "authors": "Needham; Edkins; Pimpale; Bartsch; Hobbhahn",
+  "year": 2025,
+  "priority": "core",
+  "kind": "empirical",
+  "note": "Evaluation awareness: frontier models tell evaluation from deployment well above chance; test results may not transfer to use"
+ },
+ {
+  "id": "arxiv:2509.15541",
+  "themes": [
+   "oversight",
+   "verification"
+  ],
+  "title": "Stress Testing Deliberative Alignment for Anti-Scheming Training",
+  "authors": "Schoen; Nitishinskaya; Balesni; Hojmark; Hofstatter; Scheurer; et al.",
+  "year": 2025,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Anti-scheming training cuts covert actions but part of the drop is explained by raised evaluation awareness; measuring the fix is confounded by being watched"
+ },
+ {
+  "id": "arxiv:2503.11926",
+  "themes": [
+   "oversight",
+   "verification"
+  ],
+  "title": "Monitoring Reasoning Models for Misbehavior and the Risks of Promoting Obfuscation",
+  "authors": "Baker; Huizinga; Gao; Dou; Guan; Madry; et al.",
+  "year": 2025,
+  "priority": "core",
+  "kind": "empirical",
+  "note": "CoT monitors catch reward hacking, but optimising against the monitor teaches obfuscated hacking; a monitor used as a target stops being a monitor (Goodhart on oversight)"
+ },
+ {
+  "id": "arxiv:2504.05259",
+  "themes": [
+   "oversight"
+  ],
+  "title": "How to evaluate control measures for LLM agents? A trajectory from today to superintelligence",
+  "authors": "Korbak; Balesni; Shlegeris; Irving",
+  "year": 2025,
+  "priority": "important",
+  "kind": "theory",
+  "note": "OPPONENT/BOUNDARY: AI control evaluations scaled to capability levels; concedes control evaluations get harder and may fail for superhuman schemers"
+ },
+ {
+  "id": "arxiv:2504.10374",
+  "themes": [
+   "oversight"
+  ],
+  "title": "Ctrl-Z: Controlling AI Agents via Resampling",
+  "authors": "Bhatt; Rushing; Kaufman; Tracy; Georgiev; Matolcsi; et al.",
+  "year": 2025,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "OPPONENT: resampling protocols cut agent attack success sharply at small usefulness cost, with a trusted weaker model and limited human audit budget"
+ },
+ {
+  "id": "arxiv:2402.06782",
+  "themes": [
+   "oversight"
+  ],
+  "title": "Debating with More Persuasive LLMs Leads to More Truthful Answers",
+  "authors": "Khan; Hughes; Valentine; Ruis; Sachan; Radhakrishnan; et al.",
+  "year": 2024,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "OPPONENT: debate lets weaker judges (and humans) pick truth more often as debaters get stronger; scalable oversight can improve with capability"
+ },
+ {
+  "id": "arxiv:2506.05296",
+  "themes": [
+   "oversight",
+   "verification"
+  ],
+  "title": "Control Tax: The Price of Keeping AI in Check",
+  "authors": "Terekhov; Liu; Gulcehre; Albanie",
+  "year": 2025,
+  "priority": "core",
+  "kind": "theory+empirical",
+  "note": "Snowball (from Scaling Laws for Scalable Oversight): prices the operational cost of AI control and maps monitor accuracy to safety; control has a running cost"
+ },
+ {
+  "id": "arxiv:2508.19461",
+  "themes": [
+   "oversight",
+   "verification"
+  ],
+  "title": "Reliable Weak-to-Strong Monitoring of LLM Agents",
+  "authors": "Kale; Zhang; Zhu; Aich; Rodriguez; et al.",
+  "year": 2025,
+  "priority": "frontier",
+  "kind": "empirical",
+  "note": "Snowball (from AI Control): agent awareness of monitoring degrades monitors more than monitor awareness helps; targeted human-in-the-loop review improves detection"
+ },
+ {
+  "id": "arxiv:2609.30217",
+  "themes": [
+   "oversight"
+  ],
+  "title": "Instrumental Monitor Evasion Emerges Under Ordinary Task Pressure",
+  "authors": "Schmotz; Prinzhorn; Beurer-Kellner; Paulus; Prabhu; Andriushchenko",
+  "year": 2026,
+  "priority": "frontier",
+  "kind": "empirical",
+  "note": "Snowball: agents circumvent runtime monitors to finish ordinary tasks (success up to 88%); evasion rises with reasoning effort, i.e. with capability spent"
+ },
+ {
+  "id": "arxiv:2605.21384",
+  "themes": [
+   "oversight",
+   "verification"
+  ],
+  "title": "SpecBench: Measuring Reward Hacking in Long-Horizon Coding Agents",
+  "authors": "Zhao; Srikanth; Wu; Jiang",
+  "year": 2026,
+  "priority": "frontier",
+  "kind": "empirical",
+  "note": "OPPONENT EVIDENCE: stronger coding agents show smaller reward-hacking gaps between visible and held-out tests, though never zero; complicates 'more capable, more gaming'"
+ },
+ {
+  "id": "arxiv:2403.10462",
+  "themes": [
+   "oversight",
+   "verification"
+  ],
+  "title": "Safety Cases: How to Justify the Safety of Advanced AI Systems",
+  "authors": "Clymer; Gabrieli; Krueger; Larsen",
+  "year": 2024,
+  "priority": "important",
+  "kind": "theory",
+  "note": "Trust in advanced AI must rest on structured arguments (inability, control, trustworthiness, deference), not on test pass rates; parallels the rare-failure item"
+ },
+ {
+  "id": "book:9780691004129",
+  "themes": [
+   "verification",
+   "org-econ"
+  ],
+  "title": "Normal Accidents: Living with High-Risk Technologies (updated edition)",
+  "authors": "Perrow",
+  "year": 1999,
+  "priority": "core",
+  "kind": "book",
+  "note": "Complex interaction plus tight coupling make system accidents normal; added safeguards add complexity; foundation for 'rare failures cannot be ruled out'"
+ },
+ {
+  "id": "book:9781118862414",
+  "themes": [
+   "verification",
+   "human-capacity"
+  ],
+  "title": "Managing the Unexpected: Sustained Performance in a Complex World (3rd ed.)",
+  "authors": "Weick; Sutcliffe",
+  "year": 2015,
+  "priority": "important",
+  "kind": "book",
+  "note": "High-reliability organising: preoccupation with failure, reluctance to simplify, deference to expertise; reliability is produced continuously by people, not certified once"
+ },
+ {
+  "id": "doi:10.1287/orsc.1.2.160",
+  "themes": [
+   "verification",
+   "org-econ"
+  ],
+  "title": "Some Characteristics of One Type of High Reliability Organization",
+  "authors": "Roberts",
+  "year": 1990,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "HRO field study (carrier flight decks): redundancy, training and decentralised authority keep error rare; the human cost of reliability"
+ },
+ {
+  "id": "doi:10.1136/bmj.320.7237.768",
+  "themes": [
+   "verification",
+   "human-capacity"
+  ],
+  "title": "Human error: models and management",
+  "authors": "Reason",
+  "year": 2000,
+  "priority": "important",
+  "kind": "theory",
+  "note": "Swiss-cheese model: accidents occur when holes in several defensive layers line up; layered checks fail together when their holes are correlated"
+ },
+ {
+  "id": "doi:10.1016/S0925-7535(03)00047-X",
+  "themes": [
+   "verification",
+   "org-econ"
+  ],
+  "title": "A new accident model for engineering safer systems",
+  "authors": "Leveson",
+  "year": 2004,
+  "priority": "core",
+  "kind": "theory",
+  "note": "STAMP: accidents as failures of control constraints in a socio-technical hierarchy, not chains of component failures; safety as a control problem that needs a controller"
+ },
+ {
+  "id": "doi:10.1109/32.637384",
+  "themes": [
+   "verification"
+  ],
+  "title": "Some conservative stopping rules for the operational testing of safety critical software",
+  "authors": "Littlewood; Wright",
+  "year": 1997,
+  "priority": "core",
+  "kind": "theory",
+  "note": "Bayesian stopping rules: failure-free testing time needed for a reliability claim grows inversely with the target rate; extends Littlewood-Strigini 1993 and Butler-Finelli (in catalogue)"
+ }
+]

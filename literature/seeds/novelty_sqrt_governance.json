@@ -1,0 +1,410 @@
+[
+ {
+  "themes": [
+   "org-econ"
+  ],
+  "id": "doi:10.2307/3003596",
+  "title": "On the Size Distribution of Business Firms",
+  "authors": "Lucas",
+  "year": 1978,
+  "priority": "core",
+  "kind": "theory",
+  "note": "Span-of-control model: managerial talent x scale with diminishing returns; manager earns residual rent. Algebraic ancestor of T1(a),(c): the 1/e governance share is the elasticity of the value function, as in Lucas's managerial rent."
+ },
+ {
+  "themes": [
+   "org-econ"
+  ],
+  "id": "doi:10.2307/3003456",
+  "title": "Authority, Control, and the Distribution of Earnings",
+  "authors": "Rosen",
+  "year": 1982,
+  "priority": "core",
+  "kind": "theory",
+  "note": "Supervisory time is diluted over subordinates; abler managers control more than proportionately larger firms. Closest classical analogue of T1 (H spread over matters); read before claiming T1(a)/(c)."
+ },
+ {
+  "themes": [
+   "org-econ"
+  ],
+  "id": "doi:10.2307/2297902",
+  "title": "Incentives and Loss of Control in an Optimal Hierarchy",
+  "authors": "Qian",
+  "year": 1994,
+  "priority": "important",
+  "kind": "theory",
+  "note": "Loss of control with monitoring effort limits firm size; the incentive-based version of Calvo-Wellisz. Ancestor of 'H limits Q'."
+ },
+ {
+  "themes": [
+   "org-econ"
+  ],
+  "id": "doi:10.1016/0022-0531(77)90081-3",
+  "title": "Management production functions and the theory of the firm",
+  "authors": "Beckmann",
+  "year": 1977,
+  "priority": "frontier",
+  "kind": "theory",
+  "note": "Management production functions: supervisory input per worker and firm size; early functional forms for span-of-control cost curves."
+ },
+ {
+  "themes": [
+   "org-econ"
+  ],
+  "id": "doi:10.1257/0002828041302037",
+  "title": "Inequality and the Organization of Knowledge",
+  "authors": "Garicano; Rossi-Hansberg",
+  "year": 2004,
+  "priority": "important",
+  "kind": "theory",
+  "note": "Knowledge hierarchies: problem-solvers' time per escalated problem sets span; the e=1 benchmark for T1(a) (managers needed linear in work supervised)."
+ },
+ {
+  "themes": [
+   "coordination"
+  ],
+  "id": "book:9780201835953",
+  "title": "The Mythical Man-Month: Essays on Software Engineering (Anniversary Edition)",
+  "authors": "Brooks",
+  "year": 1995,
+  "priority": "core",
+  "kind": "book",
+  "note": "Brooks' law: communication channels n(n-1)/2; adding people to a late project makes it later; exception is perfectly partitionable work. The named ancestor of T2."
+ },
+ {
+  "themes": [
+   "coordination"
+  ],
+  "id": "url:http://www.melconway.com/Home/Committees_Paper.html",
+  "title": "How Do Committees Invent?",
+  "authors": "Conway",
+  "year": 1968,
+  "priority": "important",
+  "kind": "conceptual",
+  "note": "Conway's law: system structure mirrors the communication structure of the organisation that built it; agents without communication break the mirror (T2)."
+ },
+ {
+  "themes": [
+   "coordination"
+  ],
+  "id": "doi:10.1145/940071.940091",
+  "title": "Formulation and Preliminary Test of an Empirical Theory of Coordination in Software Engineering",
+  "authors": "Herbsleb; Mockus",
+  "year": 2003,
+  "priority": "core",
+  "kind": "theory",
+  "note": "Coordination needs arise from constraints interdependent engineering decisions impose on each other; theory behind T2's interaction matters."
+ },
+ {
+  "themes": [
+   "coordination"
+  ],
+  "id": "doi:10.1145/1180875.1180929",
+  "title": "Identification of Coordination Requirements: Implications for the Design of Collaboration and Awareness Tools",
+  "authors": "Cataldo; Wagstrom; Herbsleb; Carley",
+  "year": 2006,
+  "priority": "core",
+  "kind": "empirical",
+  "note": "Coordination requirements C = T_A T_D T_A' from worker-file assignment and file dependencies: exactly T2's pairwise matters through shared state, with modularity in T_D. Pre-empts T2's mechanism."
+ },
+ {
+  "themes": [
+   "coordination"
+  ],
+  "id": "doi:10.1145/1414004.1414008",
+  "title": "Socio-technical congruence: a framework for assessing the impact of technical and work dependencies on software development productivity",
+  "authors": "Cataldo; Herbsleb; Carley",
+  "year": 2008,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Matching coordination actions to requirements speeds resolution of modification requests; non-coordinating agents have zero congruence by construction (T2 framing)."
+ },
+ {
+  "themes": [
+   "coordination"
+  ],
+  "id": "doi:10.1287/mnsc.1060.0552",
+  "title": "Exploring the Structure of Complex Software Designs: An Empirical Study of Open Source and Proprietary Code",
+  "authors": "MacCormack; Rusnak; Baldwin",
+  "year": 2006,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Design-structure-matrix measures of modularity; organisational form shapes software modularity. Measurement tool for M in T2."
+ },
+ {
+  "themes": [
+   "coordination"
+  ],
+  "id": "doi:10.1093/icc/dtw027",
+  "title": "The mirroring hypothesis: theory, evidence, and exceptions",
+  "authors": "Colfer; Baldwin",
+  "year": 2016,
+  "priority": "important",
+  "kind": "review",
+  "note": "Review of the mirroring hypothesis (organisational ties mirror technical dependencies) and its exceptions; background for T2's modularity-response prediction."
+ },
+ {
+  "themes": [
+   "coordination"
+  ],
+  "id": "book:9780262024662",
+  "title": "Design Rules, Vol. 1: The Power of Modularity",
+  "authors": "Baldwin; Clark",
+  "year": 2000,
+  "priority": "important",
+  "kind": "book",
+  "note": "Modularity as a costly design investment that pays when coordination is costly; general form of T2's 'modularity investment rises after agent adoption'."
+ },
+ {
+  "themes": [
+   "org-econ"
+  ],
+  "id": "doi:10.1086/733424",
+  "title": "Organizing Modular Production",
+  "authors": "Matouschek; Reich; Powell",
+  "year": 2024,
+  "priority": "core",
+  "kind": "theory",
+  "note": "Optimal communication network for a modular decision network (non-overlapping communities); conditions for mirroring. Economic theory of M in T2; closest org-econ pre-emption of the modularity response."
+ },
+ {
+  "themes": [
+   "org-econ"
+  ],
+  "id": "doi:10.1287/mnsc.2024.08215",
+  "title": "The Tragedy of Complexity",
+  "authors": "Oehmke; Zawadowski",
+  "year": 2026,
+  "priority": "important",
+  "kind": "theory",
+  "note": "Equilibrium complexity is inefficient when agents with limited attention face competing demands; attention allocation hump-shaped in complexity. Attention externality relevant to T1 off-optimum and T4."
+ },
+ {
+  "themes": [
+   "org-econ"
+  ],
+  "id": "arxiv:2609.35244",
+  "title": "Horizontal or Vertical? Managerial Attention and Organizational Structure",
+  "authors": "Perry",
+  "year": 2026,
+  "priority": "frontier",
+  "kind": "theory",
+  "note": "Team-theoretic model with a decision-maker whose meeting time is constrained; report clarity depends on meeting length. Recent attention-constrained hierarchy model (snowball from Dessein-Galeotti-Santos)."
+ },
+ {
+  "themes": [
+   "org-econ"
+  ],
+  "id": "doi:10.2139/ssrn.4962705",
+  "title": "Reliability-Relevance Trade Offs with an Attention-Constrained Manager",
+  "authors": "Fleer; Schäfer",
+  "year": 2024,
+  "priority": "frontier",
+  "kind": "theory",
+  "note": "Attention-constrained manager trades reliability against relevance of information; snowball from Dessein-Galeotti-Santos; check for allocation corners (T1 opponent)."
+ },
+ {
+  "themes": [
+   "oversight"
+  ],
+  "id": "doi:10.1287/mnsc.2024.07401",
+  "title": "Optimal Integration: Human, Machine, and Generative AI",
+  "authors": "Zhong",
+  "year": 2025,
+  "priority": "frontier",
+  "kind": "theory",
+  "note": "Multilayer decisions where each layer corrects and introduces errors; correction capability over new errors ranks layers; AI's generative capacity creates new errors to catch. Related to matters generated by AI activity (T1(d))."
+ },
+ {
+  "themes": [
+   "human-capacity"
+  ],
+  "id": "doi:10.1287/opre.1030.0081",
+  "title": "Dimensioning Large Call Centers",
+  "authors": "Borst; Mandelbaum; Reiman",
+  "year": 2004,
+  "priority": "frontier",
+  "kind": "theory",
+  "note": "Square-root staffing s = R + beta sqrt(R) keeps service level fixed as load grows (pooling economies). Confusable 'square-root law'; opposite scaling to T1, cite to distinguish."
+ },
+ {
+  "themes": [
+   "human-capacity"
+  ],
+  "id": "arxiv:2610.41129",
+  "title": "When Should AI Agents Ask? Clarification Requests Under Limited Human Attention",
+  "authors": "Wang; Liu; Wang",
+  "year": 2026,
+  "priority": "core",
+  "kind": "theory",
+  "note": "One human serves parallel agents; asking decisions interact through the shared human queue (Pairwise Coordination Policy); more independent work can raise demand on the human. Micro-mechanism for e>1 (T1(d), T2)."
+ },
+ {
+  "themes": [
+   "econ-agents"
+  ],
+  "id": "url:https://www.anthropic.com/research/employment-at-anthropic",
+  "title": "How employment is changing at Anthropic",
+  "authors": "Wilmers; Catipon; Massenkoff; McCrory",
+  "year": 2026,
+  "priority": "core",
+  "kind": "empirical",
+  "note": "Agent hours ~6x human hours in interactive sessions; ~80% of session time waiting on human input; meta-work 10% -> 22% of sessions; reading all output ~half a work week. Descriptive evidence that attention binds (T1)."
+ },
+ {
+  "themes": [
+   "econ-agents"
+  ],
+  "id": "arxiv:2607.04697",
+  "title": "AI Agent Pull Requests on GitHub: Frequency, Structure, and Merge Conflict Rates",
+  "authors": "Xu; Subramanian; Karthik",
+  "year": 2026,
+  "priority": "core",
+  "kind": "empirical",
+  "note": "AIDev-pop 33,596 PRs: co-active agent PR pairs in 40% of repos covering 79% of agent PRs; textual conflict 19.8% intra-agent vs 41.7% cross-agent. Closest empirical premise for T2."
+ },
+ {
+  "themes": [
+   "econ-agents"
+  ],
+  "id": "arxiv:2610.04779",
+  "title": "Asymmetric Repository Lineage Modeling and Verifier-Guided Coordination in Concurrent AI Coding Agents",
+  "authors": "Subramanian; Xu; Karthik",
+  "year": 2026,
+  "priority": "core",
+  "kind": "empirical",
+  "note": "MERGEGYM: 47.3% of textual conflicts occur despite disjoint authored file sets (three-way merge base); lineage features predict conflicts (AUROC ~0.88). Revises T2's file-overlap kill test."
+ },
+ {
+  "themes": [
+   "llm-mas"
+  ],
+  "id": "arxiv:2603.21489",
+  "title": "Effective Strategies for Asynchronous Software Engineering Agents",
+  "authors": "Geng; Neubig",
+  "year": 2026,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Concurrent agent edits interfere; centralized delegation + isolated worktrees + test-gated merge (CAID) improves accuracy. Engineering response that lowers b in T2 (opponent)."
+ },
+ {
+  "themes": [
+   "llm-mas"
+  ],
+  "id": "arxiv:2510.18893",
+  "title": "CodeCRDT: Observation-Driven Coordination for Multi-Agent LLM Code Generation",
+  "authors": "Pugachev",
+  "year": 2025,
+  "priority": "frontier",
+  "kind": "empirical",
+  "note": "CRDT shared state for parallel agents: 100% convergence, 5-10% semantic conflicts, speedups only on loosely coupled tasks. Coupling dependence of the Q^2 term (T2)."
+ },
+ {
+  "themes": [
+   "llm-mas"
+  ],
+  "id": "arxiv:2606.19616",
+  "title": "Before the Pull Request: Mining Multi-Agent Coordination",
+  "authors": "Sarkar",
+  "year": 2026,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Without a shared coordination log 78% of concurrent agent work duplicates a teammate's task; signed git-native log removes it. Pre-PR interaction matters invisible in PR history (T2, F7)."
+ },
+ {
+  "themes": [
+   "econ-agents"
+  ],
+  "id": "arxiv:2605.02741",
+  "title": "AI-Generated Smells: An Analysis of Code and Architecture in LLM and Agent-Driven Development",
+  "authors": "Zhu; Tsantalis; Rigby",
+  "year": 2026,
+  "priority": "core",
+  "kind": "empirical",
+  "note": "'Volume-Quality Inverse Law': code volume nearly perfectly predicts structural degradation; more capable models write more coupled code ('Modular Mirage'). Opponent to T2's modularity prediction; support for T1(d)."
+ },
+ {
+  "themes": [
+   "econ-agents"
+  ],
+  "id": "arxiv:2604.00917",
+  "title": "Investigating Autonomous Agent Contributions in the Wild: Activity Patterns and Code Change over Time",
+  "authors": "Popescu; Gros; Botocan; Pandita; Devanbu; Izadi",
+  "year": 2026,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "~110k PRs from five coding agents; agent code shows more churn over time than human code. Follow-up matters generated by agent activity (T1(d))."
+ },
+ {
+  "themes": [
+   "econ-agents"
+  ],
+  "id": "arxiv:2511.04824",
+  "title": "Agentic Refactoring: An Empirical Study of AI Coding Agents",
+  "authors": "Horikawa; Li; Kashiwa; Adams; Iida; Hassan",
+  "year": 2025,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Agents explicitly target refactoring in 26.1% of commits in Java OSS, mostly low-level. Bears on whether M rises after agent adoption (T2)."
+ },
+ {
+  "themes": [
+   "oversight"
+  ],
+  "id": "arxiv:2607.13196",
+  "title": "From Human-Centric to Agentic Code Review: The Impact of Different Generations of Generative AI Technology on Review Quality",
+  "authors": "Zhong; Noei; Adams; Zou",
+  "year": 2026,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "1.02M reviewed PRs, 207 projects across human, LLM and agent review eras: agent-involved review is faster but not higher quality. Opponent evidence on AI lowering governance per matter (T1(d))."
+ },
+ {
+  "themes": [
+   "oversight"
+  ],
+  "id": "arxiv:2603.15911",
+  "title": "Human-AI Synergy in Agentic Code Review",
+  "authors": "Zhong; Noei; Zou; Adams",
+  "year": 2026,
+  "priority": "frontier",
+  "kind": "empirical",
+  "note": "278,790 review conversations in 300 projects comparing AI-agent and human reviewer feedback; complementarity rather than substitution in review."
+ },
+ {
+  "themes": [
+   "econ-agents"
+  ],
+  "id": "arxiv:2608.00818",
+  "title": "The Scaling Paradox in Human-AI Collaboration",
+  "authors": "Qi; Wang",
+  "year": 2026,
+  "priority": "important",
+  "kind": "theory",
+  "note": "Joint human-AI performance can fall with AI scale when humans over-perceive capability; firm-level profit losses. Adjacent to T1's quality-volume trade-off (abstract only)."
+ },
+ {
+  "themes": [
+   "econ-agents"
+  ],
+  "id": "arxiv:2602.00164",
+  "title": "Why Are AI Agent Involved Pull Requests (Fix-Related) Remain Unmerged? An Empirical Study",
+  "authors": "Alam; Mondal; Roy",
+  "year": 2026,
+  "priority": "frontier",
+  "kind": "empirical",
+  "note": "8,106 fix-related agent PRs: merge outcomes, latency, reasons for non-merge; closed-unmerged PRs add maintainer review overhead (T1(d) measurement)."
+ },
+ {
+  "themes": [
+   "human-capacity"
+  ],
+  "id": "arxiv:2601.12817",
+  "title": "Liability Sharing and Staffing in AI-Assisted Online Medical Consultation",
+  "authors": "Xiao",
+  "year": 2026,
+  "priority": "frontier",
+  "kind": "theory",
+  "note": "Stackelberg queueing model: platform sets liability share and staffing, physicians choose AI-assisted vs independent mode. Staffing-queue treatment of human review of AI; contrast with T1."
+ }
+]

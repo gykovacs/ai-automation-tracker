@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="508" viewBox="0 0 1280 508" role="img" aria-label="Test status by part">
+<rect width="1280" height="508" rx="14" fill="#f6f2ea"/>
+<text x="40" y="60" font-family="'Iowan Old Style','Palatino Linotype',Palatino,Georgia,serif" font-size="22" font-weight="700" fill="#c83c23">I</text><text x="96" y="60" font-family="'Iowan Old Style','Palatino Linotype',Palatino,Georgia,serif" font-size="22" fill="#1c1f26">What is the work for, and what must be known?</text><text x="96" y="84" font-family="-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="14" fill="#555a68">20 entries · 48 tests</text>
+<rect x="640.0" y="44" width="10.8" height="26" fill="#e0a030"/>
+<rect x="650.8" y="44" width="205.8" height="26" fill="#3b5fb0"/>
+<text x="753.8" y="62" text-anchor="middle" font-family="-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="14" font-weight="700" fill="#fff">19</text>
+<rect x="856.7" y="44" width="303.3" height="26" fill="#e3dac8"/>
+<text x="1008.3" y="62" text-anchor="middle" font-family="-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="14" font-weight="700" fill="#1c1f26">28</text>
+<line x1="40" x2="1240" y1="98" y2="98" stroke="#d9d0bf"/>
+<text x="40" y="124" font-family="'Iowan Old Style','Palatino Linotype',Palatino,Georgia,serif" font-size="22" font-weight="700" fill="#c83c23">II</text><text x="96" y="124" font-family="'Iowan Old Style','Palatino Linotype',Palatino,Georgia,serif" font-size="22" fill="#1c1f26">Can we trust what was done?</text><text x="96" y="148" font-family="-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="14" fill="#555a68">19 entries · 46 tests</text>
+<rect x="640.0" y="108" width="67.8" height="26" fill="#e0a030"/>
+<text x="673.9" y="126" text-anchor="middle" font-family="-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="14" font-weight="700" fill="#1c1f26">6</text>
+<rect x="707.8" y="108" width="293.9" height="26" fill="#3b5fb0"/>
+<text x="854.8" y="126" text-anchor="middle" font-family="-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="14" font-weight="700" fill="#fff">26</text>
+<rect x="1001.7" y="108" width="158.3" height="26" fill="#e3dac8"/>
+<text x="1080.9" y="126" text-anchor="middle" font-family="-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="14" font-weight="700" fill="#1c1f26">14</text>
+<line x1="40" x2="1240" y1="162" y2="162" stroke="#d9d0bf"/>
+<text x="40" y="188" font-family="'Iowan Old Style','Palatino Linotype',Palatino,Georgia,serif" font-size="22" font-weight="700" fill="#c83c23">III</text><text x="96" y="188" font-family="'Iowan Old Style','Palatino Linotype',Palatino,Georgia,serif" font-size="22" fill="#1c1f26">Who stands behind it?</text><text x="96" y="212" font-family="-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="14" fill="#555a68">14 entries · 34 tests</text>
+<rect x="640.0" y="172" width="30.6" height="26" fill="#c83c23"/>
+<text x="655.3" y="190" text-anchor="middle" font-family="-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="14" font-weight="700" fill="#fff">2</text>
+<rect x="670.6" y="172" width="76.5" height="26" fill="#e0a030"/>
+<text x="708.8" y="190" text-anchor="middle" font-family="-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="14" font-weight="700" fill="#1c1f26">5</text>
+<rect x="747.1" y="172" width="168.2" height="26" fill="#3b5fb0"/>
+<text x="831.2" y="190" text-anchor="middle" font-family="-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="14" font-weight="700" fill="#fff">11</text>
+<rect x="915.3" y="172" width="244.7" height="26" fill="#e3dac8"/>
+<text x="1037.6" y="190" text-anchor="middle" font-family="-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="14" font-weight="700" fill="#1c1f26">16</text>
+<line x1="40" x2="1240" y1="226" y2="226" stroke="#d9d0bf"/>
+<text x="40" y="252" font-family="'Iowan Old Style','Palatino Linotype',Palatino,Georgia,serif" font-size="22" font-weight="700" fill="#c83c23">IV</text><text x="96" y="252" font-family="'Iowan Old Style','Palatino Linotype',Palatino,Georgia,serif" font-size="22" fill="#1c1f26">Does it pay?</text><text x="96" y="276" font-family="-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="14" fill="#555a68">15 entries · 39 tests</text>
+<rect x="640.0" y="236" width="53.3" height="26" fill="#e0a030"/>
+<text x="666.7" y="254" text-anchor="middle" font-family="-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="14" font-weight="700" fill="#1c1f26">4</text>
+<rect x="693.3" y="236" width="266.7" height="26" fill="#3b5fb0"/>
+<text x="826.7" y="254" text-anchor="middle" font-family="-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="14" font-weight="700" fill="#fff">20</text>
+<rect x="960.0" y="236" width="200.0" height="26" fill="#e3dac8"/>
+<text x="1060.0" y="254" text-anchor="middle" font-family="-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="14" font-weight="700" fill="#1c1f26">15</text>
+<line x1="40" x2="1240" y1="290" y2="290" stroke="#d9d0bf"/>
+<text x="40" y="316" font-family="'Iowan Old Style','Palatino Linotype',Palatino,Georgia,serif" font-size="22" font-weight="700" fill="#c83c23">V</text><text x="96" y="316" font-family="'Iowan Old Style','Palatino Linotype',Palatino,Georgia,serif" font-size="22" fill="#1c1f26">Does it last?</text><text x="96" y="340" font-family="-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="14" fill="#555a68">12 entries · 31 tests</text>
+<rect x="640.0" y="300" width="16.8" height="26" fill="#c83c23"/>
+<rect x="656.8" y="300" width="67.1" height="26" fill="#e0a030"/>
+<text x="690.3" y="318" text-anchor="middle" font-family="-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="14" font-weight="700" fill="#1c1f26">4</text>
+<rect x="723.9" y="300" width="184.5" height="26" fill="#3b5fb0"/>
+<text x="816.1" y="318" text-anchor="middle" font-family="-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="14" font-weight="700" fill="#fff">11</text>
+<rect x="908.4" y="300" width="251.6" height="26" fill="#e3dac8"/>
+<text x="1034.2" y="318" text-anchor="middle" font-family="-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="14" font-weight="700" fill="#1c1f26">15</text>
+<line x1="40" x2="1240" y1="354" y2="354" stroke="#d9d0bf"/>
+<text x="40" y="380" font-family="'Iowan Old Style','Palatino Linotype',Palatino,Georgia,serif" font-size="22" font-weight="700" fill="#c83c23">VI</text><text x="96" y="380" font-family="'Iowan Old Style','Palatino Linotype',Palatino,Georgia,serif" font-size="22" fill="#1c1f26">Taken together</text><text x="96" y="404" font-family="-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="14" fill="#555a68">7 entries · 10 tests</text>
+<rect x="640.0" y="364" width="104.0" height="26" fill="#e0a030"/>
+<text x="692.0" y="382" text-anchor="middle" font-family="-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="14" font-weight="700" fill="#1c1f26">2</text>
+<rect x="744.0" y="364" width="416.0" height="26" fill="#e3dac8"/>
+<text x="952.0" y="382" text-anchor="middle" font-family="-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="14" font-weight="700" fill="#1c1f26">8</text>
+<line x1="40" x2="1240" y1="418" y2="418" stroke="#d9d0bf"/>
+<text x="40" y="444" font-family="'Iowan Old Style','Palatino Linotype',Palatino,Georgia,serif" font-size="22" font-weight="700" fill="#c83c23">VII</text><text x="96" y="444" font-family="'Iowan Old Style','Palatino Linotype',Palatino,Georgia,serif" font-size="22" fill="#1c1f26">What follows</text><text x="96" y="468" font-family="-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="14" fill="#555a68">8 entries · 23 tests</text>
+<rect x="640.0" y="428" width="67.8" height="26" fill="#c83c23"/>
+<text x="673.9" y="446" text-anchor="middle" font-family="-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="14" font-weight="700" fill="#fff">3</text>
+<rect x="707.8" y="428" width="90.4" height="26" fill="#e0a030"/>
+<text x="753.0" y="446" text-anchor="middle" font-family="-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="14" font-weight="700" fill="#1c1f26">4</text>
+<rect x="798.3" y="428" width="45.2" height="26" fill="#3b5fb0"/>
+<text x="820.9" y="446" text-anchor="middle" font-family="-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="14" font-weight="700" fill="#fff">2</text>
+<rect x="843.5" y="428" width="316.5" height="26" fill="#e3dac8"/>
+<text x="1001.7" y="446" text-anchor="middle" font-family="-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="14" font-weight="700" fill="#1c1f26">14</text>
+</svg>

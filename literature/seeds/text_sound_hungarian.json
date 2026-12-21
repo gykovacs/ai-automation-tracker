@@ -1,0 +1,20 @@
+[
+ {"id": "arxiv:2305.15425", "themes": ["econ-generality"], "title": "Language Model Tokenizers Introduce Unfairness Between Languages",
+  "authors": "Petrov; La Malfa; Torr; Bibi", "year": 2023, "priority": "important", "kind": "empirical",
+  "note": "The same text takes up to 15 times more tokens in some languages than in English; tokenizer premiums per language. Grounds the claim that text models see a language like Hungarian through a coarser, costlier token stream ('Text leaves out sound')."},
+ {"id": "doi:10.18653/v1/2026.acl-long.634", "themes": ["econ-generality"], "title": "How Tokenization Limits Phonological Knowledge Representation in Language Models and How to Improve Them",
+  "authors": "Liao; Shi", "year": 2026, "priority": "important", "kind": "empirical", "oa_pdf": "https://aclanthology.org/2026.acl-long.634.pdf",
+  "note": "Subword tokens cut across syllable boundaries and this limits what models represent about rhyme and syllables. Evidence for 'Text leaves out sound'."},
+ {"id": "arxiv:2410.22066", "themes": ["econ-generality"], "title": "Sing it, Narrate it: Quality Musical Lyrics Translation",
+  "authors": "Ye; Yang; Lin; Chen", "year": 2024, "priority": "frontier", "kind": "empirical",
+  "note": "Musical lyrics translation under singability constraints; how LLMs fare zero-shot. Evidence for 'Text leaves out sound'."},
+ {"id": "doi:10.18653/v1/2026.eacl-srw.42", "themes": ["econ-generality"], "title": "Towards Singable Lyrics Translation Using Large Language Models",
+  "authors": "Liu; Sakai; Watanabe", "year": 2026, "priority": "frontier", "kind": "empirical", "oa_pdf": "https://aclanthology.org/2026.eacl-srw.42.pdf",
+  "note": "Naive vs multi-step prompting of LLMs for singable lyrics translation; rhythm and syllable fit. Evidence for 'Text leaves out sound'."},
+ {"id": "arxiv:2505.18614", "themes": ["econ-generality"], "title": "MAVL: A Multilingual Audio-Video Lyrics Dataset for Animated Song Translation",
+  "authors": "Cho; Kim; Kim", "year": 2025, "priority": "frontier", "kind": "empirical",
+  "note": "Multilingual animated-song lyrics dataset; syllable-constrained model vs LLM translation baselines on syllable error. Evidence for 'Text leaves out sound'."},
+ {"id": "doi:10.18653/2026.findings-emnlp.1174", "themes": ["econ-generality"], "title": "IPA-Verified Singable Lyrics Translation with LLM Agents",
+  "authors": "Chiu; Chiao-Chih; Lee", "year": 2026, "priority": "frontier", "kind": "empirical", "oa_pdf": "https://aclanthology.org/2026.findings-emnlp.1174.pdf",
+  "note": "Singable lyrics translation with LLM agents verified against IPA transcriptions; syllable-count mismatches of LLMs. Evidence for 'Text leaves out sound'."}
+]

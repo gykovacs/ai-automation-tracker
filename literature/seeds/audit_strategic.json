@@ -1,0 +1,314 @@
+[
+ {
+  "id": "arxiv:2603.20617",
+  "themes": [
+   "econ-strategic",
+   "econ-labor",
+   "econ-policy"
+  ],
+  "title": "The AI Layoff Trap",
+  "authors": "Falk; Tsoukalas",
+  "year": 2026,
+  "priority": "core",
+  "kind": "theory",
+  "note": "Demand externality -> over-automation wedge l(1-1/N)/k; Pigouvian tax fixes; humans have no productive edge in model"
+ },
+ {
+  "id": "arxiv:2602.20946",
+  "themes": [
+   "econ-human-role",
+   "econ-strategic",
+   "verification"
+  ],
+  "title": "Some Simple Economics of AGI",
+  "authors": "Catalini; Hui; Wu",
+  "year": 2026,
+  "priority": "core",
+  "kind": "theory",
+  "note": "PRE-EMPTS verbal thesis: automation cost falls, verification cost human-bounded: measurability gap"
+ },
+ {
+  "id": "arxiv:2607.00155",
+  "themes": [
+   "econ-strategic",
+   "mt-deferral"
+  ],
+  "title": "A Contextual-Bandit Oversight Game with Two-Sided Informational Asymmetry",
+  "authors": "Tong",
+  "year": 2026,
+  "priority": "core",
+  "kind": "theory",
+  "note": "PRE-EMPTS/EXTENDS Thm 1: deferral with human-private reward"
+ },
+ {
+  "id": "arxiv:2612.11677",
+  "themes": [
+   "econ-strategic",
+   "verification"
+  ],
+  "title": "The AI Efficient Market Hypothesis: Ensemble Arbitrage and Model Monoculture",
+  "authors": "Goel; Jagadeesan; Kearns; Pi; Roth",
+  "year": 2026,
+  "priority": "core",
+  "kind": "theory",
+  "note": "PRE-EMPTS 'more AI checkers help little': no-arbitrage implies shared hard core of errors"
+ },
+ {
+  "id": "arxiv:2509.15090",
+  "themes": [
+   "econ-strategic",
+   "oversight"
+  ],
+  "title": "Emergent Alignment via Competition",
+  "authors": "Collina; Goel; Roth; Ryu; Shi",
+  "year": 2025,
+  "priority": "core",
+  "kind": "theory",
+  "note": "CONTRADICTS partly: competing misaligned AIs yield near-aligned outcomes"
+ },
+ {
+  "id": "nber:w34910",
+  "themes": [
+   "econ-strategic",
+   "econ-human-role"
+  ],
+  "title": "AI, Human Cognition and Knowledge Collapse",
+  "authors": "Acemoglu; Kong; Ozdaglar",
+  "year": 2026,
+  "priority": "core",
+  "kind": "theory",
+  "note": "EXTENDS/PRE-EMPTS origination floor (Prop 7): agentic AI crowds out human learning"
+ },
+ {
+  "id": "arxiv:2412.08610",
+  "themes": [
+   "econ-strategic",
+   "verification"
+  ],
+  "title": "Competition and Diversity in Generative AI",
+  "authors": "Raghavan",
+  "year": 2024,
+  "priority": "important",
+  "kind": "theory",
+  "note": "Mgmt Sci doi:10.1287/mnsc.2025.02761: equilibria more homogeneous than optimal"
+ },
+ {
+  "id": "arxiv:2402.09384",
+  "themes": [
+   "econ-strategic",
+   "mt-deferral"
+  ],
+  "title": "Persuasion, Delegation, and Private Information in Algorithm-Assisted Decisions",
+  "authors": "Xu",
+  "year": 2024,
+  "priority": "important",
+  "kind": "theory",
+  "note": "CONTRADICTS partly: human in loop can hurt without congruence"
+ },
+ {
+  "id": "arxiv:2509.14396",
+  "themes": [
+   "econ-strategic",
+   "oversight"
+  ],
+  "title": "Friend or Foe: Delegating to an AI Whose Alignment is Unknown",
+  "authors": "Fudenberg; Liang",
+  "year": 2025,
+  "priority": "important",
+  "kind": "theory",
+  "note": "Cost of specifying ends"
+ },
+ {
+  "id": "arxiv:2604.06047",
+  "themes": [
+   "econ-strategic",
+   "verification"
+  ],
+  "title": "Algorithmic Monoculture and its Critics",
+  "authors": "Hedden; Raghavan",
+  "year": 2026,
+  "priority": "important",
+  "kind": "theory",
+  "note": "CONTRADICTS normative weight of correlated errors"
+ },
+ {
+  "id": "arxiv:2306.14670",
+  "themes": [
+   "econ-strategic"
+  ],
+  "title": "Improved Bayes Risk Can Yield Reduced Social Welfare Under Competition",
+  "authors": "Jagadeesan; Jordan; Steinhardt; Haghtalab",
+  "year": 2023,
+  "priority": "important",
+  "kind": "theory",
+  "note": "Capability is not welfare"
+ },
+ {
+  "id": "arxiv:2309.10448",
+  "themes": [
+   "econ-strategic",
+   "mt-ends",
+   "econ-human-role"
+  ],
+  "title": "Human-AI Interactions and Societal Pitfalls",
+  "authors": "Castro; Gao; Martin",
+  "year": 2023,
+  "priority": "important",
+  "kind": "theory",
+  "note": "Preference-communication cost -> homogenisation, death spiral"
+ },
+ {
+  "id": "arxiv:2609.35137",
+  "themes": [
+   "econ-strategic",
+   "econ-human-role"
+  ],
+  "title": "Does AI Help or Harm? Endogenous Information Acquisition with AI Advice",
+  "authors": "Chen; Lin; Huang",
+  "year": 2026,
+  "priority": "important",
+  "kind": "theory",
+  "note": "AI advice can crowd out human info acquisition"
+ },
+ {
+  "id": "arxiv:2612.19770",
+  "themes": [
+   "econ-strategic",
+   "mt-deferral"
+  ],
+  "title": "Robust Advice from Artificial Intelligence",
+  "authors": "Alonso; Gan; Hu",
+  "year": 2026,
+  "priority": "frontier",
+  "kind": "theory",
+  "note": ""
+ },
+ {
+  "id": "arxiv:2312.08358",
+  "themes": [
+   "oversight",
+   "mt-ends"
+  ],
+  "title": "Distributional Preference Learning: Understanding and Accounting for Hidden Context in RLHF",
+  "authors": "Siththaranjan; Laidlaw; Hadfield-Menell",
+  "year": 2023,
+  "priority": "important",
+  "kind": "theory",
+  "note": "Hidden context -> Borda aggregation"
+ },
+ {
+  "id": "arxiv:2402.08925",
+  "themes": [
+   "oversight",
+   "mt-ends"
+  ],
+  "title": "MaxMin-RLHF: Alignment with Diverse Human Preferences",
+  "authors": "Chakraborty et al.",
+  "year": 2024,
+  "priority": "frontier",
+  "kind": "theory",
+  "note": ""
+ },
+ {
+  "id": "arxiv:2605.21351",
+  "themes": [
+   "econ-strategic",
+   "verification"
+  ],
+  "title": "The Human-AI Delegation-Verification Dilemma",
+  "authors": "Hila",
+  "year": 2026,
+  "priority": "important",
+  "kind": "theory",
+  "note": "Verification as public good: prisoner's dilemma"
+ },
+ {
+  "id": "arxiv:2603.29317",
+  "themes": [
+   "mt-ends",
+   "econ-measurement"
+  ],
+  "title": "Should I State or Should I Show? Aligning AI with Human Preferences",
+  "authors": "Ellis; Huang",
+  "year": 2026,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Cost of eliciting ends"
+ },
+ {
+  "id": "arxiv:2306.11475",
+  "themes": [
+   "econ-strategic"
+  ],
+  "title": "Delegated Classification",
+  "authors": "Saig; Talgam-Cohen; Rosenfeld",
+  "year": 2023,
+  "priority": "frontier",
+  "kind": "theory",
+  "note": ""
+ },
+ {
+  "id": "arxiv:2205.04279",
+  "themes": [
+   "econ-strategic",
+   "oversight",
+   "econ-policy"
+  ],
+  "title": "Aligned with Whom? Direct and Social Goals for AI Systems",
+  "authors": "Korinek; Balwit",
+  "year": 2022,
+  "priority": "important",
+  "kind": "policy",
+  "note": ""
+ },
+ {
+  "id": "arxiv:2509.01063",
+  "themes": [
+   "econ-agents"
+  ],
+  "title": "An Economy of AI Agents",
+  "authors": "Hadfield; Koh",
+  "year": 2025,
+  "priority": "core",
+  "kind": "survey",
+  "note": ""
+ },
+ {
+  "id": "arxiv:2607.03181",
+  "themes": [
+   "econ-strategic",
+   "econ-agents"
+  ],
+  "title": "Teaming Up with AI: Coordination and Cooperation",
+  "authors": "Immorlica; Talgam-Cohen",
+  "year": 2026,
+  "priority": "frontier",
+  "kind": "theory",
+  "note": ""
+ },
+ {
+  "id": "arxiv:2607.13670",
+  "themes": [
+   "econ-strategic"
+  ],
+  "title": "Equilibrium Information Aggregation under Machine Learning",
+  "authors": "Ellis; Piccione; Zhang",
+  "year": 2026,
+  "priority": "important",
+  "kind": "theory",
+  "note": "Grossman-Stiglitz type: ML weakens price aggregation"
+ },
+ {
+  "id": "arxiv:2608.23642",
+  "themes": [
+   "econ-agents",
+   "oversight"
+  ],
+  "title": "AI Agents Push Humans Out of the Loop",
+  "authors": "Mitchell; Ghosh; Passi",
+  "year": 2026,
+  "priority": "frontier",
+  "kind": "theory",
+  "note": ""
+ }
+]

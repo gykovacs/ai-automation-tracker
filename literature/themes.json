@@ -1,0 +1,112 @@
+{
+ "org-econ": {
+  "group": "Agentic organizations (paper 1)",
+  "name": "Organization theory & economics",
+  "description": "Information-processing views of the firm, hierarchies, authority and communication."
+ },
+ "info-theory": {
+  "group": "Agentic organizations (paper 1)",
+  "name": "Information theory, communication & computational complexity, queueing",
+  "description": "Rate-distortion, communication complexity, SDPI, queueing bounds."
+ },
+ "human-capacity": {
+  "group": "Agentic organizations (paper 1)",
+  "name": "Human information capacity, attention & automation",
+  "description": "Limits of human attention, interruption, automation bias."
+ },
+ "oversight": {
+  "group": "Agentic organizations (paper 1)",
+  "name": "Alignment, preference learning & scalable oversight",
+  "description": "Including theory on the necessity and limits of human oversight."
+ },
+ "verification": {
+  "group": "Agentic organizations (paper 1)",
+  "name": "Verification, evaluation & correlated errors",
+  "description": "Coincident failures, N-version programming, correlated model errors, AI checking AI."
+ },
+ "llm-mas": {
+  "group": "Agentic organizations (paper 1)",
+  "name": "LLMs: context, information distortion & multi-agent systems",
+  "description": ""
+ },
+ "coordination": {
+  "group": "Agentic organizations (paper 1)",
+  "name": "Coordination & communication complexity of organizational decisions (WP E)",
+  "description": ""
+ },
+ "c4-route": {
+  "group": "Agentic organizations (paper 1)",
+  "name": "Drifting preferences, data-rate limits, rational inattention & preference elicitation (C4 route)",
+  "description": ""
+ },
+ "mt-deferral": {
+  "group": "Moving target (Model M)",
+  "name": "Deferral, selective prediction & human-AI complementarity",
+  "description": "Chow's rule, learning to defer, triage, complementarity theory."
+ },
+ "mt-drift": {
+  "group": "Moving target (Model M)",
+  "name": "Drift, non-stationarity & performative prediction",
+  "description": "Causal rate-distortion, drifting distributions, induced preference shift, requirements volatility."
+ },
+ "mt-ends": {
+  "group": "Moving target (Model M)",
+  "name": "Ends vs. noise: disagreement, annotation & judgment reliability",
+  "description": "Inter/intra-rater agreement, perspectivism, peer-review consistency, authority."
+ },
+ "econ-growth": {
+  "group": "AI, the economy & the role of humans",
+  "name": "E1 Macro & growth with AI",
+  "description": "Automation in growth models, explosive growth, Baumol bottlenecks, AI capital and wages."
+ },
+ "econ-labor": {
+  "group": "AI, the economy & the role of humans",
+  "name": "E2 Labor, tasks & wages",
+  "description": "Task framework, displacement/reinstatement, exposure measures, empirical labor effects of generative AI."
+ },
+ "econ-value": {
+  "group": "AI, the economy & the role of humans",
+  "name": "E3 Value creation & capture",
+  "description": "Market structure of AI, data and compute as inputs, rents, IP, consumer surplus and measurement of AI value."
+ },
+ "econ-human-role": {
+  "group": "AI, the economy & the role of humans",
+  "name": "E4 What remains human",
+  "description": "Judgment, taste, trust, accountability, human premium, care/relational work, human data as input, meaning of work."
+ },
+ "econ-policy": {
+  "group": "AI, the economy & the role of humans",
+  "name": "E5 Distribution & policy",
+  "description": "Automation taxes, UBI, ownership, transition and displacement, inequality."
+ },
+ "econ-agents": {
+  "group": "AI, the economy & the role of humans",
+  "name": "E6 Economies of AI agents & AI in firms",
+  "description": "Agents as economic actors, agent markets, collusion, firm boundaries, contracting and liability."
+ },
+ "econ-measurement": {
+  "group": "AI, the economy & the role of humans",
+  "name": "E7 Measurement & productivity evidence",
+  "description": "Productivity RCTs, adoption, usage indices, capability time horizons."
+ },
+ "econ-strategic": {
+  "group": "AI, the economy & the role of humans",
+  "name": "E8 Strategic interaction, competition & equilibrium automation",
+  "description": "Game-theoretic and IO models: over-automation traps, monoculture, delegation to AI, information design."
+ },
+ "econ-practice": {
+  "group": "AI, the economy & the role of humans",
+  "name": "E9 Practice, volume, variety & standardization",
+  "description": "Learning by doing, volume-outcome, certification of error rates by repetition, specialization vs variety, make-or-buy and standardization, rebound and resource cost of redundant AI work."
+ },
+ "econ-generality": {
+  "group": "AI, the economy & the role of humans",
+  "name": "E10 Generality vs locality (no free lunch)",
+  "description": "No-free-lunch theorems, inductive bias, PAC-Bayes/description-length cost of generality, local vs shared structure of tasks, evidence that no method dominates on data (tabular, forecasting)."
+ },
+ "quantum-mind": {
+  "group": "Author's note",
+  "name": "Quantum effects in biology and mind; anomalous cognition",
+  "description": "Evidence for and against functional quantum effects in living systems and in the brain (decoherence, Orch OR, nuclear-spin proposals, isotope effects, microtubules and anaesthesia, collapse-model tests), and the experimental record on information transfer at a distance. Background for the author's note; nothing in the argument rests on it."
+ }
+}

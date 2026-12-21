@@ -1,0 +1,1092 @@
+[
+ {
+  "id": "arxiv:2612.22849",
+  "themes": [
+   "verification"
+  ],
+  "title": "Auditing the Winner: An Upper Bound on What Critic Disagreement Adds Beyond the Selector on SWE-Agent Trajectories",
+  "authors": "Morante",
+  "year": 2026,
+  "priority": "frontier",
+  "kind": "empirical",
+  "oa_pdf": "https://arxiv.org/pdf/2612.22849",
+  "note": "CALIBRATES: critic disagreement adds little beyond the selector on SWE-agent picks; Cor. 1 (AI review worth only the gap)"
+ },
+ {
+  "id": "doi:10.3390/electronics15245839",
+  "themes": [
+   "verification"
+  ],
+  "title": "Do LLMs Hallucinate Alike? Collective Hallucinations and Cross-Model Peer Evidence for Lightweight Lexical Span-Level Hallucination Detection in Retrieval-Augmented Generation",
+  "authors": "Krouska; Troussas; Mylonas; Sgouropoulou",
+  "year": 2026,
+  "priority": "frontier",
+  "kind": "empirical",
+  "oa_pdf": "https://www.mdpi.com/2079-9292/15/24/5839/pdf",
+  "note": "CALIBRATES: LLM hallucinations recur across generators on the same prompt; Prop. 6 common difficulty"
+ },
+ {
+  "id": "arxiv:2612.11677",
+  "themes": [
+   "verification",
+   "econ-strategic"
+  ],
+  "title": "The AI Efficient Market Hypothesis: Ensemble Arbitrage and Model Monoculture",
+  "authors": "Goel; Jagadeesan; Kearns; Pi",
+  "year": 2026,
+  "priority": "frontier",
+  "kind": "theory",
+  "oa_pdf": "https://arxiv.org/pdf/2612.11677",
+  "note": "EXTENDS: AI efficient-market hypothesis, ensembles of cheap models give little gain due to monoculture; Cor. 1"
+ },
+ {
+  "id": "arxiv:2612.11523",
+  "themes": [
+   "verification"
+  ],
+  "title": "When Majority Vote Hurts: LLM-Judge Panels Can Trail a Single Judge under Frozen Evaluation Protocols",
+  "authors": "Wang; He; Hui; Liu",
+  "year": 2026,
+  "priority": "frontier",
+  "kind": "empirical",
+  "oa_pdf": "https://arxiv.org/pdf/2612.11523",
+  "note": "CALIBRATES: five-vendor majority of LLM judges trails a single judge; Prop. 6 / Cor. 1"
+ },
+ {
+  "id": "arxiv:2612.02380",
+  "themes": [
+   "verification"
+  ],
+  "title": "Taught Alike, Graded Alike: Why Better Models Make the Same Mistakes",
+  "authors": "Yue; Vance",
+  "year": 2026,
+  "priority": "important",
+  "kind": "empirical",
+  "oa_pdf": "https://arxiv.org/pdf/2612.02380",
+  "note": "CALIBRATES: 142 reward models count as ~2.6 independent; shared tilts concentrate as models improve; Prop. 6"
+ },
+ {
+  "id": "arxiv:2611.38906",
+  "themes": [
+   "verification"
+  ],
+  "title": "Decomposing and Detecting Shared Error Across Models",
+  "authors": "Gorbett; Shaham; Jana",
+  "year": 2026,
+  "priority": "core",
+  "kind": "empirical",
+  "oa_pdf": "https://arxiv.org/pdf/2611.38906",
+  "note": "CONTRADICTS (partly): label-free consistency floor bounds shared error between model auditors; Prop. 6 claim that checks must come from outside"
+ },
+ {
+  "id": "arxiv:2611.37296",
+  "themes": [
+   "verification"
+  ],
+  "title": "When Multi-LLM Agreement Misses Shared Errors: Evidence from Debt Covenants in 10-K Filings",
+  "authors": "Gun",
+  "year": 2026,
+  "priority": "frontier",
+  "kind": "empirical",
+  "oa_pdf": "https://arxiv.org/pdf/2611.37296",
+  "note": "CALIBRATES: multi-LLM agreement hides pipeline-induced shared errors (10-K covenants); Prop. 6"
+ },
+ {
+  "id": "arxiv:2611.25191",
+  "themes": [
+   "verification"
+  ],
+  "title": "Blind Spots Travel, Knowledge Stays Home: How LLM Judges Teach Different Models to Withhold the Same Facts",
+  "authors": "Yue; Han; Vance",
+  "year": 2026,
+  "priority": "frontier",
+  "kind": "empirical",
+  "oa_pdf": "https://arxiv.org/pdf/2611.25191",
+  "note": "CALIBRATES: LLM judges transfer the same abstention blind spots to different trained models; Prop. 6 [also versions: Blind Spots Travel, Knowledge Stays Home: What RL Inherits from an LLM Judge]"
+ },
+ {
+  "id": "doi:10.1145/3858063.3858773",
+  "themes": [
+   "verification"
+  ],
+  "title": "Model Diversity Is Not Decision Diversity: Correlated Misses and Policy Monoculture in LLM Sanctions Matching",
+  "authors": "Karst",
+  "year": 2026,
+  "priority": "frontier",
+  "kind": "empirical",
+  "oa_pdf": "https://dl.acm.org/doi/pdf/10.1145/3858063.3858773?download=true",
+  "note": "CALIBRATES: LLM sanctions matchers jointly miss far more than independence predicts; Prop. 6"
+ },
+ {
+  "id": "arxiv:2611.16315",
+  "themes": [
+   "verification"
+  ],
+  "title": "Shared Item-Level Error Limits the Aggregation of Small Language Models in Fermi Estimation",
+  "authors": "Fortuna; Bertalanič",
+  "year": 2026,
+  "priority": "frontier",
+  "kind": "empirical",
+  "oa_pdf": "https://arxiv.org/pdf/2611.16315",
+  "note": "CALIBRATES: shared item-level error caps aggregation gains (Fermi estimation, 15 models); Prop. 6 power-of-q bound"
+ },
+ {
+  "id": "arxiv:2610.41691",
+  "themes": [
+   "verification"
+  ],
+  "title": "Does Reasoning Make Language Models Agree?",
+  "authors": "Gorecki; Hardt",
+  "year": 2026,
+  "priority": "frontier",
+  "kind": "empirical",
+  "oa_pdf": "https://arxiv.org/pdf/2610.41691",
+  "note": "CALIBRATES: whether reasoning raises inter-model agreement (monoculture vs multiplicity); Prop. 6"
+ },
+ {
+  "id": "arxiv:2610.30803",
+  "themes": [
+   "verification",
+   "oversight"
+  ],
+  "title": "What Lies Beyond Perception: A Partition Theory of the Limits of AI Evaluation and Oversight",
+  "authors": "Mahran",
+  "year": 2026,
+  "priority": "core",
+  "kind": "theory",
+  "oa_pdf": "https://arxiv.org/pdf/2610.30803",
+  "note": "PRE-EMPTS: partition theory, an evaluator can certify only what its own partition distinguishes; verification floor / Cor. 1"
+ },
+ {
+  "id": "arxiv:2610.29178",
+  "themes": [
+   "verification"
+  ],
+  "title": "Correlated Failures of AI Approval Monitors",
+  "authors": "Zanolini",
+  "year": 2026,
+  "priority": "important",
+  "kind": "empirical",
+  "oa_pdf": "https://arxiv.org/pdf/2610.29178",
+  "note": "EXTENDS: fail-prone-systems model for correlated AI approval monitors; Prop. 6 escalation"
+ },
+ {
+  "id": "arxiv:2610.19051",
+  "themes": [
+   "verification"
+  ],
+  "title": "Smart Alone, Blind Together: Why Accuracy Fails to CertifyTheory of Mind in Multi-Agent Teams",
+  "authors": "Beaumaster; Schrater",
+  "year": 2026,
+  "priority": "frontier",
+  "kind": "theory",
+  "oa_pdf": "https://arxiv.org/pdf/2610.19051",
+  "note": "EXTENDS: accuracy fails as certificate when module errors are dependent; Prop. 6"
+ },
+ {
+  "id": "arxiv:2610.09824",
+  "themes": [
+   "verification"
+  ],
+  "title": "Homogenization in Multi-Agent Systems",
+  "authors": "Ganesh; Wilson; Zappella; Theobald",
+  "year": 2026,
+  "priority": "frontier",
+  "kind": "empirical",
+  "oa_pdf": "https://arxiv.org/pdf/2610.09824",
+  "note": "CALIBRATES: interaction homogenizes multi-agent systems; Prop. 6 correlation"
+ },
+ {
+  "id": "arxiv:2609.34864",
+  "themes": [
+   "verification",
+   "mt-deferral"
+  ],
+  "title": "On the Limits of Metacognitive Monitoring in LLMs",
+  "authors": "Han; Yang; Li",
+  "year": 2026,
+  "priority": "frontier",
+  "kind": "empirical",
+  "oa_pdf": "https://arxiv.org/pdf/2609.34864",
+  "note": "CALIBRATES: high accuracy coexists with weak error discrimination in LLM confidence; Theorem 1 deferral signal quality"
+ },
+ {
+  "id": "arxiv:2609.22512",
+  "themes": [
+   "verification"
+  ],
+  "title": "Agreement Overstates Evidence: Error Dependence in LLM Judge Consensus",
+  "authors": "Hossain; Yousefi; Lim",
+  "year": 2026,
+  "priority": "important",
+  "kind": "empirical",
+  "oa_pdf": "https://arxiv.org/pdf/2609.22512",
+  "note": "CALIBRATES: judge error correlation 0.21, 10 judges ~3.5 independent, worse among frontier; Prop. 6"
+ },
+ {
+  "id": "arxiv:2609.04373",
+  "themes": [
+   "verification",
+   "econ-strategic"
+  ],
+  "title": "Why Better Models Can Create Riskier Systems: Evidence from LLM Agents in Financial Markets",
+  "authors": "Ross; So; Simone; Pozniak",
+  "year": 2026,
+  "priority": "core",
+  "kind": "theory",
+  "oa_pdf": "https://arxiv.org/pdf/2609.04373",
+  "note": "PRE-EMPTS: capability raises correlation, creating a non-diversifiable risk floor; Prop. 6 / capability-independent floor"
+ },
+ {
+  "id": "arxiv:2609.26264",
+  "themes": [
+   "oversight",
+   "econ-strategic"
+  ],
+  "title": "Doctrine as a Fixed Point: A Formal Model of the Enforceable Penalty Ceiling when Human Oversight of AI Must Remain Effective",
+  "authors": "Bauer",
+  "year": 2026,
+  "priority": "frontier",
+  "kind": "policy",
+  "oa_pdf": "https://doi.org/10.2139/ssrn.7269022",
+  "note": "EXTENDS: EU AI Act Art. 14 oversight capability decays when system is good; legal penalty model; stakes threshold"
+ },
+ {
+  "id": "arxiv:2609.26141",
+  "themes": [
+   "verification",
+   "econ-strategic"
+  ],
+  "title": "Three Ceilings: Model Monoculture, Solvency, and the Penalty Doctrine in Markets for Expert Services",
+  "authors": "Bauer",
+  "year": 2026,
+  "priority": "core",
+  "kind": "theory",
+  "oa_pdf": "https://arxiv.org/pdf/2609.26141",
+  "note": "PRE-EMPTS: capability removes idiosyncratic error faster, residual becomes common and uncatchable by same-foundation verifier; Prop. 6 / Cor. 1"
+ },
+ {
+  "id": "arxiv:2608.00285",
+  "themes": [
+   "verification",
+   "mt-ends"
+  ],
+  "title": "Sixteen models, fewer than two voices: measuring ensemble dispersion where no answer is uniquely correct",
+  "authors": "Vega-Barbas; Mora-Valenciano; Pau; Seoane",
+  "year": 2026,
+  "priority": "frontier",
+  "kind": "empirical",
+  "oa_pdf": "https://arxiv.org/pdf/2608.00285",
+  "note": "CALIBRATES: 16 models give <2 distinct readings where no answer is unique; ends/disagreement (delta*)"
+ },
+ {
+  "id": "arxiv:2607.19899",
+  "themes": [
+   "verification",
+   "mt-deferral"
+  ],
+  "title": "Harnessing Disagreement: Detecting Correlated Agreement Blindness in Multi-Agent Triage",
+  "authors": "McDonnell; Singh; Pham; Havlík",
+  "year": 2026,
+  "priority": "frontier",
+  "kind": "empirical",
+  "oa_pdf": "https://doi.org/10.1007/978-3-032-41794-7_21",
+  "note": "EXTENDS: disagreement-triggered escalation goes blind as learners converge; Theorem 1 escalation + Prop. 6"
+ },
+ {
+  "id": "arxiv:2603.05293",
+  "themes": [
+   "verification",
+   "oversight"
+  ],
+  "title": "Knowledge Divergence and the Value of Debate for Scalable Oversight",
+  "authors": "Young",
+  "year": 2026,
+  "priority": "frontier",
+  "kind": "theory",
+  "oa_pdf": "https://arxiv.org/pdf/2603.05293",
+  "note": "EXTENDS: debate advantage scales with knowledge divergence, zero for shared corpora; Cor. 1"
+ },
+ {
+  "id": "arxiv:2602.24086",
+  "themes": [
+   "verification"
+  ],
+  "title": "The Subjectivity of Monoculture",
+  "authors": "Jo; Garg; Raghavan",
+  "year": 2026,
+  "priority": "core",
+  "kind": "empirical",
+  "oa_pdf": "https://arxiv.org/pdf/2602.24086",
+  "note": "CONTRADICTS: monoculture largely vanishes once item difficulty is controlled; Prop. 6 (fits Eckhardt-Lee common difficulty)"
+ },
+ {
+  "id": "arxiv:2603.06612",
+  "themes": [
+   "verification"
+  ],
+  "title": "Consensus is Not Verification: Why Crowd Wisdom Strategies Fail for LLM Truthfulness",
+  "authors": "Denisov-Blanch; Kazdan; Chudnovsky; Schaeffer",
+  "year": 2026,
+  "priority": "important",
+  "kind": "empirical",
+  "oa_pdf": "https://arxiv.org/pdf/2603.06612",
+  "note": "CALIBRATES: polling aggregation gives no truthfulness gain, amplifies shared misconceptions; Cor. 1"
+ },
+ {
+  "id": "arxiv:2601.22336",
+  "themes": [
+   "verification"
+  ],
+  "title": "Dependence-Aware Label Aggregation for LLM-as-a-Judge via Ising Models",
+  "authors": "Balasubramanian; Podkopaev; Kasiviswanathan",
+  "year": 2026,
+  "priority": "frontier",
+  "kind": "theory",
+  "oa_pdf": "https://arxiv.org/pdf/2601.22336",
+  "note": "EXTENDS: Ising-model aggregation of dependent LLM judges; Prop. 6"
+ },
+ {
+  "id": "arxiv:2611.05814",
+  "themes": [
+   "mt-deferral",
+   "econ-human-role"
+  ],
+  "title": "Learning When Human Decisions Matter: Executor-Relative Consultation Value for LLM Agents",
+  "authors": "Jiang; Pahwa; Zhang; Zhang",
+  "year": 2026,
+  "priority": "frontier",
+  "kind": "theory",
+  "oa_pdf": "https://arxiv.org/pdf/2611.05814",
+  "note": "EXTENDS: allocating scarce human consultation across agent decisions; Theorem 1 escalation term"
+ },
+ {
+  "id": "arxiv:2610.24969",
+  "themes": [
+   "mt-deferral",
+   "verification"
+  ],
+  "title": "Towards Human-AI Complementarity for AI Safety",
+  "authors": "Shi; Christ; Modesitt; Louis",
+  "year": 2026,
+  "priority": "important",
+  "kind": "empirical",
+  "oa_pdf": "https://arxiv.org/pdf/2610.24969",
+  "note": "CALIBRATES: 35,613 human judgements on matched safety tasks; complementarity size; Theorem 1 / Cor. 2"
+ },
+ {
+  "id": "arxiv:2608.28050",
+  "themes": [
+   "mt-deferral"
+  ],
+  "title": "Too Much of the Same: From Algorithmic to Human Bias in Learning to Defer",
+  "authors": "Pesenti; Bogani; Teso; Pugnana",
+  "year": 2026,
+  "priority": "frontier",
+  "kind": "empirical",
+  "oa_pdf": "https://arxiv.org/pdf/2608.28050",
+  "note": "EXTENDS: L2D deferral asymmetries trigger human biases; Theorem 1"
+ },
+ {
+  "id": "arxiv:2606.10906",
+  "themes": [
+   "mt-deferral"
+  ],
+  "title": "Human-AI Teaming Through the Lens of Calibration",
+  "authors": "Nalisnick; Zhang; Qian; Wang",
+  "year": 2026,
+  "priority": "frontier",
+  "kind": "theory",
+  "oa_pdf": "https://arxiv.org/pdf/2606.10906",
+  "note": "EXTENDS: delegation preserves calibration, combination does not; Theorem 1 frontier"
+ },
+ {
+  "id": "arxiv:2605.12646",
+  "themes": [
+   "mt-deferral"
+  ],
+  "title": "Learning to Decide with AI Assistance under Human-Alignment",
+  "authors": "Benz; Straitouri; Gomez-Rodriguez",
+  "year": 2026,
+  "priority": "frontier",
+  "kind": "theory",
+  "oa_pdf": "https://arxiv.org/pdf/2605.12646",
+  "note": "EXTENDS: AI-human confidence alignment and complementarity; Theorem 1"
+ },
+ {
+  "id": "arxiv:2602.17646",
+  "themes": [
+   "mt-deferral",
+   "mt-ends"
+  ],
+  "title": "Multi-Round Human-AI Collaboration with User-Specified Requirements",
+  "authors": "Noorani; Kiyani; Hassani; Pappas",
+  "year": 2026,
+  "priority": "frontier",
+  "kind": "theory",
+  "oa_pdf": "https://arxiv.org/pdf/2602.17646",
+  "note": "EXTENDS: user-specified harm/complementarity constraints in multi-round collaboration; Theorem 1 + set-up of ends"
+ },
+ {
+  "id": "arxiv:2510.26518",
+  "themes": [
+   "mt-deferral",
+   "verification"
+  ],
+  "title": "Human-AI Complementarity: A Goal for Amplified Oversight",
+  "authors": "Jain; Bridgers; Janzer; Greig",
+  "year": 2025,
+  "priority": "important",
+  "kind": "empirical",
+  "oa_pdf": "https://doi.org/10.1145/3805689.3812308",
+  "note": "CALIBRATES: combining human and AI fact-verification ratings beats either; Theorem 1 / Cor. 1"
+ },
+ {
+  "id": "arxiv:2211.11028",
+  "themes": [
+   "mt-deferral",
+   "econ-human-role"
+  ],
+  "title": "Algorithmic Decision‐Making Safeguarded by Human Knowledge",
+  "authors": "Chen; Hu; Li",
+  "year": 2022,
+  "priority": "frontier",
+  "kind": "theory",
+  "oa_pdf": "https://arxiv.org/pdf/2211.11028",
+  "note": "EXTENDS: conditions under which human knowledge adds value to algorithmic decisions; Theorem 1"
+ },
+ {
+  "id": "arxiv:2612.04420",
+  "themes": [
+   "mt-ends",
+   "mt-drift",
+   "oversight"
+  ],
+  "title": "The Impossibility of Universal Alignment: What Must be Sacrificed?",
+  "authors": "Sarker; Zilberstein; Choudhury; Nakamura",
+  "year": 2026,
+  "priority": "core",
+  "kind": "theory",
+  "oa_pdf": "https://arxiv.org/pdf/2612.04420",
+  "note": "PRE-EMPTS: alignment with many stakeholders and shifting preferences is an ongoing impossibility-bound process; ends set-up + upkeep (Prop. 3)"
+ },
+ {
+  "id": "arxiv:2611.37216",
+  "themes": [
+   "verification"
+  ],
+  "title": "Redundancy Is Not Independence: Measuring and Delaying Opinion Homogenization in Multi-Agent LLM Systems",
+  "authors": "Fadel; Fahs; Hmede; Khatoun",
+  "year": 2026,
+  "priority": "frontier",
+  "kind": "empirical",
+  "oa_pdf": "https://arxiv.org/pdf/2611.37216",
+  "note": "CALIBRATES: LLM agent groups lose opinion diversity beyond solo baseline; Prop. 6"
+ },
+ {
+  "id": "doi:10.1111/risa.70418",
+  "themes": [
+   "verification",
+   "mt-deferral"
+  ],
+  "title": "Epistemic Monoculture in Risk Assessment: Common-Cause Blind Spots in Human-AI Teaming.",
+  "authors": "Baghersad; Huang",
+  "year": 2026,
+  "priority": "important",
+  "kind": "theory",
+  "oa_pdf": null,
+  "note": "EXTENDS: shared AI advice erodes independence of human assessors (accuracy-correlation trade-off); Prop. 6 / Cor. 2"
+ },
+ {
+  "id": "arxiv:2609.14438",
+  "themes": [
+   "verification"
+  ],
+  "title": "A latent dimension of Condorcet's jury theorem for multiple AI advisers",
+  "authors": "Sasahara; Naito; Fujie",
+  "year": 2026,
+  "priority": "frontier",
+  "kind": "theory",
+  "oa_pdf": "https://arxiv.org/pdf/2609.14438",
+  "note": "EXTENDS: Condorcet with AI advisers, visible dissent vs reliability; Prop. 6"
+ },
+ {
+  "id": "arxiv:2609.22169",
+  "themes": [
+   "verification",
+   "econ-strategic"
+  ],
+  "title": "Monocultural Biases: Correlated biases in large language models lead to unequal systemic exclusion rates in hiring",
+  "authors": "Bone; Stephany; Rio-Chanona",
+  "year": 2026,
+  "priority": "frontier",
+  "kind": "empirical",
+  "oa_pdf": "https://arxiv.org/pdf/2609.22169",
+  "note": "CALIBRATES: correlated LLM hiring biases cause systemic exclusion; Prop. 6"
+ },
+ {
+  "id": "arxiv:2606.26583",
+  "themes": [
+   "verification",
+   "econ-strategic"
+  ],
+  "title": "Preference Optimization Drives Monoculture in LLM Prediction Markets",
+  "authors": "Begin; Gho; Muppavarapu; Tsay",
+  "year": 2026,
+  "priority": "frontier",
+  "kind": "empirical",
+  "oa_pdf": "https://arxiv.org/pdf/2606.26583",
+  "note": "CALIBRATES: DPO agents give rho=0.70, 10 agents ~1.4 effective forecasters; Prop. 6"
+ },
+ {
+  "id": "arxiv:2604.06047",
+  "themes": [
+   "verification",
+   "econ-strategic"
+  ],
+  "title": "Algorithmic Monoculture and its Critics",
+  "authors": "Hedden; Raghavan",
+  "year": 2026,
+  "priority": "core",
+  "kind": "theory",
+  "oa_pdf": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/phpe.70018",
+  "note": "CONTRADICTS: monoculture is less harmful than critics claim; Prop. 6 / Cor. 1 framing"
+ },
+ {
+  "id": "arxiv:2605.00844",
+  "themes": [
+   "verification"
+  ],
+  "title": "The Oracle's Fingerprint: Correlated AI Forecasting Errors and the Limits of Bias Transmission",
+  "authors": "Spiro",
+  "year": 2026,
+  "priority": "frontier",
+  "kind": "empirical",
+  "oa_pdf": "https://arxiv.org/pdf/2605.00844",
+  "note": "CALIBRATES: cross-model forecasting error correlation r=0.77, partial transmission to human crowds; Prop. 6"
+ },
+ {
+  "id": "arxiv:2505.07772",
+  "themes": [
+   "mt-ends"
+  ],
+  "title": "The Value of Disagreement in AI Design, Evaluation, and Alignment",
+  "authors": "Fazelpour; Fleisher",
+  "year": 2025,
+  "priority": "frontier",
+  "kind": "theory",
+  "oa_pdf": "https://dl.acm.org/doi/pdf/10.1145/3715275.3732146",
+  "note": "BACKGROUND: perspectival homogenization, value of disagreement in AI pipeline; ends identified from disagreement (Prop. 2)"
+ },
+ {
+  "id": "arxiv:2211.13972",
+  "themes": [
+   "verification",
+   "econ-strategic"
+  ],
+  "title": "Picking on the Same Person: Does Algorithmic Monoculture lead to Outcome Homogenization?",
+  "authors": "Bommasani; Creel; Kumar; Jurafsky",
+  "year": 2022,
+  "priority": "frontier",
+  "kind": "empirical",
+  "oa_pdf": "https://arxiv.org/pdf/2211.13972",
+  "note": "BACKGROUND: outcome homogenization from shared components; Prop. 6"
+ },
+ {
+  "id": "doi:10.1109/ACCESS.2026.3745706",
+  "themes": [
+   "mt-drift",
+   "verification"
+  ],
+  "title": "Version Migration as a Correlated Shock: Model Updates as an Unmanaged Risk Channel in LLM-Based Financial Systems",
+  "authors": "Chincholikar; Chawla",
+  "year": 2026,
+  "priority": "frontier",
+  "kind": "empirical",
+  "oa_pdf": "https://ieeexplore.ieee.org/ielx8/6287639/11323511/11744074.pdf?arnumber=11744074",
+  "note": "EXTENDS: vendor model updates as correlated shocks to decisions; drift term / Prop. 6"
+ },
+ {
+  "id": "arxiv:2611.00386",
+  "themes": [
+   "verification"
+  ],
+  "title": "Dependence-Aware Risk Assessment and Optimal Design of AI-Agent Safeguard Systems",
+  "authors": "Li; Xu; Zhao",
+  "year": 2026,
+  "priority": "frontier",
+  "kind": "theory",
+  "oa_pdf": "https://arxiv.org/pdf/2611.00386",
+  "note": "EXTENDS: dependence-aware design of layered AI safeguards and selective verification; Prop. 6 escalation bound"
+ },
+ {
+  "id": "arxiv:2609.26145",
+  "themes": [
+   "verification"
+  ],
+  "title": "Unanimity Without Persuasion: A Single Round of Debate Erases the Disagreement That Verification Needs",
+  "authors": "Shu",
+  "year": 2026,
+  "priority": "frontier",
+  "kind": "empirical",
+  "oa_pdf": "https://arxiv.org/pdf/2609.26145",
+  "note": "CALIBRATES: one debate round erases the disagreement verification needs; Prop. 6 / Theorem 1 escalation signal"
+ },
+ {
+  "id": "doi:10.1109/ACCESS.2026.3749218",
+  "themes": [
+   "verification"
+  ],
+  "title": "The Price of De-Correlation: Quantifying the Agreement–Cost Trade-Off in Heterogeneous Large Language Model Ensembles",
+  "authors": "Chincholikar; Chawla",
+  "year": 2026,
+  "priority": "frontier",
+  "kind": "empirical",
+  "oa_pdf": "https://doi.org/10.1109/access.2026.3749218",
+  "note": "CALIBRATES: cost of de-correlating LLM ensembles across providers; Prop. 6"
+ },
+ {
+  "id": "arxiv:2611.39625",
+  "themes": [
+   "mt-deferral",
+   "econ-human-role"
+  ],
+  "title": "Residual Expertise Is Not Decision Value",
+  "authors": "Shah; Mandal; Azhar",
+  "year": 2026,
+  "priority": "core",
+  "kind": "theory",
+  "oa_pdf": "https://arxiv.org/pdf/2611.39625",
+  "note": "PRE-EMPTS: value of consulting a human = expected boundary regret; Theorem 1 escalation term"
+ },
+ {
+  "id": "doi:10.1145/3858063.3858778",
+  "themes": [
+   "mt-deferral",
+   "econ-human-role"
+  ],
+  "title": "When Should Humans Intervene? Capacity-Aware Oversight for Financial AI Agents",
+  "authors": "Jeyaraman",
+  "year": 2026,
+  "priority": "frontier",
+  "kind": "theory",
+  "oa_pdf": "https://dl.acm.org/doi/pdf/10.1145/3858063.3858778",
+  "note": "EXTENDS: capacity-constrained human review of financial AI actions; Theorem 1"
+ },
+ {
+  "id": "arxiv:2610.31662",
+  "themes": [
+   "mt-deferral",
+   "verification"
+  ],
+  "title": "Reliable AI-Assisted Decisions via Selective Auditing",
+  "authors": "Gibbs; Han; Tibshirani; Zrnic",
+  "year": 2026,
+  "priority": "important",
+  "kind": "theory",
+  "oa_pdf": "https://arxiv.org/pdf/2610.31662",
+  "note": "EXTENDS: online accept-or-audit with guarantees; Theorem 1 escalation term"
+ },
+ {
+  "id": "arxiv:2609.32083",
+  "themes": [
+   "mt-deferral",
+   "mt-drift"
+  ],
+  "title": "When Should a Human Take Back Control? Optimal Delegation under Turbulent AI Risk",
+  "authors": "Yan; Roze; Upadhyay; Tatar",
+  "year": 2026,
+  "priority": "frontier",
+  "kind": "theory",
+  "oa_pdf": "https://arxiv.org/pdf/2609.32083",
+  "note": "EXTENDS: when humans take back control under clustered incidents; Theorem 1 + drift timing"
+ },
+ {
+  "id": "arxiv:2609.12039",
+  "themes": [
+   "mt-ends",
+   "verification"
+  ],
+  "title": "Reality Is the Final Verifier: On Two Key Gaps in Agentic Software Engineering",
+  "authors": "Krentsel; Agarwal; Cemri; Liu",
+  "year": 2026,
+  "priority": "important",
+  "kind": "theory",
+  "oa_pdf": "https://arxiv.org/pdf/2609.12039",
+  "note": "EXTENDS: requirement gap (stakeholder intent) and model gap remain after any proof; ends set-up + outside checks"
+ },
+ {
+  "id": "arxiv:2609.12101",
+  "themes": [
+   "mt-deferral"
+  ],
+  "title": "When Do Language Models Add Value? Relative Competence in Hybrid Event Forecasting",
+  "authors": "Tiwari; Bandaru; Ji",
+  "year": 2026,
+  "priority": "frontier",
+  "kind": "theory",
+  "oa_pdf": "https://arxiv.org/pdf/2609.12101",
+  "note": "EXTENDS: replacement vs complementary value of LLM forecasts; Cor. 1"
+ },
+ {
+  "id": "arxiv:2609.01345",
+  "themes": [
+   "verification",
+   "mt-deferral"
+  ],
+  "title": "Cheap Verifiers, Large Blind Spots: Measuring the Reliability Cost of Cost-Saving Cascades",
+  "authors": "Rajput; Chauhan; Kosaraju",
+  "year": 2026,
+  "priority": "important",
+  "kind": "empirical",
+  "oa_pdf": "https://arxiv.org/pdf/2609.01345",
+  "note": "CALIBRATES: verifier blind spot grows with student capability in cascades; Cor. 1 / Prop. 6"
+ },
+ {
+  "id": "arxiv:2608.06940",
+  "themes": [
+   "verification"
+  ],
+  "title": "Blind to the Pivotal Vote: Aggregate Independence Metrics Miss Where Verification Actually Helps",
+  "authors": "Shu",
+  "year": 2026,
+  "priority": "frontier",
+  "kind": "empirical",
+  "oa_pdf": "https://arxiv.org/pdf/2608.06940",
+  "note": "EXTENDS: only pivotal-vote margins change when verification ballot substituted; Prop. 6"
+ },
+ {
+  "id": "arxiv:2608.07583",
+  "themes": [
+   "mt-deferral"
+  ],
+  "title": "RouteGuard: Certifying Routing Gain in LLM Multi-Agent Systems When Complementarity Is Not Enough",
+  "authors": "Sun; Yang",
+  "year": 2026,
+  "priority": "frontier",
+  "kind": "theory",
+  "oa_pdf": "https://arxiv.org/pdf/2608.07583",
+  "note": "EXTENDS: certifying routing gain when complementarity insufficient; Theorem 1"
+ },
+ {
+  "id": "arxiv:2608.12538",
+  "themes": [
+   "econ-human-role",
+   "econ-labor"
+  ],
+  "title": "Training AI for When Humans Will Use It",
+  "authors": "Bryan; Gans",
+  "year": 2026,
+  "priority": "important",
+  "kind": "theory",
+  "oa_pdf": "https://doi.org/10.3386/w35490",
+  "note": "EXTENDS: AI value depends on composite experiment with human verification (Agrawal line); Theorem 1 / human role"
+ },
+ {
+  "id": "arxiv:2606.21399",
+  "themes": [
+   "mt-deferral",
+   "oversight"
+  ],
+  "title": "Calibration Is Not Control: Intervention Value for LLM-Agent Oversight",
+  "authors": "Zhang; Wan; Yu; Wu",
+  "year": 2026,
+  "priority": "frontier",
+  "kind": "theory",
+  "oa_pdf": "https://arxiv.org/pdf/2606.21399",
+  "note": "EXTENDS: calibrated risk is not sufficient for intervention value; Theorem 1 escalation [also versions: Calibration Is Not Control: Why LLM-Agent Oversight Needs Intervention]"
+ },
+ {
+  "id": "arxiv:2605.08710",
+  "themes": [
+   "mt-deferral",
+   "verification"
+  ],
+  "title": "When Can Human-AI Teams Outperform Individuals? Tight Bounds with Impossibility Guarantees",
+  "authors": "Guo; Wu; Yiu",
+  "year": 2026,
+  "priority": "core",
+  "kind": "theory",
+  "oa_pdf": "https://arxiv.org/pdf/2605.08710",
+  "note": "PRE-EMPTS: teams beat individuals iff human-machine error correlation < threshold, with impossibility; Theorem 1 + disagreement bounds"
+ },
+ {
+  "id": "arxiv:2605.04070",
+  "themes": [
+   "mt-deferral",
+   "verification"
+  ],
+  "title": "Toward Human-AI Complementarity Across Diverse Tasks",
+  "authors": "Xu; Dahmani; Blanchard; Dern",
+  "year": 2026,
+  "priority": "frontier",
+  "kind": "empirical",
+  "oa_pdf": "https://arxiv.org/pdf/2605.04070",
+  "note": "CALIBRATES: only modest human-AI complementarity on realistic oversight tasks; Theorem 1"
+ },
+ {
+  "id": "arxiv:2602.17633",
+  "themes": [
+   "mt-deferral",
+   "verification"
+  ],
+  "title": "When to Trust the Cheap Check: Weak and Strong Verification for Reasoning",
+  "authors": "Kiyani; Noorani; Pappas; Hassani",
+  "year": 2026,
+  "priority": "core",
+  "kind": "theory",
+  "oa_pdf": "https://arxiv.org/pdf/2602.17633",
+  "note": "PRE-EMPTS: weak (AI) vs strong (human) verification policies with deferral guarantees; Theorem 1 escalation / Cor. 1"
+ },
+ {
+  "id": "arxiv:2510.08314",
+  "themes": [
+   "mt-deferral"
+  ],
+  "title": "To Ask or Not to Ask: Learning to Require Human Feedback",
+  "authors": "Pugnana; Toni; Barbera; Pellungrini",
+  "year": 2025,
+  "priority": "frontier",
+  "kind": "theory",
+  "oa_pdf": "https://arxiv.org/pdf/2510.08314",
+  "note": "EXTENDS: learning to ask, when and how to include expert input; Theorem 1"
+ },
+ {
+  "id": "arxiv:2509.14057",
+  "themes": [
+   "mt-deferral",
+   "econ-human-role"
+  ],
+  "title": "The safe harbor paradox: when combining human and AI skills creates or destroys value",
+  "authors": "Zanardelli",
+  "year": 2025,
+  "priority": "frontier",
+  "kind": "theory",
+  "oa_pdf": "https://arxiv.org/pdf/2509.14057",
+  "note": "EXTENDS: human oversight high-variance, destroys value without true augmentation; Cor. 2 / stakes threshold"
+ },
+ {
+  "id": "doi:10.65109/HQQZ1937",
+  "themes": [
+   "oversight",
+   "mt-ends"
+  ],
+  "title": "The Multi-Agent Off-Switch Game",
+  "authors": "Agrawal; Ebadian; Hammond",
+  "year": 2026,
+  "priority": "frontier",
+  "kind": "theory",
+  "oa_pdf": null,
+  "note": "EXTENDS: corrigibility does not compose across multiple agents; multi-principal ends"
+ },
+ {
+  "id": "arxiv:2604.20805",
+  "themes": [
+   "mt-ends",
+   "oversight"
+  ],
+  "title": "Relative Principals, Pluralistic Alignment, and the Structural Value Alignment Problem",
+  "authors": "LaCroix",
+  "year": 2026,
+  "priority": "important",
+  "kind": "theory",
+  "oa_pdf": "https://doi.org/10.1145/3805689.3812420",
+  "note": "BACKGROUND: misalignment along objectives, information and principals axes; ends set-up across principals"
+ },
+ {
+  "id": "arxiv:2512.03048",
+  "themes": [
+   "mt-drift",
+   "oversight"
+  ],
+  "title": "The Specification Trap: Why Static Value Alignment Alone Is Insufficient for Robust Alignment",
+  "authors": "Spizzirri",
+  "year": 2025,
+  "priority": "frontier",
+  "kind": "theory",
+  "oa_pdf": "https://arxiv.org/pdf/2512.03048",
+  "note": "BACKGROUND: static value specification fails under distribution shift and pluralism; drift term (Prop. 3) [also versions: The Specification Trap: Why Content-Based AI Value Alignment Cannot Produce Robust Alignment | The Specification Trap: Why Static Value Alignment Alone Cannot Produce Robust Alignment]"
+ },
+ {
+  "id": "arxiv:2510.26752",
+  "themes": [
+   "oversight",
+   "mt-deferral"
+  ],
+  "title": "The Oversight Game: Learning to Cooperatively Balance an AI Agent's Safety and Autonomy",
+  "authors": "Overman; Bayati",
+  "year": 2025,
+  "priority": "frontier",
+  "kind": "theory",
+  "oa_pdf": "https://arxiv.org/pdf/2510.26752",
+  "note": "EXTENDS: play/ask vs trust/oversee Markov game with alignment guarantee; Theorem 1"
+ },
+ {
+  "id": "arxiv:2411.17749",
+  "themes": [
+   "oversight"
+  ],
+  "title": "The Partially Observable Off-Switch Game",
+  "authors": "Garber; Subramani; Luu; Bedaywi",
+  "year": 2024,
+  "priority": "frontier",
+  "kind": "theory",
+  "oa_pdf": "https://ojs.aaai.org/index.php/AAAI/article/download/34940/37095",
+  "note": "BACKGROUND: off-switch game with asymmetric information; human oversight value"
+ },
+ {
+  "id": "arxiv:2012.14536",
+  "themes": [
+   "mt-ends",
+   "oversight"
+  ],
+  "title": "Multi-Principal Assistance Games: Definition and Collegial Mechanisms",
+  "authors": "Fickinger; Zhuang; Critch; Hadfield-Menell",
+  "year": 2020,
+  "priority": "important",
+  "kind": "theory",
+  "oa_pdf": "http://arxiv.org/pdf/2012.14536",
+  "note": "BACKGROUND: collegial mechanisms circumvent Gibbard in multi-principal assistance games; ends set-up across principals"
+ },
+ {
+  "id": "arxiv:2012.01557",
+  "themes": [
+   "oversight",
+   "verification"
+  ],
+  "title": "Value Alignment Verification",
+  "authors": "Brown; Schneider; Dragan; Niekum",
+  "year": 2020,
+  "priority": "frontier",
+  "kind": "theory",
+  "oa_pdf": "http://arxiv.org/pdf/2012.01557",
+  "note": "BACKGROUND: theory of efficiently verifying another agent's value alignment; verification term"
+ },
+ {
+  "id": "doi:10.1109/RO-MAN47096.2020.9223520",
+  "themes": [
+   "mt-drift"
+  ],
+  "title": "Inferring Non-Stationary Human Preferences for Human-Agent Teams",
+  "authors": "Hughes; Agarwal; Guo; Sycara",
+  "year": 2020,
+  "priority": "frontier",
+  "kind": "empirical",
+  "oa_pdf": null,
+  "note": "BACKGROUND: IRL with non-stationary human intent and change detection; drift term (Prop. 3)"
+ },
+ {
+  "id": "arxiv:2007.09540",
+  "themes": [
+   "mt-ends",
+   "oversight"
+  ],
+  "title": "Multi-Principal Assistance Games",
+  "authors": "Fickinger; Zhuang; Hadfield-Menell; Russell",
+  "year": 2020,
+  "priority": "important",
+  "kind": "theory",
+  "oa_pdf": "http://arxiv.org/pdf/2007.09540",
+  "note": "BACKGROUND: social-choice impossibility in assistance games with N principals; ends set-up across principals (delta*)"
+ },
+ {
+  "id": "arxiv:1701.01302",
+  "themes": [
+   "mt-ends",
+   "mt-drift"
+  ],
+  "title": "Toward negotiable reinforcement learning: shifting priorities in Pareto optimal sequential decision-making",
+  "authors": "Critch",
+  "year": 2017,
+  "priority": "important",
+  "kind": "theory",
+  "oa_pdf": "http://arxiv.org/pdf/1701.01302",
+  "note": "BACKGROUND: Pareto-optimal policy shifts priority between principals with differing beliefs over time; ends set-up + upkeep"
+ },
+ {
+  "id": "arxiv:2607.26327",
+  "themes": [
+   "econ-strategic",
+   "econ-human-role"
+  ],
+  "title": "The Last Costly Signal: How Generative AI Collapses Competence Signaling and Why Liability Sustains Markets for Expert Services",
+  "authors": "Bauer",
+  "year": 2026,
+  "priority": "frontier",
+  "kind": "theory",
+  "oa_pdf": "https://doi.org/10.3390/g17050049",
+  "note": "EXTENDS: AI collapses competence signals, liability sustains expert markets; verification / stakes"
+ },
+ {
+  "id": "arxiv:2607.20807",
+  "themes": [
+   "econ-labor",
+   "econ-measurement",
+   "econ-human-role"
+  ],
+  "title": "Execution and Evaluation: Task Content, Labor Demand, and the Evaluator Pipeline",
+  "authors": "Gan",
+  "year": 2026,
+  "priority": "important",
+  "kind": "empirical",
+  "oa_pdf": "https://arxiv.org/pdf/2607.20807",
+  "note": "CALIBRATES: O*NET tasks scored for execution vs evaluation, linked to employment; Prop. 4 / human role"
+ },
+ {
+  "id": "arxiv:2602.16078",
+  "themes": [
+   "econ-human-role",
+   "econ-labor",
+   "econ-strategic"
+  ],
+  "title": "AI as Coordination-Compressing Capital: Task Reallocation, Organizational Redesign, and the Regime Fork",
+  "authors": "Farach",
+  "year": 2026,
+  "priority": "core",
+  "kind": "theory",
+  "oa_pdf": "https://arxiv.org/pdf/2602.16078",
+  "note": "PRE-EMPTS: AI compresses coordination costs to positive residual floors for consequential decisions; capability-independent floor"
+ },
+ {
+  "id": "arxiv:2402.09384",
+  "themes": [
+   "econ-strategic",
+   "econ-human-role"
+  ],
+  "title": "Persuasion, Delegation, and Private Information in Algorithm-Assisted Decisions",
+  "authors": "Xu",
+  "year": 2024,
+  "priority": "frontier",
+  "kind": "theory",
+  "oa_pdf": "https://arxiv.org/pdf/2402.09384",
+  "note": "EXTENDS: algorithm design and delegation to privately informed agent; ends / authority"
+ },
+ {
+  "id": "arxiv:2309.10448",
+  "themes": [
+   "mt-ends",
+   "econ-human-role"
+  ],
+  "title": "Human-AI Interactions and Societal Pitfalls",
+  "authors": "Castro; Gao; Martin",
+  "year": 2023,
+  "priority": "core",
+  "kind": "theory",
+  "oa_pdf": "https://arxiv.org/pdf/2309.10448",
+  "note": "PRE-EMPTS: cost of communicating preferences to AI leads to homogenization; set-up of ends term"
+ },
+ {
+  "id": "doi:10.1111/jems.12557",
+  "themes": [
+   "econ-strategic",
+   "econ-human-role"
+  ],
+  "title": "Strategic automation and decision‐making authority",
+  "authors": "Dogan; Jacquillat; Yildirim",
+  "year": 2023,
+  "priority": "frontier",
+  "kind": "theory",
+  "oa_pdf": "https://doi.org/10.2139/ssrn.3226222",
+  "note": "BACKGROUND: automation changes delegation of authority to informed, misaligned manager; ends / authority [also versions: Strategic Automation and Decision-Making Authority]"
+ }
+]

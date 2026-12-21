@@ -1,0 +1,418 @@
+[
+ {
+  "themes": [
+   "E2"
+  ],
+  "id": "10.1287/mnsc.2024.05420",
+  "title": "Who Is AI Replacing? The Impact of Generative AI on Online Freelancing Platforms",
+  "authors": "Demirci; Hannane; Zhu",
+  "year": 2025,
+  "priority": "core",
+  "kind": "empirical",
+  "note": "DiD around ChatGPT/image-model releases: demand for substitutable freelance jobs (writing, coding, images) fell sharply on a large platform; direct substitution evidence (L31)."
+ },
+ {
+  "themes": [
+   "E2"
+  ],
+  "id": "10.1016/j.jebo.2024.106845",
+  "title": "Winners and losers of generative AI: Early Evidence of Shifts in Freelancer Demand",
+  "authors": "Teutloff; Einsiedler; Kässi; Braesemann; Mishkin",
+  "year": 2025,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Freelancer demand fell for skills substitutable by generative AI and rose for complementary skills (L31)."
+ },
+ {
+  "themes": [
+   "E2",
+   "E4"
+  ],
+  "id": "10.1093/qje/qjae005",
+  "title": "Answering the Call of Automation: How the Labor Market Adjusted to Mechanizing Telephone Operation",
+  "authors": "Feigenbaum; Gross",
+  "year": 2024,
+  "priority": "core",
+  "kind": "empirical",
+  "note": "Historical analogue of the 'canaries' pattern: mechanised telephone operation cut entry of young workers into the occupation while incumbents adjusted (L18)."
+ },
+ {
+  "themes": [
+   "E2",
+   "E9"
+  ],
+  "id": "10.1257/aer.20160194",
+  "title": "Relational Knowledge Transfers",
+  "authors": "Garicano; Rayo",
+  "year": 2017,
+  "priority": "core",
+  "kind": "theory",
+  "note": "Apprenticeship model: experts transfer tacit knowledge in exchange for cheap junior labour; the theory of the junior pipeline that AI automation of entry tasks may cut (L19)."
+ },
+ {
+  "themes": [
+   "E4"
+  ],
+  "id": "10.1093/qje/qjx042",
+  "title": "Discretion in Hiring",
+  "authors": "Hoffman; Kahn; Li",
+  "year": 2018,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Managers who override job-test recommendations hire worse workers; evidence that human discretion over algorithms often lowers quality (L17)."
+ },
+ {
+  "themes": [
+   "E4"
+  ],
+  "id": "10.3386/w31747",
+  "title": "Algorithmic Recommendations and Human Discretion",
+  "authors": "Angelova; Dobbie; Yang",
+  "year": 2023,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Bail judges overriding algorithmic recommendations mostly do worse, while a minority add private information; human value from private information (L17)."
+ },
+ {
+  "themes": [
+   "E2",
+   "E4"
+  ],
+  "id": "10.1257/aer.103.5.1553",
+  "title": "The Growth of Low-Skill Service Jobs and the Polarization of the US Labor Market",
+  "authors": "Autor; Dorn",
+  "year": 2013,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Computerisation pushed low-skill workers into in-person service jobs; the embodied/relational residual of earlier automation (L8, L28, L30)."
+ },
+ {
+  "themes": [
+   "E2"
+  ],
+  "id": "10.1257/aer.104.8.2509",
+  "title": "Explaining Job Polarization: Routine-Biased Technological Change and Offshoring",
+  "authors": "Goos; Manning; Salomons",
+  "year": 2014,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Routine-biased technical change explains job polarization across 16 European countries; baseline the LLM exposure gradient reverses (L8)."
+ },
+ {
+  "themes": [
+   "E2"
+  ],
+  "id": "10.1257/mac.3.2.1",
+  "title": "Intermediate Goods and Weak Links in the Theory of Economic Development",
+  "authors": "Jones",
+  "year": 2011,
+  "priority": "important",
+  "kind": "theory",
+  "note": "Weak-link complementarity in intermediate goods amplifies productivity differences; formal companion to O-ring automation (L7)."
+ },
+ {
+  "themes": [
+   "E2"
+  ],
+  "id": "10.1086/704071",
+  "title": "Labor Supply in the Past, Present, and Future: A Balanced-Growth Perspective",
+  "authors": "Boppart; Krusell",
+  "year": 2020,
+  "priority": "important",
+  "kind": "theory",
+  "note": "Hours fall steadily as productivity rises because income effects slightly dominate; the leisure baseline against which AI hours effects are judged (L33)."
+ },
+ {
+  "themes": [
+   "E2"
+  ],
+  "id": "10.3386/w30886",
+  "title": "Algorithmic Writing Assistance on Jobseekers' Resumes Increases Hires",
+  "authors": "Wiles; Munyikwa; Horton",
+  "year": 2023,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Field experiment: AI writing assistance on resumes raised hiring without lowering match quality; AI in labour-market matching (L32)."
+ },
+ {
+  "themes": [
+   "E2"
+  ],
+  "id": "10.1086/689213",
+  "title": "The Effects of Algorithmic Labor Market Recommendations: Evidence from a Field Experiment",
+  "authors": "Horton",
+  "year": 2017,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Algorithmic recruiting recommendations raised fill rates on an online labour market; pre-LLM evidence on AI matching (L32)."
+ },
+ {
+  "themes": [
+   "E2"
+  ],
+  "id": "10.3386/w30612",
+  "title": "AI, Skill, and Productivity: The Case of Taxi Drivers",
+  "authors": "Kanazawa; Kawaguchi; Shigeoka; Watanabe",
+  "year": 2022,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "AI demand-prediction navigation raised productivity of low-skill taxi drivers most; skill compression outside generative AI (L13)."
+ },
+ {
+  "themes": [
+   "E4"
+  ],
+  "id": "10.1177/0018720810376055",
+  "title": "Complacency and Bias in Human Use of Automation: An Attentional Integration",
+  "authors": "Parasuraman; Manzey",
+  "year": 2010,
+  "priority": "core",
+  "kind": "survey",
+  "note": "Integrative review: complacency and automation bias grow with automation reliability via attention allocation; the tau<1 problem in the verification term (L21)."
+ },
+ {
+  "themes": [
+   "E4"
+  ],
+  "id": "10.1136/amiajnl-2011-000089",
+  "title": "Automation bias: a systematic review of frequency, effect mediators, and mitigators",
+  "authors": "Goddard; Roudsari; Wyatt",
+  "year": 2012,
+  "priority": "important",
+  "kind": "survey",
+  "note": "Systematic review of automation bias in clinical decision support: frequency, mediators and mitigators (L21)."
+ },
+ {
+  "themes": [
+   "E4"
+  ],
+  "id": "arXiv:2506.08872",
+  "title": "Your Brain on ChatGPT: Accumulation of Cognitive Debt when Using an AI Assistant for Essay Writing Task",
+  "authors": "Kosmyna; Hauptmann; Yuan; Situ; Liao",
+  "year": 2025,
+  "priority": "frontier",
+  "kind": "empirical",
+  "note": "Small EEG study: LLM-assisted essay writing lowered engagement and later recall ('cognitive debt'); suggestive deskilling evidence, small sample (L20)."
+ },
+ {
+  "themes": [
+   "E4"
+  ],
+  "id": "10.1080/10447318.2024.2405782",
+  "title": "Ironies of Generative AI: Understanding and Mitigating Productivity Loss in Human-AI Interaction",
+  "authors": "Simkute; Tankelevitch; Kewenig; Scott; Sellen",
+  "year": 2024,
+  "priority": "frontier",
+  "kind": "survey",
+  "note": "Applies Bainbridge's ironies of automation to generative AI: shift from production to evaluation, workflow disruption, deskilling (L21)."
+ },
+ {
+  "themes": [
+   "E4"
+  ],
+  "id": "10.1017/jdm.2023.37",
+  "title": "Human favoritism, not AI aversion: People's perceptions (and bias) toward generative AI, human experts, and human-GAI collaboration in persuasive content generation",
+  "authors": "Zhang; Gosline",
+  "year": 2023,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Disclosure experiments: people favour human-labelled content rather than penalising AI; mechanism of the human-made premium (L27)."
+ },
+ {
+  "themes": [
+   "E4"
+  ],
+  "id": "10.1016/j.chb.2023.107707",
+  "title": "Defending humankind: Anthropocentric bias in the appreciation of AI art",
+  "authors": "Millet; Buehler; Du; Kokkoris",
+  "year": 2023,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Identical art is valued less when labelled AI-made, driven by anthropocentric beliefs about creativity (L27)."
+ },
+ {
+  "themes": [
+   "E4"
+  ],
+  "id": "10.1177/0022243719851788",
+  "title": "Task-Dependent Algorithm Aversion",
+  "authors": "Castelo; Bos; Lehmann",
+  "year": 2019,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Algorithm aversion is strongest for tasks seen as subjective; where demand for humans per se concentrates (L27)."
+ },
+ {
+  "themes": [
+   "E2"
+  ],
+  "id": "10.1016/j.jfineco.2023.103745",
+  "title": "Artificial intelligence, firm growth, and product innovation",
+  "authors": "Babina; Fedyk; He; Hodson",
+  "year": 2024,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "AI-investing firms grow faster via product innovation, with gains concentrated in larger firms; superstar/concentration channel (L26)."
+ },
+ {
+  "themes": [
+   "E2"
+  ],
+  "id": "10.1093/qje/qjaa004",
+  "title": "The Fall of the Labor Share and the Rise of Superstar Firms",
+  "authors": "Autor; Dorn; Katz; Patterson; Van Reenen",
+  "year": 2020,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Reallocation to high-markup superstar firms lowers the aggregate labour share; template for winner-take-all effects of AI (L26)."
+ },
+ {
+  "themes": [
+   "E2",
+   "E4"
+  ],
+  "id": "10.3386/w31767",
+  "title": "The Turing Transformation: Artificial Intelligence, Intelligence Augmentation, and Skill Premiums",
+  "authors": "Agrawal; Gans; Goldfarb",
+  "year": 2023,
+  "priority": "core",
+  "kind": "theory",
+  "note": "AI that removes a skill bottleneck lets less-skilled workers do the job, compressing skill premia; theory of when AI equalises (L15)."
+ },
+ {
+  "themes": [
+   "E2"
+  ],
+  "id": "10.1126/science.adh9429",
+  "title": "Do we want less automation?",
+  "authors": "Agrawal; Gans; Goldfarb",
+  "year": 2023,
+  "priority": "frontier",
+  "kind": "theory",
+  "note": "Policy forum arguing that automating expert tasks can reduce inequality, countering calls to slow automation (to be checked against the text; L2)."
+ },
+ {
+  "themes": [
+   "E2"
+  ],
+  "id": "arXiv:2303.01157",
+  "title": "How will Language Modelers like ChatGPT Affect Occupations and Industries?",
+  "authors": "Felten; Raj; Seamans",
+  "year": 2023,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "LLM variant of the Felten-Raj-Seamans AIOE exposure index across occupations and industries (L9)."
+ },
+ {
+  "themes": [
+   "E2"
+  ],
+  "id": "10.1086/705716",
+  "title": "Robots and Jobs: Evidence from US Labor Markets",
+  "authors": "Acemoglu; Restrepo",
+  "year": 2020,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Industrial robots lowered employment and wages in exposed US commuting zones; the identified baseline for embodied automation (L30)."
+ },
+ {
+  "themes": [
+   "E2",
+   "E4"
+  ],
+  "id": "10.2307/1973315",
+  "title": "Technological Advance, Economic Growth, and the Distribution of Income",
+  "authors": "Leontief",
+  "year": 1983,
+  "priority": "important",
+  "kind": "theory",
+  "note": "Origin of the horse analogy: labour may become obsolete as horses did, so income must be detached from work (L3)."
+ },
+ {
+  "themes": [
+   "E4"
+  ],
+  "id": "10.1093/pnasnexus/pgae052",
+  "title": "Generative artificial intelligence, human creativity, and art",
+  "authors": "Zhou; Lee",
+  "year": 2024,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Panel of artists adopting text-to-image AI: productivity and peer evaluations rose, with effects on novelty to be checked against the paper; supply side of creative work under AI (L27)."
+ },
+ {
+  "themes": [
+   "E2"
+  ],
+  "id": "10.1287/mnsc.2025.01063",
+  "title": "When GenAI Increases Inequality: Evidence from a University Debating Competition",
+  "authors": "Roldán-Monés",
+  "year": 2026,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Randomised AI access in a debating competition widened performance gaps in favour of stronger debaters; a reversal of skill compression (L14)."
+ },
+ {
+  "themes": [
+   "E2"
+  ],
+  "id": "10.3386/w33536",
+  "title": "AI and the Extended Workday: Productivity, Contracting Efficiency, and Distribution of Rents",
+  "authors": "Jiang; Park; Xiao; Zhang",
+  "year": 2025,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "AI exposure is associated with longer working hours and rents captured by firms, against the leisure prediction; rebound in human workload (L33, B7)."
+ },
+ {
+  "themes": [
+   "E2"
+  ],
+  "id": "10.1162/rest_a_00079",
+  "title": "Technological Adaptation, Cities, and New Work",
+  "authors": "Lin",
+  "year": 2011,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Measures new work (new job titles) and finds it concentrates in dense, educated cities; precursor to Autor et al. on new work (L6)."
+ },
+ {
+  "themes": [
+   "E2",
+   "E4"
+  ],
+  "id": "arXiv:2608.11512",
+  "title": "Cheap, Fallible Cognition and the Political Economy of Expertise",
+  "authors": "Kolb; Caron",
+  "year": 2026,
+  "priority": "frontier",
+  "kind": "theory",
+  "note": "Task-based institutional framework treating generative AI as cheap fallible cognition; separates technical reach from equilibrium displacement via verification, adoption and apprenticeship margins (L9, L19)."
+ },
+ {
+  "themes": [
+   "E2",
+   "E4"
+  ],
+  "id": "arXiv:2608.26089",
+  "title": "From Producing to Validating: How AI Is Deskilling Freelancers",
+  "authors": "Rajpal",
+  "year": 2026,
+  "priority": "frontier",
+  "kind": "survey",
+  "note": "Argues freelancers are moving from producing to validating AI output (machine-translation post-editing, software) and lose the practice that builds validation skill (L20, L31)."
+ },
+ {
+  "themes": [
+   "E4",
+   "E9"
+  ],
+  "id": "arXiv:2609.20143",
+  "title": "Designing Against Deskilling: Metacognitive Feedback Reduces Cognitive Offloading to LLM Assistants",
+  "authors": "Maier; Schwabe; Schneider; Feuerriegel",
+  "year": 2026,
+  "priority": "frontier",
+  "kind": "empirical",
+  "note": "Preregistered experiment (N=704): metacognitive feedback reduces offloading to an LLM assistant during practice; a design remedy for deskilling (L20)."
+ }
+]

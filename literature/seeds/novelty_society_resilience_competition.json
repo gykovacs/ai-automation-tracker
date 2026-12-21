@@ -1,0 +1,512 @@
+[
+ {
+  "id": "doi:10.1257/jep.29.3.31",
+  "themes": [
+   "econ-policy",
+   "econ-labor"
+  ],
+  "title": "The History of Technological Anxiety and the Future of Economic Growth: Is This Time Different?",
+  "authors": "Mokyr; Vickers; Ziebarth",
+  "year": 2015,
+  "priority": "core",
+  "kind": "survey",
+  "note": "History of anxiety and resistance to labour-saving technology since the Luddites; largely an opponent: past fears of mass displacement proved wrong, though transition costs were real."
+ },
+ {
+  "id": "doi:10.1515/9780691191959",
+  "themes": [
+   "econ-policy",
+   "econ-labor",
+   "econ-growth"
+  ],
+  "title": "The Technology Trap: Capital, Labor, and Power in the Age of Automation",
+  "authors": "Frey",
+  "year": 2019,
+  "priority": "core",
+  "kind": "book",
+  "note": "Distinguishes labour-replacing from labour-enabling technology; where losers have political power, replacing technology was blocked (pre-industrial Europe). Closest prior work to 'society chooses'."
+ },
+ {
+  "id": "doi:10.1257/aeri.20190385",
+  "themes": [
+   "econ-policy",
+   "econ-labor"
+  ],
+  "title": "Rage against the Machines: Labor-Saving Technology and Unrest in Industrializing England",
+  "authors": "Caprettini; Voth",
+  "year": 2020,
+  "priority": "core",
+  "kind": "empirical",
+  "note": "Threshing-machine diffusion caused the Captain Swing riots (1830); causal evidence that labour-saving adoption provokes collective resistance, which then slowed adoption."
+ },
+ {
+  "id": "doi:10.1017/s0022050700010767",
+  "themes": [
+   "econ-policy",
+   "econ-growth"
+  ],
+  "title": "Technological Inertia in Economic History",
+  "authors": "Mokyr",
+  "year": 1992,
+  "priority": "important",
+  "kind": "theory",
+  "note": "Incumbents and those whose skills lose value use non-market (political) means to block new technology; a political-economy limit on diffusion distinct from technical feasibility."
+ },
+ {
+  "id": "doi:10.1093/acprof:oso/9780190467036.001.0001",
+  "themes": [
+   "econ-policy",
+   "econ-value"
+  ],
+  "title": "Innovation and Its Enemies: Why People Resist New Technologies",
+  "authors": "Juma",
+  "year": 2016,
+  "priority": "important",
+  "kind": "book",
+  "note": "Six centuries of case studies (coffee, margarine, tractors, refrigeration, GM crops): resistance is driven by threats to identity, livelihoods and incumbents, and shapes the timing and form of adoption."
+ },
+ {
+  "id": "doi:10.7208/chicago/9780226189666.001.0001",
+  "themes": [
+   "econ-policy",
+   "econ-human-role"
+  ],
+  "title": "The System of Professions: An Essay on the Division of Expert Labor",
+  "authors": "Abbott",
+  "year": 1988,
+  "priority": "core",
+  "kind": "book",
+  "note": "Professions compete for jurisdiction over tasks and defend it through law, public opinion and workplace claims; the standard framework for why licensed decisions stay with people."
+ },
+ {
+  "id": "doi:10.1111/joms.12936",
+  "themes": [
+   "econ-practice",
+   "econ-human-role"
+  ],
+  "title": "How Professionals Adapt to Artificial Intelligence: The Role of Intertwined Boundary Work",
+  "authors": "Faulconbridge; Sarwar; Spring",
+  "year": 2023,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Accounting and law firms: AI reconfigures rather than ends professional jurisdiction; professionals redraw boundaries around judgement and client work."
+ },
+ {
+  "id": "doi:10.1093/oso/9780198713395.001.0001",
+  "themes": [
+   "econ-human-role",
+   "econ-labor"
+  ],
+  "title": "The Future of the Professions: How Technology Will Transform the Work of Human Experts",
+  "authors": "Susskind; Susskind",
+  "year": 2015,
+  "priority": "important",
+  "kind": "book",
+  "note": "Opponent: the professional 'grand bargain' will be dismantled because technology makes expertise cheaply available; jurisdiction defences are temporary."
+ },
+ {
+  "id": "doi:10.1146/annurev-polisci-051120-104535",
+  "themes": [
+   "econ-policy",
+   "econ-labor"
+  ],
+  "title": "Automation, Digitalization, and Artificial Intelligence in the Workplace: Implications for Political Behavior",
+  "authors": "Gallego; Kurer",
+  "year": 2022,
+  "priority": "core",
+  "kind": "survey",
+  "note": "Review of how automation exposure shapes voting, redistribution preferences and support for regulation; the political-science entry point for the collective-choice claim."
+ },
+ {
+  "id": "doi:10.1093/oxrep/gry007",
+  "themes": [
+   "econ-policy",
+   "econ-labor"
+  ],
+  "title": "Political Machinery: Did Robots Swing the 2016 US Presidential Election?",
+  "authors": "Frey; Berger; Chen",
+  "year": 2018,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Local robot exposure raised the vote share of the anti-establishment candidate; automation losers react at the ballot box."
+ },
+ {
+  "id": "doi:10.1073/pnas.2111611118",
+  "themes": [
+   "econ-policy",
+   "econ-labor"
+  ],
+  "title": "Individual Vulnerability to Industrial Robot Adoption Increases Support for the Radical Right",
+  "authors": "Anelli; Colantone; Stanig",
+  "year": 2021,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Western Europe individual-level panel: automation-exposed workers shift to nationalist-radical parties; backlash is a political consequence of automation."
+ },
+ {
+  "id": "doi:10.1080/19331681.2024.2370815",
+  "themes": [
+   "econ-policy"
+  ],
+  "title": "Self-Interest and Preferences for the Regulation of Artificial Intelligence",
+  "authors": "Heinrich; Witko",
+  "year": 2024,
+  "priority": "frontier",
+  "kind": "empirical",
+  "note": "Survey experiment: information that AI will affect one's own job raises support for regulating AI; a micro-foundation for democratic limits on automation."
+ },
+ {
+  "id": "doi:10.1509/jm.14.0018",
+  "themes": [
+   "econ-value",
+   "econ-human-role"
+  ],
+  "title": "The Handmade Effect: What's Love Got to Do with It?",
+  "authors": "Fuchs; Schreier; van Osselaer",
+  "year": 2015,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Consumers value and pay more for products labelled handmade because they are seen to contain love; evidence for a premium on the human-made."
+ },
+ {
+  "id": "doi:10.1093/jcr/ucz013",
+  "themes": [
+   "econ-value",
+   "econ-human-role"
+  ],
+  "title": "Resistance to Medical Artificial Intelligence",
+  "authors": "Longoni; Bonezzi; Morewedge",
+  "year": 2019,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Patients resist AI providers even when they are as accurate as doctors (uniqueness neglect); consumer resistance as a demand-side limit."
+ },
+ {
+  "id": "url:https://eur-lex.europa.eu/eli/reg/2022/2554/oj",
+  "themes": [
+   "econ-policy"
+  ],
+  "title": "Regulation (EU) 2022/2554 on digital operational resilience for the financial sector (DORA)",
+  "authors": "European Parliament; Council of the European Union",
+  "year": 2022,
+  "priority": "core",
+  "kind": "policy",
+  "note": "Requires ICT business-continuity plans, tested response and recovery, exit strategies and management of ICT third-party concentration risk; critical ICT providers under direct EU oversight. Legal basis for 'banks must keep fallbacks'."
+ },
+ {
+  "id": "url:https://www.fsb.org/2024/11/the-financial-stability-implications-of-artificial-intelligence/",
+  "themes": [
+   "econ-policy",
+   "econ-strategic"
+  ],
+  "title": "The Financial Stability Implications of Artificial Intelligence",
+  "authors": "Financial Stability Board",
+  "year": 2024,
+  "priority": "core",
+  "kind": "policy",
+  "note": "Names third-party dependencies and service-provider concentration, market correlations, cyber and model risk as AI vulnerabilities; official statement of 'shared models fail together' and 'dependence is fragile'."
+ },
+ {
+  "id": "url:https://www.bankofengland.co.uk/financial-stability-in-focus/2025/april-2025",
+  "themes": [
+   "econ-policy",
+   "econ-strategic"
+  ],
+  "title": "Financial Stability in Focus: Artificial Intelligence in the Financial System",
+  "authors": "Bank of England Financial Policy Committee",
+  "year": 2025,
+  "priority": "important",
+  "kind": "policy",
+  "note": "FPC assessment: AI in core decisions, common models causing correlated market behaviour, and reliance on a few vendors as systemic channels."
+ },
+ {
+  "id": "url:https://www.rand.org/pubs/research_reports/RRA5130-1.html",
+  "themes": [
+   "econ-policy",
+   "econ-practice"
+  ],
+  "title": "The Insurability of Artificial Intelligence",
+  "authors": "Romanosky; Robinson",
+  "year": 2026,
+  "priority": "core",
+  "kind": "policy",
+  "note": "RAND: AI losses span at least 11 insurance lines; carriers split between affirmative cover and broad exclusions; shared model dependencies and concentration flagged as correlated-loss sources."
+ },
+ {
+  "id": "arxiv:2607.07359",
+  "themes": [
+   "econ-policy",
+   "econ-practice"
+  ],
+  "title": "The AI Resilience Gap: Bringing Artificial Intelligence Inside the Operational Resilience Perimeter",
+  "authors": "Shelby",
+  "year": 2026,
+  "priority": "frontier",
+  "kind": "position",
+  "note": "Argues AI should be inside operational-resilience regimes; foundation-model and compute concentration as correlated fragility firms cannot see individually. Verify claims against the PDF."
+ },
+ {
+  "id": "url:https://www.easa.europa.eu/en/document-library/general-publications/easa-artificial-intelligence-concept-paper-issue-2",
+  "themes": [
+   "econ-policy"
+  ],
+  "title": "EASA Artificial Intelligence Concept Paper Issue 2: Guidance for Level 1 & 2 Machine Learning Applications",
+  "authors": "European Union Aviation Safety Agency",
+  "year": 2024,
+  "priority": "important",
+  "kind": "policy",
+  "note": "Aviation regulator's framework: Level 2 'human-AI teaming' keeps a supervising human with authority; feeds rulemaking RMT.0742. Evidence that sector rules require human oversight and reversion."
+ },
+ {
+  "id": "url:https://ideas.repec.org/a/aea/aecrev/v80y1990i2p355-61.html",
+  "themes": [
+   "econ-growth",
+   "econ-measurement"
+  ],
+  "title": "The Dynamo and the Computer: An Historical Perspective on the Modern Productivity Paradox",
+  "authors": "David",
+  "year": 1990,
+  "priority": "core",
+  "kind": "theory",
+  "note": "Electrification paid off only decades later, once factories were redesigned around unit drive; the canonical case that adoption needs reorganisation. AER Papers and Proceedings 80(2):355-361."
+ },
+ {
+  "id": "doi:10.1162/003355302753399526",
+  "themes": [
+   "econ-growth",
+   "econ-practice",
+   "org-econ"
+  ],
+  "title": "Information Technology, Workplace Organization, and the Demand for Skilled Labor: Firm-Level Evidence",
+  "authors": "Bresnahan; Brynjolfsson; Hitt",
+  "year": 2002,
+  "priority": "core",
+  "kind": "empirical",
+  "note": "IT, decentralised work organisation and skilled labour are complements; IT pays only with the organisational investment around it."
+ },
+ {
+  "id": "doi:10.1016/s1574-0684(05)01018-x",
+  "themes": [
+   "econ-growth"
+  ],
+  "title": "General Purpose Technologies",
+  "authors": "Jovanovic; Rousseau",
+  "year": 2005,
+  "priority": "important",
+  "kind": "survey",
+  "note": "Handbook chapter comparing electricity and IT diffusion: slow, costly adoption, initial productivity slowdowns, and the role of new firms."
+ },
+ {
+  "id": "arxiv:2511.23455",
+  "themes": [
+   "econ-growth",
+   "econ-measurement"
+  ],
+  "title": "The Price of Progress: Price Performance and the Future of AI",
+  "authors": "Gundlach; Lynch; Mertens",
+  "year": 2025,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Measures how fast the price of a given AI capability falls; the main quantitative counter to 'AI itself costs' at fixed capability (frontier capability stays expensive)."
+ },
+ {
+  "id": "url:https://www.iea.org/reports/energy-and-ai",
+  "themes": [
+   "econ-growth",
+   "econ-policy"
+  ],
+  "title": "Energy and AI",
+  "authors": "International Energy Agency",
+  "year": 2025,
+  "priority": "important",
+  "kind": "policy",
+  "note": "Data-centre electricity roughly doubles to about 945 TWh by 2030, driven by AI; grid and supply constraints may delay about 20% of planned projects. Energy as a real cost and bottleneck."
+ },
+ {
+  "id": "doi:10.2307/2297660",
+  "themes": [
+   "econ-strategic"
+  ],
+  "title": "Preemption and Rent Equalization in the Adoption of New Technology",
+  "authors": "Fudenberg; Tirole",
+  "year": 1985,
+  "priority": "core",
+  "kind": "theory",
+  "note": "Duopoly adoption timing: the threat of pre-emption makes firms adopt early, dissipating the rents of adoption; the classic model of a race that competes away the gains."
+ },
+ {
+  "id": "arxiv:2604.21853",
+  "themes": [
+   "econ-strategic",
+   "econ-value"
+  ],
+  "title": "Generative Artificial Intelligence Reduces Social Welfare through Model Collapse",
+  "authors": "Baumann; Akcay; Plotkin",
+  "year": 2026,
+  "priority": "frontier",
+  "kind": "theory",
+  "note": "Output quality falls with population-level AI use, so individually rational adoption can lower welfare; adoption dilemma with an underperformance channel."
+ },
+ {
+  "id": "doi:10.5465/amj.2008.30708624",
+  "themes": [
+   "econ-strategic"
+  ],
+  "title": "The Red Queen Effect: Competitive Actions and Firm Performance",
+  "authors": "Derfus; Maggitti; Grimm; Smith",
+  "year": 2008,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "A firm's actions raise its performance, but rivals' responding actions lower it; empirical Red Queen in strategy."
+ },
+ {
+  "id": "url:https://ideas.repec.org/a/aea/aecrev/v71y1981i5p845-58.html",
+  "themes": [
+   "econ-labor",
+   "econ-strategic"
+  ],
+  "title": "The Economics of Superstars",
+  "authors": "Rosen",
+  "year": 1981,
+  "priority": "core",
+  "kind": "theory",
+  "note": "Imperfect substitution between talents plus scale technology makes earnings convex in talent; basis for superstar pay of the few who can direct AI at scale. AER 71(5):845-858."
+ },
+ {
+  "id": "doi:10.1257/jep.27.3.35",
+  "themes": [
+   "econ-labor"
+  ],
+  "title": "It's the Market: The Broad-Based Rise in the Return to Top Talent",
+  "authors": "Kaplan; Rauh",
+  "year": 2013,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Top pay rose across executives, lawyers, financiers and athletes alike; scale and skill-biased technology raise the return to scarce top talent."
+ },
+ {
+  "id": "nber:w34964",
+  "themes": [
+   "econ-labor",
+   "econ-strategic"
+  ],
+  "title": "Attention (And Money) Is All You Need: Why Universities Are Struggling to Keep AI Talent",
+  "authors": "Akcigit; Chikis; Dinlersoz; Goldschlag",
+  "year": 2026,
+  "priority": "frontier",
+  "kind": "empirical",
+  "note": "Census-linked data on 42,000 AI researchers: the industry premium for top scientists rose about fivefold since 2001, with sorting into large incumbents; evidence that competition bids up scarce AI talent."
+ },
+ {
+  "id": "url:https://www.gov.uk/government/publications/ai-foundation-models-initial-report",
+  "themes": [
+   "econ-strategic",
+   "econ-policy"
+  ],
+  "title": "AI Foundation Models: Initial Report",
+  "authors": "Competition and Markets Authority",
+  "year": 2023,
+  "priority": "core",
+  "kind": "policy",
+  "note": "UK competition authority on foundation-model market structure: compute, data and talent as barriers, risk of concentration and vertical integration; proposed principles of access, diversity and choice. April 2024 update papers follow."
+ },
+ {
+  "id": "doi:10.1177/014920639101700108",
+  "themes": [
+   "econ-strategic"
+  ],
+  "title": "Firm Resources and Sustained Competitive Advantage",
+  "authors": "Barney",
+  "year": 1991,
+  "priority": "core",
+  "kind": "theory",
+  "note": "Resource-based view: sustained advantage needs resources that are valuable, rare, inimitable and non-substitutable; a commodity AI fails rarity and inimitability."
+ },
+ {
+  "id": "doi:10.2307/249630",
+  "themes": [
+   "econ-strategic"
+  ],
+  "title": "Information Technology and Sustained Competitive Advantage: A Resource-Based Analysis",
+  "authors": "Mata; Fuerst; Barney",
+  "year": 1995,
+  "priority": "core",
+  "kind": "theory",
+  "note": "Only managerial IT skills, not capital, technology or proprietary tech, give sustained advantage; the direct ancestor of 'shared tools give no edge'."
+ },
+ {
+  "id": "doi:10.2307/249639",
+  "themes": [
+   "econ-strategic"
+  ],
+  "title": "Sustaining IT Advantage: The Role of Structural Differences",
+  "authors": "Clemons; Row",
+  "year": 1991,
+  "priority": "important",
+  "kind": "theory",
+  "note": "IT that all firms can buy becomes a strategic necessity, not an advantage; advantage lasts only when it exploits a firm's structural differences."
+ },
+ {
+  "id": "doi:10.1002/smj.3387",
+  "themes": [
+   "econ-strategic",
+   "econ-human-role"
+  ],
+  "title": "Artificial Intelligence and the Changing Sources of Competitive Advantage",
+  "authors": "Krakowski; Luger; Raisch",
+  "year": 2023,
+  "priority": "core",
+  "kind": "empirical",
+  "note": "Chess tournaments: when AI is available to all, human-AI complementarity (managerial skill in using AI) rather than human ability alone decides advantage. Closest prior work for 'shared tools give no edge'."
+ },
+ {
+  "id": "doi:10.5465/amr.2020.0205",
+  "themes": [
+   "econ-strategic"
+  ],
+  "title": "Competitive Advantage Through Artificial Intelligence: Toward a Theory of Situated AI",
+  "authors": "Kemp",
+  "year": 2024,
+  "priority": "core",
+  "kind": "theory",
+  "note": "AI yields advantage only when situated in firm-specific data, processes and knowledge; generic AI is imitable. Resource-based theory of AI."
+ },
+ {
+  "id": "doi:10.1038/s41562-019-0670-y",
+  "themes": [
+   "econ-labor",
+   "econ-human-role"
+  ],
+  "title": "Psychological Reactions to Human versus Robotic Job Replacement",
+  "authors": "Granulo; Fuchs; Puntoni",
+  "year": 2019,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "People prefer that others be replaced by humans but prefer to be replaced by robots themselves; public attitudes to automation are not simple opposition."
+ },
+ {
+  "id": "doi:10.1257/jep.14.4.23",
+  "themes": [
+   "econ-growth",
+   "econ-practice"
+  ],
+  "title": "Beyond Computation: Information Technology, Organizational Transformation and Business Performance",
+  "authors": "Brynjolfsson; Hitt",
+  "year": 2000,
+  "priority": "important",
+  "kind": "survey",
+  "note": "IT returns depend on complementary organisational investments that cost several times the IT itself and take years; the intangible-cost side of adoption."
+ },
+ {
+  "id": "doi:10.2307/3250983",
+  "themes": [
+   "econ-strategic"
+  ],
+  "title": "A Resource-Based Perspective on Information Technology Capability and Firm Performance: An Empirical Investigation",
+  "authors": "Bharadwaj",
+  "year": 2000,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Firms with superior IT capability (human and organisational, not hardware) outperform; advantage lies in the hard-to-copy capability to use IT."
+ }
+]

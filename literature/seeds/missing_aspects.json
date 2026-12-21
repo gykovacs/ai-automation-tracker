@@ -1,0 +1,208 @@
+[
+ {
+  "id": "url:https://business.columbia.edu/sites/default/files-efs/imce-uploads/ai/images/Veldkamp_Paper.pdf",
+  "themes": [
+   "econ-labor",
+   "econ-measurement"
+  ],
+  "title": "Beyond Exposure: Predicting AI Adoption Based on Comparative Advantage",
+  "authors": "Lindenlaub; Oh; Rodriguez; Veldkamp",
+  "year": 2026,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Comparative-advantage index (AI productivity vs user cost, worker productivity vs pay) explains 60% of cross-occupation AI adoption in German DiWaBe data vs 14% for exposure (abstract p. 1). For aspect 'Scarce compute goes where it earns most'. PDF in scratch miss/dl/veldkamp_ca.pdf."
+ },
+ {
+  "id": "url:https://www.thestar.com.my/tech/tech-news/2025/02/28/openai-rolls-out-gpt-45-for-some-paying-users-to-expand-access-next-week",
+  "themes": [
+   "econ-practice"
+  ],
+  "title": "OpenAI rolls out GPT-4.5 for some paying users, to expand access next week",
+  "authors": "Reuters",
+  "year": 2025,
+  "priority": "important",
+  "kind": "press",
+  "note": "GPT-4.5 first to Pro users; Altman: 'We will add tens of thousands of GPUs next week'. Compute rationing example for the comparative-advantage aspect."
+ },
+ {
+  "id": "url:https://techcrunch.com/2025/07/28/anthropic-unveils-new-rate-limits-to-curb-claude-code-power-users/",
+  "themes": [
+   "econ-practice"
+  ],
+  "title": "Anthropic unveils new rate limits to curb Claude Code power users",
+  "authors": "Zeff",
+  "year": 2025,
+  "priority": "important",
+  "kind": "press",
+  "note": "Weekly limits from 28 Aug 2025; under 5% of subscribers; some ran Claude Code 'continuously in the background, 24/7'. Compute rationing."
+ },
+ {
+  "id": "doi:10.1287/mnsc.2016.2643",
+  "themes": [
+   "econ-human-role",
+   "human-capacity"
+  ],
+  "title": "Overcoming Algorithm Aversion: People Will Use Imperfect Algorithms If They Can (Even Slightly) Modify Them",
+  "authors": "Dietvorst; Simmons; Massey",
+  "year": 2018,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "OPPONENT to 'Machine errors are forgiven less': slight control over an algorithm's forecast raises use and tolerance of errors (abstract, manuscript p. 2). Free manuscript in scratch miss/dl/dietvorst2018_overcoming.pdf. Mgmt Sci 64(3) 1155-1170."
+ },
+ {
+  "id": "doi:10.1111/risa.13116",
+  "themes": [
+   "econ-human-role",
+   "verification"
+  ],
+  "title": "How Safe Is Safe Enough for Self-Driving Vehicles?",
+  "authors": "Liu; Yang; Xu",
+  "year": 2019,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Survey N=499: tolerable risk criterion implies SDVs four to five times as safe as human drivers (abstract; PDF paywalled, abstract only read). Risk Analysis 39(2) 315-325."
+ },
+ {
+  "id": "doi:10.1111/risa.13674",
+  "themes": [
+   "econ-human-role",
+   "oversight"
+  ],
+  "title": "Blame Attribution Asymmetry in Human-Automation Cooperation",
+  "authors": "Liu; Du; Xu",
+  "year": 2021,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Four experiments, N=1,045: automation-caused crashes judged more harshly, more blame to automation and its creators (abstract only read)."
+ },
+ {
+  "id": "arxiv:2402.06046",
+  "themes": [
+   "verification",
+   "oversight",
+   "econ-practice"
+  ],
+  "title": "Anatomy of a Robotaxi Crash: Lessons from the Cruise Pedestrian Dragging Mishap",
+  "authors": "Koopman",
+  "year": 2024,
+  "priority": "important",
+  "kind": "case",
+  "note": "Oct 2023: human hit-and-run driver struck pedestrian first; Cruise AV dragged her 20 ft (pp. 2, 4); DMV suspension 24 Oct, recall of 950 vehicles, CEO resignation, 24% workforce cut (p. 13); suspension 'self-inflicted wound' through non-disclosure (p. 2). Case for 'Machine errors are forgiven less'. PDF in scratch miss/dl."
+ },
+ {
+  "id": "doi:10.2478/nimmir-2019-0012",
+  "themes": [
+   "econ-human-role"
+  ],
+  "title": "Let the Machine Decide: When Consumers Trust or Distrust Algorithms",
+  "authors": "Castelo; Bos; Lehmann",
+  "year": 2019,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Practitioner summary of castelo2019task: trust in algorithms higher for objective than subjective tasks; dating vs financial advice click rates (pp. 26-27). Open access, PDF in scratch miss/dl."
+ },
+ {
+  "id": "url:https://www.courthousenews.com/wp-content/uploads/2026/08/amazon-v-perplexity-ninth-circuit-opinion.pdf",
+  "themes": [
+   "econ-agents",
+   "econ-policy",
+   "econ-strategic"
+  ],
+  "title": "Amazon.com Services, LLC v. Perplexity AI, Inc., No. 26-1444 (9th Cir. Aug. 4, 2026)",
+  "authors": "United States Court of Appeals for the Ninth Circuit",
+  "year": 2026,
+  "priority": "important",
+  "kind": "legal",
+  "note": "Amazon told Perplexity its agent was not permitted (p. 7), sued Nov 2025, injunction granted Mar 2026 (p. 8); vacated: the user, not Perplexity, 'accessed' Amazon (pp. 2-3); fn. 5 p. 21: Amazon may still regulate via terms of service. For 'The other side must accept the agent'. PDF in scratch miss/dl."
+ },
+ {
+  "id": "url:https://blog.cloudflare.com/perplexity-is-using-stealth-undeclared-crawlers-to-evade-website-no-crawl-directives/",
+  "themes": [
+   "econ-agents",
+   "econ-strategic"
+  ],
+  "title": "Perplexity is using stealth, undeclared crawlers to evade website no-crawl directives",
+  "authors": "Tatoris",
+  "year": 2025,
+  "priority": "important",
+  "kind": "report",
+  "note": "4 Aug 2025: blocked declared crawlers replaced by agent impersonating Chrome on macOS, rotating IPs; Cloudflare de-listed Perplexity as verified bot; OpenAI agent signs requests with Web Bot Auth. Company account, disputed by Perplexity."
+ },
+ {
+  "id": "url:https://blog.cloudflare.com/content-independence-day-ai-options/",
+  "themes": [
+   "econ-agents",
+   "econ-strategic"
+  ],
+  "title": "Your site, your rules: new AI traffic options for all customers",
+  "authors": "Cloudflare",
+  "year": 2026,
+  "priority": "important",
+  "kind": "report",
+  "note": "1 Jul 2026: from 15 Sep 2026 Training and Agent traffic blocked by default on ad-carrying pages of new domains; Search allowed; >20% of web domains behind Cloudflare."
+ },
+ {
+  "id": "url:https://usa.visa.com/about-visa/newsroom/press-releases.releaseId.21716.html",
+  "themes": [
+   "econ-agents",
+   "econ-practice"
+  ],
+  "title": "Visa Introduces Trusted Agent Protocol: An Ecosystem-Led Framework for AI Commerce",
+  "authors": "Visa",
+  "year": 2025,
+  "priority": "important",
+  "kind": "report",
+  "note": "14 Oct 2025: protocol to distinguish trusted agents from malicious bots; bot detection 'can mistakenly block legitimate agentic transactions'; AI-driven US retail traffic up over 4,700%."
+ },
+ {
+  "id": "url:https://www.suerf.org/wp-content/uploads/2026/12/SUERF-Policy-Brief-1635_Castelao-Lopez-Lagoa-Varela.pdf",
+  "themes": [
+   "econ-agents",
+   "econ-policy"
+  ],
+  "title": "Know Your Agent: Accountability for payments made by AI agents",
+  "authors": "Castelao-Lopez; Lagoa-Varela",
+  "year": 2026,
+  "priority": "important",
+  "kind": "report",
+  "note": "SUERF Policy Brief 1635, p. 2: agent payments live with >30 European issuers; six banks call liability allocation unclear (Sep 2026); Bank of America limited, JPMorgan and Citi barred outside agents (Oct 2026, citing The Paypers); PSD2 refund rules. PDF in scratch miss/dl."
+ },
+ {
+  "id": "arxiv:2602.18681",
+  "themes": [
+   "verification",
+   "econ-policy"
+  ],
+  "title": "Media Integrity and Authentication: Status, Directions, and Futures",
+  "authors": "Young; Vaughan; Jenks; Malvar; Paquin; England; Roca; LaVista Ferres; Poursabzi; Coles; Archer; Horvitz",
+  "year": 2026,
+  "priority": "important",
+  "kind": "report",
+  "note": "Microsoft Research, Jan 2026: C2PA manifests can be stripped (p. 26); reversal attacks make authentic look synthetic (p. 4); high confidence needs secure enclaves in capture devices (p. 4). For 'When faking is cheap, presence becomes proof'. PDF in scratch miss/dl."
+ },
+ {
+  "id": "url:https://www.cfodive.com/news/scammers-siphon-25m-engineering-firm-arup-via-ai-deepfake-cfo/716501/",
+  "themes": [
+   "verification",
+   "econ-practice"
+  ],
+  "title": "Scammers siphon $25M from engineering firm Arup via AI deepfake 'CFO'",
+  "authors": "Noto",
+  "year": 2024,
+  "priority": "important",
+  "kind": "press",
+  "note": "17 May 2024: HK$200m (~US$25m) to five Hong Kong accounts after video conference with deepfaked UK CFO and colleagues; Arup confirmed false voices and images."
+ },
+ {
+  "id": "url:https://www.itnews.com.au/news/traditional-identity-verification-unusable-by-2026-gartner-604713",
+  "themes": [
+   "verification"
+  ],
+  "title": "Traditional identity verification unusable by 2026: Gartner",
+  "authors": "iTnews",
+  "year": 2024,
+  "priority": "important",
+  "kind": "press",
+  "note": "2 Feb 2024: Gartner predicts ~30% of businesses will not consider identity verification reliable alone by 2026; digital injection attacks up 200% in 2023."
+ }
+]

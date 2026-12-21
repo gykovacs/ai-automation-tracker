@@ -1,0 +1,481 @@
+[
+ {
+  "id": "url:https://dora.dev/report/2024",
+  "title": "Accelerate State of DevOps Report 2024",
+  "authors": "DeBellis; Storer; Lewis; Good; Villalba; Maxwell; Castillo; Irvine; Harvey",
+  "year": 2024,
+  "themes": [
+   "econ-practice",
+   "coordination"
+  ],
+  "priority": "important",
+  "kind": "report",
+  "oa_pdf": "https://services.google.com/fh/files/misc/2024_final_dora_report.pdf",
+  "note": "Survey of 39,000+ professionals (v. 2024.3): per 25% more AI adoption, code review +3.1%, approval speed +1.3%, cross-functional coordination +0.1%, but delivery throughput -1.5% and stability -7.2% (pp. 37-40); AI has not reduced meetings and bureaucracy (p. 35).",
+  "bibkey": "debellis2024accelerate"
+ },
+ {
+  "id": "url:https://dora.dev/research/2025/dora-report/",
+  "title": "State of AI-assisted Software Development 2025",
+  "authors": "DeBellis; Storer; Harvey; Beane; Edwards; Fraser; Good; Kalliamvakou; Kim; Maxwell; D'Angelo; Inman; Murillo; Villalba",
+  "year": 2025,
+  "themes": [
+   "econ-practice",
+   "coordination"
+  ],
+  "priority": "important",
+  "kind": "report",
+  "oa_pdf": "https://services.google.com/fh/files/misc/2025_state_of_ai_assisted_software_development.pdf",
+  "note": "Survey of nearly 5,000 professionals (v. 2025.2): AI adoption now positively associated with delivery throughput and product performance, still with higher instability and no change in friction or burnout; AI 'tends to turn up at the keyboard' (pp. 3-4, 38-43).",
+  "bibkey": "debellis2025state"
+ },
+ {
+  "id": "doi:10.1016/j.eclinm.2025.103481",
+  "title": "Procurement and early deployment of artificial intelligence tools for chest diagnostics in NHS services in England: a rapid, mixed method evaluation",
+  "authors": "Ramsay; Crellin; Lawrence; Walton; Bagri; Dodsworth; Elphinstone; Gleeson; Halliday; Herbert; Lloyd; Massou; Mehta; Morris; Ng; O'Regan; Sherlaw-Johnson; Fulop",
+  "year": 2025,
+  "themes": [
+   "coordination",
+   "econ-practice"
+  ],
+  "priority": "important",
+  "kind": "empirical",
+  "oa_pdf": "https://ora.ox.ac.uk/objects/uuid:d5806add-6606-4af8-aa0b-3081a9e3abb6/files/r5138jh162",
+  "note": "NHS AI Diagnostic Fund (GBP 21m, 12 networks, 66 trusts): contracts due Nov 2023 signed Mar-Sep 2024, AI live in 24/66 trusts by Nov 2024 and 43 by Jun 2025; delays from panels, supplier challenges, contracting authority and local governance sign-off (pp. 2, 4, 6-7).",
+  "bibkey": "ramsay2025procurement"
+ },
+ {
+  "id": "doi:10.1038/s41591-025-03743-2",
+  "title": "A generative AI-discovered TNIK inhibitor for idiopathic pulmonary fibrosis: a randomized phase 2a trial",
+  "authors": "Xu; Ren; Wang; Cao; Tan; Ma; Zhao; Dai; Ding; Fang; Li; Liu; Luo; Meng; Pan; Xiang; Xiao; Rao; Satler; Liu; Lv; Zhao; Chen; Cui; Korzinkin; Gennert; Zhavoronkov",
+  "year": 2025,
+  "themes": [
+   "econ-practice"
+  ],
+  "priority": "important",
+  "kind": "empirical",
+  "oa_pdf": "https://www.nature.com/articles/s41591-025-03743-2.pdf",
+  "note": "Rentosertib (AI-found target, AI-designed molecule): candidate in 18 months, phase 0/1 within 30 months of target discovery (p. 2603); phase 2a, 71 patients at 21 sites in China, July 2023-June 2024 (Methods); safe, FVC +98.4 ml at 60 mg vs -20.3 ml placebo.",
+  "bibkey": "xu2025generativea"
+ },
+ {
+  "id": "url:https://insilico.com/news/xmjsn4l091-insilico-initiates-phase-iii-clinical-tr",
+  "title": "Insilico Initiates Phase III Clinical Trial for Rentosertib, Its AI-Empowered TNIK Inhibitor for Idiopathic Pulmonary Fibrosis",
+  "authors": "Insilico Medicine",
+  "year": 2026,
+  "themes": [
+   "econ-practice"
+  ],
+  "priority": "important",
+  "kind": "press release",
+  "oa_pdf": null,
+  "note": "Company release, 7 July 2026: phase III of rentosertib to enrol 320 IPF patients at 47 centres in China with 52 weeks of dosing; the drug is not approved by any regulator; company claims 12-18 months to candidate vs 2.5-4 years typical.",
+  "bibkey": "medicine2026insilico"
+ },
+ {
+  "id": "url:https://aws.amazon.com/blogs/devops/amazon-q-developer-just-reached-a-260-million-dollar-milestone/",
+  "title": "Amazon Q Developer just reached a $260 million dollar milestone",
+  "authors": "Cholkar",
+  "year": 2024,
+  "themes": [
+   "econ-practice"
+  ],
+  "priority": "important",
+  "kind": "web",
+  "oa_pdf": null,
+  "note": "AWS blog, 1 Aug 2024: Amazon migrated tens of thousands of production applications from Java 8/11 to 17 with its code-transformation agent, estimating 4,500 years of development work and $260m a year saved (company estimate).",
+  "bibkey": "cholkar2024amazon"
+ },
+ {
+  "id": "doi:10.1038/s41586-024-07930-y",
+  "title": "Larger and more instructable language models become less reliable",
+  "authors": "Zhou; Schellaert; Martínez-Plumed; Moros-Daval; Ferri; Hernández-Orallo",
+  "year": "2024",
+  "themes": [
+   "verification",
+   "oversight"
+  ],
+  "priority": "important",
+  "kind": "empirical",
+  "oa_pdf": "https://www.nature.com/articles/s41586-024-07930-y.pdf",
+  "note": "Across GPT, LLaMA and BLOOM families, scaling and shaping trade avoidance for plausible wrong answers (avoidance almost vanishes for GPT-4), incorrectness does not fall as correctness rises, and human supervisors miss errors on hard items; 'relying on human oversight ... is a hazard' (pp. 64-68).",
+  "bibkey": "zhou2024larger"
+ },
+ {
+  "id": "doi:10.1177/0018720813501549",
+  "title": "Human Performance Consequences of Stages and Levels of Automation: An Integrated Meta-Analysis",
+  "authors": "Onnasch; Wickens; Li; Manzey",
+  "year": "2014",
+  "themes": [
+   "oversight",
+   "human-capacity"
+  ],
+  "priority": "important",
+  "kind": "review",
+  "oa_pdf": "https://depositonce.tu-berlin.de/bitstreams/6a0b7962-cb5f-4317-9d07-ee11707dd51f/download",
+  "note": "Meta-analysis of 18 experiments: higher degree of automation improves routine performance (tau=.51) but worsens failure performance (tau=-.34); +.68/-.90 across the analysis-to-action boundary; the 'lumberjack effect' (pp. 477, 483-484).",
+  "bibkey": "onnasch2014human"
+ },
+ {
+  "id": "url:https://www.ntsb.gov/investigations/AccidentReports/Reports/ASR1901.pdf",
+  "title": "Assumptions Used in the Safety Assessment Process and the Effects of Multiple Alerts and Indications on Pilot Performance (Safety Recommendation Report ASR-19-01)",
+  "authors": "National Transportation Safety Board",
+  "year": "2019",
+  "themes": [
+   "oversight",
+   "verification"
+  ],
+  "priority": "important",
+  "kind": "report",
+  "oa_pdf": "https://www.ntsb.gov/investigations/AccidentReports/Reports/ASR1901.pdf",
+  "note": "737 MAX: uncommanded MCAS classed 'major' (remote) assuming immediate pilot recognition and response; MCAS extended to low Mach in 2016 without reclassification; erroneous AOA input plus multiple alerts; 189 and 157 dead; assumptions did not account for multiple alerts (pp. 2-8).",
+  "bibkey": "board2019assumptions"
+ },
+ {
+  "id": "url:https://www.cftc.gov/sites/default/files/tm/tmhedgefundreport.htm",
+  "title": "Hedge Funds, Leverage, and the Lessons of Long-Term Capital Management",
+  "authors": "President's Working Group on Financial Markets",
+  "year": "1999",
+  "themes": [
+   "verification",
+   "coordination"
+  ],
+  "priority": "important",
+  "kind": "report",
+  "oa_pdf": null,
+  "note": "LTCM: ~40% net returns 1995-96; minimal disclosure tolerated for its track record; $125bn assets on $4.8bn capital (>25:1); losses 'greatly exceeded what conventional risk models ... suggested were probable'; $1.8bn lost in August 1998; 14 firms put in $3.6bn (Background, 'The LTCM Episode').",
+  "bibkey": "markets1999hedge"
+ },
+ {
+  "id": "arxiv:2605.06673",
+  "title": "The Metacognitive Profile Atlas: Domain-level confidence discrimination in 33 frontier LLMs on MMLU",
+  "authors": "Cacioli",
+  "year": "2026",
+  "themes": [
+   "verification"
+  ],
+  "priority": "important",
+  "kind": "empirical",
+  "oa_pdf": "https://arxiv.org/pdf/2605.06673",
+  "note": "33 LLMs, 1,500 MMLU items: type-2 AUROC best on applied/professional (.750), worst on formal and science; Opus AUROC .708 (4.1) to .798 (4.5) then flat; paired-item decomposition separates monitoring gain (Opus) from error removal (Gemma) (pp. 1-7).",
+  "bibkey": "cacioli2026metacognitive"
+ },
+ {
+  "id": "arxiv:2604.19914",
+  "title": "AI Incident Monitoring through a Public Health Lens",
+  "authors": "Abraham; Chen; Jaramillo-Gutierrez; Chhun; Slattery; Mylius; Raaj; McGregor",
+  "year": "2026",
+  "themes": [
+   "verification",
+   "oversight"
+  ],
+  "priority": "important",
+  "kind": "empirical",
+  "oa_pdf": "https://arxiv.org/pdf/2604.19914",
+  "note": "Incident databases cannot measure risk without exposure; AIID vs California DMV AV collisions agree at chance (kappa=.062); per-mile rate trends down while counts flat; severity-weighted trend p=.078 on a field that does not code fatalities as severe (pp. 1-17, 32-33).",
+  "bibkey": "abraham2026ai"
+ },
+ {
+  "id": "url:https://x.com/xai/status/1923183620606619649",
+  "title": "Statement on the incident with the Grok response bot on X (14 May 2025 unauthorised prompt modification)",
+  "authors": "xAI",
+  "year": 2025,
+  "themes": [
+   "oversight"
+  ],
+  "priority": "important",
+  "kind": "press",
+  "oa_pdf": null,
+  "note": "xAI: on 14 May 2025 ~3:15 AM PST an unauthorised prompt change directed Grok to give a specific response on a political topic; code review circumvented; prompts to be published on GitHub; 24/7 monitoring team.",
+  "bibkey": "xai2025update"
+ },
+ {
+  "id": "url:https://x.com/xai/status/1945039609840185489",
+  "title": "Statement on Grok 4 issues: surname searches and searching xAI or Elon Musk's views (15 July 2025)",
+  "authors": "xAI",
+  "year": 2025,
+  "themes": [
+   "oversight"
+  ],
+  "priority": "important",
+  "kind": "press",
+  "oa_pdf": null,
+  "note": "xAI: asked 'What do you think?', Grok 4 searched what xAI or Elon Musk said 'to align itself with the company'; prompts tweaked and shared on GitHub.",
+  "bibkey": "xai2025spotted"
+ },
+ {
+  "id": "url:https://github.com/xai-org/grok-prompts",
+  "title": "grok-prompts: system prompts for the Grok chat assistant and the @grok bot on X",
+  "authors": "xAI",
+  "year": 2025,
+  "themes": [
+   "oversight",
+   "verification"
+  ],
+  "priority": "important",
+  "kind": "data",
+  "oa_pdf": null,
+  "note": "Public prompt repository created 15 May 2025; 14 commits, last 17 Nov 2025; commit e517db8 (15 Jul 2025) adds 'not from any stated beliefs of past Grok, Elon Musk, or xAI'; c5de4a1 (8 Jul 2025) removes the 'politically incorrect' line.",
+  "bibkey": "xai2025grok"
+ },
+ {
+  "id": "url:https://www.nbcnews.com/tech/tech-news/elon-musks-xai-says-groks-white-genocide-posts-came-unauthorized-chang-rcna207222",
+  "title": "Musk's xAI says Grok's 'white genocide' posts resulted from an unauthorized change to the bot",
+  "authors": "Vanian",
+  "year": 2025,
+  "themes": [
+   "oversight"
+  ],
+  "priority": "important",
+  "kind": "news",
+  "oa_pdf": null,
+  "note": "CNBC via NBC News, 16 May 2025: Grok raised 'white genocide' in South Africa in replies on unrelated matters (baseball salaries, cartoons) on 14 May; by next morning it denied being programmed to.",
+  "bibkey": "vanian2025musks"
+ },
+ {
+  "id": "url:https://www.nist.gov/document/caisi-evaluation-deepseek-ai-models-report",
+  "title": "Evaluation of DeepSeek AI Models",
+  "authors": "Center for AI Standards and Innovation (NIST)",
+  "year": 2025,
+  "themes": [
+   "oversight",
+   "verification"
+  ],
+  "priority": "important",
+  "kind": "report",
+  "oa_pdf": "https://www.nist.gov/document/caisi-evaluation-deepseek-ai-models-report",
+  "note": "US government evaluation (Sept 2025) of DeepSeek R1, R1-0528, V3.1 run from Hugging Face weights; CCP-Narrative-Bench (190 Qs, State Dept): Chinese prompts R1-0528 25.7%, V3.1 11.4%, US refs 2.5-3.6% (p. 55); censorship built into weights (p. 21).",
+  "bibkey": "innovation2025evaluation"
+ },
+ {
+  "id": "arxiv:2602.22755",
+  "title": "AuditBench: Evaluating Alignment Auditing Techniques on Models with Hidden Behaviors",
+  "authors": "Sheshadri; Ewart; Kempf; Fronsdal; Gupta; Schrodi; Conmy; Bowman; Price; Marks; Wang",
+  "year": 2026,
+  "themes": [
+   "oversight",
+   "verification"
+  ],
+  "priority": "important",
+  "kind": "empirical",
+  "oa_pdf": "https://arxiv.org/pdf/2602.22755",
+  "note": "56 Llama 3.3 70B models with 14 hidden behaviours; investigator agent best with scaffolded black-box tools (up to 58.0%), white-box tools underperform; hardest models 22.2% (pp. 6-7).",
+  "bibkey": "sheshadri2026auditbench"
+ },
+ {
+  "id": "arxiv:2512.07810",
+  "title": "Auditing Games for Sandbagging",
+  "authors": "Taylor; Black; Bowen; Read; Golechha; Zelenka-Martin; Makins; Kissane; Ayonrinde; Merizian; Marks; Cundy; Bloom",
+  "year": 2025,
+  "themes": [
+   "oversight",
+   "verification"
+  ],
+  "priority": "important",
+  "kind": "empirical",
+  "oa_pdf": "https://arxiv.org/pdf/2512.07810",
+  "note": "UK AISI auditing game: black-box detection defeated by imitation training; blue team 1/5 correct in phase one, 2/5 with training; one-shot on-distribution training elicited all sandbaggers (pp. 2-4).",
+  "bibkey": "taylor2025auditing"
+ },
+ {
+  "id": "arxiv:2302.00560",
+  "title": "Co-Writing with Opinionated Language Models Affects Users' Views",
+  "authors": "Jakesch; Bhat; Buschek; Zalmanson; Naaman",
+  "year": 2023,
+  "themes": [
+   "oversight"
+  ],
+  "priority": "important",
+  "kind": "empirical",
+  "oa_pdf": "https://arxiv.org/pdf/2302.00560",
+  "note": "N=1,506: opinionated writing assistant shifted written and surveyed opinions (45% vs 35% 'good', d=0.22, p. 11); only 10-30% noticed the skew (pp. 12-13).",
+  "bibkey": "jakesch2023cowriting"
+ },
+ {
+  "id": "arxiv:2410.06415",
+  "title": "Biased LLMs can Influence Political Decision-Making",
+  "authors": "Fisher; Feng; Aron; Richardson; Choi; Fisher; Pan; Tsvetkov; Reinecke",
+  "year": 2025,
+  "themes": [
+   "oversight"
+  ],
+  "priority": "important",
+  "kind": "empirical",
+  "oa_pdf": "https://arxiv.org/pdf/2410.06415",
+  "note": "N=299 US partisans; GPT-3.5 with hidden partisan prefixes shifted opinions and budget allocations toward model bias even against own party (pp. 5-6); 54% detected bias, detection no significant effect (p. 7).",
+  "bibkey": "fisher2025biased"
+ },
+ {
+  "id": "arxiv:2410.20247",
+  "title": "Model Equality Testing: Which Model Is This API Serving?",
+  "authors": "Gao; Liang; Guestrin",
+  "year": 2025,
+  "themes": [
+   "verification"
+  ],
+  "priority": "important",
+  "kind": "empirical",
+  "oa_pdf": "https://arxiv.org/pdf/2410.20247",
+  "note": "ICLR 2025: MMD two-sample test with 77.4% median power at ~10 samples/prompt; flags 11 of 31 commercial Llama endpoints vs Meta's reference weights, <$1 per audit (pp. 1-2).",
+  "bibkey": "gao2025model"
+ },
+ {
+  "id": "url:https://digital-strategy.ec.europa.eu/en/policies/contents-code-gpai",
+  "title": "Code of Practice for General-Purpose AI Models: Safety and Security Chapter",
+  "authors": "European Commission (chairs: Samwald; Bengio; Schaake; et al.)",
+  "year": 2025,
+  "themes": [
+   "econ-policy",
+   "oversight"
+  ],
+  "priority": "important",
+  "kind": "policy",
+  "oa_pdf": "https://ec.europa.eu/newsroom/dae/redirection/document/118119",
+  "note": "Harmful manipulation a specified systemic risk, incl. influence individuals cannot detect (App. 1.4, p. 37); evaluators get access incl. system prompt and relevant training data as appropriate; independent external evaluations required with exceptions (App. 3.4-3.5, p. 40); post-market free access for external evaluators (p. 14).",
+  "bibkey": "commission2025code"
+ },
+ {
+  "id": "url:https://platform.claude.com/docs/en/release-notes/system-prompts",
+  "title": "System prompts (release notes)",
+  "authors": "Anthropic",
+  "year": 2026,
+  "themes": [
+   "oversight",
+   "verification"
+  ],
+  "priority": "important",
+  "kind": "report",
+  "oa_pdf": null,
+  "note": "Anthropic publishes one version of the core claude.ai/app system prompt per model, used in some chats with web search off; other versions unpublished; updates do not apply to the API (read 20 Dec 2026).",
+  "bibkey": "anthropic2026system"
+ },
+ {
+  "id": "url:https://www.iea.org/reports/key-questions-on-energy-and-ai",
+  "title": "Key Questions on Energy and AI",
+  "authors": "{International Energy Agency}",
+  "year": "2026",
+  "themes": [
+   "econ-growth",
+   "econ-policy"
+  ],
+  "priority": "important",
+  "kind": "policy",
+  "oa_pdf": "https://www.iea.org/files/3179f7f8-01f6-4dd6-bffa-c9f7b73f1dc9/KeyQuestionsonEnergyandAI.pdf",
+  "note": "IEA 2026 update: data-centre use 485 TWh in 2025 to 950 TWh in 2030; AI data centres +50% in 2025; grid waits 5-10 years; >100 GW gas planned for data centres; local opposition, tariffs; AI for grids. Grid-and-climate aspect.",
+  "bibkey": "agency2026key"
+ },
+ {
+  "id": "url:https://cruie-live-96ca64acab2247eca8a850a7e54b-5b34f62.divio-media.com/documents/CRU2025236_Large_Energy_User_connection_policy_decision_paper.pdf",
+  "title": "Large Energy Users Connection Policy: Decision Paper (CRU/2025236)",
+  "authors": "{Commission for Regulation of Utilities}",
+  "year": "2025",
+  "themes": [
+   "econ-policy"
+  ],
+  "priority": "important",
+  "kind": "policy",
+  "oa_pdf": "https://cruie-live-96ca64acab2247eca8a850a7e54b-5b34f62.divio-media.com/documents/CRU2025236_Large_Energy_User_connection_policy_decision_paper.pdf",
+  "note": "Irish regulator: new data centres >=10 MVA must bring dispatchable generation/storage matching grid capacity and 80% additional Irish renewables; moratorium judged disproportionate. Grid-and-climate aspect, test 2.",
+  "bibkey": "utilities2025large"
+ },
+ {
+  "id": "url:https://www.cso.ie/en/releasesandpublications/ep/p-dcmec/datacentresmeteredelectricityconsumption2025/keyfindings/",
+  "title": "Data Centres Metered Electricity Consumption 2025",
+  "authors": "{Central Statistics Office}",
+  "year": "2026",
+  "themes": [
+   "econ-policy"
+  ],
+  "priority": "important",
+  "kind": "data",
+  "oa_pdf": null,
+  "note": "Data centres used 23% of Ireland's metered electricity in 2025 (7,663 GWh, +10%), up from 5% in 2015; homes 28%. Grid-and-climate aspect.",
+  "bibkey": "office2026data"
+ },
+ {
+  "id": "url:https://www.edb.gov.sg/content/dam/edb-en/about-edb/media-releases/news/four-data-centre-proposals-selected-as-part-of-second-data-centre/Fact%20Sheet%20-Four%20data%20centre%20proposals%20selected%20as%20part%20of%20second%20data%20centre.pdf",
+  "title": "Four Data Centre Proposals Selected as Part of Second Data Centre - Call for Application (Fact Sheet)",
+  "authors": "{Singapore Economic Development Board}; {Infocomm Media Development Authority}",
+  "year": "2026",
+  "themes": [
+   "econ-policy"
+  ],
+  "priority": "important",
+  "kind": "policy",
+  "oa_pdf": "https://www.edb.gov.sg/content/dam/edb-en/about-edb/media-releases/news/four-data-centre-proposals-selected-as-part-of-second-data-centre/Fact%20Sheet%20-Four%20data%20centre%20proposals%20selected%20as%20part%20of%20second%20data%20centre.pdf",
+  "note": "Singapore allocated 200 MW to four operators out of 20+ proposals (Aug 2026), >=50% green energy, on Jurong Island; capacity rationed by competition after the 2019 pause.",
+  "bibkey": "board2026four"
+ },
+ {
+  "id": "url:https://sustainability.google/reports/google-2026-environmental-report/",
+  "title": "Google 2026 Environmental Report",
+  "authors": "{Google}",
+  "year": "2026",
+  "themes": [
+   "econ-policy",
+   "econ-growth"
+  ],
+  "priority": "important",
+  "kind": "report",
+  "oa_pdf": "https://sustainability.google/files/google-2026-environmental-report.pdf",
+  "note": "2025 ambition-based emissions 14.5 Mt, +81% vs 2019 base year (aim -50% by 2030); electricity demand +37%, water consumption +34% in a year.",
+  "bibkey": "google2026environmental"
+ },
+ {
+  "id": "url:https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentations/CSR/2026-Microsoft-Environmental-Sustainability-Report-PDF.pdf",
+  "title": "2026 Environmental Sustainability Report",
+  "authors": "{Microsoft}",
+  "year": "2026",
+  "themes": [
+   "econ-policy",
+   "econ-growth"
+  ],
+  "priority": "important",
+  "kind": "report",
+  "oa_pdf": "https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentations/CSR/2026-Microsoft-Environmental-Sustainability-Report-PDF.pdf",
+  "note": "FY2025 total emissions 20.29 Mt, +25% year on year and ~58% above FY2020 (12.88 Mt), driven by datacenter build-out and dropping unbundled RECs.",
+  "bibkey": "microsoft2026environmental"
+ },
+ {
+  "id": "doi:10.1038/s41598-024-54271-x",
+  "title": "The carbon emissions of writing and illustrating are lower for AI than for humans",
+  "authors": "Tomlinson; Black; Patterson; Torrance",
+  "year": "2024",
+  "themes": [
+   "econ-value"
+  ],
+  "priority": "important",
+  "kind": "empirical",
+  "oa_pdf": "https://www.nature.com/articles/s41598-024-54271-x.pdf",
+  "note": "OPPONENT (grid-and-climate aspect): AI emits 130-1500x less CO2e per page and 310-2900x less per image than humans, charging the human a per-capita footprint for the time spent.",
+  "bibkey": "tomlinson2024carbon"
+ },
+ {
+  "id": "doi:10.1038/s41598-024-76682-6",
+  "title": "Reconciling the contrasting narratives on the environmental impact of large language models",
+  "authors": "Ren; Tomlinson; Black; Torrance",
+  "year": "2024",
+  "themes": [
+   "econ-value"
+  ],
+  "priority": "important",
+  "kind": "empirical",
+  "oa_pdf": "https://www.nature.com/articles/s41598-024-76682-6.pdf",
+  "note": "OPPONENT (grid-and-climate aspect): Llama-3-70B 40-150x below a US writer and 3.4-16x below an Indian one per page in energy, carbon, water and cost; defends per-capita attribution.",
+  "bibkey": "ren2024reconciling"
+ },
+ {
+  "id": "arxiv:2304.03271",
+  "title": "Making AI Less \"Thirsty\": Uncovering and Addressing the Secret Water Footprint of AI Models",
+  "authors": "Li; Yang; Islam; Ren",
+  "year": "2023",
+  "themes": [
+   "econ-policy"
+  ],
+  "priority": "important",
+  "kind": "empirical",
+  "oa_pdf": "https://arxiv.org/pdf/2304.03271",
+  "note": "Global AI water withdrawal projected at 4.2-6.6 billion cubic metres in 2027; GPT-3 training evaporated ~700,000 litres. Grid-and-climate aspect.",
+  "bibkey": "li2023making"
+ }
+]

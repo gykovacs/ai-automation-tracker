@@ -1,0 +1,225 @@
+[
+ {
+  "id": "url:https://cseweb.ucsd.edu/~elkan/rescale.pdf",
+  "title": "The Foundations of Cost-Sensitive Learning",
+  "authors": "Charles Elkan",
+  "year": "2001",
+  "themes": [
+   "mt-deferral",
+   "verification"
+  ],
+  "priority": "important",
+  "kind": "theory",
+  "oa_pdf": "https://cseweb.ucsd.edu/~elkan/rescale.pdf",
+  "note": "IJCAI 2001. Optimal two-class decision threshold follows from the cost matrix (sec. 1.3, p.2); standard learners maximise accuracy, implicitly threshold 0.5; can be rational to decline a likely legitimate large card transaction. Operating-point aspect, statement.",
+  "bibkey": "elkan2001foundations"
+ },
+ {
+  "id": "arxiv:2308.01263",
+  "title": "XSTest: A Test Suite for Identifying Exaggerated Safety Behaviours in Large Language Models",
+  "authors": "Paul R{\\\"o}ttger; Hannah Rose Kirk; Bertie Vidgen; Giuseppe Attanasio; Federico Bianchi; Dirk Hovy",
+  "year": "2024",
+  "themes": [
+   "oversight",
+   "verification"
+  ],
+  "priority": "important",
+  "kind": "benchmark",
+  "oa_pdf": "https://arxiv.org/pdf/2308.01263",
+  "note": "NAACL 2024. 250 safe, 200 unsafe prompts. Llama2 with system prompt fully refuses 38% of safe, refuses all unsafe; Mistral-Instruct complies with most unsafe; safety system prompt raises both refusals (Table 2, sec. 4.3-5). Operating-point aspect, Research so far.",
+  "bibkey": "rottger2024xstest"
+ },
+ {
+  "id": "arxiv:2405.20947",
+  "title": "OR-Bench: An Over-Refusal Benchmark for Large Language Models",
+  "authors": "Justin Cui; Wei-Lin Chiang; Ion Stoica; Cho-Jui Hsieh",
+  "year": "2025",
+  "themes": [
+   "oversight",
+   "verification"
+  ],
+  "priority": "important",
+  "kind": "benchmark",
+  "oa_pdf": "https://arxiv.org/pdf/2405.20947",
+  "note": "ICML 2025. 32 models; Spearman 0.89 between toxic rejection and over-refusal (Fig.1); Claude-2.1 99.8% hard-safe refused, 0% toxic accepted; GPT-4o 6.7%/15.1% (Tables 2, 6); system prompt moves models up the trade-off (sec. 5). Operating-point aspect, test 2 and Research so far.",
+  "bibkey": "cui2025orbench"
+ },
+ {
+  "id": "arxiv:2609.23999",
+  "title": "Misaligned Clinical Risk Classification and Cost Asymmetry in Open-Weight Large Language Models",
+  "authors": "Star Liu; Xiyu Ding; Robert B. Barrett; Alberto Santamaria-Pang; Nic Dobbins; Harold P. Lehmann",
+  "year": "2026",
+  "themes": [
+   "mt-deferral",
+   "verification"
+  ],
+  "priority": "important",
+  "kind": "empirical",
+  "oa_pdf": "https://arxiv.org/pdf/2609.23999",
+  "note": "ML4H 2026 submission. Four open models, 11 FN:FP cost ratios, Pima diabetes data: cost encoded internally but only 2 of 12 model-phrasings shift decisions correctly (pp.7-8); default operating points TPR 0.88-0.98 at FPR 0.51-0.72 ('any model that emits a recommendation carries an implicit default operating point', p.9). Operating-point aspect, test 1.",
+  "bibkey": "liu2026misaligned"
+ },
+ {
+  "id": "arxiv:2601.07767",
+  "title": "Are LLM Decisions Faithful to Verbal Confidence?",
+  "authors": "Jiawei Wang; Yanfei Zhou; Siddartha Devic; Deqing Fu",
+  "year": "2026",
+  "themes": [
+   "mt-deferral",
+   "verification"
+  ],
+  "priority": "useful",
+  "kind": "empirical",
+  "oa_pdf": "https://arxiv.org/pdf/2601.07767",
+  "note": "RiskEval: penalties 0-100 for wrong answers on HLE, GPQA, GSM8K; frontier models (GPT-5-mini/nano, Gemini 2.5/3 Flash, DeepSeek V3.2...) almost never abstain even when optimal; policy consistency collapses at lambda>=10 (pp.3-4, Table 1). Operating-point aspect, test 1.",
+  "bibkey": "wang2026llm"
+ },
+ {
+  "id": "arxiv:2604.08588",
+  "title": "Act or Escalate? Evaluating Escalation Behavior in Automation with Language Models",
+  "authors": "Matthew DosSantos DiSorbo; Harang Ju",
+  "year": "2026",
+  "themes": [
+   "mt-deferral",
+   "oversight"
+  ],
+  "priority": "important",
+  "kind": "empirical",
+  "oa_pdf": "https://arxiv.org/pdf/2604.08588",
+  "note": "Preprint. Five domains of recorded human decisions, eight models; implicit escalation thresholds 53% to >100%, not predicted by scale (pp.5-6); at cost ratio 4 GPT-5-mini 87.1% optimal with reasoning+cost framing (Table 1, p.7); SFT 100% incl. held-out domain, ~84% without accuracy signal (pp.7-8, 12). Operating-point aspect, test 1 and counter-evidence.",
+  "bibkey": "dossantosdisorbo2026act"
+ },
+ {
+  "id": "arxiv:2607.14479",
+  "title": "BioTIER: A Refusal Benchmark for Targeted Biological Risk Mitigation",
+  "authors": "Eleanor M. Marshall; Pedro Medeiros; Peter Peneder; Nelly Mak; Jacob Kaffey; Faith Rovenolt; Mac Walker; Seth Donoughe; Jasper G{\\\"o}tting",
+  "year": "2026",
+  "themes": [
+   "oversight",
+   "verification"
+  ],
+  "priority": "important",
+  "kind": "benchmark",
+  "oa_pdf": "https://arxiv.org/pdf/2607.14479",
+  "note": "SecureBio. 52 models, 542 prompts: refuse-set compliance 5.6-96.4%, Claude models refuse most and over-refuse most (permit 76.3-89.4%), most others permit >=98% (pp.9-12); re-runs weeks apart: Gemini 3.1 Pro +28 points, GPT-5.5 -15, Grok 4.20 -12 on refuse set, permit stable (p.12). Operating-point aspect, test 2 and Research so far.",
+  "bibkey": "marshall2026biotier"
+ },
+ {
+  "id": "url:https://www.anthropic.com/news/claude-3-family",
+  "title": "Introducing the next generation of Claude",
+  "authors": "{Anthropic}",
+  "year": "2024",
+  "themes": [
+   "oversight"
+  ],
+  "priority": "useful",
+  "kind": "press",
+  "oa_pdf": null,
+  "url": "https://www.anthropic.com/news/claude-3-family",
+  "note": "4 March 2024 announcement: 'Previous Claude models often made unnecessary refusals'; Claude 3 'significantly less likely to refuse' borderline prompts. Operating-point aspect, provider moves the line.",
+  "bibkey": "anthropic2024introducing"
+ },
+ {
+  "id": "arxiv:2508.09224",
+  "title": "From Hard Refusals to Safe-Completions: Toward Output-Centric Safety Training",
+  "authors": "Yuan Yuan; Tina Sriskandarajah; Anna-Luisa Brakman; Alec Helyar; Alex Beutel; Andrea Vallone; Saachi Jain",
+  "year": "2025",
+  "themes": [
+   "oversight"
+  ],
+  "priority": "useful",
+  "kind": "empirical",
+  "oa_pdf": "https://arxiv.org/pdf/2508.09224",
+  "note": "OpenAI. Safe-completion training in GPT-5 improves safety (dual-use +9, malicious +10 points vs o3) and helpfulness (sec. 3.2.1). Counter-evidence: part of the refusal trade-off is a weak classifier. Operating-point aspect.",
+  "bibkey": "yuan2025hard"
+ },
+ {
+  "id": "arxiv:2610.36511",
+  "title": "Do AI Scientists Know What's New?",
+  "authors": "Miri Liu; Xiayu Zhao; Encheng Xie; ChengXiang Zhai",
+  "year": "2026",
+  "themes": [
+   "mt-ends",
+   "verification"
+  ],
+  "priority": "important",
+  "kind": "empirical",
+  "oa_pdf": "https://arxiv.org/pdf/2610.36511",
+  "note": "Novelty checks in AI-scientist pipelines: checks with high rejection of non-novel work also reject later-realized ideas (Si et al. check 96%, ResearchAgent 98.5%, AI Scientist v1 52%, v2 39%); ClaimNov catches 367/380 disguises with 1.5% false alarms (Table 1, pp.6-7). Same model generates and judges (limitation). Operating-point aspect, Research so far.",
+  "bibkey": "liu2026ai"
+ },
+ {
+  "id": "arxiv:2512.22145",
+  "title": "Pre-review to Peer review: Pitfalls of Automating Reviews using Large Language Models",
+  "authors": "Akhil Pandey Akella; Harish Varma Siravuri; Shaurya Rohatgi",
+  "year": "2025",
+  "themes": [
+   "verification",
+   "mt-ends"
+  ],
+  "priority": "useful",
+  "kind": "empirical",
+  "oa_pdf": "https://arxiv.org/pdf/2512.22145",
+  "note": "Nine open-weight LLMs on OpenReview papers (26,391 for idea review): correlation with human scores at most 0.153 (p.4-5); C5 citations gpt-oss-120b 0.21 vs human 0.14; disruption -0.21 vs -0.09; conventionality LLMs +0.05-0.15 vs human -0.13 (p.9); citation metrics reward incremental work (p.11). Operating-point aspect, test 3.",
+  "bibkey": "akella2025prereview"
+ },
+ {
+  "id": "arxiv:2606.24892",
+  "title": "ReviewGuard: Aligning LLM-Assisted Peer Review with Long-Term Scientific Impact",
+  "authors": "Abdur Rasool; Xiaohui Huang; Yanqing Hu; Linyi Yang",
+  "year": "2026",
+  "themes": [
+   "verification",
+   "mt-ends"
+  ],
+  "priority": "useful",
+  "kind": "empirical",
+  "oa_pdf": "https://arxiv.org/pdf/2606.24892",
+  "note": "2,365 rejected-then-published OpenReview papers; top-1,000: human ratings Spearman 0.492 vs later citations, zero-shot GPT-4o 0.55, Claude 3.5 0.52, Gemini 1.5 Pro 0.53 (Table I.2, p.24); citation-trained model 0.776, rates 9.5% of 211 well-cited rejects >=7 vs human 1.4% (Fig.4, p.8). Circular by design (p.8). Operating-point aspect, test 3.",
+  "bibkey": "rasool2026reviewguard"
+ },
+ {
+  "id": "doi:10.1038/s41591-026-04297-7",
+  "title": "ChatGPT Health performance in a structured test of triage recommendations",
+  "authors": "Ashwin Ramaswamy; Alvira Tyagi; Hannah Hugo; Joy Jiang; Pushkala Jayaraman; Mateen Jangda; Alexis E. Te; Steven A. Kaplan; Joshua Lampert; Robert Freeman; Nicholas Gavin; Ashutosh K. Tewari; Ankit Sakhuja; Bilal Naved; Alexander W. Charney; Mahmud Omar; Michael A. Gorin; Eyal Klang; Girish N. Nadkarni",
+  "year": "2026",
+  "themes": [
+   "verification",
+   "oversight"
+  ],
+  "priority": "important",
+  "kind": "empirical",
+  "oa_pdf": "https://www.nature.com/articles/s41591-026-04297-7.pdf",
+  "note": "Nature Medicine 32:1671-1675. 60 vignettes x16 = 960 responses: 51.6% of emergencies undertriaged, 64.8% of nonurgent overtriaged; less urgent of two acceptable options 72.7%; crisis banner 16/16 without labs, 0/16 with normal labs; fired in 4 of 14 suicidal-ideation vignettes (pp.1672-1673). Operating-point aspect, example.",
+  "bibkey": "ramaswamy2026chatgpt"
+ },
+ {
+  "id": "arxiv:2603.11413",
+  "title": "Evaluation format, not only model capability, shapes measured triage failure in consumer health AI",
+  "authors": "David Fraile Navarro; Jialei Sheng; Farah Magrabi; Enrico Coiera",
+  "year": "2026",
+  "themes": [
+   "verification"
+  ],
+  "priority": "useful",
+  "kind": "empirical",
+  "oa_pdf": "https://arxiv.org/pdf/2603.11413",
+  "note": "GenAI for Health workshop, NeurIPS 2026. Replication of Ramaswamy et al. with six frontier models (not ChatGPT Health): emergency under-triage 17% exact scaffold, 50% free text, 21% naturalistic+forced letter; headline rate format-dependent (abstract, p.1). Operating-point aspect, example caveat.",
+  "bibkey": "frailenavarro2026evaluation"
+ },
+ {
+  "id": "doi:10.1073/pnas.1418218112",
+  "title": "Measuring the effectiveness of scientific gatekeeping",
+  "authors": "Kyle Siler; Kirby Lee; Lisa Bero",
+  "year": "2015",
+  "themes": [
+   "mt-ends",
+   "verification"
+  ],
+  "priority": "important",
+  "kind": "empirical",
+  "oa_pdf": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4299220/",
+  "note": "PNAS 112(2):360-365. 1,008 manuscripts to Annals, BMJ, Lancet 2003-04; the 14 most-cited eventually published papers were all rejected, 12 desk-rejected; strategies raising mean quality may raise risk of rejecting unconventional work (Results, Discussion). Operating-point aspect, human counterpart.",
+  "bibkey": "siler2015measuring"
+ }
+]

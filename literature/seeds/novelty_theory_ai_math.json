@@ -1,0 +1,587 @@
+[
+ {
+  "themes": [
+   "E10",
+   "E7"
+  ],
+  "id": "10.1038/s41586-025-09833-y",
+  "title": "Olympiad-level formal mathematical reasoning with reinforcement learning",
+  "authors": "Hubert; Mehta; Sartran; Horváth; et al.",
+  "year": 2025,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "AlphaProof: RL against the Lean checker on millions of autoformalized problems; the cleanest case of a cheap exact verifier driving capability."
+ },
+ {
+  "themes": [
+   "E10",
+   "E7"
+  ],
+  "id": "arXiv:2506.13131",
+  "title": "AlphaEvolve: A coding agent for scientific and algorithmic discovery",
+  "authors": "Novikov; Vũ; Eisenberger; Dupont; et al.",
+  "year": 2025,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Evolutionary LLM coding agent driven by one or more automated evaluators; its reach is the set of problems for which someone can write an evaluator."
+ },
+ {
+  "themes": [
+   "E10",
+   "E4"
+  ],
+  "id": "arXiv:2511.02864",
+  "title": "Mathematical exploration and discovery at scale",
+  "authors": "Georgiev; Gómez-Serrano; Tao; Wagner",
+  "year": 2025,
+  "priority": "core",
+  "kind": "empirical",
+  "note": "67 problems run through AlphaEvolve (LLM generation plus automated evaluation): best known constructions mostly rediscovered, some improved, occasional generalization to formulas; humans chose the problems and wrote the scoring functions."
+ },
+ {
+  "themes": [
+   "E10",
+   "E7"
+  ],
+  "id": "10.1038/s41586-023-06924-6",
+  "title": "Mathematical discoveries from program search with large language models",
+  "authors": "Romera-Paredes; Barekatain; Novikov; Balog; et al.",
+  "year": 2023,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "FunSearch: discovery by search over programs scored by an evaluator; the human supplies the problem and the score."
+ },
+ {
+  "themes": [
+   "E10",
+   "E7"
+  ],
+  "id": "arXiv:2601.22401",
+  "title": "Semi-Autonomous Mathematics Discovery with Gemini: A Case Study on the Erdős Problems",
+  "authors": "Feng; Trinh; Bingham; Kang; et al.",
+  "year": 2026,
+  "priority": "core",
+  "kind": "empirical",
+  "note": "700 'open' Erdős problems: 13 resolved, 8 of them by finding existing literature; open status reflected obscurity not difficulty; AI wins on the long tail of posed, self-contained problems."
+ },
+ {
+  "themes": [
+   "E10",
+   "E7"
+  ],
+  "id": "arXiv:2608.11941",
+  "title": "OEIS Open: How many conjectures can language models turn into theorems?",
+  "authors": "Adamczewski",
+  "year": 2026,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "LMs resolve 30% of 492 formalized OEIS conjectures for $50 each, with no gain from literature access; the conjectures are of uncertain significance, i.e. posed but unselected."
+ },
+ {
+  "themes": [
+   "E10",
+   "E7"
+  ],
+  "id": "arXiv:2605.13171",
+  "title": "Formal Conjectures: An Open and Evolving Benchmark for Verified Discovery in Mathematics",
+  "authors": "Firsching; Lezeau; Mercuri; Horváth; et al.",
+  "year": 2026,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "7,559 Lean statements (1,642 open); human mathematicians formalize and clarify, AI attempts; a ready data set for derivation vs statement fidelity."
+ },
+ {
+  "themes": [
+   "E10",
+   "E7"
+  ],
+  "id": "arXiv:2602.05192",
+  "title": "First Proof",
+  "authors": "Abouzaid; Blumberg; Hairer; Kileel; et al.",
+  "year": 2026,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Ten unpublished research-level questions; current systems generally struggle one-shot; verification by experts was the bottleneck."
+ },
+ {
+  "themes": [
+   "E10",
+   "E4"
+  ],
+  "id": "arXiv:2606.18119",
+  "title": "First Proof Second Batch",
+  "authors": "Abouzaid; Srivastava; Ward; Williams",
+  "year": 2026,
+  "priority": "core",
+  "kind": "empirical",
+  "note": "Second controlled batch with referee reports; states there are no concrete proposals for measuring AI ability to produce interesting conjectures or useful definitions, i.e. the derivation/posing split is unmeasured."
+ },
+ {
+  "themes": [
+   "E10",
+   "E7"
+  ],
+  "id": "arXiv:2411.04872",
+  "title": "FrontierMath: A Benchmark for Evaluating Advanced Mathematical Reasoning in AI",
+  "authors": "Glazer; Erdil; Besiroglu; Chicharro; et al.",
+  "year": 2024,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Hard benchmark built on automatically checkable answers; a design that by construction measures derivation, not problem choice."
+ },
+ {
+  "themes": [
+   "E10",
+   "E7"
+  ],
+  "id": "arXiv:2503.21934",
+  "title": "Proof or Bluff? Evaluating LLMs on 2025 USA Math Olympiad",
+  "authors": "Petrov; Dekoninck; Baltadzhiev; Drencheva; et al.",
+  "year": 2025,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "On 2025 USAMO full proofs graded by experts, no model exceeded 30% and most scored below 5%, while answer-checked benchmarks looked near human-top: measured gains track the checkability of the output."
+ },
+ {
+  "themes": [
+   "E10",
+   "E7"
+  ],
+  "id": "arXiv:2504.21801",
+  "title": "DeepSeek-Prover-V2: Advancing Formal Mathematical Reasoning via Reinforcement Learning for Subgoal Decomposition",
+  "authors": "Ren; Shao; Song; Xin; et al.",
+  "year": 2025,
+  "priority": "frontier",
+  "kind": "empirical",
+  "note": "Representative open prover trained by RL on Lean verification; with Goedel-Prover and Kimina-Prover the open-source frontier of pure derivation."
+ },
+ {
+  "themes": [
+   "E10",
+   "E7"
+  ],
+  "id": "arXiv:2405.00332",
+  "title": "A Careful Examination of Large Language Model Performance on Grade School Arithmetic",
+  "authors": "Zhang; Da; Lee; Robinson; et al.",
+  "year": 2024,
+  "priority": "frontier",
+  "kind": "empirical",
+  "note": "GSM1k: contamination inflates math benchmark scores; a caution for any derivation-capability trend line."
+ },
+ {
+  "themes": [
+   "E10",
+   "E4"
+  ],
+  "id": "10.1090/noti3041",
+  "title": "Machine-Assisted Proof",
+  "authors": "Tao",
+  "year": 2025,
+  "priority": "important",
+  "kind": "survey",
+  "note": "Tao's survey of proof assistants, ML and LLMs in mathematics; frames where machine help is cheap to verify and where it is not."
+ },
+ {
+  "themes": [
+   "E10",
+   "E4"
+  ],
+  "id": "arXiv:2610.08144",
+  "title": "Navier-Stokes lost in translation: Why Lean verification of AI autoformalisation does not guarantee correct natural language proofs",
+  "authors": "Bastounis; Circelli; Hansen",
+  "year": 2026,
+  "priority": "core",
+  "kind": "theory",
+  "note": "Argues faithful autoformalization of ambiguous natural language sits arbitrarily high in the SCI/arithmetical hierarchy; the checker cannot certify the statement. Strongest formal version of our point on fidelity as an ends problem."
+ },
+ {
+  "themes": [
+   "E10",
+   "E7"
+  ],
+  "id": "arXiv:2606.29493",
+  "title": "Faults in Our Formal Benchmarking: Dataset Defects and Evaluation Failures in Lean Theorem Proving",
+  "authors": "Ammanamanchi; Bhat; Biderman",
+  "year": 2026,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Audit of five Lean benchmarks: 4,833 findings incl. vacuous and false theorems; defects inflate and deflate prover scores."
+ },
+ {
+  "themes": [
+   "E10",
+   "E7"
+  ],
+  "id": "arXiv:2406.07222",
+  "title": "Reliable Evaluation and Benchmarks for Statement Autoformalization",
+  "authors": "Poiroux; Weiss; Kunčak; Bosselut",
+  "year": 2024,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "31.8% of ProofNet Lean 4 entries mis-formalized; human-labelled faithfulness pairs (ProofNetVerif) for testing faithfulness metrics."
+ },
+ {
+  "themes": [
+   "E10",
+   "E4"
+  ],
+  "id": "arXiv:2610.32919",
+  "title": "SemantEq: Faithful Bidirectional Equivalence of Formal Statements",
+  "authors": "Li; Ammanamanchi; Bhat; Jamdar; et al.",
+  "year": 2026,
+  "priority": "frontier",
+  "kind": "theory",
+  "note": "As provers strengthen, the burden of correctness shifts from proof to statement; logical equivalence 'proves too much'. A precise statement of where verification stops."
+ },
+ {
+  "themes": [
+   "E10",
+   "E4"
+  ],
+  "id": "arXiv:2510.11986",
+  "title": "Conjecturing: An Overlooked Step in Formal Mathematical Reasoning",
+  "authors": "Sivakumar; Borchert; Cardenas; Lampouras",
+  "year": 2025,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "ConjectureBench separates conjecturing from formalization and proving; claims they draw on distinct skills; data source for the derivation/posing split at small scale."
+ },
+ {
+  "themes": [
+   "E10",
+   "E4"
+  ],
+  "id": "arXiv:2612.04372",
+  "title": "Knowledge compression and reuse in AI and human contributions to mathematics",
+  "authors": "He; Jiang; Jiang; Zhang; et al.",
+  "year": 2026,
+  "priority": "core",
+  "kind": "empirical",
+  "note": "Mathlib-based compression debt: AI-agent proofs ~20x longer than human ones for similar statements and less reusable; closest existing empirical test of our point 3."
+ },
+ {
+  "themes": [
+   "E10",
+   "E4"
+  ],
+  "id": "arXiv:2606.13925",
+  "title": "Sorries Are Not the Hard Part: An Expert-Review Case Study of a Semi-Autonomous Formalization",
+  "authors": "Ilin; Nugent",
+  "year": 2026,
+  "priority": "core",
+  "kind": "empirical",
+  "note": "Grothendieck vanishing formalized with no sorries, but expert review found bad definitions and APIs; agents fixed local checkable feedback, stayed weak at choosing definitions. Direct evidence for point 2."
+ },
+ {
+  "themes": [
+   "E10",
+   "E4"
+  ],
+  "id": "arXiv:2610.19223",
+  "title": "Definition Grounding in Theory-Level Auto-formalization",
+  "authors": "Pan; Szegedy; Rajasekaran; Bhattacharjee; et al.",
+  "year": 2026,
+  "priority": "core",
+  "kind": "empirical",
+  "note": "Only 25-50% of agent-formalized definition sets are usable by later statements (ReuseBench); definitions' value is revealed by later use, as our thesis says."
+ },
+ {
+  "themes": [
+   "E10",
+   "E7"
+  ],
+  "id": "arXiv:2611.28430",
+  "title": "Lean Census: A Distributional Analysis of AI-Generated Lean Code",
+  "authors": "Asher; Pellegrino",
+  "year": 2026,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "AI-generated Lean libraries have longer proofs, more inline claims, fewer instances than Mathlib: a structural fingerprint of derivation without abstraction."
+ },
+ {
+  "themes": [
+   "E10",
+   "E4"
+  ],
+  "id": "arXiv:2410.20274",
+  "title": "Library Learning Doesn't: The Curious Case of the Single-Use \"Library\"",
+  "authors": "Berlot-Attwell; Rudzicz; Si",
+  "year": 2024,
+  "priority": "core",
+  "kind": "empirical",
+  "note": "LEGO-Prover and TroVE gains come from self-correction, not reuse; learned 'libraries' are almost never reused. Key evidence that abstraction invention is not happening."
+ },
+ {
+  "themes": [
+   "E10",
+   "E4"
+  ],
+  "id": "arXiv:2006.08381",
+  "title": "DreamCoder: Growing generalizable, interpretable knowledge with wake-sleep Bayesian program learning",
+  "authors": "Ellis; Wong; Nye; Sable-Meyer; et al.",
+  "year": 2020,
+  "priority": "important",
+  "kind": "theory",
+  "note": "Abstraction as compression of solved programs (MDL refactoring); the formal template for point 3 in program synthesis."
+ },
+ {
+  "themes": [
+   "E10",
+   "E4"
+  ],
+  "id": "arXiv:2604.06107",
+  "title": "Artificial Intelligence and the Structure of Mathematics",
+  "authors": "Barkeshli; Douglas; Freedman",
+  "year": 2026,
+  "priority": "frontier",
+  "kind": "theory",
+  "note": "Essay on proof hypergraphs and criteria for AI discovery; lists definitions, conjectures and taste as the open part. Opponent-leaning: expects AI to map mathematical structure."
+ },
+ {
+  "themes": [
+   "E10",
+   "E4"
+  ],
+  "id": "arXiv:2507.10179",
+  "title": "On the mechanical creation of mathematical concepts",
+  "authors": "G, Asvin",
+  "year": 2025,
+  "priority": "important",
+  "kind": "theory",
+  "note": "Distinguishes implicit concepts (better pruning in a fixed language) from explicit concepts (new moves); argues explicit concept creation is the characteristic step of discovery. Closest conceptual statement of point 3."
+ },
+ {
+  "themes": [
+   "E10",
+   "E4"
+  ],
+  "id": "10.67678/ba8ecaqs",
+  "title": "Human mathematics in the age of reasoning machines",
+  "authors": "Venkatesh",
+  "year": 2025,
+  "priority": "core",
+  "kind": "theory",
+  "note": "Fields medallist's essay: mechanized reasoning will change what mathematics is; the human element runs through definitions and the choice of questions. Pre-empts the qualitative claim of point 2."
+ },
+ {
+  "themes": [
+   "E10",
+   "E4"
+  ],
+  "id": "10.1090/bull/1832",
+  "title": "Mathematics and the formal turn",
+  "authors": "Avigad",
+  "year": 2024,
+  "priority": "important",
+  "kind": "theory",
+  "note": "Formal methods and AI change mathematical practice; discusses what verification does and does not secure (meaning, understanding)."
+ },
+ {
+  "themes": [
+   "E10",
+   "E4"
+  ],
+  "id": "10.1090/bull/1839",
+  "title": "Machine Learning and Information Theory Concepts towards an AI Mathematician",
+  "authors": "Bengio; Malkin",
+  "year": 2024,
+  "priority": "core",
+  "kind": "theory",
+  "note": "Main opponent and closest to point 3: proposes that interesting conjectures are those that compress the set of provable statements, so question choice becomes an optimizable objective."
+ },
+ {
+  "themes": [
+   "E10",
+   "E4"
+  ],
+  "id": "10.1006/ijhc.2000.0394",
+  "title": "On the notion of interestingness in automated mathematical discovery",
+  "authors": "Colton; Bundy; Walsh",
+  "year": 2000,
+  "priority": "core",
+  "kind": "survey",
+  "note": "Classic taxonomy of interestingness measures (novelty, surprise, applicability, comprehensibility) across AM, Graffiti, HR; the baseline for any taste metric."
+ },
+ {
+  "themes": [
+   "E10",
+   "E4"
+  ],
+  "id": "10.1016/0004-3702(84)90016-X",
+  "title": "Why AM and EURISKO appear to work",
+  "authors": "Lenat; Brown",
+  "year": 1984,
+  "priority": "important",
+  "kind": "theory",
+  "note": "Concept invention worked only while the representation matched the domain; the original no-free-lunch for automated theory formation."
+ },
+ {
+  "themes": [
+   "E10",
+   "E4"
+  ],
+  "id": "10.1016/0012-365x(88)90199-9",
+  "title": "On conjectures of Graffiti",
+  "authors": "Fajtlowicz",
+  "year": 1988,
+  "priority": "frontier",
+  "kind": "empirical",
+  "note": "Graffiti: automated graph-theory conjectures filtered by a 'dalmatian' heuristic of non-redundancy; many led to published papers."
+ },
+ {
+  "themes": [
+   "E10",
+   "E4"
+  ],
+  "id": "10.1038/s41586-021-04086-x",
+  "title": "Advancing mathematics by guiding human intuition with AI",
+  "authors": "Davies; Veličković; Buesing; Blackwell; et al.",
+  "year": 2021,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "ML flags relations (knot invariants, Kazhdan-Lusztig) and mathematicians turn them into conjectures and theorems; division of labour where humans choose the question and the framing."
+ },
+ {
+  "themes": [
+   "E10",
+   "E4"
+  ],
+  "id": "10.1038/s41586-021-03229-4",
+  "title": "Generating conjectures on fundamental constants with the Ramanujan Machine",
+  "authors": "Raayoni; Gottlieb; Manor; Pisha; et al.",
+  "year": 2021,
+  "priority": "frontier",
+  "kind": "empirical",
+  "note": "Automated conjectures of continued-fraction formulas: conjecture generation inside a narrow, pre-chosen formal language."
+ },
+ {
+  "themes": [
+   "E10",
+   "E4"
+  ],
+  "id": "arXiv:2511.14778",
+  "title": "Learning Interestingness in Automated Mathematical Theory Formation",
+  "authors": "Tsoukalas; Saha; Thakur; Reguyal; et al.",
+  "year": 2025,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "FERMAT environment: LLM-evolved interestingness measures for concept and conjecture discovery; selected measures balance complexity with fruitfulness."
+ },
+ {
+  "themes": [
+   "E10",
+   "E4"
+  ],
+  "id": "arXiv:2511.08548",
+  "title": "A Matter of Interest: Understanding Interestingness of Math Problems in Humans and Language Models",
+  "authors": "Mishra; Machino; Poesia; Jiang; et al.",
+  "year": 2025,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "LLMs agree with humans on average about interesting problems but miss the distribution and the reasons; direct evidence on taste."
+ },
+ {
+  "themes": [
+   "E10",
+   "E4"
+  ],
+  "id": "arXiv:2611.02905",
+  "title": "What makes a theorem interesting? Operationalizing interestingness for open-ended exploration",
+  "authors": "Gangloff",
+  "year": 2026,
+  "priority": "core",
+  "kind": "empirical",
+  "note": "Infers community interestingness from which results mathematicians single out; structural features predict it as well as an LLM judge and it is largely shared. Makes taste measurable, an opponent to 'taste is not checkable'."
+ },
+ {
+  "themes": [
+   "E10",
+   "E4"
+  ],
+  "id": "arXiv:2609.28603",
+  "title": "Learning to Discover Interesting Mathematics",
+  "authors": "Patel; Rammal; Hayat; Munos; et al.",
+  "year": 2026,
+  "priority": "core",
+  "kind": "empirical",
+  "note": "Proof-length/statement-length ratio as intrinsic interestingness, correlating with downstream use; self-expanding library without human targets. Strongest opponent: question choice made optimizable via compression."
+ },
+ {
+  "themes": [
+   "E10",
+   "E4"
+  ],
+  "id": "arXiv:2612.19017",
+  "title": "Mathematica Incognita: Characterizing Open-Ended Mathematical Exploration in Language Models",
+  "authors": "Reguyal; Goodman",
+  "year": 2026,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Benchmarks open-ended exploration in fresh equational theories by future utility of exploration notes; uneven benefits; a test bed separating exploration from solving."
+ },
+ {
+  "themes": [
+   "E10",
+   "E4"
+  ],
+  "id": "arXiv:2603.18813",
+  "title": "Can LLM generate interesting mathematical research problems?",
+  "authors": "Chen; Jiang",
+  "year": 2026,
+  "priority": "frontier",
+  "kind": "empirical",
+  "note": "Agent poses 665 differential-geometry problems, many judged new and valuable by experts; evidence against 'posing stays human', but unblinded and single-field."
+ },
+ {
+  "themes": [
+   "E10",
+   "E4"
+  ],
+  "id": "arXiv:2607.07779",
+  "title": "From Solvers to Research: Large Language Model-Driven Formal Mathematics at the Research Frontier",
+  "authors": "Jiang; Liang; Zhang; Baker; et al.",
+  "year": 2026,
+  "priority": "core",
+  "kind": "survey",
+  "note": "Survey whose central distinction is that a checked proof does not establish that it captures the intended problem or a contribution; names conjecture and concept generation as open priorities. Largely pre-empts the framing of points 1-2."
+ },
+ {
+  "themes": [
+   "E10",
+   "E7"
+  ],
+  "id": "10.1126/sciadv.aay2631",
+  "title": "AI Feynman: A physics-inspired method for symbolic regression",
+  "authors": "Udrescu; Tegmark",
+  "year": 2020,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Law discovery succeeds when the variables (the abstraction) are given; the hard part of theory, choosing variables, is supplied by humans."
+ },
+ {
+  "themes": [
+   "E10",
+   "E4"
+  ],
+  "id": "arXiv:2504.01538",
+  "title": "AI-Newton: A Concept-Driven Physical Law Discovery System without Prior Physical Knowledge",
+  "authors": "Fang; Jian; Li; Ma",
+  "year": 2025,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Claims autonomous invention of physical concepts (mass, energy) from simulated experiments; the main counter-example on concept formation in physics, though in a closed simulated world."
+ },
+ {
+  "themes": [
+   "E10",
+   "E7"
+  ],
+  "id": "arXiv:2509.26574",
+  "title": "Probing the Critical Point (CritPt) of AI Reasoning: a Frontier Physics Research Benchmark",
+  "authors": "Zhu; Tian; Yang; Zhou; et al.",
+  "year": 2025,
+  "priority": "frontier",
+  "kind": "empirical",
+  "note": "Unpublished research-level physics tasks with checkable answers; frontier models near 10%; evidence that theory-in-physics is harder than olympiad math even when checkable."
+ }
+]

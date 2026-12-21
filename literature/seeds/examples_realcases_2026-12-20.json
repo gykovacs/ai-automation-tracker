@@ -1,0 +1,231 @@
+[
+ {
+  "id": "url:https://themarkup.org/news/2024/03/29/nycs-ai-chatbot-tells-businesses-to-break-the-law",
+  "themes": [
+   "mt-ends"
+  ],
+  "title": "NYC's AI Chatbot Tells Businesses to Break the Law",
+  "authors": "Lecher",
+  "year": 2024,
+  "priority": "important",
+  "kind": "news",
+  "oa_pdf": null,
+  "note": "New York City's MyCity business chatbot gave answers contrary to city law on vouchers, tips and cash; Nothing is fully specified (the AI guesses where errors are costly).",
+  "bibkey": "lecher2024nyc"
+ },
+ {
+  "id": "url:https://themarkup.org/artificial-intelligence/2026/01/30/mamdani-to-kill-the-nyc-ai-chatbot-we-caught-telling-businesses-to-break-the-law",
+  "themes": [
+   "mt-ends"
+  ],
+  "title": "Mamdani to kill the NYC AI chatbot we caught telling businesses to break the law",
+  "authors": "Lecher; Honan",
+  "year": 2026,
+  "priority": "important",
+  "kind": "news",
+  "oa_pdf": null,
+  "note": "MyCity chatbot narrowed to fewer questions, disclaimers added, taken down Feb 2026; Nothing is fully specified.",
+  "bibkey": "lecher2026mamdani"
+ },
+ {
+  "id": "url:https://www.sec.gov/Archives/edgar/data/789019/000119312515272806/d918813d10k.htm",
+  "themes": [
+   "econ-strategic"
+  ],
+  "title": "Annual Report (Form 10-K) for the fiscal year ended June 30, 2015",
+  "authors": "Microsoft",
+  "year": 2015,
+  "priority": "important",
+  "kind": "report",
+  "oa_pdf": null,
+  "note": "Nokia phone business bought for $9.4bn (Apr 2014), $7.5bn impairment a year later, goodwill $5.4bn to $116m; Some questions have no track record.",
+  "bibkey": "microsoft2015annual"
+ },
+ {
+  "id": "url:https://www.berkshirehathaway.com/letters/1988.html",
+  "themes": [
+   "econ-human-role"
+  ],
+  "title": "Chairman's Letter 1988 (to the shareholders of Berkshire Hathaway Inc.)",
+  "authors": "Buffett",
+  "year": 1989,
+  "priority": "important",
+  "kind": "report",
+  "oa_pdf": null,
+  "note": "Borsheims bought (80%) with no audit, no inventory count, a one-page contract on Ike Friedman's word; Some bets on people have no record to score.",
+  "bibkey": "buffett1989chairman"
+ },
+ {
+  "id": "url:https://www.berkshirehathaway.com/letters/1989.html",
+  "themes": [
+   "econ-human-role"
+  ],
+  "title": "Chairman's Letter 1989 (to the shareholders of Berkshire Hathaway Inc.)",
+  "authors": "Buffett",
+  "year": 1990,
+  "priority": "important",
+  "kind": "report",
+  "oa_pdf": null,
+  "note": "Borsheims bought without an audit; all surprises on the plus side; Some bets on people have no record to score.",
+  "bibkey": "buffett1990chairman"
+ },
+ {
+  "id": "url:https://ico.org.uk/media/action-weve-taken/undertakings/2014353/undertaking-cover-letter-revised-04072017-to-first-person.pdf",
+  "themes": [
+   "econ-policy"
+  ],
+  "title": "Royal Free: provision of patient data to DeepMind (RFA0627721), letter to the Royal Free London NHS Foundation Trust",
+  "authors": "Information Commissioner's Office",
+  "year": 2017,
+  "priority": "important",
+  "kind": "legal",
+  "oa_pdf": "https://ico.org.uk/media/action-weve-taken/undertakings/2014353/undertaking-cover-letter-revised-04072017-to-first-person.pdf",
+  "note": "ICO found 1.6m partial patient records given to DeepMind to test Streams breached the Data Protection Act 1998; Some data cannot be shared.",
+  "bibkey": "office2017royal"
+ },
+ {
+  "id": "doi:10.1126/science.1248506",
+  "themes": [
+   "mt-drift"
+  ],
+  "title": "The Parable of Google Flu: Traps in Big Data Analysis",
+  "authors": "Lazer; Kennedy; King; Vespignani",
+  "year": 2014,
+  "priority": "important",
+  "kind": "empirical",
+  "oa_pdf": "https://dash.harvard.edu/server/api/core/bitstreams/7312037d-0e0d-6bd4-e053-0100007fdf3b/content",
+  "note": "Google Flu Trends overestimated flu 100 of 108 weeks, partly because Google's own search changes altered the data it was fitted to; AI moves the target.",
+  "bibkey": "lazer2014parable"
+ },
+ {
+  "id": "url:https://www.nobelprize.org/prizes/medicine/2005/press-release/",
+  "themes": [
+   "human-capacity"
+  ],
+  "title": "The Nobel Prize in Physiology or Medicine 2005: press release",
+  "authors": "Nobel Assembly at Karolinska Institutet",
+  "year": 2005,
+  "priority": "important",
+  "kind": "report",
+  "oa_pdf": null,
+  "note": "Marshall and Warren's bacterial cause of peptic ulcer, against the prevailing stress-and-lifestyle view, later confirmed; A vision is a bet against the data.",
+  "bibkey": "institutet2005nobel"
+ },
+ {
+  "id": "url:https://aws.amazon.com/message/41926/",
+  "themes": [
+   "verification",
+   "econ-strategic"
+  ],
+  "title": "Summary of the Amazon S3 Service Disruption in the Northern Virginia (US-EAST-1) Region",
+  "authors": "Amazon Web Services",
+  "year": 2017,
+  "priority": "important",
+  "kind": "report",
+  "oa_pdf": null,
+  "note": "28 Feb 2017: one mistyped input to a routine capacity-removal command took S3 in us-east-1 down for over four hours; fix was a safeguard that scales with reach. Example for 'Stakes rise with reach'.",
+  "bibkey": "services2017summary"
+ },
+ {
+  "id": "url:https://blog.knowbe4.com/how-a-north-korean-fake-it-worker-tried-to-infiltrate-us",
+  "themes": [
+   "verification",
+   "econ-practice"
+  ],
+  "title": "How a North Korean Fake IT Worker Tried to Infiltrate Us",
+  "authors": "Sjouwerman",
+  "year": 2024,
+  "priority": "important",
+  "kind": "news",
+  "oa_pdf": null,
+  "note": "Security firm hired a North Korean worker with a stolen US identity and AI-altered photo after four video interviews and background checks; lesson: verify physical location. Example for 'When faking is cheap, presence becomes proof'.",
+  "bibkey": "sjouwerman2024how"
+ },
+ {
+  "id": "url:https://www.ntsb.gov/investigations/AccidentReports/Reports/MAR9701.pdf",
+  "themes": [
+   "oversight",
+   "human-capacity"
+  ],
+  "title": "Grounding of the Panamanian Passenger Ship Royal Majesty on Rose and Crown Shoal near Nantucket, Massachusetts, June 10, 1995 (NTSB/MAR-97/01)",
+  "authors": "National Transportation Safety Board",
+  "year": 1997,
+  "priority": "important",
+  "kind": "report",
+  "oa_pdf": "https://www.ntsb.gov/investigations/AccidentReports/Reports/MAR9701.pdf",
+  "note": "Officers failed for 34 hours to notice GPS had fallen back to dead reckoning; probable cause overreliance on automation after 3.5 years of reliable GPS. Example for 'The better the AI, the weaker the human check'.",
+  "bibkey": "board1997grounding"
+ },
+ {
+  "id": "url:https://www.sec.gov/litigation/admin/2022/34-95087.pdf",
+  "themes": [
+   "econ-agents",
+   "econ-policy"
+  ],
+  "title": "In the Matter of Charles Schwab & Co., Inc., Charles Schwab Investment Advisory, Inc. and Schwab Wealth Investment Advisory, Inc.: Order Instituting Administrative and Cease-and-Desist Proceedings (Release No. 34-95087; IA-6047)",
+  "authors": "Securities and Exchange Commission",
+  "year": 2022,
+  "priority": "important",
+  "kind": "legal",
+  "oa_pdf": "https://www.sec.gov/litigation/admin/2022/34-95087.pdf",
+  "note": "Schwab's no-fee robo-adviser pre-set 6-29.4% cash allocations to earn bank revenue while disclosing a 'disciplined portfolio construction methodology'; about $187 million. Example for 'The agent serves two masters'.",
+  "bibkey": "commission2022matter"
+ },
+ {
+  "id": "doi:10.1111/1475-6773.12660",
+  "themes": [
+   "econ-policy",
+   "oversight"
+  ],
+  "title": "Malpractice Claim Fears and the Costs of Treating Medicare Patients: A New Approach to Estimating the Costs of Defensive Medicine",
+  "authors": "Reschovsky; Saiontz-Martinez",
+  "year": 2018,
+  "priority": "important",
+  "kind": "empirical",
+  "oa_pdf": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5980310/",
+  "note": "2008 survey of 4,720 US physicians linked to Medicare claims: malpractice fear goes with higher spending, partly via defensive consultations and referrals. Example for 'Unclear rules keep a person in the loop'.",
+  "bibkey": "reschovsky2018malpractice"
+ },
+ {
+  "id": "url:https://assets.publishing.service.gov.uk/media/5a80f42ced915d74e6231626/The_Report_of_the_Iraq_Inquiry_-_Executive_Summary.pdf",
+  "themes": [
+   "coordination"
+  ],
+  "title": "The Report of the Iraq Inquiry: Executive Summary (HC 264)",
+  "authors": "Iraq Inquiry",
+  "year": 2016,
+  "priority": "important",
+  "kind": "report",
+  "oa_pdf": "https://assets.publishing.service.gov.uk/media/5a80f42ced915d74e6231626/The_Report_of_the_Iraq_Inquiry_-_Executive_Summary.pdf",
+  "note": "Chilcot: public statements and the 2002 dossier conveyed more certainty than the JIC assessments; experts' reservations not known to the JIC (pp. 71-74, 115-117). Example for 'Layers lose information'.",
+  "bibkey": "inquiry2016report"
+ },
+ {
+  "id": "url:https://digitalassets.jointcommission.org/api/public/content/f65e5c9df2b94000a99445e0a7877007",
+  "themes": [
+   "oversight"
+  ],
+  "title": "Sentinel Event Alert, Issue 50: Medical device alarm safety in hospitals",
+  "authors": "The Joint Commission",
+  "year": 2013,
+  "priority": "important",
+  "kind": "report",
+  "oa_pdf": "https://digitalassets.jointcommission.org/api/public/content/f65e5c9df2b94000a99445e0a7877007",
+  "note": "Several hundred alarms per patient per day, 85-99% needing no action; 98 alarm events 2009-2012, 80 deaths; alarm fatigue. Example for 'A small centre cannot answer every disturbance'.",
+  "bibkey": "commission2013medical"
+ },
+ {
+  "id": "doi:10.1287/mnsc.2014.1917",
+  "themes": [
+   "coordination"
+  ],
+  "title": "Stress on the Ward: Evidence of Safety Tipping Points in Hospitals",
+  "authors": "Kuntz; Mennicken; Scholtes",
+  "year": 2015,
+  "priority": "important",
+  "kind": "empirical",
+  "oa_pdf": "https://www.jbs.cam.ac.uk/wp-content/uploads/2020/08/120806-stress-on-the-ward.pdf",
+  "note": "82,280 patients, 83 German hospitals: no mortality effect below 92.5% occupancy, sharp rise above; staff ration care. Real-data example for 'Attention works like a queue'.",
+  "bibkey": "kuntz2015stress"
+ }
+]

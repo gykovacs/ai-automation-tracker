@@ -1,0 +1,823 @@
+[
+ {
+  "id": "arxiv:2002.01581",
+  "themes": [
+   "mt-drift"
+  ],
+  "title": "",
+  "note": "cited in archive/modelling/theory/moving_target/lit_drift.md"
+ },
+ {
+  "id": "arxiv:2302.12173",
+  "themes": [
+   "econ-human-role"
+  ],
+  "title": "",
+  "note": "cited in archive/modelling/theory/moving_target/research_plan_limits.md"
+ },
+ {
+  "id": "arxiv:2304.11771",
+  "themes": [
+   "org-econ"
+  ],
+  "title": "",
+  "note": "cited in archive/modelling/theory/citation_check.md"
+ },
+ {
+  "id": "arxiv:2402.07510",
+  "themes": [
+   "econ-human-role"
+  ],
+  "title": "",
+  "note": "cited in archive/modelling/theory/moving_target/research_plan_limits.md"
+ },
+ {
+  "id": "arxiv:2406.12045",
+  "themes": [
+   "econ-human-role"
+  ],
+  "title": "",
+  "note": "cited in archive/modelling/theory/moving_target/research_plan_limits.md"
+ },
+ {
+  "id": "arxiv:2406.13352",
+  "themes": [
+   "econ-human-role"
+  ],
+  "title": "",
+  "note": "cited in archive/modelling/theory/moving_target/research_plan_limits.md"
+ },
+ {
+  "id": "arxiv:2411.10109",
+  "themes": [
+   "mt-deferral"
+  ],
+  "title": "",
+  "note": "cited in archive/modelling/theory/moving_target/literature_positioning.md"
+ },
+ {
+  "id": "arxiv:2505.05115",
+  "themes": [
+   "econ-human-role"
+  ],
+  "title": "",
+  "note": "cited in archive/modelling/theory/moving_target/research_plan_limits.md"
+ },
+ {
+  "id": "arxiv:2510.24653",
+  "themes": [
+   "mt-ends"
+  ],
+  "title": "",
+  "note": "cited in archive/modelling/theory/moving_target/lit_ends_noise.md"
+ },
+ {
+  "id": "arxiv:2511.08785",
+  "themes": [
+   "econ-human-role"
+  ],
+  "title": "",
+  "note": "cited in archive/modelling/theory/moving_target/research_plan_limits.md"
+ },
+ {
+  "id": "arxiv:2608.08395",
+  "themes": [
+   "econ-human-role"
+  ],
+  "title": "",
+  "note": "cited in moving_target_automation_research.md"
+ },
+ {
+  "id": "doi:10.1001/jama.1983.03330370053031",
+  "themes": [
+   "verification"
+  ],
+  "title": "",
+  "note": "cited in archive/modelling/theory/moving_target/lit_verification.md"
+ },
+ {
+  "id": "doi:10.1002/1099-0771(200007/09",
+  "themes": [
+   "mt-ends"
+  ],
+  "title": "",
+  "note": "cited in archive/modelling/theory/moving_target/lit_ends_noise.md"
+ },
+ {
+  "id": "doi:10.1002/jcpy.1181",
+  "themes": [
+   "econ-human-role"
+  ],
+  "title": "",
+  "note": "cited in archive/modelling/theory/moving_target/research_plan_limits.md"
+ },
+ {
+  "id": "doi:10.1002/smj.4250171010",
+  "themes": [
+   "econ-human-role"
+  ],
+  "title": "",
+  "note": "cited in moving_target_automation_research.md"
+ },
+ {
+  "id": "doi:10.1007/978-1-4757-3456-0",
+  "themes": [
+   "mt-ends"
+  ],
+  "title": "",
+  "note": "cited in archive/modelling/theory/moving_target/lit_ends_noise.md"
+ },
+ {
+  "id": "doi:10.1007/bf00187434",
+  "themes": [
+   "verification"
+  ],
+  "title": "",
+  "note": "cited in archive/modelling/theory/moving_target/lit_verification.md"
+ },
+ {
+  "id": "doi:10.1007/bf00187435",
+  "themes": [
+   "verification"
+  ],
+  "title": "",
+  "note": "cited in archive/modelling/theory/moving_target/lit_verification.md"
+ },
+ {
+  "id": "doi:10.1007/bf00993161",
+  "themes": [
+   "mt-drift"
+  ],
+  "title": "",
+  "note": "cited in archive/modelling/theory/moving_target/lit_drift.md"
+ },
+ {
+  "id": "doi:10.1007/s10664-016-9496-7",
+  "themes": [
+   "mt-deferral"
+  ],
+  "title": "",
+  "note": "cited in archive/modelling/theory/moving_target/literature_positioning.md"
+ },
+ {
+  "id": "doi:10.1007/s11098-024-02249-w",
+  "themes": [
+   "econ-human-role"
+  ],
+  "title": "",
+  "note": "cited in moving_target_automation_research.md"
+ },
+ {
+  "id": "doi:10.1007/s11238-008-9120-4",
+  "themes": [
+   "verification"
+  ],
+  "title": "",
+  "note": "cited in archive/modelling/theory/moving_target/lit_verification.md"
+ },
+ {
+  "id": "doi:10.1016/0005-1098(83",
+  "themes": [
+   "econ-human-role"
+  ],
+  "title": "",
+  "note": "cited in moving_target_automation_research.md"
+ },
+ {
+  "id": "doi:10.1016/0030-5073(81",
+  "themes": [
+   "mt-ends"
+  ],
+  "title": "",
+  "note": "cited in archive/modelling/theory/moving_target/lit_ends_noise.md"
+ },
+ {
+  "id": "doi:10.1016/0144-8188(86",
+  "themes": [
+   "econ-human-role"
+  ],
+  "title": "",
+  "note": "cited in archive/modelling/theory/moving_target/research_plan_limits.md"
+ },
+ {
+  "id": "doi:10.1016/j.inffus.2004.04.004",
+  "themes": [
+   "verification"
+  ],
+  "title": "",
+  "note": "cited in archive/modelling/theory/moving_target/lit_verification.md"
+ },
+ {
+  "id": "doi:10.1016/j.jmateco.2017.06.001",
+  "themes": [
+   "verification"
+  ],
+  "title": "",
+  "note": "cited in archive/modelling/theory/moving_target/lit_verification.md"
+ },
+ {
+  "id": "doi:10.1016/s0167-2231(76",
+  "themes": [
+   "mt-drift"
+  ],
+  "title": "",
+  "note": "cited in archive/modelling/theory/moving_target/lit_drift.md"
+ },
+ {
+  "id": "doi:10.1016/s0304-3932(03",
+  "themes": [
+   "econ-human-role",
+   "mt-drift",
+   "org-econ"
+  ],
+  "title": "",
+  "note": "cited in moving_target_automation_research.md, archive/modelling/theory/citation_check.md, archive/modelling/theory/moving_target/lit_drift.md"
+ },
+ {
+  "id": "doi:10.1016/s1364-6613(03",
+  "themes": [
+   "human-capacity"
+  ],
+  "title": "",
+  "note": "cited in archive/modelling/theory/empirics_tau_c.md"
+ },
+ {
+  "id": "doi:10.1017/cbo9780511618031",
+  "themes": [
+   "mt-ends"
+  ],
+  "title": "",
+  "note": "cited in archive/modelling/theory/moving_target/lit_ends_noise.md"
+ },
+ {
+  "id": "doi:10.1017/jwe.2012.6",
+  "themes": [
+   "mt-deferral",
+   "mt-ends"
+  ],
+  "title": "",
+  "note": "cited in archive/modelling/theory/moving_target/M_model.md, archive/modelling/theory/moving_target/lit_ends_noise.md"
+ },
+ {
+  "id": "doi:10.1017/s0266267113000096",
+  "themes": [
+   "verification"
+  ],
+  "title": "",
+  "note": "cited in archive/modelling/theory/moving_target/lit_verification.md"
+ },
+ {
+  "id": "doi:10.1017/s1931436100000821",
+  "themes": [
+   "mt-ends"
+  ],
+  "title": "",
+  "note": "cited in archive/modelling/theory/moving_target/lit_ends_noise.md"
+ },
+ {
+  "id": "doi:10.1017/s1931436100001152",
+  "themes": [
+   "mt-ends"
+  ],
+  "title": "",
+  "note": "cited in archive/modelling/theory/moving_target/lit_ends_noise.md"
+ },
+ {
+  "id": "doi:10.1023/a:1007604202679",
+  "themes": [
+   "mt-drift"
+  ],
+  "title": "",
+  "note": "cited in archive/modelling/theory/moving_target/lit_drift.md"
+ },
+ {
+  "id": "doi:10.1023/a:1007666507971",
+  "themes": [
+   "mt-drift"
+  ],
+  "title": "",
+  "note": "cited in archive/modelling/theory/moving_target/lit_drift.md"
+ },
+ {
+  "id": "doi:10.1023/a:1022859003006",
+  "themes": [
+   "verification"
+  ],
+  "title": "",
+  "note": "cited in archive/modelling/theory/moving_target/lit_verification.md"
+ },
+ {
+  "id": "doi:10.1037/0003-066x.50.5.364",
+  "themes": [
+   "mt-ends"
+  ],
+  "title": "",
+  "note": "cited in archive/modelling/theory/moving_target/lit_ends_noise.md"
+ },
+ {
+  "id": "doi:10.1037/0033-2909.134.3.404",
+  "themes": [
+   "mt-ends"
+  ],
+  "title": "",
+  "note": "cited in archive/modelling/theory/moving_target/lit_ends_noise.md"
+ },
+ {
+  "id": "doi:10.1037/h0025665",
+  "themes": [
+   "mt-ends"
+  ],
+  "title": "",
+  "note": "cited in archive/modelling/theory/moving_target/lit_ends_noise.md"
+ },
+ {
+  "id": "doi:10.1037/h0029230",
+  "themes": [
+   "mt-ends"
+  ],
+  "title": "",
+  "note": "cited in archive/modelling/theory/moving_target/lit_ends_noise.md"
+ },
+ {
+  "id": "doi:10.1037/h0030868",
+  "themes": [
+   "mt-ends"
+  ],
+  "title": "",
+  "note": "cited in archive/modelling/theory/moving_target/lit_ends_noise.md"
+ },
+ {
+  "id": "doi:10.1037/h0046845",
+  "themes": [
+   "mt-ends"
+  ],
+  "title": "",
+  "note": "cited in archive/modelling/theory/moving_target/lit_ends_noise.md"
+ },
+ {
+  "id": "doi:10.1038/s41562-024-02085-2",
+  "themes": [
+   "mt-drift"
+  ],
+  "title": "",
+  "note": "cited in archive/modelling/theory/moving_target/lit_drift.md"
+ },
+ {
+  "id": "doi:10.1038/s41586-025-09215-4",
+  "themes": [
+   "mt-deferral"
+  ],
+  "title": "",
+  "note": "cited in archive/modelling/theory/moving_target/literature_positioning.md"
+ },
+ {
+  "id": "doi:10.1073/pnas.1915006117",
+  "themes": [
+   "mt-deferral"
+  ],
+  "title": "",
+  "note": "cited in archive/modelling/theory/moving_target/literature_positioning.md"
+ },
+ {
+  "id": "doi:10.1073/pnas.2018340118",
+  "themes": [
+   "econ-human-role",
+   "verification"
+  ],
+  "title": "",
+  "note": "cited in archive/modelling/theory/moving_target/F6_verification.md, archive/modelling/theory/moving_target/research_plan_limits.md"
+ },
+ {
+  "id": "doi:10.1086/669060",
+  "themes": [
+   "econ-human-role"
+  ],
+  "title": "",
+  "note": "cited in archive/modelling/theory/moving_target/research_plan_limits.md"
+ },
+ {
+  "id": "doi:10.1093/bjc/azae088",
+  "themes": [
+   "mt-ends"
+  ],
+  "title": "",
+  "note": "cited in archive/modelling/theory/moving_target/lit_ends_noise.md"
+ },
+ {
+  "id": "doi:10.1093/jleo/ewn020",
+  "themes": [
+   "mt-ends"
+  ],
+  "title": "",
+  "note": "cited in archive/modelling/theory/moving_target/lit_ends_noise.md"
+ },
+ {
+  "id": "doi:10.1093/qje/qjab046",
+  "themes": [
+   "mt-ends"
+  ],
+  "title": "",
+  "note": "cited in archive/modelling/theory/moving_target/lit_ends_noise.md"
+ },
+ {
+  "id": "doi:10.1109/32.210303",
+  "themes": [
+   "verification"
+  ],
+  "title": "",
+  "note": "cited in archive/modelling/theory/moving_target/lit_verification.md"
+ },
+ {
+  "id": "doi:10.1109/32.58771",
+  "themes": [
+   "verification"
+  ],
+  "title": "",
+  "note": "cited in archive/modelling/theory/moving_target/lit_verification.md"
+ },
+ {
+  "id": "doi:10.1109/aswec.2004.1290455",
+  "themes": [
+   "mt-drift"
+  ],
+  "title": "",
+  "note": "cited in archive/modelling/theory/moving_target/lit_drift.md"
+ },
+ {
+  "id": "doi:10.1109/tac.2016.2601148",
+  "themes": [
+   "org-econ"
+  ],
+  "title": "",
+  "note": "cited in archive/modelling/theory/citation_check.md"
+ },
+ {
+  "id": "doi:10.1109/tec.1957.5222035",
+  "themes": [
+   "mt-deferral"
+  ],
+  "title": "",
+  "note": "cited in archive/modelling/theory/moving_target/lit_deferral.md"
+ },
+ {
+  "id": "doi:10.1109/tit.1970.1054406",
+  "themes": [
+   "mt-deferral"
+  ],
+  "title": "",
+  "note": "cited in archive/modelling/theory/moving_target/lit_deferral.md"
+ },
+ {
+  "id": "doi:10.1109/tit.2019.2937336",
+  "themes": [
+   "org-econ"
+  ],
+  "title": "",
+  "note": "cited in archive/modelling/theory/citation_check.md"
+ },
+ {
+  "id": "doi:10.1109/tit.2021.3124888",
+  "themes": [
+   "mt-drift"
+  ],
+  "title": "",
+  "note": "cited in archive/modelling/theory/moving_target/lit_drift.md"
+ },
+ {
+  "id": "doi:10.1109/tse.1985.231895",
+  "themes": [
+   "verification"
+  ],
+  "title": "",
+  "note": "cited in archive/modelling/theory/moving_target/lit_verification.md"
+ },
+ {
+  "id": "doi:10.1109/tse.1986.6312924",
+  "themes": [
+   "verification"
+  ],
+  "title": "",
+  "note": "cited in archive/modelling/theory/moving_target/lit_verification.md"
+ },
+ {
+  "id": "doi:10.1111/1467-937x.00079",
+  "themes": [
+   "econ-human-role"
+  ],
+  "title": "",
+  "note": "cited in moving_target_automation_research.md"
+ },
+ {
+  "id": "doi:10.1111/1467-937x.00221",
+  "themes": [
+   "mt-ends"
+  ],
+  "title": "",
+  "note": "cited in archive/modelling/theory/moving_target/lit_ends_noise.md"
+ },
+ {
+  "id": "doi:10.1111/j.1467-9280.2008.02136.x",
+  "themes": [
+   "mt-ends"
+  ],
+  "title": "",
+  "note": "cited in archive/modelling/theory/moving_target/lit_ends_noise.md"
+ },
+ {
+  "id": "doi:10.1111/jofi.12365",
+  "themes": [
+   "mt-drift"
+  ],
+  "title": "",
+  "note": "cited in archive/modelling/theory/moving_target/lit_drift.md"
+ },
+ {
+  "id": "doi:10.1111/joms.12819",
+  "themes": [
+   "econ-human-role"
+  ],
+  "title": "",
+  "note": "cited in moving_target_automation_research.md"
+ },
+ {
+  "id": "doi:10.1111/joms.70063",
+  "themes": [
+   "econ-human-role"
+  ],
+  "title": "",
+  "note": "cited in moving_target_automation_research.md"
+ },
+ {
+  "id": "doi:10.1126/science.1177170",
+  "themes": [
+   "mt-deferral"
+  ],
+  "title": "",
+  "note": "cited in archive/modelling/theory/moving_target/literature_positioning.md"
+ },
+ {
+  "id": "doi:10.1126/science.aal3856",
+  "themes": [
+   "mt-deferral"
+  ],
+  "title": "",
+  "note": "cited in archive/modelling/theory/moving_target/literature_positioning.md"
+ },
+ {
+  "id": "doi:10.1126/science.adj0998",
+  "themes": [
+   "org-econ"
+  ],
+  "title": "",
+  "note": "cited in archive/modelling/theory/citation_check.md"
+ },
+ {
+  "id": "doi:10.1136/bmj.j2813",
+  "themes": [
+   "mt-ends"
+  ],
+  "title": "",
+  "note": "cited in archive/modelling/theory/moving_target/lit_ends_noise.md"
+ },
+ {
+  "id": "doi:10.1137/090757125",
+  "themes": [
+   "org-econ"
+  ],
+  "title": "",
+  "note": "cited in archive/modelling/theory/citation_check.md"
+ },
+ {
+  "id": "doi:10.1145/1014052.1014066",
+  "themes": [
+   "mt-drift"
+  ],
+  "title": "",
+  "note": "cited in archive/modelling/theory/moving_target/lit_drift.md"
+ },
+ {
+  "id": "doi:10.1145/130385.130412",
+  "themes": [
+   "mt-drift"
+  ],
+  "title": "",
+  "note": "cited in archive/modelling/theory/moving_target/lit_drift.md"
+ },
+ {
+  "id": "doi:10.1145/163359.163373",
+  "themes": [
+   "verification"
+  ],
+  "title": "",
+  "note": "cited in archive/modelling/theory/moving_target/lit_verification.md"
+ },
+ {
+  "id": "doi:10.1145/238061.238077",
+  "themes": [
+   "mt-drift"
+  ],
+  "title": "",
+  "note": "cited in archive/modelling/theory/moving_target/lit_drift.md"
+ },
+ {
+  "id": "doi:10.1145/2517312.2517320",
+  "themes": [
+   "mt-drift"
+  ],
+  "title": "",
+  "note": "cited in archive/modelling/theory/moving_target/lit_drift.md"
+ },
+ {
+  "id": "doi:10.1145/3306618.3314250",
+  "themes": [
+   "org-econ"
+  ],
+  "title": "",
+  "note": "cited in archive/modelling/theory/citation_check.md"
+ },
+ {
+  "id": "doi:10.1145/3411764.3445717",
+  "themes": [
+   "mt-deferral"
+  ],
+  "title": "",
+  "note": "cited in archive/modelling/theory/moving_target/lit_deferral.md"
+ },
+ {
+  "id": "doi:10.1145/3630106.3658901",
+  "themes": [
+   "mt-deferral"
+  ],
+  "title": "",
+  "note": "cited in archive/modelling/theory/moving_target/lit_deferral.md"
+ },
+ {
+  "id": "doi:10.1146/annurev-economics-090523-113355",
+  "themes": [
+   "econ-human-role"
+  ],
+  "title": "",
+  "note": "cited in moving_target_automation_research.md"
+ },
+ {
+  "id": "doi:10.1214/aos/1176343654",
+  "themes": [
+   "mt-ends"
+  ],
+  "title": "",
+  "note": "cited in archive/modelling/theory/moving_target/lit_ends_noise.md"
+ },
+ {
+  "id": "doi:10.1245/s10434-016-5695-0",
+  "themes": [
+   "mt-ends"
+  ],
+  "title": "",
+  "note": "cited in archive/modelling/theory/moving_target/lit_ends_noise.md"
+ },
+ {
+  "id": "doi:10.1257/aer.100.1.466",
+  "themes": [
+   "econ-human-role",
+   "mt-ends"
+  ],
+  "title": "",
+  "note": "cited in archive/modelling/theory/moving_target/lit_ends_noise.md, archive/modelling/theory/moving_target/research_plan_limits.md"
+ },
+ {
+  "id": "doi:10.1257/jep.20261505",
+  "themes": [
+   "econ-human-role"
+  ],
+  "title": "",
+  "note": "cited in moving_target_automation_research.md"
+ },
+ {
+  "id": "doi:10.1257/jep.32.2.135",
+  "themes": [
+   "mt-drift"
+  ],
+  "title": "",
+  "note": "cited in archive/modelling/theory/moving_target/lit_drift.md"
+ },
+ {
+  "id": "doi:10.1257/jep.32.2.155",
+  "themes": [
+   "mt-drift"
+  ],
+  "title": "",
+  "note": "cited in archive/modelling/theory/moving_target/lit_drift.md"
+ },
+ {
+  "id": "doi:10.1257/jep.33.2.3",
+  "themes": [
+   "econ-human-role"
+  ],
+  "title": "",
+  "note": "cited in moving_target_automation_research.md"
+ },
+ {
+  "id": "doi:10.1257/pandp.20181022",
+  "themes": [
+   "econ-human-role"
+  ],
+  "title": "",
+  "note": "cited in moving_target_automation_research.md"
+ },
+ {
+  "id": "doi:10.1287/mksc.2019.1192",
+  "themes": [
+   "econ-human-role"
+  ],
+  "title": "",
+  "note": "cited in archive/modelling/theory/moving_target/research_plan_limits.md"
+ },
+ {
+  "id": "doi:10.1287/opre.2015.1408",
+  "themes": [
+   "econ-human-role"
+  ],
+  "title": "",
+  "note": "cited in moving_target_automation_research.md"
+ },
+ {
+  "id": "doi:10.1287/orsc.2.1.71",
+  "themes": [
+   "econ-human-role"
+  ],
+  "title": "",
+  "note": "cited in moving_target_automation_research.md"
+ },
+ {
+  "id": "doi:10.1613/jair.1.12752",
+  "themes": [
+   "mt-ends"
+  ],
+  "title": "",
+  "note": "cited in archive/modelling/theory/moving_target/lit_ends_noise.md"
+ },
+ {
+  "id": "doi:10.17605/osf.io/hj9a7",
+  "themes": [
+   "mt-ends"
+  ],
+  "title": "",
+  "note": "cited in archive/modelling/theory/moving_target/lit_ends_noise.md"
+ },
+ {
+  "id": "doi:10.2307/2111584",
+  "themes": [
+   "verification"
+  ],
+  "title": "",
+  "note": "cited in archive/modelling/theory/moving_target/lit_verification.md"
+ },
+ {
+  "id": "doi:10.2307/2348873",
+  "themes": [
+   "verification"
+  ],
+  "title": "",
+  "note": "cited in archive/modelling/theory/moving_target/lit_verification.md"
+ },
+ {
+  "id": "doi:10.5281/zenodo.5882881",
+  "themes": [
+   "econ-human-role"
+  ],
+  "title": "",
+  "note": "cited in archive/modelling/theory/moving_target/research_plan_limits.md"
+ },
+ {
+  "id": "doi:10.7208/chicago/9780226613475.003.0003",
+  "themes": [
+   "econ-human-role"
+  ],
+  "title": "",
+  "note": "cited in moving_target_automation_research.md"
+ },
+ {
+  "id": "doi:10.7910/dvn/3sridi",
+  "themes": [
+   "econ-human-role"
+  ],
+  "title": "",
+  "note": "cited in archive/modelling/theory/moving_target/research_plan_limits.md"
+ },
+ {
+  "id": "doi:10.7910/dvn/bpcdh5",
+  "themes": [
+   "econ-human-role"
+  ],
+  "title": "",
+  "note": "cited in archive/modelling/theory/moving_target/research_plan_limits.md"
+ },
+ {
+  "id": "nber:w24243",
+  "themes": [
+   "mt-deferral"
+  ],
+  "title": "",
+  "note": "cited in archive/modelling/theory/moving_target/lit_deferral.md, archive/modelling/theory/moving_target/literature_positioning.md"
+ }
+]

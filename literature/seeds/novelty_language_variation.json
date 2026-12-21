@@ -1,0 +1,436 @@
+[
+ {
+  "id": "doi:10.3389/frai.2024.1472411",
+  "themes": [
+   "mt-drift",
+   "econ-generality"
+  ],
+  "title": "The sociolinguistic foundations of language modeling",
+  "authors": "Grieve; Bartl; Fuoli; Grafmiller; Huang; Jawerbaum",
+  "year": 2025,
+  "priority": "core",
+  "kind": "position",
+  "note": "Closest prior work: an LLM is a model of a variety of language; language change, domain adaptation and alignment are variety problems; remedy is to define and compile corpora for the target variety. No automation or economics argument. (arXiv:2407.09241)"
+ },
+ {
+  "id": "book:0631179135",
+  "themes": [
+   "mt-drift"
+  ],
+  "title": "Principles of Linguistic Change, Vol. 1: Internal Factors",
+  "authors": "Labov",
+  "year": 1994,
+  "priority": "important",
+  "kind": "book",
+  "note": "Foundation: language change is continuous and observable in progress (apparent-time); grounds C22's non-stationarity claim."
+ },
+ {
+  "id": "book:0812210522",
+  "themes": [
+   "mt-drift"
+  ],
+  "title": "Sociolinguistic Patterns",
+  "authors": "Labov",
+  "year": 1972,
+  "priority": "important",
+  "kind": "book",
+  "note": "Foundation: variation is structured by social group and style; the variable is the unit of analysis. Grounds regional and subcultural variation."
+ },
+ {
+  "id": "doi:10.1146/annurev-anthro-092611-145828",
+  "themes": [
+   "mt-drift"
+  ],
+  "title": "Three Waves of Variation Study: The Emergence of Meaning in the Study of Sociolinguistic Variation",
+  "authors": "Eckert",
+  "year": 2012,
+  "priority": "important",
+  "kind": "survey",
+  "note": "Variation is used to construct local identity and meaning (third wave): local dialect features carry social meaning that outsiders misread."
+ },
+ {
+  "id": "doi:10.1017/S0047404500000701",
+  "themes": [
+   "mt-drift"
+  ],
+  "title": "Towards a theory of interpersonal accommodation through language: some Canadian data",
+  "authors": "Giles; Taylor; Bourhis",
+  "year": 1973,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Founding paper of accommodation theory: speakers converge to those they wish to approach and diverge from out-groups; basis for 'communities diverge from AI style'."
+ },
+ {
+  "id": "doi:10.1017/CBO9780511663673.001",
+  "themes": [
+   "mt-drift"
+  ],
+  "title": "Accommodation theory: Communication, context, and consequence",
+  "authors": "Giles; Coupland; Coupland",
+  "year": 1991,
+  "priority": "important",
+  "kind": "survey",
+  "note": "Standard statement of communication accommodation theory, including divergence as identity marking; the mechanism C22's last part invokes."
+ },
+ {
+  "id": "doi:10.1145/2488388.2488416",
+  "themes": [
+   "mt-drift",
+   "econ-practice"
+  ],
+  "title": "No country for old members: user lifecycle and linguistic change in online communities",
+  "authors": "Danescu-Niculescu-Mizil; West; Jurafsky; Leskovec; Potts",
+  "year": 2013,
+  "priority": "core",
+  "kind": "empirical",
+  "note": "Community language norms change continuously; members adapt early then stop, and distance from current norms predicts departure. Direct evidence that community dialects drift fast and a fixed learner falls behind."
+ },
+ {
+  "id": "arxiv:1605.09096",
+  "themes": [
+   "mt-drift"
+  ],
+  "title": "Diachronic Word Embeddings Reveal Statistical Laws of Semantic Change",
+  "authors": "Hamilton; Leskovec; Jurafsky",
+  "year": 2016,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Semantic change rates follow laws: frequent words change slower, polysemous words faster. Quantifies meaning drift."
+ },
+ {
+  "id": "doi:10.1371/journal.pone.0113114",
+  "themes": [
+   "mt-drift"
+  ],
+  "title": "Diffusion of Lexical Change in Social Media",
+  "authors": "Eisenstein; O'Connor; Smith; Xing",
+  "year": 2014,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "New words spread geographically along demographic lines on Twitter: lexical innovation is regional and social, and fast."
+ },
+ {
+  "id": "doi:10.1162/tacl_a_00383",
+  "themes": [
+   "mt-drift",
+   "econ-practice"
+  ],
+  "title": "Characterizing English Variation across Social Media Communities with BERT",
+  "authors": "Lucy; Bamman",
+  "year": 2021,
+  "priority": "core",
+  "kind": "empirical",
+  "note": "Finds community-specific word senses across 474 subreddits; communities with more specific senses have more loyal, tight members. Measures the 'community dialect' C22 posits."
+ },
+ {
+  "id": "arxiv:2404.02323",
+  "themes": [
+   "mt-drift"
+  ],
+  "title": "Toward Informal Language Processing: Knowledge of Slang in Large Language Models",
+  "authors": "Sun; Hu; Gupta; Zemel; Xu",
+  "year": 2024,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "LLMs detect and interpret slang imperfectly; slang is region- and time-bound. Direct test of the 'slang' leg."
+ },
+ {
+  "id": "arxiv:2202.03829",
+  "themes": [
+   "mt-drift"
+  ],
+  "title": "TimeLMs: Diachronic Language Models from Twitter",
+  "authors": "Loureiro; Barbieri; Neves; Espinosa Anke; Camacho-Collados",
+  "year": 2022,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Quarterly-updated LMs: performance degrades on newer tweets and continual updates restore it. Both the drift and the standard remedy (opponent)."
+ },
+ {
+  "id": "arxiv:2111.12790",
+  "themes": [
+   "mt-drift"
+  ],
+  "title": "Temporal Effects on Pre-trained Models for Language Processing Tasks",
+  "authors": "Agarwal; Nenkova",
+  "year": 2022,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Opponent-leaning: temporal deterioration is often small for time-invariant labels, though recent data always helps and self-labeling adapts cheaply. Limits how strong the drift claim can be."
+ },
+ {
+  "id": "arxiv:2204.03031",
+  "themes": [
+   "econ-generality"
+  ],
+  "title": "VALUE: Understanding Dialect Disparity in NLU",
+  "authors": "Ziems; Chen; Harris; Anderson; Yang",
+  "year": 2022,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Rule-based AAVE transformations of GLUE drop model accuracy; establishes the dialect gap on standard benchmarks."
+ },
+ {
+  "id": "arxiv:2410.11005",
+  "themes": [
+   "econ-generality"
+  ],
+  "title": "Assessing Dialect Fairness and Robustness of Large Language Models in Reasoning Tasks",
+  "authors": "Lin; Mao; La Malfa; Hofmann; de Wynter; Wang",
+  "year": 2024,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Frontier LLMs are more brittle to AAVE than to misspelled standard English on reasoning tasks; rewriting to standard does not close the gap. Against 'scale fixes dialect'."
+ },
+ {
+  "id": "arxiv:2504.07100",
+  "themes": [
+   "econ-generality"
+  ],
+  "title": "EnDive: A Cross-Dialect Benchmark for Fairness and Performance in Large Language Models",
+  "authors": "Gupta; Cheung; Meng; Sayyed; Liao; Zhu",
+  "year": 2025,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Seven SOTA LLMs underperform on five English dialects (incl. Indian English) across 12 tasks. Regional-variety gap persists in current models."
+ },
+ {
+  "id": "doi:10.1038/s41586-024-07856-5",
+  "themes": [
+   "econ-generality",
+   "oversight"
+  ],
+  "title": "AI generates covertly racist decisions about people based on their dialect",
+  "authors": "Hofmann; Kalluri; Jurafsky; King",
+  "year": 2024,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "LLMs attach covert negative judgements to AAE speakers, and alignment training hides but does not remove it. Dialect misreading affects decisions, not just accuracy."
+ },
+ {
+  "id": "arxiv:2305.16651",
+  "themes": [
+   "econ-generality"
+  ],
+  "title": "TADA: Task-Agnostic Dialect Adapters for English",
+  "authors": "Held; Ziems; Yang",
+  "year": 2023,
+  "priority": "frontier",
+  "kind": "method",
+  "note": "Opponent: dialect adapters improve robustness across dialects without task data. Shows the gap is engineering-reducible for documented dialects, not for undocumented ones."
+ },
+ {
+  "id": "doi:10.1093/pnasnexus/pgae346",
+  "themes": [
+   "econ-generality"
+  ],
+  "title": "Cultural bias and cultural alignment of large language models",
+  "authors": "Tao; Viberg; Baker; Kizilcec",
+  "year": 2024,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "GPT models default to values of English-speaking Protestant European countries; cultural prompting reduces the gap for most countries. Both the bias and a partial remedy."
+ },
+ {
+  "id": "arxiv:2505.21548",
+  "themes": [
+   "econ-generality"
+  ],
+  "title": "Fluent but Foreign: Even Regional LLMs Lack Cultural Alignment",
+  "authors": "Agarwal; Shukla; Sitaram; Vashistha",
+  "year": 2025,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Indian regional LLMs are no better culturally aligned than global ones: fluency in a language is not alignment with its community. Against the 'localised models close the gap' opponent."
+ },
+ {
+  "id": "doi:10.1086/250105",
+  "themes": [
+   "org-econ",
+   "econ-practice"
+  ],
+  "title": "Culture and Language",
+  "authors": "Lazear",
+  "year": 1999,
+  "priority": "important",
+  "kind": "theory",
+  "note": "Economics of a common language: shared language/culture lowers trade costs; incentives to learn depend on group size. Adjacent vocabulary for local dialects as coordination capital."
+ },
+ {
+  "id": "doi:10.1111/j.1430-9134.2004.00019.x",
+  "themes": [
+   "org-econ"
+  ],
+  "title": "Organizational Languages",
+  "authors": "Wernerfelt",
+  "year": 2004,
+  "priority": "core",
+  "kind": "theory",
+  "note": "Firms develop specific languages (codes) that are investments; efficient but firm-specific and not transferable. The economics ancestor of 'firm jargon' an outside model lacks; companion to Cremer-Garicano-Prat (already in references)."
+ },
+ {
+  "id": "doi:10.1287/mnsc.49.4.400.14430",
+  "themes": [
+   "org-econ",
+   "coordination"
+  ],
+  "title": "Cultural Conflict and Merger Failure: An Experimental Approach",
+  "authors": "Weber; Camerer",
+  "year": 2003,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Lab groups quickly develop idiosyncratic codes; merging groups lose performance from code conflict. Local jargon forms fast and misreading it is costly."
+ },
+ {
+  "id": "doi:10.1287/mnsc.2016.2671",
+  "themes": [
+   "org-econ",
+   "econ-practice"
+  ],
+  "title": "Enculturation Trajectories: Language, Cultural Adaptation, and Individual Outcomes in Organizations",
+  "authors": "Srivastava; Goldberg; Manian; Potts",
+  "year": 2018,
+  "priority": "core",
+  "kind": "empirical",
+  "note": "From a firm's email corpus: employees' linguistic fit with colleagues predicts outcomes, and firm culture as language shifts over time. Evidence that firm dialect is real, measurable and moving."
+ },
+ {
+  "id": "doi:10.1287/orsc.14.3.312.15162",
+  "themes": [
+   "org-econ",
+   "coordination"
+  ],
+  "title": "Sharing Meaning Across Occupational Communities: The Transformation of Understanding on a Production Floor",
+  "authors": "Bechky",
+  "year": 2003,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Engineers, technicians and assemblers misunderstand one another because meanings are rooted in occupational context; understanding is built by local translation. Organisational vocabulary for C22's intent-misreading point."
+ },
+ {
+  "id": "doi:10.1016/0010-0277(86)90010-7",
+  "themes": [
+   "coordination"
+  ],
+  "title": "Referring as a collaborative process",
+  "authors": "Clark; Wilkes-Gibbs",
+  "year": 1986,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Partners build shared, partner-specific referring terms through interaction: micro-mechanism by which local dialects form."
+ },
+ {
+  "id": "arxiv:2606.08081",
+  "themes": [
+   "llm-mas",
+   "coordination"
+  ],
+  "title": "Aligned but Not Partner-Specific: How Multimodal LLM Agents Succeed in Reference Games Without Forming Conceptual Pacts",
+  "authors": "Wang; Mishra; Ozyurek; Rubio-Fernandez; Ghaleb",
+  "year": 2026,
+  "priority": "frontier",
+  "kind": "empirical",
+  "note": "LLM agents succeed in reference games without forming partner-specific conceptual pacts: they do not build local dialects the way humans do."
+ },
+ {
+  "id": "arxiv:2409.01754",
+  "themes": [
+   "mt-drift",
+   "econ-human-role"
+  ],
+  "title": "Empirical evidence of Large Language Model's influence on human spoken communication",
+  "authors": "Yakura; Lopez-Lopez; Brinkmann; de la Serna; Kirfel; Gupta; Soraperra; Eisenmann; Wulff; Rahwan",
+  "year": 2024,
+  "priority": "core",
+  "kind": "empirical",
+  "note": "ChatGPT-preferred words (delve, meticulous...) rose abruptly in spoken YouTube/podcast talk after 2022: AI style feeds back into human language (flattening)."
+ },
+ {
+  "id": "arxiv:2502.11266",
+  "themes": [
+   "mt-drift",
+   "econ-human-role"
+  ],
+  "title": "The Shrinking Landscape of Linguistic Diversity in the Age of Large Language Models",
+  "authors": "Sourati; Karimi-Malekabadi; Ozcan; McDaniel; Ziabari; Trager; Tak; Chen; Morstatter; Dehghani",
+  "year": 2025,
+  "priority": "core",
+  "kind": "empirical",
+  "note": "Across 880,000+ texts, LLM-assisted writing keeps content but makes style more uniform, favouring dominant over individual traits. Main empirical evidence for flattening."
+ },
+ {
+  "id": "arxiv:2409.11360",
+  "themes": [
+   "econ-human-role"
+  ],
+  "title": "AI Suggestions Homogenize Writing Toward Western Styles and Diminish Cultural Nuances",
+  "authors": "Agarwal; Naaman; Vashistha",
+  "year": 2024,
+  "priority": "core",
+  "kind": "empirical",
+  "note": "Indian users writing with AI suggestions shift toward American style and lose cultural markers: flattening of a regional variety, experimentally."
+ },
+ {
+  "id": "arxiv:2609.26403",
+  "themes": [
+   "econ-human-role",
+   "econ-practice"
+  ],
+  "title": "AI-Generated Email Drafts Shift Culturally Distinctive Communication Styles in Professional Email",
+  "authors": "Sakai; Gao; Shoda; Reinecke",
+  "year": 2026,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Preregistered: AI email drafts pull Japanese and American workplace emails toward the draft's style, most when culturally misaligned. Flattening in workplace communication."
+ },
+ {
+  "id": "arxiv:2602.22145",
+  "themes": [
+   "econ-human-role"
+  ],
+  "title": "When AI Writes, Whose Voice Remains? Quantifying Cultural Marker Erasure Across World English Varieties in Large Language Models",
+  "authors": "Navneet; Chandra; Zhang",
+  "year": 2026,
+  "priority": "frontier",
+  "kind": "empirical",
+  "note": "LLM 'professionalising' erases Indian, Singaporean and Nigerian English markers (~10%, pragmatic markers most) while keeping semantic similarity high."
+ },
+ {
+  "id": "arxiv:2607.27134",
+  "themes": [
+   "econ-human-role",
+   "econ-strategic"
+  ],
+  "title": "Linguistic Monoculture in LLM-Assisted Language Use",
+  "authors": "Thejaswi; Kulshreshta; Oettershagen",
+  "year": 2026,
+  "priority": "core",
+  "kind": "theory",
+  "note": "Formal model of author-LLM coevolution: shared models pull authors to a common norm; conformity is a strategic choice with a negative externality (price of monoculture). Closest formal treatment of flattening; no divergence or automation-limit consequence."
+ },
+ {
+  "id": "url:https://eprints.illc.uva.nl/id/document/13805",
+  "themes": [
+   "econ-human-role",
+   "econ-strategic"
+  ],
+  "title": "Machine Speech, Human Speech (MSc thesis, ILLC, University of Amsterdam)",
+  "authors": "Mezeklieva",
+  "year": 2026,
+  "priority": "frontier",
+  "kind": "empirical",
+  "note": "Iterated-learning experiment: people repeatedly find ways to make text read as human against an LLM that absorbs their prior edits; uncoordinated divergence trends to lexical simplification. Only direct experimental test of deliberate divergence found."
+ },
+ {
+  "id": "doi:10.5539/ijel.v16n6p95",
+  "themes": [
+   "econ-human-role"
+  ],
+  "title": "Delving into Decline: The Rise and Fall of Large Language Model Vocabulary in Biomedical Abstracts, 2018-2026",
+  "authors": "Pelizzari",
+  "year": 2026,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "29 of 30 LLM style words declined in PubMed after their rise, but public naming did not predict the fall: deliberate avoidance is not supported over model turnover or editing; impersonal texture persists. Tempers the divergence claim."
+ }
+]

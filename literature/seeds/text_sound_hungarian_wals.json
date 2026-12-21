@@ -1,0 +1,20 @@
+[
+ {"id": "url:https://wals.info/chapter/14", "themes": ["econ-generality"], "title": "Fixed Stress Locations",
+  "authors": "Rob Goedemans; Harry van der Hulst", "year": 2013, "priority": "frontier", "kind": "reference",
+  "venue": "The World Atlas of Language Structures Online (Dryer and Haspelmath, eds.), chapter 14",
+  "file": "Goedemans-Hulst_2013_Fixed_Stress_Locations.pdf",
+  "source_url": "snapshot-2026-12-20:https://wals.info/chapter/14 + https://wals.info/datapoint/14A/wals_code_hun",
+  "note": "Typology of fixed word stress (500-language sample); the Hungarian datapoint is 'Initial' (stress on the first syllable). Citable source for the Hungarian stress claim in 'Text leaves out sound'."},
+ {"id": "url:https://wals.info/chapter/26", "themes": ["econ-generality"], "title": "Prefixing vs. Suffixing in Inflectional Morphology",
+  "authors": "Matthew S. Dryer", "year": 2013, "priority": "frontier", "kind": "reference",
+  "venue": "The World Atlas of Language Structures Online (Dryer and Haspelmath, eds.), chapter 26",
+  "file": "Dryer_2013_Prefixing_vs_Suffixing_Inflectional_Morphology.pdf",
+  "source_url": "snapshot-2026-12-20:https://wals.info/chapter/26 + https://wals.info/datapoint/26A/wals_code_hun",
+  "note": "Prefixing vs suffixing index over ten inflectional affix types; the Hungarian datapoint is 'Strongly suffixing'. Supports that Hungarian builds words by suffixation ('Text leaves out sound')."},
+ {"id": "url:https://wals.info/chapter/22", "themes": ["econ-generality"], "title": "Inflectional Synthesis of the Verb",
+  "authors": "Balthasar Bickel; Johanna Nichols", "year": 2013, "priority": "frontier", "kind": "reference",
+  "venue": "The World Atlas of Language Structures Online (Dryer and Haspelmath, eds.), chapter 22",
+  "file": "Bickel-Nichols_2013_Inflectional_Synthesis_Verb.pdf",
+  "source_url": "snapshot-2026-12-20:https://wals.info/chapter/22 + https://wals.info/datapoint/22A/wals_code_hun",
+  "note": "Inflectional categories per verb word in 145 languages; Hungarian has 4-5, the world's modal range. A caution: by this measure Hungarian verbs are not unusually synthetic ('Text leaves out sound')."}
+]

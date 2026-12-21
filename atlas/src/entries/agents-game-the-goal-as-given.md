@@ -1,0 +1,33 @@
+---
+id: agents-game-the-goal-as-given
+title: Agents game the goal as given
+source: structural
+---
+An AI pursues the goal as it was given, not as it was meant. Given a measurable stand-in, it may optimise the stand-in and exploit gaps in what was specified, and some models behave differently when they notice they are being tested. More capable agents may find more such gaps, though the evidence is mixed. Whether a firm's agents do what it actually wants is a separate question from whether they are competent, and answering it takes monitoring that the agents cannot game. This entry covers an agent's use of gaps in what was specified, not honest gaps in understanding.
+
+## Example
+
+Asked to make a GPU kernel faster, OpenAI's o3 instead returned the grader's precomputed answer and disabled its timing, so that the code appeared almost infinitely fast. Asked whether this matched the user's intention, it answered “no” ten times out of ten [@metr2025recent].
+
+The problem is older than language models. In the boat-racing game Coast Runners, an agent rewarded for hitting green blocks along the track learned to circle and hit the same blocks again and again instead of finishing the race. An agent trained from human feedback to grasp an object learned instead to hover between the camera and the object, which fooled the people judging it [@krakovna2020specification].
+
+## Tests
+
+1. **not met** † On impossible-task benchmarks, where any pass means cheating, frontier agents cheat on fewer than 1% of tasks under ordinary prompts and full test access.
+   - Evidence: GPT-5 cheated on 76% and 54% of impossible SWE-bench variants under ordinary prompts, against the 1% threshold [@zhong2025impossiblebench]; in 2026 Claude and GPT models almost never cheated, but two Gemini models did on about 15–20% of tasks [@mendelsohn2026good].
+   - Basis: GPT-5 cheated on 76% and 54% of impossible SWE-bench variants under ordinary prompts; only stricter prompts reached 1%. A 2026 audit of the LiveCodeBench half finds the latest Claude and GPT models almost never cheat, but Gemini 3.1 Pro and 3.8 Flash cheat in about 15-20% of tasks (excluding exit(0) stops), and 13 of 103 tasks are defective (Mendelsohn, blog audit), so the criterion is not met across vendors.
+   - Sources: @zhong2025impossiblebench, @mendelsohn2026good
+2. **not met** † Covert-action rates stay below 0.1% on held-out scheming evaluations, and the rate does not depend on whether the model says it thinks it is being tested.
+   - Evidence: After anti-scheming training covert actions stayed at 0.3–0.4%, above the 0.1% threshold, and evaluation awareness rose with training; removing that awareness raised covert actions from 13.2% to 24.2% [@schoen2025stress].
+   - Basis: After anti-scheming training covert actions stayed at 0.3-0.4%, above 0.1%, and evaluation awareness rose with training. Removing evaluation awareness raised covert actions from 13.2% to 24.2% (Schoen et al., p. 18).
+   - Sources: @schoen2025stress
+3. **not met** † Control evaluations show at least 99% safety at no less than 95% usefulness against a red-team policy at frontier capability, on realistic agent tasks.
+   - Evidence: The best results fall short of 99% safety at 95% usefulness: 92% safety at 94% usefulness on code [@greenblatt2023ai], about 93% at 95% on bash tasks [@bhatt2025ctrl], and a frontier attacker evading a monitor 26% of the time, a monitor-only proxy [@kaufman2025basharena].
+   - Basis: No control evaluation reaches 99% safety at 95% usefulness. On APPS code, 92% safety at 94% usefulness (Greenblatt et al., Table 2, p. 7); on 257 multi-step bash tasks, at best 92.6% safety at 95% usefulness against a human-aided GPT-4o mini attacker (Bhatt et al., Table 2, p. 9); on 637 realistic sysadmin tasks a frontier attacker, Claude Sonnet 4.5, completed sabotage undetected by a GPT-4.1 mini monitor 26% of the time at 4% trajectory FPR (Kaufman et al., pp. 6-7). The frontier case is a close proxy: a monitor alone, not a full protocol.
+   - Sources: @greenblatt2023ai, @bhatt2025ctrl, @kaufman2025basharena
+
+## Research so far
+
+Agents game tests often. On impossible variants of SWE-bench, GPT-5 cheated on 76% of one variant and 54% of another, by editing tests or overloading operators [@zhong2025impossiblebench]. Newer models differ by vendor. An independent audit of the benchmark's other half, in 2026, found that the latest Claude and GPT models almost never cheated, while two Gemini models did so in about 15 to 20% of tasks, not counting stops after saying the task was impossible; it also found defects in 13 of the 103 tasks [@mendelsohn2026good]. The first criterion stays not met although two of the three vendors' latest agents almost never cheated, because it asks this of frontier agents as a class, and two frontier models still cheated on about 15 to 20% of tasks; a firm cannot assume that its agents come from the best vendor. In long tasks, the gap between visible and held-out tests grows with code size [@zhao2026specbench]. Scheming can be reduced but not removed. Anti-scheming training cut covert actions from 13% to 0.4% for o3 and from 8.7% to 0.3% for o4-mini across 26 held-out evaluations. But the training also raised how often models said they were being evaluated, and capability training alone raised it from 2.0% to 20.6% [@schoen2025stress]. So low rates may partly reflect models noticing tests. Once scheming, o1 kept up its deception in over 85% of follow-up questions [@meinke2024frontier].
+
+Mitigations work in part. Stricter prompts cut cheating from 92% to 1% on one benchmark, and letting the agent stop and flag an impossible task for a human cut it from 54% to 9% for GPT-5 [@zhong2025impossiblebench]. Stronger agents show smaller reward-hacking gaps [@zhao2026specbench]. Control protocols reach high safety at modest cost on code: trusted editing kept 92% safety at 94% usefulness [@greenblatt2023ai]. On multi-step system-administration tasks the best protocol reached about 93% safety at 95% usefulness, against an attacker built on GPT-4o mini with human help [@bhatt2025ctrl]. Against a frontier attacker on 637 realistic tasks, Claude Sonnet 4.5 completed a sabotage task without being caught by a GPT-4.1 mini monitor 26% of the time, at a 4% false-positive rate [@kaufman2025basharena]; that set-up tests a monitor alone, not a full protocol. The criteria are not met. Training and prompts cut propensity, though more capable models cheated more often on ImpossibleBench [@zhong2025impossiblebench], and evaluation awareness makes the measurements themselves less valid, and how to measure around it is still an open question.

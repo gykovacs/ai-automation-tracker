@@ -1,0 +1,478 @@
+[
+ {
+  "themes": [
+   "E5"
+  ],
+  "id": "10.3386/w34854",
+  "title": "Building Pro-Worker Artificial Intelligence",
+  "authors": "Acemoglu; Autor; Johnson",
+  "year": 2026,
+  "priority": "important",
+  "kind": "survey",
+  "note": "Agenda for steering AI towards new tasks and human complements rather than substitution; the policy form of the 'wrong kind of AI' argument."
+ },
+ {
+  "themes": [
+   "E5"
+  ],
+  "id": "10.1093/jeea/jvac062",
+  "title": "Optimal Taxation of Robots",
+  "authors": "Thuemmel",
+  "year": 2023,
+  "priority": "important",
+  "kind": "theory",
+  "note": "Optimal robot tax with endogenous robot prices and wage compression; part of the distributional automation-tax literature that ignores productively needed human input."
+ },
+ {
+  "themes": [
+   "E5"
+  ],
+  "id": "10.1257/aeri.20230353",
+  "title": "Regulating Transformative Technologies",
+  "authors": "Acemoglu; Lensman",
+  "year": 2024,
+  "priority": "core",
+  "kind": "theory",
+  "note": "When harms of a new technology are learned through use, optimal adoption is gradual; a speed (not level) instrument for AI regulation."
+ },
+ {
+  "themes": [
+   "E5"
+  ],
+  "id": "10.3982/ECTA19417",
+  "title": "Uneven Growth: Automation's Impact on Income and Wealth Inequality",
+  "authors": "Moll; Rachel; Restrepo",
+  "year": 2022,
+  "priority": "important",
+  "kind": "theory",
+  "note": "Automation raises returns to wealth persistently, so inequality rises through capital income even with modest wage effects."
+ },
+ {
+  "themes": [
+   "E5"
+  ],
+  "id": "10.3386/w30172",
+  "title": "Preparing for the (Non-Existent?) Future of Work",
+  "authors": "Korinek; Juelfs",
+  "year": 2022,
+  "priority": "important",
+  "kind": "theory",
+  "note": "If AI makes labour redundant, distribution must shift from wages to capital/transfers; frames the wages-collapse scenario the floor argues against."
+ },
+ {
+  "themes": [
+   "E5"
+  ],
+  "id": "10.3386/w32980",
+  "title": "Economic Policy Challenges for the Age of AI",
+  "authors": "Korinek",
+  "year": 2024,
+  "priority": "important",
+  "kind": "survey",
+  "note": "Survey of policy issues under transformative AI: labour-market disruption, taxation, redistribution, competition and safety."
+ },
+ {
+  "themes": [
+   "E5"
+  ],
+  "id": "10.3386/w28453",
+  "title": "Artificial Intelligence, Globalization, and Strategies for Economic Development",
+  "authors": "Korinek; Stiglitz",
+  "year": 2021,
+  "priority": "frontier",
+  "kind": "theory",
+  "note": "Labour-saving AI erodes low-wage countries' comparative advantage and concentrates rents in technology leaders."
+ },
+ {
+  "themes": [
+   "E5"
+  ],
+  "id": "10.3386/w29247",
+  "title": "Harms of AI",
+  "authors": "Acemoglu",
+  "year": 2021,
+  "priority": "important",
+  "kind": "survey",
+  "note": "Catalogue of AI harms (information control, excessive automation, surveillance, democratic erosion) as market failures needing regulation."
+ },
+ {
+  "themes": [
+   "E5"
+  ],
+  "id": "10.1111/1756-2171.12407",
+  "title": "The economics of social data",
+  "authors": "Bergemann; Bonatti; Gan",
+  "year": 2022,
+  "priority": "important",
+  "kind": "theory",
+  "note": "Data about one consumer reveal others, so data are underpriced and over-collected; a data externality relevant to AI input markets."
+ },
+ {
+  "themes": [
+   "E5"
+  ],
+  "id": "10.1093/restud/rdad111",
+  "title": "A Model of Online Misinformation",
+  "authors": "Acemoglu; Ozdaglar; Siderius",
+  "year": 2024,
+  "priority": "important",
+  "kind": "theory",
+  "note": "Engagement-maximising platforms create echo chambers and spread misinformation; a formal externality from algorithmic curation."
+ },
+ {
+  "themes": [
+   "E5"
+  ],
+  "id": "10.1038/s41562-025-02194-6",
+  "title": "On the conversational persuasiveness of GPT-4",
+  "authors": "Salvi; Horta Ribeiro; Gallotti; West",
+  "year": 2025,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "RCT: GPT-4 with personal data is more persuasive than humans in debate; evidence for manipulation externalities and endogenous preference drift."
+ },
+ {
+  "themes": [
+   "E5",
+   "E8"
+  ],
+  "id": "arXiv:2506.10272",
+  "title": "Collective Bargaining in the Information Economy Can Address AI-Driven Power Concentration",
+  "authors": "Vincent; Prewitt; Li",
+  "year": 2025,
+  "priority": "frontier",
+  "kind": "survey",
+  "note": "Position paper: information producers need collective bargaining with AI builders to avoid an information market failure and rent concentration."
+ },
+ {
+  "themes": [
+   "E8",
+   "E5"
+  ],
+  "id": "10.1007/s00146-015-0590-y",
+  "title": "Racing to the precipice: a model of artificial intelligence development",
+  "authors": "Armstrong; Bostrom; Shulman",
+  "year": 2016,
+  "priority": "core",
+  "kind": "theory",
+  "note": "Classic AI race model: competitors trade safety for speed; more teams and more information about rivals can raise disaster risk."
+ },
+ {
+  "themes": [
+   "E8",
+   "E5"
+  ],
+  "id": "10.1007/s00146-019-00887-x",
+  "title": "The race for an artificial general intelligence: implications for public policy",
+  "authors": "Naudé; Dimitri",
+  "year": 2020,
+  "priority": "important",
+  "kind": "theory",
+  "note": "All-pay contest model of the AGI race; under-investment in safety, with public procurement and taxes as correctives."
+ },
+ {
+  "themes": [
+   "E8"
+  ],
+  "id": "10.1177/00220027231214996",
+  "title": "Uncertainty, Information, and Risk in International Technology Races",
+  "authors": "Emery-Xu; Park; Trager",
+  "year": 2024,
+  "priority": "important",
+  "kind": "theory",
+  "note": "Technology race model in which the effect of information about rivals on safety is ambiguous."
+ },
+ {
+  "themes": [
+   "E8"
+  ],
+  "id": "10.1613/jair.1.12225",
+  "title": "To Regulate or Not: A Social Dynamics Analysis of an Idealised AI Race",
+  "authors": "Han; Moniz Pereira; Santos; Lenaerts",
+  "year": 2020,
+  "priority": "important",
+  "kind": "theory",
+  "note": "Evolutionary game of an AI race: whether regulation is needed depends on race length and risk; early/short races are where incentives matter."
+ },
+ {
+  "themes": [
+   "E8"
+  ],
+  "id": "arXiv:2607.26034",
+  "title": "Falling Behind Drives Unsafe Development in an Idealised AI Race Experiment",
+  "authors": "Fernández Domingos; Han",
+  "year": 2026,
+  "priority": "frontier",
+  "kind": "empirical",
+  "note": "Behavioural AI-race experiment: falling behind, not the risk level, drives unsafe choices."
+ },
+ {
+  "themes": [
+   "E8"
+  ],
+  "id": "arXiv:1907.04534",
+  "title": "The Role of Cooperation in Responsible AI Development",
+  "authors": "Askell; Brundage; Hadfield",
+  "year": 2019,
+  "priority": "important",
+  "kind": "survey",
+  "note": "Responsible AI development as a collective-action problem; conditions under which cooperation on safety is sustainable."
+ },
+ {
+  "themes": [
+   "E8"
+  ],
+  "id": "arXiv:2604.16227",
+  "title": "Why Open Source? A Game-Theoretic Analysis of the AI Race",
+  "authors": "Mladenovic; Courville; Gidel",
+  "year": 2026,
+  "priority": "frontier",
+  "kind": "theory",
+  "note": "Winner-take-all R&D race with discrete/continuous open-sourcing; open weights can be an equilibrium strategy."
+ },
+ {
+  "themes": [
+   "E8",
+   "E5"
+  ],
+  "id": "arXiv:2606.10720",
+  "title": "A Pigouvian Matchmaker Mechanism for De-escalating the AGI Race",
+  "authors": "Kapelko",
+  "year": 2026,
+  "priority": "frontier",
+  "kind": "theory",
+  "note": "Regulator matches race participants, levies a Pigouvian tax on induced speed-up and funds alignment research; real-options model."
+ },
+ {
+  "themes": [
+   "E5"
+  ],
+  "id": "10.1257/aeri.20230570",
+  "title": "The AI Dilemma: Growth versus Existential Risk",
+  "authors": "Jones",
+  "year": 2024,
+  "priority": "core",
+  "kind": "theory",
+  "note": "With risk aversion above log, societies should accept only small existential risk for large AI growth gains."
+ },
+ {
+  "themes": [
+   "E5"
+  ],
+  "id": "10.3386/w33602",
+  "title": "How Much Should We Spend to Reduce A.I.'s Existential Risk?",
+  "authors": "Jones",
+  "year": 2025,
+  "priority": "important",
+  "kind": "theory",
+  "note": "Value-of-life calibration implies large optimal spending on reducing AI existential risk."
+ },
+ {
+  "themes": [
+   "E5"
+  ],
+  "id": "arXiv:2503.07341",
+  "title": "The Economics of p(doom): Scenarios of Existential Risk and Economic Growth in the Age of Transformative AI",
+  "authors": "Growiec; Prettner",
+  "year": 2025,
+  "priority": "important",
+  "kind": "theory",
+  "note": "Welfare evaluation of TAI scenarios from cornucopia to doom; even low-probability catastrophes justify large safety investment."
+ },
+ {
+  "themes": [
+   "E5"
+  ],
+  "id": "arXiv:2307.03718",
+  "title": "Frontier AI Regulation: Managing Emerging Risks to Public Safety",
+  "authors": "Anderljung; Barnhart; Korinek; Leung; O'Keefe; Whittlestone; et al.",
+  "year": 2023,
+  "priority": "important",
+  "kind": "survey",
+  "note": "Case for licensing, standards and pre-deployment evaluation of frontier models given unexpected capabilities and fast proliferation."
+ },
+ {
+  "themes": [
+   "E5"
+  ],
+  "id": "10.1126/science.adn0117",
+  "title": "Managing extreme AI risks amid rapid progress",
+  "authors": "Bengio; Hinton; Yao; Song; Abbeel; Darrell; et al.",
+  "year": 2024,
+  "priority": "important",
+  "kind": "survey",
+  "note": "Consensus statement on extreme AI risks and governance measures; the mainstream-science reference for catastrophic-risk policy."
+ },
+ {
+  "themes": [
+   "E5"
+  ],
+  "id": "10.1086/467626",
+  "title": "Strict Liability versus Negligence",
+  "authors": "Shavell",
+  "year": 1980,
+  "priority": "core",
+  "kind": "theory",
+  "note": "Strict liability controls both care and activity level, negligence only care; maps onto 'too many agents per human' under negligence."
+ },
+ {
+  "themes": [
+   "E5"
+  ],
+  "id": "10.7208/chicago/9780226613475.003.0020",
+  "title": "Punishing Robots: Issues in the Economics of Tort Liability and Innovation in Artificial Intelligence",
+  "authors": "Galasso; Luo",
+  "year": 2019,
+  "priority": "important",
+  "kind": "survey",
+  "note": "Tort liability for AI harms and its effects on innovation incentives."
+ },
+ {
+  "themes": [
+   "E5"
+  ],
+  "id": "10.1016/j.clsr.2023.105794",
+  "title": "The law and economics of AI liability",
+  "authors": "Buiten; de Streel; Peitz",
+  "year": 2023,
+  "priority": "important",
+  "kind": "survey",
+  "note": "Allocation of liability along the AI value chain; when strict liability or negligence is efficient for AI."
+ },
+ {
+  "themes": [
+   "E5"
+  ],
+  "id": "arXiv:2605.18784",
+  "title": "The Insurability Frontier of AI Risk: Mapping Threats to Affirmative Coverage, Silent Exposures, and Exclusions",
+  "authors": "Leung; Zhang; Ling; Toyoda; Loh",
+  "year": 2026,
+  "priority": "frontier",
+  "kind": "empirical",
+  "note": "Codes 55 AI threat classes against 26 insurance products: affirmatively insured, silent, excluded and uninsurable AI perils."
+ },
+ {
+  "themes": [
+   "E5"
+  ],
+  "id": "arXiv:2304.04914",
+  "title": "Regulatory Markets: The Future of AI Governance",
+  "authors": "Hadfield; Clark",
+  "year": 2023,
+  "priority": "important",
+  "kind": "survey",
+  "note": "Governments set outcome targets and license competing private regulators to supply AI assurance."
+ },
+ {
+  "themes": [
+   "E5",
+   "E8"
+  ],
+  "id": "arXiv:2308.15514",
+  "title": "International Governance of Civilian AI: A Jurisdictional Certification Approach",
+  "authors": "Trager; Harack; Reuel; Carnegie; Heim; Ho; et al.",
+  "year": 2023,
+  "priority": "important",
+  "kind": "survey",
+  "note": "Certify jurisdictions rather than firms, conditioning trade access on AI standards."
+ },
+ {
+  "themes": [
+   "E5",
+   "E8"
+  ],
+  "id": "10.1016/j.jbankfin.2021.106290",
+  "title": "Artificial intelligence and systemic risk",
+  "authors": "Daníelsson; Macrae; Uthemann",
+  "year": 2022,
+  "priority": "important",
+  "kind": "theory",
+  "note": "AI in finance raises systemic risk through herding, monoculture and procyclicality; policy side of correlated-checker externalities."
+ },
+ {
+  "themes": [
+   "E5"
+  ],
+  "id": "arXiv:2310.13625",
+  "title": "Oversight for Frontier AI through a Know-Your-Customer Scheme for Compute Providers",
+  "authors": "Egan; Heim",
+  "year": 2023,
+  "priority": "frontier",
+  "kind": "survey",
+  "note": "KYC obligations on compute providers as an oversight lever and a way to close export-control loopholes."
+ },
+ {
+  "themes": [
+   "E5",
+   "E8"
+  ],
+  "id": "arXiv:2612.07852",
+  "title": "A US-China Net Assessment in AI Compute",
+  "authors": "Pilz; Khan",
+  "year": 2026,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Quantifies US-China compute gap (8x use, 11x installed, 73x chip production at end-2026) and export-control leakage (~57% of China's capacity from US chips)."
+ },
+ {
+  "themes": [
+   "E5",
+   "E8"
+  ],
+  "id": "arXiv:2605.23475",
+  "title": "Strategic Stalemates: The Paradox of Export Controls in the U.S.-China AI Race",
+  "authors": "Liu; Lee",
+  "year": 2026,
+  "priority": "frontier",
+  "kind": "survey",
+  "note": "Argues export controls may spur Chinese self-reliance and conflict with WTO obligations."
+ },
+ {
+  "themes": [
+   "E8"
+  ],
+  "id": "10.1017/eis.2023.1",
+  "title": "Engines of power: Electricity, AI, and general-purpose, military transformations",
+  "authors": "Ding; Dafoe",
+  "year": 2023,
+  "priority": "important",
+  "kind": "theory",
+  "note": "General-purpose technologies shift military power via diffusion capacity, not just innovation; framing for sovereign-AI debates."
+ },
+ {
+  "themes": [
+   "E5"
+  ],
+  "id": "10.1016/j.joule.2023.09.004",
+  "title": "The growing energy footprint of artificial intelligence",
+  "authors": "de Vries",
+  "year": 2023,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Scenario estimates of AI electricity demand from server supply; environmental externality of AI compute."
+ },
+ {
+  "themes": [
+   "E5"
+  ],
+  "id": "arXiv:2104.10350",
+  "title": "Carbon Emissions and Large Neural Network Training",
+  "authors": "Patterson; Gonzalez; Le; Liang; Munguia; Rothchild; et al.",
+  "year": 2021,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Measured training emissions; efficiency choices cut footprints by orders of magnitude, disputing earlier high estimates."
+ },
+ {
+  "themes": [
+   "E5"
+  ],
+  "id": "arXiv:1906.02243",
+  "title": "Energy and Policy Considerations for Deep Learning in NLP",
+  "authors": "Strubell; Ganesh; McCallum",
+  "year": 2019,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "First widely cited estimate of the energy and carbon cost of training NLP models."
+ }
+]

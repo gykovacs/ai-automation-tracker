@@ -1,0 +1,499 @@
+[
+ {
+  "themes": [
+   "E1"
+  ],
+  "id": "10.3386/w36050",
+  "title": "Past Automation and Future AI: How Weak Links Tame the Growth Explosion",
+  "authors": "Charles I. Jones; Christopher Tonetti",
+  "year": 2026,
+  "priority": "core",
+  "kind": "theory",
+  "note": "Semi-endogenous growth with task automation and substitution elasticity below one: automation explains about half of past growth, and the coming explosion is slow because remaining labour tasks are weak links until the last is automated (NBER page verified; DOI not yet in Crossref)."
+ },
+ {
+  "themes": [
+   "E1"
+  ],
+  "id": "10.3386/w35155",
+  "title": "When Does Automating AI Research Produce Explosive Growth? Feedback Loops in Innovation Networks",
+  "authors": "Tom Davidson; Basil Halperin; Thomas Houlden; Anton Korinek",
+  "year": 2026,
+  "priority": "core",
+  "kind": "theory",
+  "note": "Network of research sectors with feedback from AI to its own R&D: explosive growth needs the product of feedback strengths in the network to exceed a threshold, so non-automated links in the innovation network can cap it."
+ },
+ {
+  "themes": [
+   "E1"
+  ],
+  "id": "10.1257/aeri.20230570",
+  "title": "The AI Dilemma: Growth versus Existential Risk",
+  "authors": "Charles I. Jones",
+  "year": 2024,
+  "priority": "important",
+  "kind": "theory",
+  "note": "How much existential risk a planner accepts for AI-driven growth depends on utility curvature: near-log utility accepts large risks, while standard risk aversion (gamma around 2 or more) accepts little and forgoes much of the growth."
+ },
+ {
+  "themes": [
+   "E1"
+  ],
+  "id": "10.1257/aer.20180338",
+  "title": "Are Ideas Getting Harder to Find?",
+  "authors": "Nicholas Bloom; Charles I. Jones; John Van Reenen; Michael Webb",
+  "year": 2020,
+  "priority": "core",
+  "kind": "empirical",
+  "note": "Research productivity falls about 5% a year in aggregate and across many sectors, so constant growth needs ever more researchers; this is why automating research labour matters for growth."
+ },
+ {
+  "themes": [
+   "E1"
+  ],
+  "id": "10.3386/w24449",
+  "title": "The Impact of Artificial Intelligence on Innovation",
+  "authors": "Iain M. Cockburn; Rebecca Henderson; Scott Stern",
+  "year": 2018,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Deep learning as a general-purpose 'method of invention' that changes the innovation process itself; patent and publication evidence of a shift from robotics to learning."
+ },
+ {
+  "themes": [
+   "E1"
+  ],
+  "id": "10.3386/w24541",
+  "title": "Finding Needles in Haystacks: Artificial Intelligence and Recombinant Growth",
+  "authors": "Ajay Agrawal; John McHale; Alex Oettl",
+  "year": 2018,
+  "priority": "important",
+  "kind": "theory",
+  "note": "Recombinant idea production in which AI raises the hit rate of searching the combinatorial space of existing knowledge, raising the growth rate without needing more researchers."
+ },
+ {
+  "themes": [
+   "E1"
+  ],
+  "id": "arXiv:2212.08198",
+  "title": "Economic impacts of AI-augmented R&D",
+  "authors": "Tamay Besiroglu; Nicholas Emery-Xu; Neil Thompson",
+  "year": 2022,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Estimates the effect of deep learning in R&D (computer vision, protein folding etc.) and models how AI-augmented research could offset declining research productivity."
+ },
+ {
+  "themes": [
+   "E1"
+  ],
+  "id": "arXiv:2405.10494",
+  "title": "Estimating Idea Production: A Methodological Survey",
+  "authors": "Ege Erdil; Tamay Besiroglu; Anson Ho",
+  "year": 2024,
+  "priority": "important",
+  "kind": "survey",
+  "note": "Methods to estimate the returns-to-research parameter that decides whether automating R&D yields a singularity; software estimates sit near the threshold of one."
+ },
+ {
+  "themes": [
+   "E1"
+  ],
+  "id": "arXiv:2608.14426",
+  "title": "The Dynamics of Intelligence Explosions",
+  "authors": "Toby Ord",
+  "year": 2026,
+  "priority": "frontier",
+  "kind": "theory",
+  "note": "Formal treatment of when recursive AI self-improvement accelerates or fizzles, in terms of returns to research and limiting factors."
+ },
+ {
+  "themes": [
+   "E1",
+   "E7"
+  ],
+  "id": "arXiv:2403.05812",
+  "title": "Algorithmic progress in language models",
+  "authors": "Anson Ho; Tamay Besiroglu; Ege Erdil; David Owen; Robi Rahman; Zifan Carl Guo",
+  "year": 2024,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Compute needed to reach a given language-model performance halves about every 8 months; algorithmic progress is the 'software' input of AI capability growth models."
+ },
+ {
+  "themes": [
+   "E1",
+   "E7"
+  ],
+  "id": "arXiv:2202.05924",
+  "title": "Compute Trends Across Three Eras of Machine Learning",
+  "authors": "Jaime Sevilla; Lennart Heim; Anson Ho; Tamay Besiroglu; Marius Hobbhahn; Pablo Villalobos",
+  "year": 2022,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Training compute doubled about every 6 months since 2010; the empirical basis for compute-as-capital growth scenarios."
+ },
+ {
+  "themes": [
+   "E1"
+  ],
+  "id": "arXiv:2007.05558",
+  "title": "The Computational Limits of Deep Learning",
+  "authors": "Neil C. Thompson; Kristjan Greenewald; Keeheon Lee; Gabriel F. Manso",
+  "year": 2020,
+  "priority": "frontier",
+  "kind": "empirical",
+  "note": "Performance gains in deep learning require compute growing as a high polynomial of the improvement, which makes progress economically and environmentally costly."
+ },
+ {
+  "themes": [
+   "E1",
+   "E7"
+  ],
+  "id": "10.1787/b524a072-en",
+  "title": "Miracle or Myth? Assessing the macroeconomic productivity gains from Artificial Intelligence",
+  "authors": "Francesco Filippucci; Peter Gal; Matthias Schief",
+  "year": 2024,
+  "priority": "core",
+  "kind": "empirical",
+  "note": "Multi-sector GE model with input-output links combining micro gains, exposure and adoption: AI adds about 0.25-0.6 pp a year to TFP over ten years; sectoral Baumol effects limit the aggregate gain."
+ },
+ {
+  "themes": [
+   "E1",
+   "E7"
+  ],
+  "id": "10.3982/ECTA15202",
+  "title": "The Macroeconomic Impact of Microeconomic Shocks: Beyond Hulten's Theorem",
+  "authors": "David Rezza Baqaee; Emmanuel Farhi",
+  "year": 2019,
+  "priority": "important",
+  "kind": "theory",
+  "note": "Second-order effects and complementarities make aggregate effects of sector shocks differ from Hulten's sales-share rule; the formal objection to first-order task accounting of AI gains."
+ },
+ {
+  "themes": [
+   "E1",
+   "E7"
+  ],
+  "id": "10.3386/w24001",
+  "title": "Artificial Intelligence and the Modern Productivity Paradox: A Clash of Expectations and Statistics",
+  "authors": "Erik Brynjolfsson; Daniel Rock; Chad Syverson",
+  "year": 2017,
+  "priority": "important",
+  "kind": "theory",
+  "note": "Implementation and restructuring lags, plus unmeasured complementary investment, explain why AI is not yet visible in productivity statistics."
+ },
+ {
+  "themes": [
+   "E1"
+  ],
+  "id": "10.1016/0304-4076(94)01598-T",
+  "title": "General purpose technologies 'Engines of growth'?",
+  "authors": "Timothy F. Bresnahan; Manuel Trajtenberg",
+  "year": 1995,
+  "priority": "important",
+  "kind": "theory",
+  "note": "Defines general-purpose technologies (pervasive, improving, innovation-spawning) and the externalities between GPT and application sectors that slow their diffusion."
+ },
+ {
+  "themes": [
+   "E1",
+   "E7"
+  ],
+  "id": "10.1257/mac.20150175",
+  "title": "If Technology Has Arrived Everywhere, Why Has Income Diverged?",
+  "authors": "Diego Comin; Martí Mestieri",
+  "year": 2018,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Adoption lags converged across countries but intensity of use diverged; diffusion of use, not of access, drives cross-country income gaps."
+ },
+ {
+  "themes": [
+   "E7"
+  ],
+  "id": "10.1257/jep.31.2.165",
+  "title": "Challenges to Mismeasurement Explanations for the US Productivity Slowdown",
+  "authors": "Chad Syverson",
+  "year": 2017,
+  "priority": "frontier",
+  "kind": "empirical",
+  "note": "Mismeasurement of digital goods is too small to explain the post-2004 productivity slowdown; a check on claims that AI gains are 'there but unmeasured'."
+ },
+ {
+  "themes": [
+   "E1",
+   "E7"
+  ],
+  "id": "10.3386/w34984",
+  "title": "Artificial Intelligence, Productivity, and the Workforce: Evidence from Corporate Executives",
+  "authors": "Salomé Baslandze; Zachary Edwards; John Graham; Ty McClure; Brent Meyer; Michael Sparks",
+  "year": 2026,
+  "priority": "frontier",
+  "kind": "empirical",
+  "note": "Survey of about 750 financial executives: AI-linked labour-productivity gains in 2025, expected to roughly double in 2026, not driven mainly by capital deepening."
+ },
+ {
+  "themes": [
+   "E1"
+  ],
+  "id": "10.3386/w34243",
+  "title": "Do Markets Believe in Transformative AI?",
+  "authors": "Isaiah Andrews; Maryam Farboodi",
+  "year": 2025,
+  "priority": "core",
+  "kind": "empirical",
+  "note": "Event study of long-maturity Treasury yields around frontier model releases: yields fall, read as lower expected consumption growth or higher tail risk, against the 'TAI raises rates' prediction."
+ },
+ {
+  "themes": [
+   "E1"
+  ],
+  "id": "arXiv:2502.11264",
+  "title": "Strategic Wealth Accumulation Under Transformative AI Expectations",
+  "authors": "Caleb Maresca",
+  "year": 2025,
+  "priority": "frontier",
+  "kind": "theory",
+  "note": "If post-TAI income shares are allocated by wealth, households save strategically before TAI, which raises interest rates well before TAI arrives."
+ },
+ {
+  "themes": [
+   "E1",
+   "E2"
+  ],
+  "id": "10.3982/ECTA19417",
+  "title": "Uneven Growth: Automation's Impact on Income and Wealth Inequality",
+  "authors": "Benjamin Moll; Lukasz Rachel; Pascual Restrepo",
+  "year": 2022,
+  "priority": "core",
+  "kind": "theory",
+  "note": "Automation raises returns to wealth, so it raises income and wealth inequality through capital income even with modest wage effects."
+ },
+ {
+  "themes": [
+   "E1",
+   "E2"
+  ],
+  "id": "10.1257/aeri.20170036",
+  "title": "Robot Arithmetic: New Technology and Wages",
+  "authors": "Francesco Caselli; Alan Manning",
+  "year": 2019,
+  "priority": "important",
+  "kind": "theory",
+  "note": "Under mild conditions (elastic capital supply, falling investment-good prices) new technology cannot lower the average wage, though some groups can lose."
+ },
+ {
+  "themes": [
+   "E1",
+   "E2"
+  ],
+  "id": "10.3386/w20941",
+  "title": "Robots Are Us: Some Economics of Human Replacement",
+  "authors": "Seth G. Benzell; Laurence J. Kotlikoff; Guillermo LaGarda; Jeffrey D. Sachs",
+  "year": 2015,
+  "priority": "important",
+  "kind": "theory",
+  "note": "OLG model where code substitutes for young workers' skills: smart machines can produce immiserating growth for future generations without redistribution."
+ },
+ {
+  "themes": [
+   "E1",
+   "E2"
+  ],
+  "id": "10.3386/w18629",
+  "title": "Smart Machines and Long-Term Misery",
+  "authors": "Jeffrey D. Sachs; Laurence J. Kotlikoff",
+  "year": 2012,
+  "priority": "frontier",
+  "kind": "theory",
+  "note": "Earliest OLG statement that labour-replacing machines can lower welfare of later generations by cutting the wages from which they save."
+ },
+ {
+  "themes": [
+   "E1",
+   "E2"
+  ],
+  "id": "arXiv:2601.06343",
+  "title": "Resolving the automation paradox: falling labor share, rising wages",
+  "authors": "David Autor; B. N. Kausik",
+  "year": 2026,
+  "priority": "important",
+  "kind": "theory",
+  "note": "The labour share and wages are linked non-monotonically through the capital-labour ratio, so a falling labour share can coexist with rising wages."
+ },
+ {
+  "themes": [
+   "E1",
+   "E2"
+  ],
+  "id": "10.1093/qje/qjt032",
+  "title": "The Global Decline of the Labor Share",
+  "authors": "Loukas Karabarbounis; Brent Neiman",
+  "year": 2013,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Global labour share fell about 5 pp since 1980, half explained by cheaper investment goods with capital-labour elasticity above one; the pre-AI baseline for factor shares."
+ },
+ {
+  "themes": [
+   "E1",
+   "E2"
+  ],
+  "id": "10.1093/qje/qjaa004",
+  "title": "The Fall of the Labor Share and the Rise of Superstar Firms",
+  "authors": "David Autor; David Dorn; Lawrence F. Katz; Christina Patterson; John Van Reenen",
+  "year": 2020,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "The labour-share decline is driven by reallocation toward high-markup, low-labour-share superstar firms, a concentration channel AI may amplify."
+ },
+ {
+  "themes": [
+   "E1",
+   "E2"
+  ],
+  "id": "10.1257/mac.20160164",
+  "title": "The Rise of the Machines: Automation, Horizontal Innovation, and Income Inequality",
+  "authors": "David Hémous; Morten Olsen",
+  "year": 2022,
+  "priority": "important",
+  "kind": "theory",
+  "note": "Endogenous growth with automation and new-product innovation: an automation phase lowers the labour share and raises skill premia, before new-task creation catches up."
+ },
+ {
+  "themes": [
+   "E1"
+  ],
+  "id": "10.3386/w28453",
+  "title": "Artificial Intelligence, Globalization, and Strategies for Economic Development",
+  "authors": "Anton Korinek; Joseph E. Stiglitz",
+  "year": 2021,
+  "priority": "core",
+  "kind": "theory",
+  "note": "Labour-saving AI erodes developing countries' comparative advantage in cheap labour and shifts rents to innovators in advanced economies, threatening convergence."
+ },
+ {
+  "themes": [
+   "E1"
+  ],
+  "id": "10.1016/j.jmoneco.2022.01.004",
+  "title": "Will the AI revolution cause a great divergence?",
+  "authors": "Cristian Alonso; Andrew Berg; Siddharth Kothari; Chris Papageorgiou; Sidra Rehman",
+  "year": 2022,
+  "priority": "core",
+  "kind": "theory",
+  "note": "Two-country model with robots as close labour substitutes: robot productivity gains drive divergence and can permanently lower developing-country GDP via terms of trade."
+ },
+ {
+  "themes": [
+   "E1"
+  ],
+  "id": "10.2307/2118405",
+  "title": "Population Growth and Technological Change: One Million B.C. to 1990",
+  "authors": "Michael Kremer",
+  "year": 1993,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Long-run growth rate rose with population because people produce ideas; the feedback loop that explosive-growth models reopen when AI can be reproduced like capital."
+ },
+ {
+  "themes": [
+   "E1"
+  ],
+  "id": "10.1016/j.joule.2023.09.004",
+  "title": "The growing energy footprint of artificial intelligence",
+  "authors": "Alex de Vries",
+  "year": 2023,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Supply-chain-based estimate of AI electricity demand (up to 85-134 TWh a year by 2027), an input for energy constraints on AI scaling."
+ },
+ {
+  "themes": [
+   "E1"
+  ],
+  "id": "arXiv:2603.26678",
+  "title": "Power Couple? AI Growth and Renewable Energy Investment",
+  "authors": "Luyi Gui; Tinglong Dai",
+  "year": 2026,
+  "priority": "frontier",
+  "kind": "theory",
+  "note": "Model of endogenous AI development and renewable investment: energy costs discipline AI capability only under diminishing returns; otherwise compute growth can lock in carbon."
+ },
+ {
+  "themes": [
+   "E1"
+  ],
+  "id": "arXiv:2606.00811",
+  "title": "Certificates without Electrons? Theory and Evidence on Impacts from AI-Driven Power Demand",
+  "authors": "Dana Golden; Aruna Balasubramanian; Niranjan Balasubramanian",
+  "year": 2026,
+  "priority": "frontier",
+  "kind": "empirical",
+  "note": "Data-centre demand raises fossil generation, wholesale prices (up to 25% in treated PJM zones) and outages: local evidence that power is a binding input."
+ },
+ {
+  "themes": [
+   "E1",
+   "E3"
+  ],
+  "id": "10.1016/j.jfineco.2023.103745",
+  "title": "Artificial intelligence, firm growth, and product innovation",
+  "authors": "Tania Babina; Anastassia Fedyk; Alex He; James Hodson",
+  "year": 2024,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "AI investment (measured from employee resumes) raises firm sales and employment growth via product innovation and is concentrated in large firms, raising industry concentration."
+ },
+ {
+  "themes": [
+   "E1"
+  ],
+  "id": "10.1093/qje/qjad055",
+  "title": "Machine Learning as a Tool for Hypothesis Generation",
+  "authors": "Jens Ludwig; Sendhil Mullainathan",
+  "year": 2024,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "A procedure that uses ML to generate interpretable new hypotheses (judges' decisions and mugshots), a concrete case of AI as a method of invention with a human in the interpretive loop."
+ },
+ {
+  "themes": [
+   "E1"
+  ],
+  "id": "10.1086/723631",
+  "title": "Recipes and Economic Growth: A Combinatorial March Down an Exponential Tail",
+  "authors": "Charles I. Jones",
+  "year": 2023,
+  "priority": "important",
+  "kind": "theory",
+  "note": "Combinatorial idea production with thin-tailed idea quality yields only exponential, not explosive, growth; a formal limit on recombinant-AI growth optimism."
+ },
+ {
+  "themes": [
+   "E1"
+  ],
+  "id": "10.1146/annurev-economics-080521-012458",
+  "title": "The Past and Future of Economic Growth: A Semi-Endogenous Perspective",
+  "authors": "Charles I. Jones",
+  "year": 2022,
+  "priority": "important",
+  "kind": "survey",
+  "note": "Semi-endogenous framework: growth comes from growth in researchers, so slowing population caps growth unless AI substitutes for researchers."
+ },
+ {
+  "themes": [
+   "E2",
+   "E5"
+  ],
+  "id": "10.3386/w34854",
+  "title": "Building Pro-Worker Artificial Intelligence",
+  "authors": "Daron Acemoglu; David Autor; Simon Johnson",
+  "year": 2026,
+  "priority": "important",
+  "kind": "theory",
+  "note": "Typology of AI change (labour-augmenting, capital-augmenting, automating, expertise-levelling, new-task-creating) and its factor-share effects; argues direction of AI is a choice."
+ }
+]

@@ -1,0 +1,32 @@
+---
+id: models-lean-towards-the-typical
+title: Models lean towards the typical†
+source: capability
+---
+A language model learns the whole spread of human text, but to write well it is made to cut off the unreliable tail of that spread, and preference training then pushes it towards answers most raters like. So its output is more typical than people's, and different models resemble one another. Where value lies in surprise, as in poetry, design, research and strategy, the prize is the unexpected choice that, once seen, feels right; wider sampling gives the unexpected, not the right. Quality is not the issue: models trained on one author's works now write prose that expert readers prefer. Range is. And as the typical gets cheap, its value falls, so value moves towards what models are least drawn to. Where the standard answer is what is wanted, this limit does not apply. This entry covers the narrow range of one model's output, not what the economy loses when all firms use such models.
+
+## Example
+
+Asked a thousand times for a joke in 2023, ChatGPT gave 1,008 jokes, of which 917 were variants of the same 25, all of them existing jokes; the top four alone, led by the scarecrow “outstanding in his field”, made up about half [@jentzsch2023chatgpt].
+
+Teaching materials show the same pull. Asked directly for maths problems, models made 81% of them computation tasks, against about 49% of problems written by people; in feedback on student essays, corrections made up 56% of model comments against 25% of human ones, while problems and comments that ask students to connect or evaluate ideas, already uncommon, became rarer still. Overall the model outputs were 78% more similar lexically and 51% more similar semantically than the human-written ones [@tan2026llms].
+
+## Tests
+
+1. **not met** † On diversity benchmarks such as NoveltyBench and Infinity-Chat, default model outputs (no special prompting) match the diversity of a comparable human population.
+   - Evidence: At default settings all 20 models tested were significantly less diverse than human writers on NoveltyBench [@zhang2025noveltybench]; in teaching tasks model outputs were 78% more similar lexically and 51% more semantically than human-written ones [@tan2026llms]; on creativity tests models' responses are far more alike than people's [@wenger2026large]; and in 79% of cases a model's answers to one open query exceed 0.8 average similarity [@jiang2025artificial]. Parity came only with special prompting.
+   - Basis: At default settings 20 models are significantly less diverse than human writers on NoveltyBench and responses across models are more similar than human ones; parity only with special prompting, which the test excludes. In teaching tasks, model outputs are 78% more lexically and 51% more semantically similar than human-authored ones (Tan et al., p. 1).
+   - Sources: @zhang2025noveltybench, @wenger2026large, @jiang2025artificial, @tan2026llms
+2. **untested** In blind judging by experts, not only lay readers, AI work wins juried prizes or top placements where novelty is the criterion (literary, design or research awards), at a rate comparable to human entrants.
+   - Basis: No study of juried prizes judged on novelty exists; lay readers preferred AI poems and experts preferred style-imitating prose, which concern quality, not novelty, while lu2024ai finds AI text less original. The nearest case, a fully AI-generated paper scoring above the average acceptance threshold at a workshop with a 70% acceptance rate (Lu et al., pp. 1, 3), is a pass, not a prize for novelty.
+   - Sources: @porter2024ai, @chakrabarty2025readers, @lu2024ai, @lu2026towards
+3. **not met** † AI-proposed research ideas keep their novelty advantage after they are carried out, judged blind by experts.
+   - Evidence: In the one study that carried ideas out, AI-proposed research ideas, rated more novel than experts' beforehand, lost that edge once executed and scored no higher than the experts' [@si2025ideation].
+   - Basis: In the one execution study, AI ideas lost their novelty edge once carried out and scored no higher than experts'.
+   - Sources: @si2025ideation
+
+## Research so far
+
+At default settings, models are less diverse than people, but much of the gap can be prompted away. NoveltyBench finds that 20 leading models produce significantly less diversity than human writers, and larger models in a family are often less diverse. Yet asking a model to regenerate with its earlier answers in view lets Claude 3 Opus, GPT-4o and Gemini 2.0 Pro roughly match the diversity of human writers [@zhang2025noveltybench]. Verbalized sampling raises the diversity of creative writing 1.6–2.1-fold and recovers 66.8% of the base model's diversity, which locates part of the collapse in alignment data that favour typical text [@zhang2025verbalized]. Responses of a model to the same open-ended query are similar: in 79% of cases, their average pairwise similarity exceeds 0.8 [@jiang2025artificial]. A reanalysis finds that much of this similarity also appears between responses that express different ideas, which weakens the “hivemind” reading [@schaeffer2026strong]. On standard creativity tests, models match humans individually, but their responses are far more similar to each other than human responses are [@wenger2026large]. Professional authors' text is on average 66.2% more original, by a measure of reuse of existing text, than that of language models, and prompting for creativity did not close that gap [@lu2024ai]. In the teaching tasks of the example, prompting for diversity changed mainly surface features [@tan2026llms].
+
+The strongest counter-evidence concerns audiences. Lay readers could not tell AI poems from those of canonical poets and rated the AI poems more favourably [@porter2024ai]. Research ideas from models were rated more novel than experts' ideas, but they lost that edge once carried out [@si2025ideation]. Without special prompting, the first criterion is not met; with prompting it is met in part. No study has tested the second, on juried novelty. The nearest case is a fully AI-generated paper that scored above the average acceptance threshold at a machine learning workshop that accepted 70% of submissions, a pass rather than a prize [@lu2026towards]. The third has failed in the one execution study so far. That value moves to the improbable as the probable gets cheap is an economic claim. No study measures it directly.

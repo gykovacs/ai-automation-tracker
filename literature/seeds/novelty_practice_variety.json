@@ -1,0 +1,585 @@
+[
+ {
+  "themes": [
+   "E9",
+   "E4"
+  ],
+  "id": "arXiv:2601.07573",
+  "title": "A Model of Artificial Jagged Intelligence",
+  "authors": "Gans",
+  "year": 2026,
+  "priority": "core",
+  "kind": "theory",
+  "note": "Closest formal pre-emption of idea 1: users need LOCAL (task-specific) reliability, see only global signals, and must learn a reliability map by experience (Thm 3: roughly t >~ sigma^2 gamma_t / eps evaluations); but learning is per user, stationary, with no pooling, specialists, concentration or drift."
+ },
+ {
+  "themes": [
+   "E9",
+   "E2"
+  ],
+  "id": "arXiv:2603.00932",
+  "title": "No Last Mile: A Theory of the Human Data Market",
+  "authors": "Ansari; Esposito; Fitoussy; Zhang",
+  "year": 2026,
+  "priority": "core",
+  "kind": "theory",
+  "note": "Evaluation/auditing builds a reusable 'capability stock' that lets AI be used at high confidence on more task families and DEPRECIATES as tasks drift, giving a positive long-run labour share; pre-empts the drift-decay part of idea 1 and the 'more task families need more evaluation' part of idea 2, but no volume/certification statistics or market structure."
+ },
+ {
+  "themes": [
+   "E9",
+   "E7"
+  ],
+  "id": "arXiv:2605.11209",
+  "title": "Measuring Five-Nines Reliability: Sample-Efficient LLM Evaluation in Saturated Benchmarks",
+  "authors": "Kim; Gu; Tiwari; Kolter",
+  "year": 2026,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "States that certifying rare LLM failure rates with tight bounds needs prohibitive inference volume, then cuts it (up to ~156x) by exploiting clustered failures; the statistical premise of idea 1 and its main technical opponent (importance sampling lowers the volume needed)."
+ },
+ {
+  "themes": [
+   "E9",
+   "E7"
+  ],
+  "id": "arXiv:2505.03814",
+  "title": "Cer-Eval: Certifiable and Cost-Efficient Evaluation Framework for LLMs",
+  "authors": "Wang; Chen; Li; Xu",
+  "year": 2025,
+  "priority": "important",
+  "kind": "theory",
+  "note": "Defines 'test sample complexity' for certifiable LLM evaluation with tight bounds; the ML-side formalisation of 'certification needs volume' per task, without the economics."
+ },
+ {
+  "themes": [
+   "E9",
+   "E7"
+  ],
+  "id": "arXiv:2609.34320",
+  "title": "Certified Selective Automation of LLM Agent Evaluation",
+  "authors": "Gan; Liang; Zhang; Ni",
+  "year": 2026,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Certificates for the error rate of auto-decided items break under task clustering; cluster-valid finite-sample certificates 'certify nothing at realistic task counts': direct evidence that per-task certification is volume-hungry."
+ },
+ {
+  "themes": [
+   "E9",
+   "E7"
+  ],
+  "id": "arXiv:2609.17708",
+  "title": "Confidence Comes from Experience: Experiential Confidence Estimation from Reasoning to Agents",
+  "authors": "Zhang; Zhu; Li; Chen; Kumaran; Collier",
+  "year": 2026,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Argues the current inference is not a sufficient basis for confidence and estimates confidence from a record of the model's own graded past episodes on similar tasks; an engineering version of 'knowing your task-specific error rate needs a track record' that drives ship/escalate decisions."
+ },
+ {
+  "themes": [
+   "E9",
+   "E7"
+  ],
+  "id": "arXiv:2602.16666",
+  "title": "Towards a Science of AI Agent Reliability",
+  "authors": "Rabanser; Kapoor; Kirgis; Liu; Utpala; Narayanan",
+  "year": 2026,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Twelve reliability metrics (consistency, robustness, predictability, safety) from safety-critical engineering; capability gains bought little reliability, supporting the 'doing is cheap, knowing reliability is not' gap."
+ },
+ {
+  "themes": [
+   "E9",
+   "E7"
+  ],
+  "id": "arXiv:2104.13621",
+  "title": "MLDemon: Deployment Monitoring for Machine Learning Systems",
+  "authors": "Ginart; Zhang; Zou",
+  "year": 2021,
+  "priority": "important",
+  "kind": "theory",
+  "note": "Label-budgeted monitoring of a deployed model's accuracy under drift with minimax guarantees; the ML formalisation of 'useful volume is a recent window' in idea 1."
+ },
+ {
+  "themes": [
+   "E9",
+   "E7"
+  ],
+  "id": "10.1126/science.adi6000",
+  "title": "Prediction-powered inference",
+  "authors": "Angelopoulos; Bates; Fannjiang; Jordan; Zrnic",
+  "year": 2023,
+  "priority": "important",
+  "kind": "theory",
+  "note": "Opponent to idea 1: AI predictions plus a small labelled set give valid inference with fewer labels, lowering the volume needed to certify an error rate (gain bounded by predictor quality)."
+ },
+ {
+  "themes": [
+   "E9",
+   "E6"
+  ],
+  "id": "arXiv:2609.21325",
+  "title": "LEGIT: Credentialing Protocol for Trustworthy AI Agent Marketplaces",
+  "authors": "Drew; Zhou",
+  "year": 2026,
+  "priority": "important",
+  "kind": "theory",
+  "note": "Certification bound to agent configuration x task domain plus a reputation layer of past task outcomes; the market-design counterpart of per-task track records (no volume-concentration result)."
+ },
+ {
+  "themes": [
+   "E9",
+   "E5"
+  ],
+  "id": "arXiv:2606.05449",
+  "title": "Insurance of Agentic AI",
+  "authors": "Zhu",
+  "year": 2026,
+  "priority": "frontier",
+  "kind": "survey",
+  "note": "Notes the absence of actuarial loss history for agentic AI and that vendor evaluations are not loss experience; insurers as the natural buyers of volume-based certification."
+ },
+ {
+  "themes": [
+   "E9",
+   "E7"
+  ],
+  "id": "arXiv:2610.05547",
+  "title": "More Claims, Less Evidence: Bounded Verification of AI-Generated Digital Knowledge Artifacts",
+  "authors": "Banka; Chudziak",
+  "year": 2026,
+  "priority": "frontier",
+  "kind": "theory",
+  "note": "Bayesian model: under fixed verification capacity the evidential value of a pass falls as AI artifacts grow; close cousin of idea 2's 'abundance raises the verification burden'."
+ },
+ {
+  "themes": [
+   "E9",
+   "E3"
+  ],
+  "id": "arXiv:2510.08337",
+  "title": "AI as a Centripetal Technology: Price Compression, Homogenization, and Entry",
+  "authors": "Turegeldinova; Amralinova; Fodor; Eraliyeva; Dayou; Joldassov",
+  "year": 2025,
+  "priority": "important",
+  "kind": "theory",
+  "note": "Opposite prediction to idea 2: AI pulls products toward a shared template (less variety) and raises concentration; must be reconciled with 'AI makes bespoke variants cheap'."
+ },
+ {
+  "themes": [
+   "E9",
+   "E4"
+  ],
+  "id": "10.1126/sciadv.adn5290",
+  "title": "Generative AI enhances individual creativity but reduces the collective diversity of novel content",
+  "authors": "Doshi; Hauser",
+  "year": 2024,
+  "priority": "frontier",
+  "kind": "empirical",
+  "note": "Experimental evidence that AI-assisted output is more homogeneous collectively: a counterweight to the claim that AI raises effective variety."
+ },
+ {
+  "themes": [
+   "E9",
+   "E2"
+  ],
+  "id": "arXiv:2610.30916",
+  "title": "When Code Gets Cheap, Evaluation Gets Scarce: An Experience Report on AI-Assisted Agile Software Engineering",
+  "authors": "Weber; Zimmermann; Franceschetti",
+  "year": 2026,
+  "priority": "frontier",
+  "kind": "empirical",
+  "note": "Case evidence that code became abundant while knowing whether output is correct and fits the need remained necessary at every iteration; illustrates ideas 1-2 in software."
+ },
+ {
+  "themes": [
+   "E9",
+   "E3"
+  ],
+  "id": "10.3386/w33139",
+  "title": "Concentrating Intelligence: Scaling and Market Structure in Artificial Intelligence",
+  "authors": "Korinek; Vipra",
+  "year": 2024,
+  "priority": "important",
+  "kind": "theory",
+  "note": "Scale and scope economies in foundation models drive concentration; idea 1 adds a different scale economy (certification of task-specific reliability) that operates at the application/specialist layer."
+ },
+ {
+  "themes": [
+   "E9",
+   "E3"
+  ],
+  "id": "10.1111/1756-2171.12453",
+  "title": "Data-enabled learning, network effects, and competitive advantage",
+  "authors": "Hagiu; Wright",
+  "year": 2023,
+  "priority": "core",
+  "kind": "theory",
+  "note": "IO model where firms improve products by learning from customer data volume; across-user learning gives (weak, saturating) data network effects; the closest IO template for 'volume -> known reliability -> concentration', but about quality improvement, not certification."
+ },
+ {
+  "theme": "E9",
+  "id": "10.1086/257075",
+  "title": "The Division of Labor is Limited by the Extent of the Market",
+  "authors": "Stigler",
+  "year": 1951,
+  "priority": "core",
+  "kind": "theory",
+  "note": "Classic statement that specialization needs market volume; idea 1 is a version where the volume is needed to certify reliability, not to cover a fixed cost of skill."
+ },
+ {
+  "theme": "E9",
+  "id": "10.2307/2118383",
+  "title": "The Division of Labor, Coordination Costs, and Knowledge",
+  "authors": "Becker; Murphy",
+  "year": 1992,
+  "priority": "important",
+  "kind": "theory",
+  "note": "Specialization limited by coordination costs and the stock of knowledge rather than market extent; the frame Garicano-style arguments use when AI lowers knowledge costs."
+ },
+ {
+  "theme": "E9",
+  "id": "10.1086/298003",
+  "title": "Specialization and Human Capital",
+  "authors": "Rosen",
+  "year": 1983,
+  "priority": "important",
+  "kind": "theory",
+  "note": "Increasing returns to utilisation of fixed human-capital investments drive specialization; the mechanism AI is said to erode (fixed cost of learning falls) and that certification volume would restore."
+ },
+ {
+  "theme": "E9",
+  "id": "10.1257/jep.26.3.203",
+  "title": "The Relationship between Unit Cost and Cumulative Quantity and the Evidence for Organizational Learning-by-Doing",
+  "authors": "Thompson",
+  "year": 2012,
+  "priority": "important",
+  "kind": "survey",
+  "note": "Critical survey of learning-curve evidence (identification problems, forgetting); needed to avoid over-claiming volume effects in idea 4."
+ },
+ {
+  "theme": "E9",
+  "id": "10.1287/mnsc.36.2.140",
+  "title": "The Persistence and Transfer of Learning in Industrial Settings",
+  "authors": "Argote; Beckman; Epple",
+  "year": 1990,
+  "priority": "core",
+  "kind": "empirical",
+  "note": "Organisational knowledge depreciates fast (Liberty ships); the empirical anchor for 'only a recent window of experience counts' under drift."
+ },
+ {
+  "theme": "E9",
+  "id": "10.1257/aer.90.4.1034",
+  "title": "Learning and Forgetting: The Dynamics of Aircraft Production",
+  "authors": "Benkard",
+  "year": 2000,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Structural estimate of learning with forgetting (L-1011); quantitative template for an experience stock that decays."
+ },
+ {
+  "theme": "E9",
+  "id": "10.1287/mnsc.41.11.1750",
+  "title": "The Acquisition, Transfer, and Depreciation of Knowledge in Service Organizations: Productivity in Franchises",
+  "authors": "Darr; Argote; Epple",
+  "year": 1995,
+  "priority": "frontier",
+  "kind": "empirical",
+  "note": "Knowledge depreciation and transfer across same-franchisee stores: experience can be pooled within an organisation, which is the basis for specialists pooling certification volume."
+ },
+ {
+  "theme": "E9",
+  "id": "10.1287/mnsc.1110.1482",
+  "title": "Specialization and Variety in Repetitive Tasks: Evidence from a Japanese Bank",
+  "authors": "Staats; Gino",
+  "year": 2012,
+  "priority": "core",
+  "kind": "empirical",
+  "note": "Within-day specialization raises productivity while cross-day variety helps; the canonical OM evidence on specialization vs variety that idea 2/4 must cite."
+ },
+ {
+  "theme": "E9",
+  "id": "10.1287/msom.1120.0385",
+  "title": "Accumulating a Portfolio of Experience: The Effect of Focal and Related Experience on Surgeon Performance",
+  "authors": "KC; Staats",
+  "year": 2012,
+  "priority": "core",
+  "kind": "empirical",
+  "note": "Focal (same-procedure) experience lowers surgical time more than related experience; quantifies how experience on a variant transfers to neighbours, i.e. how much variety dilutes useful volume."
+ },
+ {
+  "theme": "E9",
+  "id": "10.1287/mnsc.2016.2721",
+  "title": "Variety and Experience: Learning and Forgetting in the Use of Surgical Devices",
+  "authors": "Ramdas; Saleh; Stern; Liu",
+  "year": 2018,
+  "priority": "core",
+  "kind": "empirical",
+  "note": "Surgeons using many device variants learn less and forget more; the closest empirical pre-emption of idea 2's 'V variants each get N/V attempts' mechanism (human side)."
+ },
+ {
+  "theme": "E9",
+  "id": "10.1287/mnsc.2015.2352",
+  "title": "Learning by Doing in Multiproduct Manufacturing: Variety, Customizations, and Overlapping Product Generations",
+  "authors": "Egelman; Epple; Argote; Fuchs",
+  "year": 2017,
+  "priority": "core",
+  "kind": "empirical",
+  "note": "Buyer-specific customizations hurt productivity and knowledge does not transfer across product families; direct evidence that customization (what AI makes cheap) fragments learning."
+ },
+ {
+  "theme": "E9",
+  "id": "10.1287/mnsc.1090.1057",
+  "title": "A Matter of Balance: Specialization, Task Variety, and Individual Learning in a Software Maintenance Environment",
+  "authors": "Narayanan; Balasubramanian; Swaminathan",
+  "year": 2009,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Inverted-U effect of task variety on individual learning in software maintenance; variety helps up to a point, a nuance idea 2 must respect."
+ },
+ {
+  "theme": "E9",
+  "id": "10.1287/mnsc.45.6.771",
+  "title": "The Impact of Product Variety on Automobile Assembly Operations: Empirical Evidence and Simulation Analysis",
+  "authors": "Fisher; Ittner",
+  "year": 1999,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Option-content variability raises labour, rework and inventory; the operations cost of variety that sellers may not internalise."
+ },
+ {
+  "theme": "E9",
+  "id": "10.1287/mnsc.1050.0464",
+  "title": "The Firm Specificity of Individual Performance: Evidence from Cardiac Surgery",
+  "authors": "Huckman; Pisano",
+  "year": 2006,
+  "priority": "core",
+  "kind": "empirical",
+  "note": "Surgeon outcomes improve with volume at a given hospital but not at others: experience is context-specific, the analogue of task/context-specific error rates in idea 1."
+ },
+ {
+  "theme": "E9",
+  "id": "10.1056/NEJMsa035205",
+  "title": "Surgeon Volume and Operative Mortality in the United States",
+  "authors": "Birkmeyer; Stukel; Siewers; Goodney; Wennberg; Lucas",
+  "year": 2003,
+  "priority": "core",
+  "kind": "empirical",
+  "note": "Surgeon volume inversely related to operative mortality, partly explaining hospital-volume effects; the empirical core of the appendectomy example in idea 4."
+ },
+ {
+  "theme": "E9",
+  "id": "10.7326/0003-4819-137-6-200209170-00012",
+  "title": "Is Volume Related to Outcome in Health Care? A Systematic Review and Methodologic Critique of the Literature",
+  "authors": "Halm; Lee; Chassin",
+  "year": 2002,
+  "priority": "important",
+  "kind": "survey",
+  "note": "Systematic review: volume-outcome effects real but heterogeneous across procedures and methodologically fragile; needed to calibrate idea 4."
+ },
+ {
+  "theme": "E9",
+  "id": "10.1257/000282805774670329",
+  "title": "The Volume-Outcome Effect, Scale Economies, and Learning-by-Doing",
+  "authors": "Gaynor; Seider; Vogt",
+  "year": 2005,
+  "priority": "core",
+  "kind": "empirical",
+  "note": "Separates practice-makes-perfect from selective referral in CABG volume-outcome; the identification issue any 'volume certifies quality' claim faces."
+ },
+ {
+  "themes": [
+   "E9",
+   "E2"
+  ],
+  "id": "10.1177/0001839217751692",
+  "title": "Shadow Learning: Building Robotic Surgical Skill When Approved Means Fail",
+  "authors": "Beane",
+  "year": 2019,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Robotic surgery cut residents' hands-on practice; skill came from illicit 'shadow learning'; technology that removes practice volume erodes the expertise pipeline (idea 4)."
+ },
+ {
+  "themes": [
+   "E9",
+   "E2"
+  ],
+  "id": "10.3386/w32140",
+  "title": "Applying AI to Rebuild Middle Class Jobs",
+  "authors": "Autor",
+  "year": 2024,
+  "priority": "important",
+  "kind": "theory",
+  "note": "Opponent for idea 4: AI can let less-elite workers with foundational training do expert decision tasks, i.e. AI substitutes for accumulated expertise."
+ },
+ {
+  "themes": [
+   "E9",
+   "E4"
+  ],
+  "id": "10.1073/pnas.2422633122",
+  "title": "Generative AI without guardrails can harm learning: Evidence from high school mathematics",
+  "authors": "Bastani; Bastani; Sungu; Ge; Kabakci; Mariman",
+  "year": 2025,
+  "priority": "frontier",
+  "kind": "empirical",
+  "note": "AI raised practice performance but lowered later unaided performance: AI-assisted repetitions are not the same as practice volume (idea 4)."
+ },
+ {
+  "theme": "E9",
+  "id": "10.1001/jama.1983.03330370053031",
+  "title": "If Nothing Goes Wrong, Is Everything All Right? Interpreting Zero Numerators",
+  "authors": "Hanley; Lippman-Hand",
+  "year": 1983,
+  "priority": "core",
+  "kind": "theory",
+  "note": "Source of the 'rule of three' (0 failures in n gives 95% upper bound ~3/n) used in idea 1."
+ },
+ {
+  "themes": [
+   "E9",
+   "E7"
+  ],
+  "id": "10.1109/32.210303",
+  "title": "The infeasibility of quantifying the reliability of life-critical real-time software",
+  "authors": "Butler; Finelli",
+  "year": 1993,
+  "priority": "core",
+  "kind": "theory",
+  "note": "Statistical testing cannot certify ultra-high reliability in feasible time; the reliability-engineering pre-emption of 'certification needs volume' (single system, no market structure)."
+ },
+ {
+  "themes": [
+   "E9",
+   "E5"
+  ],
+  "id": "10.1016/j.tra.2016.09.010",
+  "title": "Driving to safety: How many miles of driving would it take to demonstrate autonomous vehicle reliability?",
+  "authors": "Kalra; Paddock",
+  "year": 2016,
+  "priority": "core",
+  "kind": "empirical",
+  "note": "Hundreds of millions to billions of miles needed to certify AV fatality rates statistically; the best-known AI case of certification-by-volume, implying only high-volume fleets can certify."
+ },
+ {
+  "themes": [
+   "E9",
+   "E3"
+  ],
+  "id": "10.1257/jel.48.4.935",
+  "title": "Quality Disclosure and Certification: Theory and Practice",
+  "authors": "Dranove; Jin",
+  "year": 2010,
+  "priority": "core",
+  "kind": "survey",
+  "note": "Survey of certification and disclosure economics; the IO home for idea 1 (who certifies, at what cost, with what market power)."
+ },
+ {
+  "themes": [
+   "E9",
+   "E3"
+  ],
+  "id": "10.2307/2556078",
+  "title": "Information Revelation and Certification Intermediaries",
+  "authors": "Lizzeri",
+  "year": 1999,
+  "priority": "important",
+  "kind": "theory",
+  "note": "A monopoly certifier reveals little and captures rents; relevant if certification economies of scale concentrate certifying in few AI specialists."
+ },
+ {
+  "themes": [
+   "E9",
+   "E5"
+  ],
+  "id": "10.2307/2297319",
+  "title": "Product Selection, Fixed Costs, and Monopolistic Competition",
+  "authors": "Spence",
+  "year": 1976,
+  "priority": "important",
+  "kind": "theory",
+  "note": "Market provision of variety can be too much or too little; the formal base for idea 2's possible market failure in variety."
+ },
+ {
+  "themes": [
+   "E9",
+   "E5"
+  ],
+  "id": "10.2307/2555627",
+  "title": "Free Entry and Social Inefficiency",
+  "authors": "Mankiw; Whinston",
+  "year": 1986,
+  "priority": "important",
+  "kind": "theory",
+  "note": "Business stealing makes free entry excessive; with an added uninternalised certification/adaptation cost per variant, idea 2's over-variety follows a similar logic."
+ },
+ {
+  "themes": [
+   "E9",
+   "E5"
+  ],
+  "id": "10.2307/2555589",
+  "title": "Standardization, Compatibility, and Innovation",
+  "authors": "Farrell; Saloner",
+  "year": 1985,
+  "priority": "important",
+  "kind": "theory",
+  "note": "Standardization economics (excess inertia vs momentum); the remedy side of idea 2."
+ },
+ {
+  "themes": [
+   "E9",
+   "E3"
+  ],
+  "id": "10.1287/mnsc.49.11.1580.20580",
+  "title": "Consumer Surplus in the Digital Economy: Estimating the Value of Increased Product Variety at Online Booksellers",
+  "authors": "Brynjolfsson; Hu; Smith",
+  "year": 2003,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Opponent to idea 2: gains from variety in the long tail are large (7-10x the gains from lower prices); variety's verification cost must be set against this."
+ },
+ {
+  "themes": [
+   "E9",
+   "E4"
+  ],
+  "id": "10.1086/651235",
+  "title": "Can There Ever Be Too Many Options? A Meta-Analytic Review of Choice Overload",
+  "authors": "Scheibehenne; Greifeneder; Todd",
+  "year": 2010,
+  "priority": "frontier",
+  "kind": "survey",
+  "note": "Meta-analysis finds mean choice-overload effect near zero with high heterogeneity; cautions against resting idea 2 on choice overload rather than on certification statistics."
+ },
+ {
+  "themes": [
+   "E9",
+   "E1"
+  ],
+  "id": "arXiv:2501.16548",
+  "title": "From Efficiency Gains to Rebound Effects: The Problem of Jevons' Paradox in AI's Polarized Environmental Debate",
+  "authors": "Luccioni; Strubell; Crawford",
+  "year": 2025,
+  "priority": "core",
+  "kind": "survey",
+  "note": "Pre-empts the rebound part of idea 3: AI efficiency gains spur more consumption (direct, economic and societal rebound)."
+ },
+ {
+  "themes": [
+   "E9",
+   "E1"
+  ],
+  "id": "arXiv:2311.16863",
+  "title": "Power Hungry Processing: Watts Driving the Cost of AI Deployment?",
+  "authors": "Luccioni; Jernite; Strubell",
+  "year": 2023,
+  "priority": "core",
+  "kind": "empirical",
+  "note": "General-purpose generative models cost orders of magnitude more energy per inference than task-specific models; the measured energy case for standardised specialist provision in idea 3."
+ }
+]

@@ -1,0 +1,349 @@
+[
+ {
+  "id": "arxiv:2605.27485",
+  "title": "Automating Formal Verification with Agent-Guided Tree Search",
+  "authors": "Yao",
+  "year": 2026,
+  "themes": [
+   "verification"
+  ],
+  "priority": "important",
+  "kind": "empirical",
+  "oa_pdf": "https://arxiv.org/pdf/2605.27485",
+  "note": "Thesis: GPT-5.4 agent loop with mathlib search reaches 95.0% on a curated 423-spec Lean subset of the vericoding benchmark at K=50 (pp. 39-41); contamination possible (p. 64); nothing on Verus. 'Verification needs an independent anchor' test 3.",
+  "bibkey": "yao2026automating"
+ },
+ {
+  "id": "arxiv:2606.31002",
+  "title": "Beyond Compilation: Evaluating Faithful Natural-Language-to-Lean Statement Formalization",
+  "authors": "Zhang; Gallardo Candela; Murthy; Xie; Wang; Raissi",
+  "year": 2026,
+  "themes": [
+   "verification"
+  ],
+  "priority": "important",
+  "kind": "empirical",
+  "oa_pdf": "https://arxiv.org/pdf/2606.31002",
+  "note": "v5: tool agent compiles 87.2% of 227 statements, 57.7% accepted as faithful (p. 5); GPT-6 Astra and Claude Opus 5.5 83.3% accepted by an LLM judge, accepted outputs not reviewed (sec. 4.3, p. 8). 'Verification needs an independent anchor' test 3.",
+  "bibkey": "zhang2026beyond"
+ },
+ {
+  "id": "url:https://epoch.ai/data-insights/self-reported-gpqa",
+  "title": "AI developers accurately report GPQA Diamond scores for recent models",
+  "authors": "Lee; Edelman",
+  "year": 2025,
+  "themes": [
+   "verification",
+   "econ-practice"
+  ],
+  "priority": "important",
+  "kind": "empirical",
+  "oa_pdf": null,
+  "note": "Epoch AI, 19 Sep 2025: 8 sold models from 8 developers, self-reports within -2.7 to +2.8 points of Epoch runs, p 0.32-0.95, margin about 4-6 points; public benchmark, one model per lab. Counter-work for 'Capability claims come from those who need them believed' test 1.",
+  "bibkey": "lee2025ai"
+ },
+ {
+  "id": "url:https://drive.google.com/file/d/1_u30ecKI2NnLjyE7fbSLbcpKF-njASfb/view",
+  "title": "Adversarial Hiring",
+  "authors": "Ramani; Zhang",
+  "year": 2026,
+  "themes": [
+   "econ-labor"
+  ],
+  "priority": "important",
+  "kind": "empirical",
+  "oa_pdf": null,
+  "note": "MIT job-market paper, 7 Dec 2026: AI edits cut incremental R2 of profile text by 17.5% (p. 3); entry-level defensive screening +0.28 SD, hire quality kept (promotion unchanged, retention +0.9%), hires -5.7% insignificant after correction (pp. 32-33). Nearest observed evidence for 'Cheap output stops signalling quality' test 2.",
+  "bibkey": "ramani2026adversarial"
+ },
+ {
+  "id": "url:https://eur-lex.europa.eu/eli/reg/2026/2601/oj",
+  "title": "UN Regulation No 185: Uniform provisions concerning the approval of vehicles with regard to their Automated Driving System",
+  "authors": "UNECE",
+  "year": 2026,
+  "themes": [
+   "econ-policy",
+   "verification"
+  ],
+  "priority": "important",
+  "kind": "legal",
+  "oa_pdf": null,
+  "note": "EU OJ L 2026/2601, 3 Dec 2026 (Spanish text read): extension of approval for a modification without new tests if no adverse effect (9.1(a), p. 50); credibility of virtual testing (7.2.1, pp. 24-29); assumes no on-board online learning (p. 2). Context for 'Rare failures cannot be ruled out by testing alone' test 2.",
+  "bibkey": "unece2026un"
+ },
+ {
+  "id": "url:https://www.fda.gov/media/166704/download",
+  "title": "Marketing Submission Recommendations for a Predetermined Change Control Plan for Artificial Intelligence-Enabled Device Software Functions",
+  "authors": "US Food and Drug Administration",
+  "year": 2025,
+  "themes": [
+   "econ-policy",
+   "verification"
+  ],
+  "priority": "important",
+  "kind": "legal",
+  "oa_pdf": "https://www.fda.gov/media/166704/download",
+  "note": "Guidance, 18 Aug 2025 (orig. 4 Dec 2024): modifications under an authorised PCCP without separate authorisation (p. 6); sequestered test data (p. 27), high-risk subpopulations (p. 35). Context for 'Rare failures cannot be ruled out by testing alone' test 2.",
+  "bibkey": "administration2025marketing"
+ },
+ {
+  "id": "url:https://datatracker.ietf.org/meeting/126/materials/slides-126-rasprg-ai-in-standards-participation-00",
+  "title": "Artificial Intelligence in Standards Participation: Some thoughts and some (early) tools",
+  "authors": "Nottingham",
+  "year": 2026,
+  "themes": [
+   "coordination",
+   "econ-policy"
+  ],
+  "priority": "important",
+  "kind": "news",
+  "oa_pdf": "https://datatracker.ietf.org/meeting/126/materials/slides-126-rasprg-ai-in-standards-participation-00",
+  "note": "IETF 126 Vienna slides, July 2026: groups 'flooded with AI-generated drafts', semi- to fully-autonomous bots participating (slide 4); norm 'you draft, the human sends' (slide 14). 'Standards are agreed, not generated' test 1.",
+  "bibkey": "nottingham2026artificial"
+ },
+ {
+  "id": "doi:10.1287/msom.2022.1120",
+  "title": "The Impacts of Algorithmic Work Assignment on Fairness Perceptions and Productivity: Evidence from Field Experiments",
+  "authors": "Bai; Dai; Zhang; Zhang; Hu",
+  "year": 2022,
+  "themes": [
+   "econ-labor",
+   "oversight"
+  ],
+  "priority": "important",
+  "kind": "empirical",
+  "oa_pdf": null,
+  "note": "Abstract only so far: warehouse field experiment, algorithm-assigned work rated fairer and more productive than human-assigned. Closest study for 'People follow people' test 2; PDF needed (SSRN 3550887).",
+  "bibkey": "bai2022impacts"
+ },
+ {
+  "id": "arxiv:2605.29174",
+  "title": "Paper Agents, Paper Gains: An Empirical Analysis of DeFi Investment Agents",
+  "authors": "Yu; Zhao; Sui",
+  "year": 2026,
+  "themes": [
+   "econ-agents",
+   "econ-practice"
+  ],
+  "priority": "important",
+  "kind": "empirical",
+  "oa_pdf": "https://arxiv.org/pdf/2605.29174",
+  "note": "Agent tokens >$3B combined, MC-to-AUM >10,000x for two (p. 10), -93% from highs (p. 13); treasuries +$30M while 925,323 holders lost $191.7M (p. 15); all agents run by identifiable teams or DAOs (p. 5); 3 of 10 trade pooled funds (p. 6). 'Someone must bear the risk' test 2, 'People follow people' test 3.",
+  "bibkey": "yu2026paper"
+ },
+ {
+  "id": "url:https://www.nortonrosefulbright.com/en/insights/publications/2023/05/dubai-issues-new-law-to-regulate-autonomous-vehicles",
+  "title": "Dubai issues new law to regulate autonomous vehicles",
+  "authors": "Norton Rose Fulbright",
+  "year": 2023,
+  "themes": [
+   "econ-policy"
+  ],
+  "priority": "important",
+  "kind": "legal",
+  "oa_pdf": null,
+  "note": "Law-firm summary of Dubai Law No. 9 of 2023: liability for compensation rests with the operator, causation defences kept. 'Someone must be answerable' test 3 (statute not reached).",
+  "bibkey": "fulbright2023dubai"
+ },
+ {
+  "id": "url:https://law.asia/china-autonomous-vehicle-regulations/",
+  "title": "China's Autonomous Vehicle Regulations",
+  "authors": "Zhang; Zhu; Xu",
+  "year": 2025,
+  "themes": [
+   "econ-policy"
+  ],
+  "priority": "important",
+  "kind": "legal",
+  "oa_pdf": null,
+  "note": "Fangda Partners on law.asia, 31 Jul 2025: in Shenzhen the owner or operation manager of an L4/L5 vehicle bears primary liability, with recourse against the producer (Art. 54). 'Someone must be answerable' test 3.",
+  "bibkey": "zhang2025china"
+ },
+ {
+  "id": "url:https://en.prnasia.com/releases/global/baidu-announces-first-quarter-2026-results-533381.shtml",
+  "title": "Baidu Announces First Quarter 2026 Results",
+  "authors": "Baidu",
+  "year": 2026,
+  "themes": [
+   "econ-practice"
+  ],
+  "priority": "important",
+  "kind": "news",
+  "oa_pdf": null,
+  "note": "18 May 2026: Apollo Go 3.2 million fully driverless rides in Q1 2026, weekly peak over 350,000 in March; with Q2 about 1M, the post-Wuhan fall. 'Machine errors are forgiven less' test 2.",
+  "bibkey": "baidu2026announces"
+ },
+ {
+  "id": "url:https://www.cnbc.com/2025/04/24/waymo-reports-250000-paid-robotaxi-rides-per-week-in-us.html",
+  "title": "Waymo reports 250,000 paid robotaxi rides per week in U.S.",
+  "authors": "CNBC",
+  "year": 2025,
+  "themes": [
+   "econ-practice"
+  ],
+  "priority": "important",
+  "kind": "news",
+  "oa_pdf": null,
+  "note": "24 Apr 2025, from Alphabet's Q1 earnings: more than 250,000 paid robotaxi rides per week. Baseline before the Dec 2025 recall, 'Machine errors are forgiven less' test 2.",
+  "bibkey": "cnbc2025waymo"
+ },
+ {
+  "id": "url:https://techcrunch.com/2026/03/27/waymo-skyrocketing-ridership-in-one-chart/",
+  "title": "Waymo's skyrocketing ridership in one chart",
+  "authors": "TechCrunch",
+  "year": 2026,
+  "themes": [
+   "econ-practice"
+  ],
+  "priority": "important",
+  "kind": "news",
+  "oa_pdf": null,
+  "note": "27 Mar 2026: 500,000 paid robotaxi rides a week across 10 US cities (Waymo post on X). After the Dec 2025 recall, 'Machine errors are forgiven less' test 2.",
+  "bibkey": "techcrunch2026waymo"
+ },
+ {
+  "id": "url:https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25E084-7732.pdf",
+  "title": "Waymo Part 573 Safety Recall Report 25E084",
+  "authors": "NHTSA",
+  "year": 2025,
+  "themes": [
+   "econ-policy",
+   "verification"
+  ],
+  "priority": "important",
+  "kind": "legal",
+  "oa_pdf": "https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25E084-7732.pdf",
+  "note": "Submitted 10 Dec 2025: 3,067 Waymo vehicles whose ADS could proceed past a stopped school bus; software fix deployed Nov 2025. 'Machine errors are forgiven less' test 2.",
+  "bibkey": "nhtsa2025waymo"
+ },
+ {
+  "id": "url:https://laist.com/news/transportation/dmv-suspends-waymos-from-california-freeways-citing-imminent-public-safety-hazards",
+  "title": "DMV suspends Waymos from California freeways, citing imminent public safety hazards",
+  "authors": "LAist",
+  "year": 2026,
+  "themes": [
+   "econ-policy"
+  ],
+  "priority": "important",
+  "kind": "news",
+  "oa_pdf": null,
+  "note": "17 Nov 2026: from 11 Nov the DMV restricted driverless Waymos from California freeways, 'an imminent hazard to public safety due to recurring incursions ... into active construction zones'; Waymo: no injuries or collisions. 'Machine errors are forgiven less' test 3.",
+  "bibkey": "laist2026dmv"
+ },
+ {
+  "id": "arxiv:2612.05742",
+  "title": "Second Opinions or Echoes? Measuring Shared Errors Across LLM Peer Review Stages",
+  "authors": "Wei; Ruan; Jiang; Lan; Mueller",
+  "year": 2026,
+  "themes": [
+   "verification",
+   "oversight"
+  ],
+  "priority": "important",
+  "kind": "empirical",
+  "oa_pdf": "https://arxiv.org/pdf/2612.05742",
+  "note": "1,404 submissions, 8 LLMs from 8 families: scoring-error correlation 0.36-0.62, 2-4x human reviewer pairs (p. 4, Table 12); corrected human 0.19 to 0.00, LLMs 0.34. Nearest measurement for 'Shared models fail together' test 1 (ratings, not MCQ).",
+  "bibkey": "wei2026second"
+ },
+ {
+  "id": "doi:10.5089/9798400288555.001",
+  "title": "The Labor Market Impact of Artificial Intelligence: Evidence from US Regions",
+  "authors": "Huang",
+  "year": 2024,
+  "themes": [
+   "econ-labor",
+   "econ-policy"
+  ],
+  "priority": "important",
+  "kind": "empirical",
+  "oa_pdf": "https://www.imf.org/-/media/files/publications/wp/2024/english/wpiea2024199-print-pdf.pdf",
+  "note": "IMF WP/24/199: 722 commuting zones 2010-21, +1 SD AI exposure -0.976 pp employment-to-population (pp. 14-15); losses in manufacturing and low-skill services incl. retail and food (Table 4, p. 18). 'Firms do not bear all the costs' test 2.",
+  "bibkey": "huang2024labor"
+ },
+ {
+  "id": "url:https://yh2056.github.io/jmp/AI_Labor_Region.pdf",
+  "title": "The Labor Market Impact of Artificial Intelligence: Local vs. Aggregate Effect",
+  "authors": "Huang",
+  "year": 2025,
+  "themes": [
+   "econ-labor"
+  ],
+  "priority": "important",
+  "kind": "empirical",
+  "oa_pdf": "https://yh2056.github.io/jmp/AI_Labor_Region.pdf",
+  "note": "Counter-work: GE multi-region model; one more AI adopter per 1,000 firms changes aggregate emp/pop by -0.20 to +0.15 pp (p. 35). 'Firms do not bear all the costs' test 2.",
+  "bibkey": "huang2025labor"
+ },
+ {
+  "id": "arxiv:2601.01129",
+  "title": "RovoDev Code Reviewer: A Large-Scale Online Evaluation of LLM-based Code Review Automation at Atlassian",
+  "authors": "Tantithamthavorn; Zou; Wong; Gupta; Wang; Buller; Jiang; Watson; Jeong; Chen; Wu",
+  "year": 2026,
+  "themes": [
+   "verification",
+   "econ-practice",
+   "oversight"
+  ],
+  "priority": "important",
+  "kind": "empirical",
+  "oa_pdf": "https://arxiv.org/pdf/2601.01129",
+  "note": "ICSE-SEIP 2026: 1,900+ repositories; PRs with AI comments 35.6% fewer human comments, median cycle time -30.8% (p. 7); human reviewers keep final decisions; no post-merge defect measure. 'The bottleneck moves rather than disappears' test 2.",
+  "bibkey": "tantithamthavorn2026rovodev"
+ },
+ {
+  "id": "arxiv:2506.08119",
+  "title": "SOP-Bench: Complex Industrial SOPs for Evaluating LLM Agents",
+  "authors": "Nandi; Datta; Nama; Patel; Vichare; Bhattacharya",
+  "year": 2026,
+  "themes": [
+   "econ-agents"
+  ],
+  "priority": "important",
+  "kind": "empirical",
+  "oa_pdf": "https://arxiv.org/pdf/2506.08119v2",
+  "note": "2,000+ tasks from expert-authored SOPs in 12 domains, AI-generated tools and data; best performance 57-100% by domain (p. 1); no staff baseline. 'The written process is not the real process' test 1.",
+  "bibkey": "nandi2026sop"
+ },
+ {
+  "id": "arxiv:2410.13210",
+  "title": "FaithBench: A Diverse Hallucination Benchmark for Summarization by Modern LLMs",
+  "authors": "Bao; Li; Qu; Kazi; Mendelevitch",
+  "year": 2025,
+  "themes": [
+   "verification"
+  ],
+  "priority": "important",
+  "kind": "empirical",
+  "oa_pdf": "https://arxiv.org/pdf/2410.13210",
+  "note": "Annotator Krippendorff alpha 0.748 (consistent vs unwanted, pilot, p. 3); best detectors 58% balanced accuracy, 55% F1 (p. 2). 'Layers lose information' test 2.",
+  "bibkey": "bao2025faithbench"
+ },
+ {
+  "id": "arxiv:2505.04847",
+  "title": "Benchmarking LLM Faithfulness in RAG with Evolving Leaderboards",
+  "authors": "Tamber; Bao; Xu; Luo; Kazi; Bae; Li; Mendelevitch; Qu; Lin",
+  "year": 2025,
+  "themes": [
+   "verification"
+  ],
+  "priority": "important",
+  "kind": "empirical",
+  "oa_pdf": "https://arxiv.org/pdf/2505.04847",
+  "note": "FaithJudge (o3-mini-high) 84.0% balanced accuracy, 82.1% F1 on FaithBench (Table 2, p. 5), given the other nine human-annotated summaries of the same article. 'Layers lose information' test 2.",
+  "bibkey": "tamber2025benchmarking"
+ },
+ {
+  "id": "url:https://assets.publishing.service.gov.uk/media/6a79a68429aec7cd59ccc07a/automated-vehicles-statement-safety-principles.pdf",
+  "title": "Automated Vehicles: Statement of Safety Principles Consultation (CP 1598)",
+  "authors": "Department for Transport",
+  "year": 2026,
+  "themes": [
+   "econ-policy"
+  ],
+  "priority": "important",
+  "kind": "legal",
+  "oa_pdf": "https://assets.publishing.service.gov.uk/media/6a79a68429aec7cd59ccc07a/automated-vehicles-statement-safety-principles.pdf",
+  "note": "June 2026: current deployments abroad perform better than an average human driver (Waymo 56.7m miles), but the standard is careful and competent, higher than average (p. 12). 'Some hurdles do not fall as capability rises' test 1.",
+  "bibkey": "transport2026automated"
+ }
+]

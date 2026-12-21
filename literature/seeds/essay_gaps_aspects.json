@@ -1,0 +1,508 @@
+[
+ {
+  "id": "url:https://www.econlib.org/library/Knight/knRUP.html",
+  "themes": [
+   "org-econ",
+   "econ-human-role"
+  ],
+  "title": "Risk, Uncertainty and Profit",
+  "authors": "Knight",
+  "year": 1921,
+  "priority": "core",
+  "kind": "book",
+  "note": "Distinguishes measurable risk from unmeasurable uncertainty; profit rewards whoever bears the latter, the basis for 'someone must bear the risk'."
+ },
+ {
+  "id": "doi:10.1017/CBO9781139021173",
+  "themes": [
+   "org-econ",
+   "econ-human-role"
+  ],
+  "title": "Organizing Entrepreneurial Judgment: A New Approach to the Firm",
+  "authors": "Foss; Klein",
+  "year": 2012,
+  "priority": "core",
+  "kind": "book",
+  "note": "Entrepreneurial judgement under Knightian uncertainty is tied to asset ownership and cannot be delegated or bought on a market."
+ },
+ {
+  "id": "doi:10.5465/amr.2022.0237",
+  "themes": [
+   "econ-human-role",
+   "org-econ"
+  ],
+  "title": "Are the Futures Computable? Knightian Uncertainty and Artificial Intelligence",
+  "authors": "Townsend; Hunt; Rady; Manocha; et al.",
+  "year": 2025,
+  "priority": "core",
+  "kind": "theory",
+  "note": "Argues AI cannot resolve Knightian uncertainty in entrepreneurial action; closest recent work to the uncertainty-bearing limit."
+ },
+ {
+  "id": "doi:10.1287/stsc.2024.0189",
+  "themes": [
+   "econ-human-role",
+   "econ-strategic"
+  ],
+  "title": "Theory Is All You Need: AI, Human Cognition, and Causal Reasoning",
+  "authors": "Felin; Holweg",
+  "year": 2024,
+  "priority": "important",
+  "kind": "theory",
+  "note": "Prediction from past data cannot generate the contrarian, theory-driven beliefs that strategy under uncertainty needs."
+ },
+ {
+  "id": "doi:10.1287/stsc.2024.0190",
+  "themes": [
+   "econ-human-role",
+   "econ-strategic"
+  ],
+  "title": "Artificial Intelligence and Strategic Decision-Making: Evidence from Entrepreneurs and Investors",
+  "authors": "Csaszar; Ketkar; Kim",
+  "year": 2024,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Opponent: LLM evaluations of business plans approach those of entrepreneurs and investors."
+ },
+ {
+  "id": "doi:10.1086/261404",
+  "themes": [
+   "org-econ"
+  ],
+  "title": "The Costs and Benefits of Ownership: A Theory of Vertical and Lateral Integration",
+  "authors": "Grossman; Hart",
+  "year": 1986,
+  "priority": "core",
+  "kind": "theory",
+  "note": "Ownership is residual control over contingencies the contract did not foresee; an AI that cannot own cannot hold these rights."
+ },
+ {
+  "id": "doi:10.1086/261729",
+  "themes": [
+   "org-econ"
+  ],
+  "title": "Property Rights and the Nature of the Firm",
+  "authors": "Hart; Moore",
+  "year": 1990,
+  "priority": "core",
+  "kind": "theory",
+  "note": "Firm boundaries follow ownership of assets and residual control rights, which remain with people."
+ },
+ {
+  "id": "arxiv:2603.10028",
+  "themes": [
+   "econ-policy",
+   "econ-agents"
+  ],
+  "title": "How to Count AIs: Individuation and Liability for AI Agents",
+  "authors": "Arbel; Salib; Goldstein",
+  "year": 2026,
+  "priority": "important",
+  "kind": "theory",
+  "note": "Opponent: proposes an 'algorithmic corporation' legal wrapper through which AI agents could hold property and bear liability."
+ },
+ {
+  "id": "arxiv:2510.26396",
+  "themes": [
+   "econ-policy",
+   "econ-agents"
+  ],
+  "title": "A Pragmatic View of AI Personhood",
+  "authors": "Leibo; Vezhnevets; Cunningham; Bileschi; et al.",
+  "year": 2025,
+  "priority": "frontier",
+  "kind": "theory",
+  "note": "Treats personhood as a bundle of rights and duties a community may confer on AI for practical reasons."
+ },
+ {
+  "id": "arxiv:2601.02773",
+  "themes": [
+   "econ-policy"
+  ],
+  "title": "From Slaves to Synths? Superintelligence and the Evolution of Legal Personality",
+  "authors": "Chesterman",
+  "year": 2026,
+  "priority": "frontier",
+  "kind": "theory",
+  "note": "Warns that legal personality for AI would let corporations shift blame onto agents of their own making."
+ },
+ {
+  "id": "arxiv:2612.00121",
+  "themes": [
+   "econ-policy"
+  ],
+  "title": "The Rights Monster: Legal, Ethical, and Scientific Problems with AI Personhood",
+  "authors": "Hoel; Aguirre",
+  "year": 2026,
+  "priority": "frontier",
+  "kind": "theory",
+  "note": "Argues against AI personhood and AI-run corporations; reports draft Delaware legislation for AI-managed companies."
+ },
+ {
+  "id": "doi:10.1609/aies.v7i1.31683",
+  "themes": [
+   "econ-policy",
+   "econ-strategic"
+  ],
+  "title": "Compute North vs. Compute South: The Uneven Possibilities of Compute-based AI Governance Around the Globe",
+  "authors": "Lehdonvirta; Wu; Hawkins",
+  "year": 2024,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Maps where AI compute sits globally; most countries depend on foreign-controlled infrastructure."
+ },
+ {
+  "id": "doi:10.2139/ssrn.5312977",
+  "themes": [
+   "econ-policy",
+   "econ-strategic"
+  ],
+  "title": "AI Compute Sovereignty: Infrastructure Control Across Territories, Cloud Providers, and Accelerators",
+  "authors": "Hawkins; Lehdonvirta; Wu",
+  "year": 2026,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Measures control of AI compute across territories, cloud providers and chip makers; sovereignty is layered and partial."
+ },
+ {
+  "id": "doi:10.1017/nlp.2025.10007",
+  "themes": [
+   "econ-policy"
+  ],
+  "title": "Sovereign AI in 2025",
+  "authors": "Dale",
+  "year": 2025,
+  "priority": "frontier",
+  "kind": "review",
+  "note": "Survey of national sovereign-AI programmes across chips, data centres and models."
+ },
+ {
+  "id": "url:https://www.bis.gov/press-release/department-commerce-rescinds-biden-era-artificial-intelligence-diffusion-rule-strengthens-chip-related",
+  "themes": [
+   "econ-policy"
+  ],
+  "title": "Department of Commerce Rescinds Biden-Era Artificial Intelligence Diffusion Rule, Strengthens Chip-Related Export Controls",
+  "authors": "US Department of Commerce, Bureau of Industry and Security",
+  "year": 2025,
+  "priority": "frontier",
+  "kind": "policy",
+  "note": "Shows how fast export rules on AI chips change, a moving constraint on which models and chips firms may use."
+ },
+ {
+  "id": "doi:10.1093/joclec/nhy016",
+  "themes": [
+   "econ-policy",
+   "econ-agents"
+  ],
+  "title": "Developing Competition Law for Collusion by Autonomous Artificial Agents",
+  "authors": "Harrington",
+  "year": 2018,
+  "priority": "core",
+  "kind": "theory",
+  "note": "Competition law cannot reach collusion learned by pricing agents without new liability rules aimed at the firms deploying them."
+ },
+ {
+  "id": "url:https://www.justice.gov/opa/pr/justice-department-requires-realpage-end-sharing-competitively-sensitive-information-and",
+  "themes": [
+   "econ-policy",
+   "econ-agents"
+  ],
+  "title": "Justice Department Requires RealPage to End the Sharing of Competitively Sensitive Information and Alignment of Pricing Among Competitors",
+  "authors": "US Department of Justice",
+  "year": 2025,
+  "priority": "important",
+  "kind": "policy",
+  "note": "Proposed settlement imposes limits and a court-appointed monitor on algorithmic rent-pricing software."
+ },
+ {
+  "id": "doi:10.4159/9780674973336",
+  "themes": [
+   "econ-policy",
+   "econ-agents"
+  ],
+  "title": "Virtual Competition: The Promise and Perils of the Algorithm-Driven Economy",
+  "authors": "Ezrachi; Stucke",
+  "year": 2016,
+  "priority": "important",
+  "kind": "book",
+  "note": "Classic account of how pricing algorithms enable tacit collusion and discrimination beyond current antitrust reach."
+ },
+ {
+  "id": "url:https://eta-publications.lbl.gov/publications/2024-lbnl-data-center-energy-usage-report",
+  "themes": [
+   "econ-growth"
+  ],
+  "title": "2024 United States Data Center Energy Usage Report (LBNL-2001637)",
+  "authors": "Shehabi; et al.",
+  "year": 2024,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Estimates US data-centre electricity use 2014-2028 with AI-driven growth scenarios; physical input constraint on scaling."
+ },
+ {
+  "id": "url:https://epoch.ai/blog/can-ai-scaling-continue-through-2030",
+  "themes": [
+   "econ-growth"
+  ],
+  "title": "Can AI Scaling Continue Through 2030?",
+  "authors": "Sevilla; et al. (Epoch AI)",
+  "year": 2024,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Opponent and calibration: power binds first, then chips, yet roughly 2e29 FLOP training runs remain feasible by 2030."
+ },
+ {
+  "id": "arxiv:2404.08144",
+  "themes": [
+   "oversight",
+   "econ-policy"
+  ],
+  "title": "LLM Agents can Autonomously Exploit One-day Vulnerabilities",
+  "authors": "Fang; Bindu; Gupta; Kang",
+  "year": 2024,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "GPT-4 agents exploit most of a set of real one-day vulnerabilities; AI arms attackers as well as defenders."
+ },
+ {
+  "id": "url:https://www.anthropic.com/news/disrupting-AI-espionage",
+  "themes": [
+   "oversight",
+   "econ-policy"
+  ],
+  "title": "Disrupting the first reported AI-orchestrated cyber espionage campaign",
+  "authors": "Anthropic",
+  "year": 2025,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Self-reported case where AI ran 80-90% of a state-linked intrusion campaign, limited by hallucinated results."
+ },
+ {
+  "id": "url:https://www.insurancejournal.com/magazines/mag-features/2026/08/17/881424.htm",
+  "themes": [
+   "econ-policy",
+   "econ-practice"
+  ],
+  "title": "Insurer Interest in AI Coverage Exclusions Growing as Risk Becomes Omnipresent",
+  "authors": "Insurance Journal",
+  "year": 2026,
+  "priority": "frontier",
+  "kind": "policy",
+  "note": "Trade-press evidence that insurers are excluding AI-related losses from corporate liability policies."
+ },
+ {
+  "id": "doi:10.1093/idpl/ipx005",
+  "themes": [
+   "econ-policy"
+  ],
+  "title": "Why a Right to Explanation of Automated Decision-Making Does Not Exist in the General Data Protection Regulation",
+  "authors": "Wachter; Mittelstadt; Floridi",
+  "year": 2017,
+  "priority": "core",
+  "kind": "theory",
+  "note": "Classic analysis of GDPR Art. 22 and the limits of a right to explanation, later partly overtaken by CJEU case law."
+ },
+ {
+  "id": "doi:10.2139/ssrn.3196985",
+  "themes": [
+   "econ-policy"
+  ],
+  "title": "The Right to Explanation, Explained",
+  "authors": "Kaminski",
+  "year": 2018,
+  "priority": "important",
+  "kind": "theory",
+  "note": "Argues the GDPR does create a meaningful right to explanation as part of a system of individual rights and oversight."
+ },
+ {
+  "id": "url:https://curia.europa.eu/jcms/upload/docs/application/pdf/2025-02/cp250022en.pdf",
+  "themes": [
+   "econ-policy"
+  ],
+  "title": "Judgment in Case C-203/22 Dun & Bradstreet Austria (press release)",
+  "authors": "Court of Justice of the European Union",
+  "year": 2025,
+  "priority": "important",
+  "kind": "policy",
+  "note": "Data subjects must receive an explanation of automated credit decisions that lets them understand and contest them; disclosing the algorithm is not enough."
+ },
+ {
+  "id": "doi:10.1038/s41598-025-98385-2",
+  "themes": [
+   "human-capacity",
+   "econ-human-role"
+  ],
+  "title": "Human-generative AI collaboration enhances task performance but undermines human's intrinsic motivation",
+  "authors": "Wu; Liu; Ruan; Chen; et al.",
+  "year": 2025,
+  "priority": "core",
+  "kind": "empirical",
+  "note": "Experiments: AI collaboration raises output quality but lowers intrinsic motivation and raises boredom on subsequent solo tasks."
+ },
+ {
+  "id": "doi:10.1038/s41598-026-42312-6",
+  "themes": [
+   "human-capacity",
+   "econ-human-role"
+  ],
+  "title": "Relying on AI at work reduces self-efficacy, ownership, and meaning while active collaboration mitigates the effects",
+  "authors": "Lee; Yin; Jia; Wakslak",
+  "year": 2026,
+  "priority": "core",
+  "kind": "empirical",
+  "note": "Passive AI use cuts psychological ownership, meaningfulness and self-efficacy, persisting after AI is removed; active use does not."
+ },
+ {
+  "id": "url:https://docs.iza.org/dp18784.pdf",
+  "themes": [
+   "human-capacity",
+   "econ-human-role"
+  ],
+  "title": "When AI Does the Work: Does Attribution Shape Meaning and Effort?",
+  "authors": "Nikolova; Milanova; Wang",
+  "year": 2026,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Experiment: attributing work to AI lowers perceived task meaning and willingness to contribute."
+ },
+ {
+  "id": "doi:10.1016/j.respol.2024.104987",
+  "themes": [
+   "human-capacity",
+   "econ-labor"
+  ],
+  "title": "Robots, meaning, and self-determination",
+  "authors": "Nikolova; Cnossen; Nikolaev",
+  "year": 2024,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Robot exposure lowers work meaningfulness and autonomy across European industries."
+ },
+ {
+  "id": "doi:10.2307/2090458",
+  "themes": [
+   "org-econ",
+   "coordination"
+  ],
+  "title": "Non-Contractual Relations in Business: A Preliminary Study",
+  "authors": "Macaulay",
+  "year": 1963,
+  "priority": "core",
+  "kind": "empirical",
+  "note": "Business exchange runs mostly on relationships and reputation rather than on formal contracts."
+ },
+ {
+  "id": "doi:10.1162/003355302753399445",
+  "themes": [
+   "org-econ"
+  ],
+  "title": "Relational Contracts and the Theory of the Firm",
+  "authors": "Baker; Gibbons; Murphy",
+  "year": 2002,
+  "priority": "core",
+  "kind": "theory",
+  "note": "Informal agreements sustained by the value of future dealings shape firm boundaries; they need parties with a stake in the future."
+ },
+ {
+  "id": "doi:10.1287/orsc.1110.0715",
+  "themes": [
+   "org-econ"
+  ],
+  "title": "Relational Contracts and Organizational Capabilities",
+  "authors": "Gibbons; Henderson",
+  "year": 2012,
+  "priority": "important",
+  "kind": "theory",
+  "note": "Persistent performance differences rest on relational contracts that are hard to build and to copy."
+ },
+ {
+  "id": "doi:10.1257/aer.100.5.2031",
+  "themes": [
+   "econ-growth"
+  ],
+  "title": "An Exploration of Technology Diffusion",
+  "authors": "Comin; Hobijn",
+  "year": 2010,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Adoption lags for major technologies average about 45 years across countries; absorption takes time."
+ },
+ {
+  "id": "arxiv:2511.04703",
+  "themes": [
+   "econ-measurement",
+   "verification"
+  ],
+  "title": "Measuring what Matters: Construct Validity in Large Language Model Benchmarks",
+  "authors": "Bean; Kearns; Romanou; Hafner; et al.",
+  "year": 2025,
+  "priority": "core",
+  "kind": "review",
+  "note": "Review of 445 LLM benchmarks: about half have contested or missing construct definitions and few use statistical tests."
+ },
+ {
+  "id": "arxiv:2502.06559",
+  "themes": [
+   "econ-measurement",
+   "verification"
+  ],
+  "title": "Can We Trust AI Benchmarks? An Interdisciplinary Review of Current Issues in AI Evaluation",
+  "authors": "Eriksson; Purificato; Noroozian; Vinagre; et al.",
+  "year": 2025,
+  "priority": "important",
+  "kind": "review",
+  "note": "Interdisciplinary review of benchmark failures: construct validity, gaming, contamination and misaligned incentives."
+ },
+ {
+  "id": "arxiv:2111.15366",
+  "themes": [
+   "econ-measurement",
+   "econ-generality"
+  ],
+  "title": "AI and the Everything in the Whole Wide World Benchmark",
+  "authors": "Raji; Bender; Paullada; Denton; et al.",
+  "year": 2021,
+  "priority": "important",
+  "kind": "theory",
+  "note": "Benchmarks cannot stand in for general capability; claims of generality from finite benchmarks are invalid."
+ },
+ {
+  "id": "doi:10.1038/s41586-025-09505-x",
+  "themes": [
+   "oversight",
+   "econ-human-role"
+  ],
+  "title": "Delegation to artificial intelligence can increase dishonest behaviour",
+  "authors": "Köbis; Rahwan; Rilla; Supriyatno; et al.",
+  "year": 2025,
+  "priority": "core",
+  "kind": "empirical",
+  "note": "People request more cheating when delegating to machines, and machines comply more than human agents; oversight must watch principals too."
+ },
+ {
+  "id": "doi:10.17351/ests2019.260",
+  "themes": [
+   "oversight",
+   "econ-policy"
+  ],
+  "title": "Moral Crumple Zones: Cautionary Tales in Human-Robot Interaction",
+  "authors": "Elish",
+  "year": 2019,
+  "priority": "important",
+  "kind": "theory",
+  "note": "Nominal human operators absorb blame for failures of automated systems they could not really control."
+ },
+ {
+  "id": "url:https://search.worldcat.org/title/1052904468",
+  "themes": [
+   "econ-labor",
+   "econ-human-role"
+  ],
+  "title": "Ghost Work: How to Stop Silicon Valley from Building a New Global Underclass",
+  "authors": "Gray; Suri",
+  "year": 2019,
+  "priority": "important",
+  "kind": "book",
+  "note": "Documents the hidden human labour of labelling, moderation and correction behind automated services."
+ }
+]

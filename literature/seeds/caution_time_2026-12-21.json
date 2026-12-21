@@ -1,0 +1,77 @@
+[
+ {
+  "id": "url:https://www.fda.gov/media/138945/download",
+  "title": "Letter Revoking the Emergency Use Authorization for Emergency Use of Chloroquine Phosphate and Hydroxychloroquine Sulfate, with Memorandum Explaining Basis for Revocation",
+  "authors": "{U.S. Food and Drug Administration}",
+  "year": "2020",
+  "themes": [
+   "mt-drift",
+   "econ-policy"
+  ],
+  "priority": "important",
+  "kind": "policy",
+  "oa_pdf": "https://www.fda.gov/media/138945/download",
+  "bibkey": "administration2020revocation",
+  "note": "FDA letter to BARDA, 15 June 2020, revoking EUA issued 28 March 2020 for CQ/HCQ in hospitalised COVID-19 patients; EUA standard \"may be effective\", benefits outweigh risks; criteria no longer met after new RCT data and cardiac adverse events. Case of the accepted balance moving within weeks (setting-of-caution aspect)."
+ },
+ {
+  "id": "url:https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/prostate-cancer-screening",
+  "title": "Screening for Prostate Cancer: US Preventive Services Task Force Recommendation Statement",
+  "authors": "{US Preventive Services Task Force}",
+  "year": "2018",
+  "themes": [
+   "mt-drift",
+   "mt-deferral"
+  ],
+  "priority": "important",
+  "kind": "policy",
+  "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/prostate-cancer-screening",
+  "bibkey": "force2018screening",
+  "note": "Final recommendation May 2018 (JAMA 2018;319(18):1901-1913): C for men 55-69 (individual decision), D for 70+; replaces 2012 D for all ages; change based on ERSPC 1.28 deaths prevented per 1000 screened, ~3 fewer metastatic cases, overdiagnosis 20-50%, more active surveillance. Setting-of-caution aspect, time dimension."
+ },
+ {
+  "id": "url:https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/breast-cancer-screening",
+  "title": "Screening for Breast Cancer: US Preventive Services Task Force Recommendation Statement",
+  "authors": "{US Preventive Services Task Force}",
+  "year": "2024",
+  "themes": [
+   "mt-drift",
+   "mt-deferral"
+  ],
+  "priority": "important",
+  "kind": "policy",
+  "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/breast-cancer-screening",
+  "bibkey": "force2024screening",
+  "note": "Final recommendation 30 April 2024 (JAMA 2024;331(22):1918-1930): biennial mammography 40-74 (B), replacing 2016 individual decision at 40-49; Table 2: biennial 40-74 vs 50-74, deaths averted 8.2 vs 6.7, false positives 1376 vs 873 per 1000 (~60% more), overdiagnosis 14 vs 12; incidence in 40s +2.0%/yr 2015-2019. Setting-of-caution aspect, time dimension."
+ },
+ {
+  "id": "url:https://www.federalreserve.gov/data/sloos/sloos-202007.htm",
+  "title": "The July 2020 Senior Loan Officer Opinion Survey on Bank Lending Practices",
+  "authors": "{Board of Governors of the Federal Reserve System}",
+  "year": "2020",
+  "themes": [
+   "mt-drift",
+   "econ-practice"
+  ],
+  "priority": "useful",
+  "kind": "policy",
+  "url": "https://www.federalreserve.gov/data/sloos/sloos-202007.htm",
+  "bibkey": "system2020july",
+  "note": "Q2 2020: major net shares tightened C&I standards; reasons include uncertain outlook, industry problems, reduced tolerance for risk; special questions: standards at tighter end of range since 2005, against easier end in July 2019 survey. Credit standards as an accepted balance moving with the cycle."
+ },
+ {
+  "id": "url:https://www.federalreserve.gov/boarddocs/snloansurvey/200902/default.htm",
+  "title": "The January 2009 Senior Loan Officer Opinion Survey on Bank Lending Practices",
+  "authors": "{Board of Governors of the Federal Reserve System}",
+  "year": "2009",
+  "themes": [
+   "mt-drift",
+   "econ-practice"
+  ],
+  "priority": "useful",
+  "kind": "policy",
+  "url": "https://www.federalreserve.gov/boarddocs/snloansurvey/200902/default.htm",
+  "bibkey": "system2009january",
+  "note": "About 65% of domestic banks tightened C&I standards to large and middle-market firms over three months (about 70% for small firms), above the 1990 and 2001 peaks; most cited reduced tolerance for risk as important reason. Setting-of-caution aspect, time dimension."
+ }
+]

@@ -1,0 +1,57 @@
+[
+ {
+  "id": "url:https://alpo.ge/remark.pdf",
+  "themes": [
+   "verification",
+   "econ-generality",
+   "econ-human-role"
+  ],
+  "title": "Remark on a proof of the Riemann Hypothesis with Claude",
+  "authors": "Levent Alpöge",
+  "year": 2026,
+  "venue": "Author's web page, 20 November 2026 (four-page note, untitled)",
+  "priority": "core",
+  "kind": "report",
+  "note": "The announcement of the Lean proof of RH and GRH for Dirichlet L-functions: Alpöge chose the problem (his lifelong goal), set the strategy from a toy setting and guided Claude, which supplied key technical steps (e.g. a chain of about sqrt(X) theta lifts); timeline 6 Oct to 16 Nov 2026; released only as Lean, no paper."
+ },
+ {
+  "id": "url:https://math.mit.edu/~drew/grh/",
+  "themes": [
+   "verification"
+  ],
+  "title": "Verification files for the Lean proof of the Riemann Hypothesis",
+  "authors": "Andrew Sutherland",
+  "year": 2026,
+  "venue": "MIT web page, last updated 27 November 2026",
+  "priority": "important",
+  "kind": "report",
+  "note": "Independent machine checks of the Alpöge-Claude Lean proof (compile of 175,187 modules, axiom audit, several kernels, comparator against a Mathlib-only challenge file); gives the five headline statements verbatim; scope is RH and GRH for Dirichlet L-functions only; full kernel replays took 2-5 days."
+ },
+ {
+  "id": "url:https://www.sciencemediacentre.org/experts-comment-on-announcement-from-levant-alpoge-that-he-has-solved-the-riemann-hypothesis-with-the-help-of-claude/",
+  "themes": [
+   "verification",
+   "econ-human-role"
+  ],
+  "title": "Experts comment on announcement from Levant Alpöge that he has solved the Riemann Hypothesis with the help of Claude",
+  "authors": "Science Media Centre",
+  "year": 2026,
+  "venue": "Science Media Centre (UK), 24 November 2026",
+  "priority": "frontier",
+  "kind": "report",
+  "note": "Five UK mathematicians four days after the release: cautiously optimistic (Maynard: 'I suspect that the proof will turn out to be correct'), but 'a claimed proof is not yet an accepted proof' (Yates) and the proof is 'in an unreadable form'."
+ },
+ {
+  "id": "arxiv:2605.20695",
+  "themes": [
+   "econ-generality",
+   "econ-human-role"
+  ],
+  "title": "Remarks on the disproof of the unit distance conjecture",
+  "authors": "Noga Alon; Thomas F. Bloom; W. T. Gowers; Daniel Litt; Will Sawin; Arul Shankar; Jacob Tsimerman; Victor Wang; Melanie Matchett Wood",
+  "year": 2026,
+  "priority": "core",
+  "kind": "report",
+  "note": "Human-verified, simplified version of the OpenAI model's counterexample to Erdős's unit distance conjecture, with nine mathematicians' reflections; the AI proof was generated in one shot and refined expositionally with Codex; the number-field idea 'is not altogether new' but making it work was."
+ }
+]

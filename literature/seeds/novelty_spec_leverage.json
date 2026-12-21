@@ -1,0 +1,449 @@
+[
+ {
+  "id": "doi:10.1257/aer.99.1.265",
+  "themes": [
+   "org-econ",
+   "mt-ends"
+  ],
+  "title": "Cognition and Incomplete Contracts",
+  "authors": "Tirole",
+  "year": 2009,
+  "priority": "core",
+  "kind": "theory",
+  "note": "Contract incompleteness from costly cognition about contingencies; parties choose how much to think ahead. Closest microfoundation for D12's cost phi of writing a rule."
+ },
+ {
+  "id": "doi:10.2307/2696361",
+  "themes": [
+   "org-econ",
+   "mt-ends"
+  ],
+  "title": "Incentives versus Transaction Costs: A Theory of Procurement Contracts",
+  "authors": "Bajari; Tadelis",
+  "year": 2001,
+  "priority": "core",
+  "kind": "theory",
+  "note": "Buyer chooses design completeness; incomplete designs go with cost-plus and ex post adaptation. Spec-or-adapt trade-off ancestor of PT7."
+ },
+ {
+  "id": "doi:10.2307/1372840",
+  "themes": [
+   "org-econ",
+   "econ-policy"
+  ],
+  "title": "Rules versus Standards: An Economic Analysis",
+  "authors": "Kaplow",
+  "year": 1992,
+  "priority": "core",
+  "kind": "theory",
+  "note": "Rules cost more to promulgate, standards cost more to apply; frequency of the conduct decides. The spec-or-ask threshold Lh = phi q in legal form."
+ },
+ {
+  "id": "doi:10.1086/467515",
+  "themes": [
+   "org-econ",
+   "econ-policy"
+  ],
+  "title": "An Economic Analysis of Legal Rulemaking",
+  "authors": "Ehrlich; Posner",
+  "year": 1974,
+  "priority": "core",
+  "kind": "theory",
+  "note": "Precise rules pay when cases are frequent and stable; vague standards when rare or changing. Earliest statement of PT7's volume-and-drift comparative static."
+ },
+ {
+  "id": "doi:10.1257/00028280260344470",
+  "themes": [
+   "org-econ",
+   "mt-drift"
+  ],
+  "title": "Rigidity, Discretion, and the Costs of Writing Contracts",
+  "authors": "Battigalli; Maggi",
+  "year": 2002,
+  "priority": "core",
+  "kind": "theory",
+  "note": "Writing cost per contingency; optimal contract mixes rigid clauses, contingent clauses and discretion. Nearest formal analogue of D12's K* with per-item cost."
+ },
+ {
+  "id": "doi:10.2307/2526538",
+  "themes": [
+   "org-econ"
+  ],
+  "title": "Costly Contract Contingencies",
+  "authors": "Dye",
+  "year": 1985,
+  "priority": "important",
+  "kind": "theory",
+  "note": "Each contingency written costs a fixed amount; contracts are coarse. Early per-clause cost model behind K*."
+ },
+ {
+  "id": "doi:10.2307/1906815",
+  "themes": [
+   "org-econ",
+   "mt-ends"
+  ],
+  "title": "A Formal Theory of the Employment Relationship",
+  "authors": "Simon",
+  "year": 1951,
+  "priority": "core",
+  "kind": "theory",
+  "note": "Employment (authority: decide later, ask the boss) beats a sales contract (specify now) when uncertainty about what will be wanted is high. Classical spec-or-ask."
+ },
+ {
+  "id": "doi:10.1111/1467-937x.00078",
+  "themes": [
+   "org-econ"
+  ],
+  "title": "Complexity and Renegotiation: A Foundation for Incomplete Contracts",
+  "authors": "Segal",
+  "year": 1999,
+  "priority": "important",
+  "kind": "theory",
+  "note": "As the number of possible contingencies grows, complete contracting loses its value; incompleteness from complexity. Opponent-adjacent: incompleteness without writing cost."
+ },
+ {
+  "id": "doi:10.2307/2118357",
+  "themes": [
+   "org-econ",
+   "mt-ends"
+  ],
+  "title": "Incomplete Written Contracts: Undescribable States of Nature",
+  "authors": "Anderlini; Felli",
+  "year": 1994,
+  "priority": "important",
+  "kind": "theory",
+  "note": "Some states cannot be described in a finite language; formal ancestor of the unwritable part u0."
+ },
+ {
+  "id": "doi:10.1111/j.1467-937X.2009.00597.x",
+  "themes": [
+   "org-econ"
+  ],
+  "title": "Satisficing Contracts",
+  "authors": "Bolton; Faure-Grimaud",
+  "year": 2010,
+  "priority": "important",
+  "kind": "theory",
+  "note": "Costly deliberation about future states; parties leave some to be decided later. Forward citation of the Tirole line; credit with Tirole 2009."
+ },
+ {
+  "id": "doi:10.1512/iumj.1968.17.17020",
+  "themes": [
+   "info-theory"
+  ],
+  "title": "Central Limit Theorems for Certain Infinite Urn Schemes",
+  "authors": "Karlin",
+  "year": 1967,
+  "priority": "core",
+  "kind": "theory",
+  "note": "Number of distinct boxes hit by n draws from a regularly varying (Zipf) law grows as n^(1/a). The L^(1/a) scaling of C19 is this occupancy law."
+ },
+ {
+  "id": "doi:10.1371/journal.pone.0014139",
+  "themes": [
+   "info-theory"
+  ],
+  "title": "Zipf's Law Leads to Heaps' Law: Analyzing Their Relation in Finite-Size Systems",
+  "authors": "Lu; Zhang; Zhou",
+  "year": 2010,
+  "priority": "important",
+  "kind": "theory",
+  "note": "Zipf exponent a gives Heaps exponent 1/a for vocabulary growth. Same exponent as C19's writable load; credit before claiming L^(1/a)."
+ },
+ {
+  "id": "doi:10.1093/biomet/40.3-4.237",
+  "themes": [
+   "info-theory"
+  ],
+  "title": "The Population Frequencies of Species and the Estimation of Population Parameters",
+  "authors": "Good",
+  "year": 1953,
+  "priority": "important",
+  "kind": "theory",
+  "note": "Good-Turing missing mass: the probability of unseen types. Estimator for D12's uncovered share and for testing whether a rulebook still misses the tail."
+ },
+ {
+  "id": "doi:10.1109/INFCOM.1999.749260",
+  "themes": [
+   "info-theory",
+   "econ-measurement"
+  ],
+  "title": "Web caching and Zipf-like distributions: evidence and implications",
+  "authors": "Breslau; Cao; Fan; Phillips; Shenker",
+  "year": 1999,
+  "priority": "core",
+  "kind": "empirical",
+  "note": "Hit ratio of a cache of size K under Zipf requests grows as K^(1-a); a rulebook is a cache of decisions. Optimal cache sizing gives D12's K* algebra."
+ },
+ {
+  "id": "doi:10.1137/070710111",
+  "themes": [
+   "econ-measurement"
+  ],
+  "title": "Power-Law Distributions in Empirical Data",
+  "authors": "Clauset; Shalizi; Newman",
+  "year": 2009,
+  "priority": "important",
+  "kind": "method",
+  "note": "How to test and estimate a power-law exponent; needed before fitting a to exception or ticket data (PT7 prediction)."
+ },
+ {
+  "id": "arxiv:1509.07238",
+  "themes": [
+   "econ-measurement",
+   "econ-practice"
+  ],
+  "title": "Frequency Distribution of Error Messages",
+  "authors": "Pritchard",
+  "year": 2015,
+  "priority": "frontier",
+  "kind": "empirical",
+  "note": "Error-message frequencies in large Python and Java data resemble Zipf. Evidence that operational exceptions are Zipf-like."
+ },
+ {
+  "id": "arxiv:2011.13188",
+  "themes": [
+   "econ-practice",
+   "econ-measurement"
+  ],
+  "title": "On the Composition of the Long Tail of Business Processes: Implications from a Process Mining Study",
+  "authors": "Fischer; Hofmann; Imgrund; Janiesch; Winkelmann",
+  "year": 2020,
+  "priority": "frontier",
+  "kind": "empirical",
+  "note": "Process variants are long-tailed across firms; tail variants are rare and involve more stakeholders. Data source for a in D12."
+ },
+ {
+  "id": "arxiv:2212.07769",
+  "themes": [
+   "llm-mas",
+   "mt-deferral"
+  ],
+  "title": "CLAM: Selective Clarification for Ambiguous Questions with Generative Language Models",
+  "authors": "Kuhn; Gal; Farquhar",
+  "year": 2022,
+  "priority": "important",
+  "kind": "method",
+  "note": "LLM asks a clarifying question only when the query is ambiguous; ask-or-answer at the single-query level."
+ },
+ {
+  "id": "arxiv:2311.09469",
+  "themes": [
+   "llm-mas",
+   "mt-deferral"
+  ],
+  "title": "Clarify When Necessary: Resolving Ambiguity Through Interaction with LMs",
+  "authors": "Zhang; Choi",
+  "year": 2023,
+  "priority": "important",
+  "kind": "method",
+  "note": "Decides when to ask, what to ask and how to use the answer; framework for ask decisions in LMs."
+ },
+ {
+  "id": "arxiv:2503.22674",
+  "themes": [
+   "llm-mas",
+   "verification"
+  ],
+  "title": "QuestBench: Can LLMs ask the right question to acquire information in reasoning tasks?",
+  "authors": "Li; Kim; Wang",
+  "year": 2025,
+  "priority": "important",
+  "kind": "benchmark",
+  "note": "Underspecified reasoning tasks solvable by one question; measures whether models pick the right question."
+ },
+ {
+  "id": "arxiv:2602.10525",
+  "themes": [
+   "llm-mas",
+   "mt-ends"
+  ],
+  "title": "LHAW: Controllable Underspecification for Long-Horizon Tasks",
+  "authors": "Pu; Lee; Sehwag; Lee; Zhu",
+  "year": 2026,
+  "priority": "important",
+  "kind": "benchmark",
+  "note": "Controllably underspecified long-horizon agent tasks; separates solvable from spec-requiring gaps. Data for u0 versus writable part."
+ },
+ {
+  "id": "arxiv:2602.11199",
+  "themes": [
+   "llm-mas",
+   "mt-deferral"
+  ],
+  "title": "When and What to Ask: AskBench and Rubric-Guided RLVR for LLM Clarification",
+  "authors": "Zhao; Fang; Cheng",
+  "year": 2026,
+  "priority": "frontier",
+  "kind": "benchmark",
+  "note": "Interactive QA where the model chooses when and what to ask; trained asking policy."
+ },
+ {
+  "id": "arxiv:2605.07937",
+  "themes": [
+   "llm-mas",
+   "human-capacity"
+  ],
+  "title": "Ask Early, Ask Late, Ask Right: When Does Clarification Timing Matter for Long-Horizon Agents?",
+  "authors": "Gulati; Gupta; Lumer; Sen; Subbiah",
+  "year": 2026,
+  "priority": "frontier",
+  "kind": "empirical",
+  "note": "Timing of clarification in long-horizon agents; models differ widely in how often they ask."
+ },
+ {
+  "id": "url:https://ideas.repec.org/a/aea/aecrev/v71y1981i5p845-58.html",
+  "themes": [
+   "org-econ",
+   "econ-human-role"
+  ],
+  "title": "The Economics of Superstars",
+  "authors": "Rosen",
+  "year": 1981,
+  "priority": "core",
+  "kind": "theory",
+  "note": "Small talent differences earn large rewards when one person's output is multiplied by market size. Stakes-scaling ancestor of C20. AER 71(5):845-858."
+ },
+ {
+  "id": "doi:10.1162/qjec.2008.123.1.49",
+  "themes": [
+   "org-econ",
+   "econ-human-role"
+  ],
+  "title": "Why Has CEO Pay Increased So Much?",
+  "authors": "Gabaix; Landier",
+  "year": 2008,
+  "priority": "core",
+  "kind": "theory",
+  "note": "CEO talent effect multiplied by firm size; pay tracks firm size. Closest empirical counterpart of C20's leverage on decisions."
+ },
+ {
+  "id": "doi:10.1257/aer.98.3.642",
+  "themes": [
+   "org-econ",
+   "econ-human-role"
+  ],
+  "title": "The Difference That CEOs Make: An Assignment Model Approach",
+  "authors": "Tervio",
+  "year": 2008,
+  "priority": "important",
+  "kind": "theory",
+  "note": "Assignment of managers to firms by size; value of ability scales with the assets it steers. Credit with Gabaix-Landier for C20."
+ },
+ {
+  "id": "doi:10.1037/a0016755",
+  "themes": [
+   "human-capacity",
+   "mt-drift"
+  ],
+  "title": "Conditions for intuitive expertise: A failure to disagree",
+  "authors": "Kahneman; Klein",
+  "year": 2009,
+  "priority": "core",
+  "kind": "review",
+  "note": "Expertise needs a regular environment and prompt, frequent feedback. Ancestor of 'late and rare feedback limits learning' (ASPECTS 3)."
+ },
+ {
+  "id": "doi:10.1177/0963721415591878",
+  "themes": [
+   "human-capacity",
+   "mt-drift"
+  ],
+  "title": "The Two Settings of Kind and Wicked Learning Environments",
+  "authors": "Hogarth; Lejarraga; Soyer",
+  "year": 2015,
+  "priority": "core",
+  "kind": "review",
+  "note": "Kind versus wicked learning environments: feedback that is missing, delayed or biased misleads learners. Accepted proposal's source."
+ },
+ {
+  "id": "book:9780226348605",
+  "themes": [
+   "human-capacity"
+  ],
+  "title": "Educating Intuition",
+  "authors": "Hogarth",
+  "year": 2001,
+  "priority": "important",
+  "kind": "book",
+  "note": "Origin of the kind/wicked environment distinction; intuition learns only from accurate, timely feedback."
+ },
+ {
+  "id": "doi:10.2307/1883074",
+  "themes": [
+   "econ-policy",
+   "oversight"
+  ],
+  "title": "Environmental Preservation, Uncertainty, and Irreversibility",
+  "authors": "Arrow; Fisher",
+  "year": 1974,
+  "priority": "core",
+  "kind": "theory",
+  "note": "Quasi-option value: with learning ahead, irreversible actions should be taken less. Basis for 'irreversible decisions keep a human veto'."
+ },
+ {
+  "id": "url:https://ideas.repec.org/a/aea/aecrev/v64y1974i6p1006-12.html",
+  "themes": [
+   "econ-policy",
+   "oversight"
+  ],
+  "title": "Investment Decisions Under Uncertainty: The \"Irreversibility Effect\"",
+  "authors": "Henry",
+  "year": 1974,
+  "priority": "core",
+  "kind": "theory",
+  "note": "Replacing uncertain quantities by their means biases toward irreversible choices; option value of waiting. AER 64(6):1006-1012."
+ },
+ {
+  "id": "book:9780691034102",
+  "themes": [
+   "econ-policy",
+   "econ-strategic"
+  ],
+  "title": "Investment under Uncertainty",
+  "authors": "Dixit; Pindyck",
+  "year": 1994,
+  "priority": "core",
+  "kind": "book",
+  "note": "Real-options theory of irreversible investment and the value of waiting; standard reference for the irreversibility proposal."
+ },
+ {
+  "id": "doi:10.1145/1465482.1465560",
+  "themes": [
+   "coordination",
+   "c4-route"
+  ],
+  "title": "Validity of the single processor approach to achieving large scale computing capabilities",
+  "authors": "Amdahl",
+  "year": 1967,
+  "priority": "core",
+  "kind": "theory",
+  "note": "Serial fraction s caps speed-up at 1/s. The 'small human share in sequence' proposal is Amdahl's law with people as the serial part."
+ },
+ {
+  "id": "doi:10.1145/42411.42415",
+  "themes": [
+   "coordination",
+   "c4-route"
+  ],
+  "title": "Reevaluating Amdahl's law",
+  "authors": "Gustafson",
+  "year": 1988,
+  "priority": "core",
+  "kind": "theory",
+  "note": "With workload scaled to the machine, speed-up grows nearly linearly. Opponent of the Amdahl proposal: AI expands the work rather than shortening a fixed task."
+ },
+ {
+  "id": "doi:10.2307/1885568",
+  "themes": [
+   "econ-policy",
+   "econ-strategic"
+  ],
+  "title": "Irreversibility, Uncertainty, and Cyclical Investment",
+  "authors": "Bernanke",
+  "year": 1983,
+  "priority": "important",
+  "kind": "theory",
+  "note": "Bad-news principle: with irreversibility, waiting for information has value, driven by the downside. Supports the human veto on irreversible steps."
+ }
+]

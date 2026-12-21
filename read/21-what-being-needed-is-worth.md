@@ -1,0 +1,197 @@
+# 21. What being needed is worth
+
+*Part VII. What follows*
+
+The reasons in this atlas say that people stay needed.
+They do not say that people stay well paid, or that many of them are needed.
+These are different claims.
+The strongest takeover model grants the first: people keep working, but every wage is tied to the compute cost of replicating the work and labour’s share of income goes to zero, though total wages need not fall ([Restrepo, 2025](https://www.nber.org/papers/w34423)).
+The previous chapter listed what remains for people; two further points frame what it is worth.
+First, the human input that remains need not be paid employment; it can come from customers, owners and users.
+Second, the share of work done by people can fall while the total amount of human work rises.
+This chapter asks what being needed is worth, and to whom.
+
+<details><summary>References (1)</summary>
+
+- Pascual Restrepo. We Won't Be Missed: Work and Growth in the AGI World. Technical Report w34423, National Bureau of Economic Research, 2025. URL https://www.nber.org/papers/w34423. https://www.nber.org/papers/w34423
+
+</details>
+
+**Entries**
+
+- [Being needed is not being well paid](#being-needed-is-not-being-well-paid)
+- [A bottleneck that cannot be copied gains value as the rest gets cheaper](#a-bottleneck-that-cannot-be-copied-gains-value-as-the-rest-gets-cheaper)
+- [The pool can be small, and its gains unequal](#the-pool-can-be-small-and-its-gains-unequal)
+
+## Being needed is not being well paid
+
+*Source of the limit: market.*
+
+A person can be indispensable and still be paid little, if many others could do the same and the rest of the work costs almost nothing.
+In the strongest takeover model, people keep working because their labour saves scarce compute, but every wage converges to the cost of the compute that would replicate the work, and labour’s share of income goes to zero ([Restrepo, 2025](https://www.nber.org/papers/w34423)).
+If the complexity of tasks is bounded, wages collapse once full automation is reached, and can fall before it if automation outpaces capital accumulation ([Korinek and Suh, 2024](https://arxiv.org/abs/2403.12107)).
+Comparative advantage keeps people at work, not their pay.
+The reasons in this atlas answer this only where they apply: the wage cap rests on the premise that compute can replicate the work, and a reason that holds at any level of capability, such as answering for a result, is work that compute does not replicate.
+Where a human role exists only because compute is short, its pay is set by compute.
+Two further points calm the objection without dismissing it.
+The same model predicts that total wages in the limit exceed those before AGI, unless AI uses up a finite resource that labour also needs, or returns to scale diminish ([Restrepo, 2025](https://www.nber.org/papers/w34423)).
+And a falling labour share is not a falling wage.
+
+**Example.** In the United States the labour share fell from 67.8% in 1987 to 58.4% in 2019.
+Over 1954–2019, the fall in the labour share is estimated to have contributed about 15.7% of real wage growth, because automation that lowers a labour share above its wage-maximising level raises the average wage ([Autor and Kausik, 2026](https://arxiv.org/abs/2601.06343)).
+
+Demand and pay can also part.
+In US occupations more exposed to language models, posted wages rose 3.2% per standard deviation of exposure by mid-2026, but the wages of workers who stayed in their jobs fell by about 0.9%, a significant change that the author links to looser labour markets: more unemployed workers per vacancy, and fewer chances to move ([Rinz, 2026](https://doi.org/10.26509/frbc-wp-202624)).
+
+**Tests: what would show the claim wrong**
+
+- **21.1a** · untested · checked 2026-12 — In occupations where AI performs most tasks, the wages of the people who remain, in roles of judging, approving and answering, rise relative to the occupation’s past wage, rather than falling towards the estimated compute cost of the work, in matched employer–employee data over five years.
+- **21.1b** · untested · checked 2026-12 — Total wage income in AI-intensive industries rises in real terms while their labour share falls.
+
+**Research so far.** The theory is clear and conditional.
+In the takeover model, wages converge to the compute cost of replicating the work, the labour share to zero, and total wages exceed their pre-AGI level unless AI uses a finite resource that labour also needs, or returns to scale diminish ([Restrepo, 2025](https://www.nber.org/papers/w34423)).
+In a model with a race between automation and capital and unbounded task complexity, wages grow forever if automation is slow enough, and converge to a constant if it is fast; with bounded complexity they collapse ([Korinek and Suh, 2024](https://arxiv.org/abs/2403.12107)).
+Across twelve countries, the labour share is above its wage-maximising level ([Autor and Kausik, 2026](https://arxiv.org/abs/2601.06343)).
+The nearest measurement, in the example, is of exposure, not of AI doing most tasks ([Rinz, 2026](https://doi.org/10.26509/frbc-wp-202624)).
+None of this measures the pay of the roles this atlas says remain.
+The criteria are untested: AI-intensive occupations are too recent for five-year wage panels.
+
+<details><summary>References (4)</summary>
+
+- Pascual Restrepo. We Won't Be Missed: Work and Growth in the AGI World. Technical Report w34423, National Bureau of Economic Research, 2025. URL https://www.nber.org/papers/w34423. https://www.nber.org/papers/w34423
+- Anton Korinek and Donghyun Suh. Scenarios for the Transition to AGI. arXiv:2403.12107, 2024. URL https://arxiv.org/abs/2403.12107. https://arxiv.org/abs/2403.12107
+- David Autor and B. N. Kausik. Resolving the automation paradox: falling labor share, rising wages. arXiv:2601.06343, 2026. URL https://arxiv.org/abs/2601.06343. https://arxiv.org/abs/2601.06343
+- Kevin Rinz. The Recent Evolution of AI-Related Labor Demand. Working paper, 2026. doi:10.26509/frbc-wp-202624. https://doi.org/10.26509/frbc-wp-202624
+
+</details>
+
+## A bottleneck that cannot be copied gains value as the rest gets cheaper
+
+*Source of the limit: structural.*
+
+When the rest of the work becomes cheap, the part that cannot be made cheaper takes a rising share of what is spent.
+This is Baumol’s cost disease ([Baumol, 1967](https://www.jstor.org/stable/1812111)), and it applies to the hurdles in this atlas: if checking, answering and deciding stay human while producing becomes nearly free, spending flows towards them.
+A small share of essential human tasks is enough to set the pace of the whole economy ([Jones and Tonetti, 2026](https://www.nber.org/papers/w36050)).
+Whether the bottleneck’s value reaches the people who staff it depends on how many can do it.
+If the scarce skill is common, its pay is competed down even as its share of the work rises; if it is rare and takes years to build, it earns a premium.
+Competition between firms adds a second route.
+When every firm can buy the same AI, its gains are competed away to customers, and lasting advantage moves to own data, own customers and own people.
+Every firm then competes for the same few people who can decide, steer agents and answer for the result, and their price rises.
+That price is a cost of automation and a reward for the skills that remain human.
+The value may also go to owners rather than workers.
+This entry covers the pay and share of spending of the bottleneck, not how it sets the pace of a process.
+
+**Example.** In June 2025 OpenAI’s chief executive said, without documents to show it, that Meta had offered some of his staff signing bonuses of \$100 million, with yearly pay above that, as it raced to build a new AI lab ([Entrepreneur, 2025](https://www.entrepreneur.com/business-news/openai-ceo-sam-altman-says-meta-made-100m-offers-to-staff/493508)).
+
+Lower down the market the same pull shows in job postings.
+In some ten million US postings from 2018 to 2025, the share asking for AI skills stayed at about 1–1.5% until late 2022 and rose to nearly 3.5% by the end of 2025, while the adjusted wage premium for those skills rose steadily to almost 30% ([Castaneda et al., 2025](https://arxiv.org/abs/2507.20410)).
+
+**Tests: what would show the claim wrong**
+
+- **21.2a** · untested · checked 2026-12 — The share of spending on human review, approval and oversight falls, not rises, in firms whose AI output grows, measured in firm accounts or time-use data.
+- **21.2b** · untested · checked 2026-12 — The wage premium for roles that judge, approve or answer for AI output does not rise relative to roles that produce, in job-posting or payroll data, over the years of AI adoption.
+- **21.2c** · untested · checked 2026-12 — Firms adopting the same frontier model sustain higher margins than non-adopters for three or more years, without own data or people as the source.
+- **21.2d** · untested · checked 2026-12 — Wage premia for people who direct agents and answer for results stay flat or fall as agent use grows, in vacancy or payroll data.
+
+**Research so far.** The first test counts spending, not the hours behind it.
+In theory, verified output is limited task by task by the lesser of machine output and skilled verification capacity, so cheaper answers can make verification bind, and junior tasks that build judgement feed the supply of verifiers ([Kolb and Caron, 2026](https://arxiv.org/abs/2608.11512)).
+With 3% of tasks essential and human, growth falls in the long run to the rate at which people improve ([Jones and Tonetti, 2026](https://www.nber.org/papers/w36050)).
+Against this, [Davidson (2021)](https://www.openphilanthropy.org/research/could-advanced-ai-drive-explosive-economic-growth/) argues that spending on human-only tasks is unlikely to approach the whole of output, because those competing for power would not starve the automated tasks, and that no essential task has yet capped productivity for good.
+In one software project, evaluation became the binding constraint ([Weber et al., 2026](https://arxiv.org/abs/2610.30916)).
+Historically, new work pays a premium partly as a return to scarce expertise: in 2011–2023 the newest vintage of job titles carried a wage premium of about 4.72 log points, against *-0.82* for titles from the 1970s ([Autor et al., 2026](https://doi.org/10.1146/annurev-economics-092325-041649)).
+Time moves towards the bottleneck: at one AI developer, the share of work sessions spent on meta-work, mostly managing agents, more than doubled ([Wilmers et al., 2026](https://www.anthropic.com/research/employment-at-anthropic)).
+AI vacancies also offer more non-wage benefits ([Castaneda et al., 2025](https://arxiv.org/abs/2507.20410)).
+No study measures the pay of oversight roles, or a premium for directing agents.
+Price compression from shared AI is predicted by theory ([Turegeldinova et al., 2025](https://arxiv.org/abs/2510.08337)), but shared tools can also raise margins rather than compete them away: in German fuel markets, algorithmic pricing softened competition ([Assad et al., 2023](https://doi.org/10.1086/726906)).
+The criteria are untested.
+The strongest counter is that shared algorithms can sustain higher margins.
+
+<details><summary>References (11)</summary>
+
+- William J. Baumol. Macroeconomics of Unbalanced Growth: The Anatomy of Urban Crisis. American Economic Review, 57 (3): 415–426, 1967. URL https://www.jstor.org/stable/1812111. https://www.jstor.org/stable/1812111
+- Charles I. Jones and Christopher Tonetti. Past Automation and Future AI: How Weak Links Tame the Growth Explosion. Technical Report w36050, National Bureau of Economic Research, 2026. URL https://www.nber.org/papers/w36050. https://www.nber.org/papers/w36050
+- Entrepreneur. Meta is trying to poach OpenAI employees with \$100 million offers, Sam Altman says. https://www.entrepreneur.com/business-news/openai-ceo-sam-altman-says-meta-made-100m-offers-to-staff/493508, 2025. https://www.entrepreneur.com/business-news/openai-ceo-sam-altman-says-meta-made-100m-offers-to-staff/493508
+- Alejandra Castaneda, Matthew Bone, and Fabian Stephany. Pay and Beyond: The Evolving Rewards for AI Skills. arXiv:2507.20410, 2025. URL https://arxiv.org/abs/2507.20410. https://arxiv.org/abs/2507.20410
+- Christophe Kolb and Jim Caron. Cheap, Fallible Cognition and the Political Economy of Expertise. arXiv:2608.11512, 2026. URL https://arxiv.org/abs/2608.11512. https://arxiv.org/abs/2608.11512
+- Barbara Weber, Olaf Zimmermann, and Marco Franceschetti. When Code Gets Cheap, Evaluation Gets Scarce: An Experience Report on AI-Assisted Agile Software Engineering. arXiv:2610.30916, 2026. URL https://arxiv.org/abs/2610.30916. https://arxiv.org/abs/2610.30916
+- David H. Autor et al. What Makes New Work Different from More Work? Annual Review of Economics, 2026. doi:10.1146/annurev-economics-092325-041649. https://doi.org/10.1146/annurev-economics-092325-041649
+- Wilmers et al. How employment is changing at Anthropic. https://www.anthropic.com/research/employment-at-anthropic, 2026. https://www.anthropic.com/research/employment-at-anthropic
+- Aliya Turegeldinova et al. AI as a Centripetal Technology: Price Compression, Homogenization, and Entry. arXiv:2510.08337, 2025. URL https://arxiv.org/abs/2510.08337. https://arxiv.org/abs/2510.08337
+- Stephanie Assad et al. Algorithmic Pricing and Competition: Empirical Evidence from the German Retail Gasoline Market. Journal of Political Economy, 2023. doi:10.1086/726906. https://doi.org/10.1086/726906
+- Tom Davidson. Could Advanced AI Drive Explosive Economic Growth? Open Philanthropy report, 25 June 2021, 2021. URL https://www.openphilanthropy.org/research/could-advanced-ai-drive-explosive-economic-growth/. https://www.openphilanthropy.org/research/could-advanced-ai-drive-explosive-economic-growth/
+
+</details>
+
+## The pool can be small, and its gains unequal
+
+*Source of the limit: institutional.*
+
+The hurdles keep people inside the work, but one person can answer for a great deal of it.
+Span of control can grow: one remote assistant for every 15–20 driverless cars ([CNBC, 2023](https://www.cnbc.com/2023/11/06/cruise-confirms-robotaxis-rely-on-human-assistance-every-4-to-5-miles.html)), six agent hours per human hour at Anthropic, whose model helped draft this atlas ([Wilmers et al., 2026](https://www.anthropic.com/research/employment-at-anthropic)).
+If the human role is to steer, judge and answer, the number of people needed may be far smaller than the number employed now, and the gains may go to those who own the systems and to those already expert, while the entry jobs that train the next experts thin out.
+History offers comfort and a warning.
+New work has repeatedly replaced the old, but recently it has not kept pace with displacement.
+Whether it does again depends on choices of policy and firms, not only on technology.
+
+**Example.** About 60% of United States employment in 2018 was in job titles that did not exist in 1940 ([Autor et al., 2024](https://doi.org/10.1093/qje/qjae008)).
+Yet over 1987–2017, automation displaced labour from tasks at about 0.70% a year while new tasks reinstated it at only 0.35% a year, against a near balance of 0.48% and 0.47% over 1947–1987 ([Acemoğlu and Restrepo, 2019](https://doi.org/10.1257/jep.33.2.3)).
+
+The entry jobs are already thinning.
+In US payroll data, employment of 22- to 25-year-olds in the two most AI-exposed groups of occupations fell about 11% between November 2022 and June 2026, while in the three least exposed it grew about 10%.
+By June 2026 it stood 19% below where it would have been had it kept pace, against 15% a year earlier; the gap runs through less hiring of the young, not more separations, and experienced workers show none ([Brynjolfsson et al., 2025](https://digitaleconomy.stanford.edu/publications/canaries-in-the-coal-mine)).
+
+**Tests: what would show the claim wrong**
+
+- **21.3a** · untested · checked 2026-12 — In task-content decompositions for years after 2022, reinstatement from new tasks matches or exceeds displacement.
+- **21.3b** · untested · checked 2026-12 — Employment of young workers in AI-exposed occupations recovers to its pre-2022 trend relative to less exposed occupations within five years.
+
+**Research so far.** Since 1980 new work has shifted towards high-paid professional and low-paid service jobs, augmentation innovations predict new job titles while automation innovations do not, and the erosive effect of automation has intensified over four decades while the demand-raising effect of augmentation has not ([Autor et al., 2024](https://doi.org/10.1093/qje/qjae008)).
+The labour share fell mostly through reallocation towards large, productive firms, which grew in sales more than in employment ([Autor et al., 2020](https://doi.org/10.1093/qje/qjaa004)).
+The gap for young workers in the example has widened since 2025, though some divergence predates generative AI ([Brynjolfsson et al., 2025](https://digitaleconomy.stanford.edu/publications/canaries-in-the-coal-mine)).
+Within firms the picture is mixed.
+Across 21,559 US firms, the heaviest AI spenders grew headcount by about 10% and entry-level headcount by 12% after adoption, though adopters were already larger and faster-growing and the gains concentrate in the information sector ([Kharazian et al., 2026](https://ramp.com/data/ai-jobs-impact/paper)).
+Across 41 countries, affiliates of adopting firms cut their junior share, mainly by adding senior staff ([Chandar and Teeselink, 2026](https://digitaleconomy.stanford.edu/app/uploads/2026/11/Does-AI-Change-Labor-Demand.pdf)).
+Neither study measures output, so neither settles how hours per unit of output move.
+The authors of the displacement estimate in the example attribute the shift more to incentives, such as taxes that favour equipment over labour, than to the technological frontier ([Acemoğlu and Restrepo, 2019](https://doi.org/10.1257/jep.33.2.3)).
+No decomposition yet covers the years after 2022, so the first criterion is untested; the second is untested until its five-year window closes, though the gap was still widening in mid-2026.
+
+<details><summary>References (8)</summary>
+
+- CNBC. Cruise confirms robotaxis rely on human assistance every 4 to 5 miles. https://www.cnbc.com/2023/11/06/cruise-confirms-robotaxis-rely-on-human-assistance-every-4-to-5-miles.html, 2023. https://www.cnbc.com/2023/11/06/cruise-confirms-robotaxis-rely-on-human-assistance-every-4-to-5-miles.html
+- Wilmers et al. How employment is changing at Anthropic. https://www.anthropic.com/research/employment-at-anthropic, 2026. https://www.anthropic.com/research/employment-at-anthropic
+- David H. Autor et al. New Frontiers: The Origins and Content of New Work, 1940–2018. The Quarterly Journal of Economics, 2024. doi:10.1093/qje/qjae008. https://doi.org/10.1093/qje/qjae008
+- Daron Acemoğlu and Pascual Restrepo. Automation and New Tasks: How Technology Displaces and Reinstates Labor. The Journal of Economic Perspectives, 2019. doi:10.1257/jep.33.2.3. https://doi.org/10.1257/jep.33.2.3
+- Brynjolfsson, Chandar, and Chen. Canaries in the Coal Mine? Six Facts about the Recent Employment Effects of Artificial Intelligence. https://digitaleconomy.stanford.edu/publications/canaries-in-the-coal-mine, 2025. https://digitaleconomy.stanford.edu/publications/canaries-in-the-coal-mine
+- David H. Autor et al. The Fall of the Labor Share and the Rise of Superstar Firms. The Quarterly Journal of Economics, 2020. doi:10.1093/qje/qjaa004. https://doi.org/10.1093/qje/qjaa004
+- Kharazian, Simon, and Stevens. A New Look at AI's Impact on Jobs: Firm-Level AI Spending and Workforce Adjustment. https://ramp.com/data/ai-jobs-impact/paper, 2026. URL https://ramp.com/data/ai-jobs-impact/paper. https://ramp.com/data/ai-jobs-impact/paper
+- Chandar and Klein Teeselink. How Does AI Change Labor Demand? Evidence from 41 Countries. https://digitaleconomy.stanford.edu/app/uploads/2026/11/Does-AI-Change-Labor-Demand.pdf, 2026. URL https://digitaleconomy.stanford.edu/app/uploads/2026/11/Does-AI-Change-Labor-Demand.pdf. https://digitaleconomy.stanford.edu/app/uploads/2026/11/Does-AI-Change-Labor-Demand.pdf
+
+</details>
+
+## Where the ideas come from
+
+That wages converge to the compute cost of replicating work, with labour’s share going to zero, is the takeover result ([Restrepo, 2025](https://www.nber.org/papers/w34423)); whether wages collapse depends on the race between automation and capital, and on whether task complexity is bounded ([Korinek and Suh, 2024](https://arxiv.org/abs/2403.12107)).
+The same work shows that jobs kept human by social choice can keep wages rising, and that slowing automation can maximise wage growth ([Korinek and Suh, 2024](https://arxiv.org/abs/2403.12107)), which ties the pay question to the institutional chapters (Chapters [8](08-someone-must-answer-for-the-work.md)–[10](10-people-prefer-people.md)).
+That a falling labour share can raise wages is formalised and estimated across twelve countries ([Autor and Kausik, 2026](https://arxiv.org/abs/2601.06343)).
+That essential, unimprovable tasks absorb a rising share of spending is Baumol’s ([Baumol, 1967](https://www.jstor.org/stable/1812111)), and a recent calibration finds that a few such tasks cap growth ([Jones and Tonetti, 2026](https://www.nber.org/papers/w36050)).
+The displacement and reinstatement accounting is [Acemoğlu and Restrepo (2019)](https://doi.org/10.1257/jep.33.2.3); the origins and premium of new work are [Autor et al. (2024)](https://doi.org/10.1093/qje/qjae008) and [Autor et al. (2026)](https://doi.org/10.1146/annurev-economics-092325-041649); the reallocation to superstar firms is [Autor et al. (2020)](https://doi.org/10.1093/qje/qjaa004); verification as the scarce input is [Kolb and Caron (2026)](https://arxiv.org/abs/2608.11512).
+Whether the roles this atlas identifies are paid as scarce expertise or as common labour has not been studied. *Status:* the theoretical positions are clear and conflict; the decisive measurement, of pay in the roles that remain, does not yet exist.
+
+<details><summary>References (10)</summary>
+
+- Pascual Restrepo. We Won't Be Missed: Work and Growth in the AGI World. Technical Report w34423, National Bureau of Economic Research, 2025. URL https://www.nber.org/papers/w34423. https://www.nber.org/papers/w34423
+- Anton Korinek and Donghyun Suh. Scenarios for the Transition to AGI. arXiv:2403.12107, 2024. URL https://arxiv.org/abs/2403.12107. https://arxiv.org/abs/2403.12107
+- David Autor and B. N. Kausik. Resolving the automation paradox: falling labor share, rising wages. arXiv:2601.06343, 2026. URL https://arxiv.org/abs/2601.06343. https://arxiv.org/abs/2601.06343
+- William J. Baumol. Macroeconomics of Unbalanced Growth: The Anatomy of Urban Crisis. American Economic Review, 57 (3): 415–426, 1967. URL https://www.jstor.org/stable/1812111. https://www.jstor.org/stable/1812111
+- Charles I. Jones and Christopher Tonetti. Past Automation and Future AI: How Weak Links Tame the Growth Explosion. Technical Report w36050, National Bureau of Economic Research, 2026. URL https://www.nber.org/papers/w36050. https://www.nber.org/papers/w36050
+- Daron Acemoğlu and Pascual Restrepo. Automation and New Tasks: How Technology Displaces and Reinstates Labor. The Journal of Economic Perspectives, 2019. doi:10.1257/jep.33.2.3. https://doi.org/10.1257/jep.33.2.3
+- David H. Autor et al. New Frontiers: The Origins and Content of New Work, 1940–2018. The Quarterly Journal of Economics, 2024. doi:10.1093/qje/qjae008. https://doi.org/10.1093/qje/qjae008
+- David H. Autor et al. What Makes New Work Different from More Work? Annual Review of Economics, 2026. doi:10.1146/annurev-economics-092325-041649. https://doi.org/10.1146/annurev-economics-092325-041649
+- David H. Autor et al. The Fall of the Labor Share and the Rise of Superstar Firms. The Quarterly Journal of Economics, 2020. doi:10.1093/qje/qjaa004. https://doi.org/10.1093/qje/qjaa004
+- Christophe Kolb and Jim Caron. Cheap, Fallible Cognition and the Political Economy of Expertise. arXiv:2608.11512, 2026. URL https://arxiv.org/abs/2608.11512. https://arxiv.org/abs/2608.11512
+
+</details>
+
+---
+
+[← 20. Where AI can take over, and what remains for people](20-where-ai-can-take-over-and.md) · [Contents](../README.md#contents) · [22. Will capability itself stall? →](22-will-capability-itself-stall.md)

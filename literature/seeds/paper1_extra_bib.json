@@ -1,0 +1,111 @@
+[
+ {
+  "id": "doi:10.1111/1467-9965.00041",
+  "themes": [
+   "org-econ"
+  ],
+  "title": "A Continuity Correction for Discrete Barrier Options",
+  "authors": "Broadie; Glasserman; Kou",
+  "year": 1997,
+  "priority": "important",
+  "kind": "reference",
+  "note": "Cited in Paper 1 (archive/modelling/paper/extra.bib key broadie1997continuity); merged into the catalogue 18 Dec."
+ },
+ {
+  "id": "book:9780471241959",
+  "themes": [
+   "org-econ"
+  ],
+  "title": "Elements of Information Theory",
+  "authors": "Cover; Thomas",
+  "year": 2006,
+  "priority": "important",
+  "kind": "reference",
+  "note": "Cited in Paper 1 (archive/modelling/paper/extra.bib key cover2006elements); merged into the catalogue 18 Dec."
+ },
+ {
+  "id": "book:chow1971great",
+  "themes": [
+   "org-econ"
+  ],
+  "title": "Great Expectations: The Theory of Optimal Stopping",
+  "authors": "Chow; Robbins; Siegmund",
+  "year": 1971,
+  "priority": "important",
+  "kind": "reference",
+  "note": "Cited in Paper 1 (archive/modelling/paper/extra.bib key chow1971great); merged into the catalogue 18 Dec."
+ },
+ {
+  "id": "doi:10.1016/j.jeconom.2020.12.001",
+  "themes": [
+   "org-econ"
+  ],
+  "title": "Difference-in-Differences with Multiple Time Periods",
+  "authors": "Brantly Callaway; Pedro H. C. SantAnna",
+  "year": 2021,
+  "priority": "important",
+  "kind": "reference",
+  "note": "Cited in Paper 1 (archive/modelling/paper/extra.bib key callaway2021difference); merged into the catalogue 18 Dec."
+ },
+ {
+  "id": "doi:10.1093/restud/rdae007",
+  "themes": [
+   "org-econ"
+  ],
+  "title": "Revisiting Event-Study Designs: Robust and Efficient Estimation",
+  "authors": "Kirill Borusyak; Xavier Jaravel; Jann Spiess",
+  "year": 2024,
+  "priority": "important",
+  "kind": "reference",
+  "note": "Cited in Paper 1 (archive/modelling/paper/extra.bib key borusyak2024revisiting); merged into the catalogue 18 Dec."
+ },
+ {
+  "id": "url:https://fortune.com/2024/02/04/sam-altman-one-person-unicorn-silicon-valley-founder-myth/",
+  "themes": [
+   "org-econ"
+  ],
+  "title": "Sam Altman Says He and His Tech CEO Friends Have a Betting Pool on the First Year There Is a One-Person Billion-Dollar Company",
+  "authors": "Fortune",
+  "year": 2024,
+  "priority": "important",
+  "kind": "reference",
+  "note": "Cited in Paper 1 (archive/modelling/paper/extra.bib key fortune2024altman); merged into the catalogue 18 Dec."
+ },
+ {
+  "id": "doi:10.1016/0047-2484(92)90081-j",
+  "themes": [
+   "org-econ",
+   "human-capacity"
+  ],
+  "title": "Neocortex Size as a Constraint on Group Size in Primates",
+  "authors": "Dunbar",
+  "year": 1992,
+  "priority": "core",
+  "kind": "reference",
+  "note": "Cited in Paper 1 (archive/modelling/paper/extra.bib key dunbar1992neocortex); merged into the catalogue 18 Dec."
+ },
+ {
+  "id": "arxiv:2407.16741",
+  "themes": [
+   "org-econ"
+  ],
+  "title": "OpenHands: An Open Platform for AI Software Developers as Generalist Agents",
+  "authors": "Xingyao Wang; others",
+  "year": 2025,
+  "priority": "important",
+  "kind": "reference",
+  "note": "Cited in Paper 1 (archive/modelling/paper/extra.bib key wang2025openhands); merged into the catalogue 18 Dec."
+ },
+ {
+  "id": "book:li2026aidev",
+  "themes": [
+   "org-econ"
+  ],
+  "title": "AIDev: Studying AI Coding Agents on GitHub",
+  "authors": "Li; Zhang; Hassan",
+  "year": 2026,
+  "priority": "important",
+  "kind": "reference",
+  "note": "Cited in Paper 1 (archive/modelling/paper/extra.bib key li2026aidev); merged into the catalogue 18 Dec."
+ }
+]

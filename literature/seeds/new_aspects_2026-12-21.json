@@ -1,0 +1,974 @@
+[
+ {
+  "id": "url:https://www.esd.whs.mil/portals/54/documents/dd/issuances/dodd/300009p.pdf",
+  "title": "Autonomy in Weapon Systems (DoD Directive 3000.09)",
+  "authors": "{US Department of Defense}",
+  "year": "2023",
+  "themes": [
+   "econ-policy",
+   "oversight"
+  ],
+  "priority": "core",
+  "kind": "policy",
+  "oa_pdf": "https://www.esd.whs.mil/portals/54/documents/dd/issuances/dodd/300009p.pdf",
+  "note": "Appropriate levels of human judgment (1.2.a); senior review before development and fielding (1.2.c); exemptions for operator-supervised local defence (1.2.d); waiver 4.2. Read via Wayback copy. War-and-security aspect.",
+  "bibkey": "defense2023autonomy"
+ },
+ {
+  "id": "url:https://humanrightsclinic.law.harvard.edu/wp-content/uploads/2023/02/Review-of-the-2023-US-Policy-on-Autonomy-in-Weapons-Systems.pdf",
+  "title": "Review of the 2023 US Policy on Autonomy in Weapons Systems",
+  "authors": "{Human Rights Watch and Harvard Law School International Human Rights Clinic}",
+  "year": "2023",
+  "themes": [
+   "econ-policy",
+   "oversight"
+  ],
+  "priority": "important",
+  "kind": "policy",
+  "oa_pdf": "https://humanrightsclinic.law.harvard.edu/wp-content/uploads/2023/02/Review-of-the-2023-US-Policy-on-Autonomy-in-Weapons-Systems.pdf",
+  "note": "No weapon required to undergo senior review as of 2019 (p.3); anti-personnel AWS allowed with review (p.9). War-and-security aspect.",
+  "bibkey": "clinic2023review"
+ },
+ {
+  "id": "url:https://www.icrc.org/sites/default/files/document_new/file_list/icrc_position_on_aws_and_background_paper.pdf",
+  "title": "ICRC Position on Autonomous Weapon Systems",
+  "authors": "{International Committee of the Red Cross}",
+  "year": "2021",
+  "themes": [
+   "econ-policy",
+   "oversight"
+  ],
+  "priority": "core",
+  "kind": "policy",
+  "oa_pdf": "https://www.icrc.org/sites/default/files/document_new/file_list/icrc_position_on_aws_and_background_paper.pdf",
+  "note": "Calls for binding rules: ban unpredictable and anti-personnel AWS, regulate others (p.2); AWS in use (air defence, active protection, loitering) and almost all supervised in real time (pp.5-6). War-and-security aspect.",
+  "bibkey": "cross2021icrc"
+ },
+ {
+  "id": "url:https://www.icrc.org/en/statement/icrc-renews-urgent-call-legally-binding-rules-autonomous-weapons",
+  "title": "ICRC renews urgent call for legally binding rules on autonomous weapons after failure to launch negotiations",
+  "authors": "{International Committee of the Red Cross}",
+  "year": "2026",
+  "themes": [
+   "econ-policy",
+   "oversight"
+  ],
+  "priority": "important",
+  "kind": "policy",
+  "url": "https://www.icrc.org/en/statement/icrc-renews-urgent-call-legally-binding-rules-autonomous-weapons",
+  "note": "Seventh CCW Review Conference (Nov 2026) failed to agree a negotiation mandate; 163 states called for negotiations in First Committee 2026. War-and-security aspect.",
+  "bibkey": "cross2026icrc"
+ },
+ {
+  "id": "url:https://docs-library.unoda.org/Convention_on_Certain_Conventional_Weapons_-Group_of_Governmental_Experts_on_Lethal_Autonomous_Weapons_Systems_(2026)/GGE_LAWS_-_Rolling_Text_-_5_June_2026.pdf",
+  "title": "GGE on LAWS Rolling Text, Status Date 5 June 2026",
+  "authors": "{CCW Group of Governmental Experts on Lethal Autonomous Weapons Systems}",
+  "year": "2026",
+  "themes": [
+   "econ-policy",
+   "oversight"
+  ],
+  "priority": "core",
+  "kind": "policy",
+  "oa_pdf": "https://docs-library.unoda.org/Convention_on_Certain_Conventional_Weapons_-Group_of_Governmental_Experts_on_Lethal_Autonomous_Weapons_Systems_(2026)/GGE_LAWS_-_Rolling_Text_-_5_June_2026.pdf",
+  "note": "Characterisation of LAWS (para 1); IHL binds states not machines (4); human judgement and control needed, not constant direct control (12); responsibility cannot be transferred to machines (18). War-and-security aspect.",
+  "bibkey": "systems2026rolling"
+ },
+ {
+  "id": "url:https://www.hrw.org/news/2024/12/05/killer-robots-un-vote-should-spur-treaty-negotiations",
+  "title": "Killer Robots: UN Vote Should Spur Treaty Negotiations",
+  "authors": "{Human Rights Watch}",
+  "year": "2024",
+  "themes": [
+   "econ-policy",
+   "oversight"
+  ],
+  "priority": "important",
+  "kind": "policy",
+  "url": "https://www.hrw.org/news/2024/12/05/killer-robots-un-vote-should-spur-treaty-negotiations",
+  "note": "UNGA 79/62 166-3-15 (2 Dec 2024), abstainers incl. China, India, Israel, Ukraine, Poland, Baltics; 78/241 152-4-11 (2023). War-and-security aspect.",
+  "bibkey": "watch2024killer"
+ },
+ {
+  "id": "url:https://opiniojuris.org/2026/08/27/the-western-consensus-that-was-not-resolution-80-57-the-rolling-texts-human-control-substitution-and-the-structural-stakes-of-the-november-2026-ccw-review-conference/",
+  "title": "The Western Consensus That Was Not: Resolution 80/57, the Rolling Text's Human-Control Substitution, and the Structural Stakes of the November 2026 CCW Review Conference",
+  "authors": "Khoder, Hassan",
+  "year": "2026",
+  "themes": [
+   "econ-policy",
+   "oversight"
+  ],
+  "priority": "supplementary",
+  "kind": "policy",
+  "url": "https://opiniojuris.org/2026/08/27/the-western-consensus-that-was-not-resolution-80-57-the-rolling-texts-human-control-substitution-and-the-structural-stakes-of-the-november-2026-ccw-review-conference/",
+  "note": "UNGA 80/57 adopted 164-6-7 on 1 Dec 2025; US voted against after voting for 2023 and 2024 resolutions; argues 'appropriate levels' allows judgement at authorisation. Blog analysis. War-and-security aspect.",
+  "bibkey": "khoder2026western"
+ },
+ {
+  "id": "url:https://www.armscontrol.org/node/15583",
+  "title": "U.S. Challenges UN Arms Control Efforts",
+  "authors": "{Arms Control Association}",
+  "year": "2026",
+  "themes": [
+   "econ-policy",
+   "oversight"
+  ],
+  "priority": "supplementary",
+  "kind": "policy",
+  "url": "https://www.armscontrol.org/node/15583",
+  "note": "Arms Control Today, Dec 2026: US opposed First Committee 2026 LAWS and military-AI resolutions; Autonomous Warfare Command announced Sept 2026; SASC bill requiring appropriate human judgement. War-and-security aspect.",
+  "bibkey": "association2026us"
+ },
+ {
+  "id": "url:https://www.aljazeera.com/news/2026/11/21/nations-agree-to-draft-rules-for-killer-robots-at-arms-control-summit",
+  "title": "Nations agree to 'elaborate' on rules for AI-run 'killer robots' by 2028",
+  "authors": "{Al Jazeera}",
+  "year": "2026",
+  "themes": [
+   "econ-policy",
+   "oversight"
+  ],
+  "priority": "supplementary",
+  "kind": "policy",
+  "url": "https://www.aljazeera.com/news/2026/11/21/nations-agree-to-draft-rules-for-killer-robots-at-arms-control-summit",
+  "note": "CCW Review Conference: 128 states agree to 'elaborate' an instrument over two years; US, Russia, Israel opposed binding push; 'negotiate' rejected. War-and-security aspect.",
+  "bibkey": "jazeera2026nations"
+ },
+ {
+  "id": "url:https://asil.org/ilib/united-states-and-russia-block-mandate-for-autonomous-weapons-treaty-negotiations/",
+  "title": "United States and Russia Block Mandate for Autonomous Weapons Treaty Negotiations",
+  "authors": "{American Society of International Law}",
+  "year": "2026",
+  "themes": [
+   "econ-policy",
+   "oversight"
+  ],
+  "priority": "supplementary",
+  "kind": "policy",
+  "url": "https://asil.org/ilib/united-states-and-russia-block-mandate-for-autonomous-weapons-treaty-negotiations/",
+  "note": "ASIL ILIB, 21 Nov 2026: GGE to draft instrument 2027-28, report 2028; US favoured voluntary norms; Russia procedural objections. War-and-security aspect.",
+  "bibkey": "law2026united"
+ },
+ {
+  "id": "url:https://www.nato.int/cps/en/natohq/official_texts_187617.htm",
+  "title": "Summary of the NATO Artificial Intelligence Strategy",
+  "authors": "{NATO}",
+  "year": "2021",
+  "themes": [
+   "econ-policy",
+   "oversight"
+  ],
+  "priority": "important",
+  "kind": "policy",
+  "url": "https://www.nato.int/cps/en/natohq/official_texts_187617.htm",
+  "note": "Six Principles of Responsible Use: lawfulness; responsibility and accountability (appropriate levels of judgment and care, clear human responsibility); explainability; reliability; governability; bias mitigation. War-and-security aspect.",
+  "bibkey": "nato2021summary"
+ },
+ {
+  "id": "url:https://www.csis.org/analysis/what-maven-smart-system-and-what-does-it-do",
+  "title": "What Is Maven Smart System, and What Does It Do?",
+  "authors": "Mande, Matt; Allen, Gregory C.",
+  "year": "2026",
+  "themes": [
+   "econ-policy",
+   "oversight",
+   "econ-practice"
+  ],
+  "priority": "core",
+  "kind": "policy",
+  "url": "https://www.csis.org/analysis/what-maven-smart-system-and-what-does-it-do",
+  "note": "CSIS 2026: MSS helped strike >1,000 targets in first 24 h of Iran war; human validation of AI labels, user orders strike; 20-person cell matched OIF cell of >2,000; Anthropic refused 'any lawful use', labelled supply-chain risk. War-and-security aspect.",
+  "bibkey": "mande2026what"
+ },
+ {
+  "id": "url:https://www.csis.org/analysis/ukraines-future-vision-and-current-capabilities-waging-ai-enabled-autonomous-warfare",
+  "title": "Ukraine's Future Vision and Current Capabilities for Waging AI-Enabled Autonomous Warfare",
+  "authors": "Bondar, Kateryna",
+  "year": "2025",
+  "themes": [
+   "econ-policy",
+   "oversight",
+   "econ-practice"
+  ],
+  "priority": "important",
+  "kind": "policy",
+  "url": "https://www.csis.org/analysis/ukraines-future-vision-and-current-capabilities-waging-ai-enabled-autonomous-warfare",
+  "note": "CSIS, 6 Mar 2025: engagement decisions remain human; 10,000 AI drones bought of ~2m in 2024; autonomous navigation lifts success 10-20% to 70-80%; no full autonomy yet. War-and-security aspect.",
+  "bibkey": "bondar2025ukraine"
+ },
+ {
+  "id": "url:https://www.navy.mil/Resources/Fact-Files/Display-FactFiles/Article/2167831/mk-15-phalanx-close-in-weapon-system-ciws/",
+  "title": "MK 15 - Phalanx Close-In Weapon System (CIWS)",
+  "authors": "{US Navy}",
+  "year": "2021",
+  "themes": [
+   "econ-policy",
+   "oversight"
+  ],
+  "priority": "supplementary",
+  "kind": "policy",
+  "url": "https://www.navy.mil/Resources/Fact-Files/Display-FactFiles/Article/2167831/mk-15-phalanx-close-in-weapon-system-ciws/",
+  "note": "Fact file last updated 20 Sep 2021 (read via Wayback): autonomously performs search, detect, evaluation, track, engage and kill assessment; deployed 1980. Counter-evidence for war-and-security aspect.",
+  "bibkey": "navy2021mk"
+ },
+ {
+  "id": "url:https://www.semiconductors.org/wp-content/uploads/2024/05/Report_Emerging-Resilience-in-the-Semiconductor-Supply-Chain.pdf",
+  "title": "Emerging Resilience in the Semiconductor Supply Chain",
+  "authors": "Varadarajan, Raj; Koch-Weser, Iacob; Richard, Chris; Fitzgerald, Joseph; Singh, Jaskaran; Thornton, Mary; Casanova, Robert; Isaacs, David",
+  "year": "2024",
+  "themes": [
+   "econ-policy",
+   "econ-strategic"
+  ],
+  "priority": "important",
+  "kind": "policy",
+  "oa_pdf": "https://www.semiconductors.org/wp-content/uploads/2024/05/Report_Emerging-Resilience-in-the-Semiconductor-Supply-Chain.pdf",
+  "note": "SIA/BCG May 2024: sub-10nm logic almost 100% in South Korea and Taiwan in 2022, US 0%, >40% elsewhere by 2032 (p.13, Exhibit 6 p.14); Taiwan >70% of <10nm (p.30). War-and-security aspect.",
+  "bibkey": "varadarajan2024emerging"
+ },
+ {
+  "id": "url:https://www.federalregister.gov/documents/2022/10/13/2022-21658/implementation-of-additional-export-controls-certain-advanced-computing-and-semiconductor-manufacturing",
+  "title": "Implementation of Additional Export Controls: Certain Advanced Computing and Semiconductor Manufacturing Items; Supercomputer and Semiconductor End Use; Entity List Modification (87 FR 62186)",
+  "authors": "{Bureau of Industry and Security}",
+  "year": "2022",
+  "themes": [
+   "econ-policy",
+   "econ-strategic"
+  ],
+  "priority": "important",
+  "kind": "policy",
+  "url": "https://www.federalregister.gov/documents/2022/10/13/2022-21658/implementation-of-additional-export-controls-certain-advanced-computing-and-semiconductor-manufacturing",
+  "note": "BIS interim final rule of 7/13 Oct 2022; background cites PRC use of advanced computing for military modernization incl. 'autonomous military systems'. Read background section. War-and-security aspect.",
+  "bibkey": "security2022implementation"
+ },
+ {
+  "id": "url:https://www.government.nl/latest/news/2024/09/06/the-netherlands-expands-export-control-measure-advanced-semiconductor-manufacturing-equipment",
+  "title": "The Netherlands expands export control measure for advanced semiconductor manufacturing equipment",
+  "authors": "{Government of the Netherlands}",
+  "year": "2024",
+  "themes": [
+   "econ-policy",
+   "econ-strategic"
+  ],
+  "priority": "important",
+  "kind": "policy",
+  "url": "https://www.government.nl/latest/news/2024/09/06/the-netherlands-expands-export-control-measure-advanced-semiconductor-manufacturing-equipment",
+  "note": "National authorisation for DUV lithography exports outside EU since 1 Sep 2023, expanded 7 Sep 2024; case by case, 'not an export ban'; military applications rationale. War-and-security aspect.",
+  "bibkey": "netherlands2024netherlands"
+ },
+ {
+  "id": "url:https://www.hlc.com/en/publications/japans-new-chip-equipment-export-rules-take-effect",
+  "title": "Japan's new chip equipment export rules take effect",
+  "authors": "{Hogan Lovells}",
+  "year": "2023",
+  "themes": [
+   "econ-policy",
+   "econ-strategic"
+  ],
+  "priority": "supplementary",
+  "kind": "policy",
+  "url": "https://www.hlc.com/en/publications/japans-new-chip-equipment-export-rules-take-effect",
+  "note": "METI licence for 23 types of SME from 23 Jul 2023, all destinations, simpler process for 42 Wassenaar countries. Law-firm summary. War-and-security aspect.",
+  "bibkey": "lovells2023japans"
+ },
+ {
+  "id": "url:https://www.justice.gov/opa/pr/us-authorities-shut-down-major-china-linked-ai-tech-smuggling-network",
+  "title": "U.S. Authorities Shut Down Major China-Linked AI Tech Smuggling Network",
+  "authors": "{US Department of Justice}",
+  "year": "2025",
+  "themes": [
+   "econ-policy",
+   "econ-strategic"
+  ],
+  "priority": "important",
+  "kind": "policy",
+  "url": "https://www.justice.gov/opa/pr/us-authorities-shut-down-major-china-linked-ai-tech-smuggling-network",
+  "note": "8 Dec 2025, Operation Gatekeeper: Hao Global pleaded guilty to exporting >=$160m of H100/H200 GPUs Oct 2024-May 2025 on falsified papers; $50m seized. Leakage counter-evidence. War-and-security aspect.",
+  "bibkey": "justice2025us"
+ },
+ {
+  "id": "url:https://www.justice.gov/opa/pr/chinese-national-and-two-us-citizens-charged-conspiring-smuggle-artificial-intelligence",
+  "title": "Chinese National and Two U.S. Citizens Charged with Conspiring to Smuggle Artificial Intelligence Technology to China",
+  "authors": "{US Department of Justice}",
+  "year": "2026",
+  "themes": [
+   "econ-policy",
+   "econ-strategic"
+  ],
+  "priority": "supplementary",
+  "kind": "policy",
+  "url": "https://www.justice.gov/opa/pr/chinese-national-and-two-us-citizens-charged-conspiring-smuggle-artificial-intelligence",
+  "note": "25 Mar 2026: order of 750 servers (~$170m), 600 with controlled chips, routed via Thailand; failed at maker's end-user checks. Allegations only. War-and-security aspect.",
+  "bibkey": "justice2026chinese"
+ },
+ {
+  "id": "url:https://www.anthropic.com/research/glasswing-initial-update",
+  "title": "Project Glasswing: An initial update",
+  "authors": "{Anthropic}",
+  "year": "2026",
+  "themes": [
+   "oversight",
+   "econ-policy"
+  ],
+  "priority": "important",
+  "kind": "report",
+  "url": "https://www.anthropic.com/research/glasswing-initial-update",
+  "note": "May 2026: >10,000 high/critical vulns found by partners; 530 high/critical disclosed to OSS maintainers, 75 patched; bottleneck is human triage and patching; maintainers asked to slow disclosures; enterprises patched 2,100 with Claude in 3 weeks; Mozilla 271 in Firefox 150. Cheaper-attacks aspect, example and test 2.",
+  "bibkey": "anthropic2026projectb"
+ },
+ {
+  "id": "url:https://www-cdn.anthropic.com/b2a76c6f6992465c09a6f2fce282f6c0cea8c200.pdf",
+  "title": "Threat Intelligence Report: August 2025",
+  "authors": "{Anthropic}",
+  "year": "2025",
+  "themes": [
+   "oversight",
+   "econ-policy"
+  ],
+  "priority": "important",
+  "kind": "report",
+  "oa_pdf": "https://www-cdn.anthropic.com/b2a76c6f6992465c09a6f2fce282f6c0cea8c200.pdf",
+  "note": "GTG-2002 'vibe hacking': Claude Code used for data extortion against at least 17 organisations incl. healthcare, emergency services; demands up to >$500,000 (pp.3-4); GTG-5004 sells AI-built ransomware $400-1,200 (p.15). Cheaper-attacks aspect.",
+  "bibkey": "anthropic2025threat"
+ },
+ {
+  "id": "url:https://www.aisi.gov.uk/blog/our-evaluation-of-claude-mythos-previews-cyber-capabilities",
+  "title": "Our evaluation of Claude Mythos Preview's cyber capabilities",
+  "authors": "{UK AI Security Institute}",
+  "year": "2026",
+  "themes": [
+   "oversight"
+  ],
+  "priority": "important",
+  "kind": "report",
+  "url": "https://www.aisi.gov.uk/blog/our-evaluation-of-claude-mythos-previews-cyber-capabilities",
+  "note": "Mythos Preview 73% on expert-level CTFs (none before April 2025); first to solve 32-step 'The Last Ones' range (3/10); ranges lack active defenders. Cheaper-attacks aspect.",
+  "bibkey": "institute2026our"
+ },
+ {
+  "id": "url:https://www.aisi.gov.uk/blog/how-do-frontier-ai-agents-perform-in-multi-step-cyber-attack-scenarios",
+  "title": "How do frontier AI agents perform in multi-step cyber-attack scenarios?",
+  "authors": "{UK AI Security Institute}",
+  "year": "2026",
+  "themes": [
+   "oversight"
+  ],
+  "priority": "useful",
+  "kind": "report",
+  "url": "https://www.aisi.gov.uk/blog/how-do-frontier-ai-agents-perform-in-multi-step-cyber-attack-scenarios",
+  "note": "Average steps at 10M tokens on 32-step range: 1.7 (GPT-4o, Aug 2024) to 9.8 (Opus 4.6, Feb 2026); 100M-token attempt ~$80; ICS range barely progressed. Cheaper-attacks aspect.",
+  "bibkey": "institute2026how"
+ },
+ {
+  "id": "url:https://www.darpa.mil/news/2025/aixcc-results",
+  "title": "AI Cyber Challenge marks pivotal inflection point for cyber defense",
+  "authors": "{DARPA}",
+  "year": "2025",
+  "themes": [
+   "oversight",
+   "verification"
+  ],
+  "priority": "important",
+  "kind": "report",
+  "url": "https://www.darpa.mil/news/2025/aixcc-results",
+  "note": "AIxCC finals Aug 2025: 54 of 63 synthetic vulns found (86%), 43 patched; 18 real vulns, 11 patches; average 45 min per patch, ~$152 per task. Counter-evidence for cheaper-attacks aspect.",
+  "bibkey": "darpa2025ai"
+ },
+ {
+  "id": "url:https://googleprojectzero.blogspot.com/2024/10/from-naptime-to-big-sleep.html",
+  "title": "From Naptime to Big Sleep: Using Large Language Models To Catch Vulnerabilities In Real-World Code",
+  "authors": "{Big Sleep team}",
+  "year": "2024",
+  "themes": [
+   "oversight",
+   "verification"
+  ],
+  "priority": "useful",
+  "kind": "report",
+  "url": "https://googleprojectzero.blogspot.com/2024/10/from-naptime-to-big-sleep.html",
+  "note": "Google Project Zero/DeepMind agent found exploitable SQLite stack buffer underflow before release; fixed same day. Defender-first counter-evidence for cheaper-attacks aspect.",
+  "bibkey": "team2024from"
+ },
+ {
+  "id": "url:https://cloud.google.com/blog/topics/threat-intelligence/time-to-exploit-trends-2023",
+  "title": "How Low Can You Go? An Analysis of 2023 Time-to-Exploit Trends",
+  "authors": "Casey Charrier and Robert Weiner",
+  "year": "2024",
+  "themes": [
+   "oversight",
+   "econ-measurement"
+  ],
+  "priority": "important",
+  "kind": "report",
+  "url": "https://cloud.google.com/blog/topics/threat-intelligence/time-to-exploit-trends-2023",
+  "note": "Mandiant: average time-to-exploit 63 days (2018-19), 44, 32, 5 days in 2023 (47 with outliers); 97 of 138 exploited vulns were zero-days. Cheaper-attacks aspect, test 1.",
+  "bibkey": "charrier2024how"
+ },
+ {
+  "id": "url:https://cloud.google.com/blog/topics/threat-intelligence/m-trends-2026",
+  "title": "M-Trends 2026: Data, Insights, and Strategies From the Frontlines",
+  "authors": "Jurgen Kutscher",
+  "year": "2026",
+  "themes": [
+   "oversight",
+   "econ-measurement"
+  ],
+  "priority": "important",
+  "kind": "report",
+  "url": "https://cloud.google.com/blog/topics/threat-intelligence/m-trends-2026",
+  "note": "Mandiant 2025 data: mean time-to-exploit an estimated -7 days; exploits top initial vector (32%) sixth year; ransomware targets backups and hypervisors ('pay or rebuild'); 2025 not the year breaches were the direct result of AI. Cheaper-attacks aspect.",
+  "bibkey": "kutscher2026mtrends"
+ },
+ {
+  "id": "url:https://www.verizon.com/business/resources/reports/dbir/",
+  "title": "2025 Data Breach Investigations Report",
+  "authors": "{Verizon}",
+  "year": "2025",
+  "themes": [
+   "oversight",
+   "econ-measurement"
+  ],
+  "priority": "important",
+  "kind": "report",
+  "oa_pdf": "https://www.verizon.com/business/resources/Tca/reports/2025-dbir-data-breach-investigations-report.pdf",
+  "note": "KEV median full remediation 38 days (edge 32) vs median 5 days to mass exploitation (edge 0) (p.31); 54% of edge vulns fully remediated (p.10); AI-written malicious e-mail ~5% to ~10%, 'no one is revolutionizing anything yet' (p.24). Cheaper-attacks aspect, test 1.",
+  "bibkey": "verizon2025data"
+ },
+ {
+  "id": "url:https://www.bl.uk/home/british-library-cyber-incident-review-8-march-2024.pdf",
+  "title": "Learning Lessons from the Cyber-Attack: British Library Cyber Incident Review",
+  "authors": "{British Library}",
+  "year": "2024",
+  "themes": [
+   "oversight",
+   "econ-practice"
+  ],
+  "priority": "important",
+  "kind": "report",
+  "oa_pdf": "https://www.bl.uk/home/british-library-cyber-incident-review-8-march-2024.pdf",
+  "note": "Rhysida ransomware Oct 2023: likely entry via terminal server without MFA (p.6); servers destroyed to inhibit recovery (p.8); staff on manual processes, legacy systems unrestorable (p.9); manual ETL increased data exposure (p.14); IT capacity risk for rebuild (p.16). Cheaper-attacks aspect, test 3.",
+  "bibkey": "library2024learning"
+ },
+ {
+  "id": "url:https://www.england.nhs.uk/synnovis-cyber-incident/",
+  "title": "Synnovis cyber incident",
+  "authors": "{NHS England}",
+  "year": "2025",
+  "themes": [
+   "oversight",
+   "econ-practice"
+  ],
+  "priority": "important",
+  "kind": "report",
+  "url": "https://www.england.nhs.uk/synnovis-cyber-incident/",
+  "note": "Synnovis ransomware 3 June 2024: >11,000 outpatient and elective appointments delayed; services fully restored by December 2024; data investigation took over a year. Cheaper-attacks aspect, example and test 3.",
+  "bibkey": "england2025synnovis"
+ },
+ {
+  "id": "url:https://www.england.nhs.uk/london/2024/06/20/update-on-cyber-incident-clinical-impact-in-south-east-london-thursday-20-june/",
+  "title": "Update on cyber incident: clinical impact in south east London, Thursday 20 June",
+  "authors": "{NHS England London}",
+  "year": "2024",
+  "themes": [
+   "oversight"
+  ],
+  "priority": "useful",
+  "kind": "report",
+  "url": "https://www.england.nhs.uk/london/2024/06/20/update-on-cyber-incident-clinical-impact-in-south-east-london-thursday-20-june/",
+  "note": "Pathology at ~10% then ~30% of normal capacity; 1,134 elective procedures and 2,194 outpatient appointments postponed in first two weeks; 46 organs diverted; O-type blood appeal. Cheaper-attacks aspect, example.",
+  "bibkey": "england2024update"
+ },
+ {
+  "id": "url:https://www.england.nhs.uk/london/2024/09/26/update-on-cyber-incident-clinical-impact-in-south-east-london-thursday-26-september-2024/",
+  "title": "Update on cyber incident: clinical impact in south east London, Thursday 26 September 2024",
+  "authors": "{NHS England London}",
+  "year": "2024",
+  "themes": [
+   "oversight"
+  ],
+  "priority": "useful",
+  "kind": "report",
+  "url": "https://www.england.nhs.uk/london/2024/09/26/update-on-cyber-incident-clinical-impact-in-south-east-london-thursday-26-september-2024/",
+  "note": "Cumulative 10,152 outpatient appointments and 1,710 elective procedures postponed at King's and Guy's and St Thomas'; mutual aid; blood transfusion systems not yet restored. Cheaper-attacks aspect, example and test 3.",
+  "bibkey": "england2024updateb"
+ },
+ {
+  "id": "url:https://www.vulncheck.com/blog/state-of-exploitation-1h-2026",
+  "title": "VulnCheck State of Exploitation 1H-2026",
+  "authors": "Patrick Garrity",
+  "year": "2026",
+  "themes": [
+   "oversight",
+   "econ-measurement"
+  ],
+  "priority": "important",
+  "kind": "report",
+  "url": "https://www.vulncheck.com/blog/state-of-exploitation-1h-2026",
+  "note": "1,061 AI-discovered vulns, 14 (1.3%) exploited, near base rate; ~200 CVEs reach KEV within 31 days per half-year 2024-2026 while CVEs +45%; 23.43% of KEVs exploited on/before CVE day. Counter-evidence for cheaper-attacks aspect.",
+  "bibkey": "garrity2026vulncheck"
+ },
+ {
+  "id": "url:https://www.vulncheck.com/blog/anthropic-glasswing-november-update",
+  "title": "After 7-months, Glasswing Overwhelms Maintainers with Underwhelming Findings",
+  "authors": "Patrick Garrity",
+  "year": "2026",
+  "themes": [
+   "oversight",
+   "verification"
+  ],
+  "priority": "useful",
+  "kind": "report",
+  "url": "https://www.vulncheck.com/blog/anthropic-glasswing-november-update",
+  "note": "Nov 2026: 37,966 Glasswing findings, 7,349 public, 217 fixed; 1,654 duplicates; curl rejected 19 of 34 reports; triage shifted to maintainers; 2 of 442 Anthropic CVEs exploited. Cheaper-attacks aspect, test 2 and counter-evidence.",
+  "bibkey": "garrity2026after"
+ },
+ {
+  "id": "url:https://avshah1.github.io/assets/pdf/papers/pro-se/Pro_Se_Automation.pdf",
+  "title": "Access to Justice in the Age of AI: Evidence from U.S. Federal Courts",
+  "authors": "Shah; Levy",
+  "year": "2026",
+  "themes": [
+   "econ-strategic",
+   "econ-labor"
+  ],
+  "priority": "important",
+  "kind": "empirical",
+  "oa_pdf": "https://avshah1.github.io/assets/pdf/papers/pro-se/Pro_Se_Automation.pdf",
+  "note": "Working paper, March 2026, not peer reviewed. 4.5m non-prisoner federal civil cases FY2005-26: pro se share ~11% to 16.8% in FY2025; Pangram-flagged AI text in complaints 1.0% (2023) to 18.0% (2026); durations unchanged; per-case docket entries +38% pro se, +23% represented; judges barred from AI drafting; warns of arms race between litigants. Both-sides aspect, example and test 3.",
+  "bibkey": "shah2026access"
+ },
+ {
+  "id": "doi:10.1145/3730567.3732922",
+  "title": "Do Spammers Dream of Electric Sheep? Characterizing the Prevalence of LLM-Generated Malicious Emails",
+  "authors": "Hao; Tran; Rideout; Wang; Dasbach-Prisk; Afifi; Yang; Katz-Bassett; Ho; Cidon",
+  "year": "2025",
+  "themes": [
+   "econ-strategic",
+   "verification"
+  ],
+  "priority": "important",
+  "kind": "empirical",
+  "oa_pdf": "https://par.nsf.gov/servlets/purl/10717675",
+  "note": "IMC 2025 (accepted manuscript on NSF PAR). Barracuda-detected malicious emails Feb 2022-Apr 2025: at least 51% of spam and 14% of BEC LLM-generated by April 2025; LLM spam often reworded variants of one message, apparently to evade volume filters; whether harm rose is left open. Both-sides aspect, example. Sixth author's name garbled in PDF text ('M. H. A!!'); check.",
+  "bibkey": "hao2025spammers"
+ },
+ {
+  "id": "url:https://www.ukfinance.org.uk/system/files/2026-06/UK%20Finance%20Fraud%20Report%202026.pdf",
+  "title": "Annual Fraud Report 2026",
+  "authors": "{UK Finance}",
+  "year": "2026",
+  "themes": [
+   "econ-strategic",
+   "econ-measurement"
+  ],
+  "priority": "important",
+  "kind": "policy",
+  "url": "https://www.ukfinance.org.uk/system/files/2026-06/UK%20Finance%20Fraud%20Report%202026.pdf",
+  "note": "UK 2025: total losses £1.28bn (+4%), 4.06m cases (+11%); unauthorised losses -5%, cases +11%; 70p per £1 attempted unauthorised fraud prevented; card fraud-to-turnover 0.084 (2016) to 0.057 (2025); APP losses £576.4m (+19%). Site blocks curl; copy obtained via web fetch was 18 pages (to p.23; APP chapter pp.33ff not read). Both-sides aspect, test 2 and counter-evidence.",
+  "bibkey": "finance2026annual"
+ },
+ {
+  "id": "url:https://www.ecb.europa.eu/press/intro/publications/pdf/ecb.ebaecb202512.en.pdf",
+  "title": "2025 Report on Payment Fraud (EBA/REP/2025/40)",
+  "authors": "{European Banking Authority} and {European Central Bank}",
+  "year": "2025",
+  "themes": [
+   "econ-strategic",
+   "econ-measurement"
+  ],
+  "priority": "useful",
+  "kind": "policy",
+  "oa_pdf": "https://www.ecb.europa.eu/press/intro/publications/pdf/ecb.ebaecb202512.en.pdf",
+  "note": "EEA payment fraud EUR 4.2bn in 2024; fraud ~0.002% of payment value 2022-24; card fraud rate 0.033% (2024), falling 2023-24 while credit-transfer rates rose; payer manipulation >50% of credit-transfer fraud value; benefit credited to SCA and EMV. Both-sides aspect, test 2. Key uses first-named org; adjust if bib convention differs.",
+  "bibkey": "authority2025report"
+ },
+ {
+  "id": "arxiv:2607.28222",
+  "title": "Voice AI in Firms: A Natural Field Experiment on Automated Job Interviews",
+  "authors": "Jabarian; Henkel",
+  "year": "2026",
+  "themes": [
+   "econ-labor",
+   "econ-practice"
+  ],
+  "priority": "important",
+  "kind": "empirical",
+  "oa_pdf": "https://business.columbia.edu/sites/default/files-efs/imce-uploads/ai/images/Jabarian_Voice%20AI%20in%20Firms.pdf",
+  "note": "70,884 applications, customer-service jobs; AI voice interviewer vs human: offers 9.73% vs 8.70% (+12%), starts +18%, one-month retention +18%, no fall in productivity; human recruiters decide. Signal-enhancing screening AI: counter-evidence for the both-sides aspect. First author later took unpaid role at partner firm (disclosed).",
+  "bibkey": "jabarian2026voice"
+ },
+ {
+  "id": "arxiv:2301.08083",
+  "title": "Algorithmic Writing Assistance on Jobseekers' Resumes Increases Hires",
+  "authors": "van Inwegen; Munyikwa; Horton",
+  "year": "2023",
+  "themes": [
+   "econ-labor"
+  ],
+  "priority": "useful",
+  "kind": "empirical",
+  "oa_pdf": "https://arxiv.org/pdf/2301.08083",
+  "note": "Field experiment, ~half a million jobseekers on an online labour market, June-July 2021 (pre-LLM): writing assistance raised hiring probability 8%, no fall in employer satisfaction; 'clarity' not 'signalling' view. Counter-evidence for the both-sides aspect. Ramani & Zhang cite a later version as Wiles et al. 2024; check for published version and update key if needed.",
+  "bibkey": "vaninwegen2023algorithmic"
+ },
+ {
+  "id": "doi:10.2307/1882010",
+  "title": "Job Market Signaling",
+  "authors": "Spence",
+  "year": "1973",
+  "themes": [
+   "info-theory",
+   "econ-labor"
+  ],
+  "priority": "useful",
+  "kind": "theory",
+  "url": "https://doi.org/10.2307/1882010",
+  "note": "Classic signalling model; cited for the idea only (a signal both types can afford stops separating them). Not read in this pass.",
+  "bibkey": "spence1973job"
+ },
+ {
+  "id": "doi:10.1007/978-0-387-09705-4_7",
+  "title": "Efficient Rent Seeking",
+  "authors": "Tullock",
+  "year": "1980",
+  "themes": [
+   "econ-strategic"
+  ],
+  "priority": "useful",
+  "kind": "theory",
+  "url": "https://doi.org/10.1007/978-0-387-09705-4_7",
+  "note": "In Buchanan, Tollison and Tullock (eds), Toward a Theory of the Rent-Seeking Society, Texas A&M University Press, 97-112 (reprinted Springer 2008, doi given). Contest model; cited for the idea that contest spending dissipates the prize. Not read in this pass.",
+  "bibkey": "tullock1980efficient"
+ },
+ {
+  "id": "doi:10.1093/qje/qjv027",
+  "title": "The High-Frequency Trading Arms Race: Frequent Batch Auctions as a Market Design Response",
+  "authors": "Budish; Cramton; Shim",
+  "year": "2015",
+  "themes": [
+   "econ-strategic"
+  ],
+  "priority": "useful",
+  "kind": "empirical",
+  "url": "https://doi.org/10.1093/qje/qjv027",
+  "note": "Speed arms race in continuous limit order markets: investment in speed without welfare gain. Cited for the idea only (also cited so by Ramani & Zhang p.5). Not read in this pass.",
+  "bibkey": "budish2015high"
+ },
+ {
+  "id": "url:https://www.oecd.org/en/publications/revenue-statistics-2026_a8a96038-en.html",
+  "title": "Revenue Statistics 2026",
+  "authors": "{OECD}",
+  "year": "2026",
+  "themes": [
+   "econ-policy",
+   "econ-measurement"
+  ],
+  "priority": "important",
+  "kind": "data",
+  "oa_pdf": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/12/revenue-statistics-2026_9232831c/a8a96038-en.pdf",
+  "bibkey": "oecd2026revenue",
+  "note": "2024 OECD average tax structure: SSC 25.7%, PIT 24.0%, CIT 11.4%, VAT 20.4% (p.11, pp.22-23); Table 1.2 p.20 (SSC 4.5% GDP 1965 to 9.0% 2024); tax-to-GDP record 34.2% in 2025 (p.10); France Table 5.12 p.209 (CSG/FSV/CRDS EUR 163bn vs income tax EUR 89bn, 2024). Fiscal aspect. Fetched via Wayback copy of the OECD PDF (oecd.org behind Cloudflare)."
+ },
+ {
+  "id": "url:https://www.oecd.org/en/publications/revenue-statistics-2025_3a264267-en.html",
+  "title": "Revenue Statistics 2025",
+  "authors": "{OECD}",
+  "year": "2025",
+  "themes": [
+   "econ-policy",
+   "econ-measurement"
+  ],
+  "priority": "important",
+  "kind": "data",
+  "oa_pdf": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/12/revenue-statistics-2025_07ca0a8e/3a264267-en.pdf",
+  "bibkey": "oecd2025revenue",
+  "note": "Special Feature 'Disentangling PIT revenue': employed-labour income the largest PIT source in all 29 countries (p.42), 6.0% of GDP of 8.6% PIT, capital income 0.5% (p.44); wage share of PIT fell in 19 countries 2011-23 while PIT on wages rose as share of GDP in 18 (pp.46, 48). Fiscal aspect."
+ },
+ {
+  "id": "url:https://www.oecd.org/en/publications/taxing-wages-2025_b3a95829-en.html",
+  "title": "Taxing Wages 2025",
+  "authors": "{OECD}",
+  "year": "2025",
+  "themes": [
+   "econ-policy"
+  ],
+  "priority": "frontier",
+  "kind": "data",
+  "oa_pdf": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/04/taxing-wages-2025_20d1a01d/b3a95829-en.pdf",
+  "bibkey": "oecd2025taxing",
+  "note": "OECD average tax wedge, single worker at the average wage, 34.9% of labour costs in 2024 (p.15). Fiscal aspect."
+ },
+ {
+  "id": "url:https://www.imf.org/en/Publications/Staff-Discussion-Notes/Issues/2024/06/11/Broadening-the-Gains-from-Generative-AI-The-Role-of-Fiscal-Policies-549639",
+  "title": "Broadening the Gains from Generative AI: The Role of Fiscal Policies",
+  "authors": "Brollo, Fernanda and Dabla-Norris, Era and de Mooij, Ruud and others",
+  "year": "2024",
+  "themes": [
+   "econ-policy",
+   "econ-labor"
+  ],
+  "priority": "important",
+  "kind": "policy",
+  "oa_pdf": "https://www.imf.org/-/media/files/publications/sdn/2024/english/sdnea2024002.pdf",
+  "bibkey": "brollo2024broadening",
+  "note": "IMF SDN/2024/002. If gen AI lowers the labour share and capital is taxed less, revenue falls as social protection must be upgraded (p.15); software/hardware tax treatment more generous 2017-22 (p.17); specific gen-AI tax not recommended, AI assets mobile (p.20); capital vs labour ATR gap almost 10 pp by 2018 (p.21); excess-profit taxes (pp.21-22). Read from a mirror copy (key4biz.it) of the IMF PDF; imf.org blocked automated download. Author list beyond first three to be completed from the IMF page."
+ },
+ {
+  "id": "url:https://hdl.handle.net/10419/335022",
+  "title": "Investment Effects of a Quasi-Robot Tax: Evidence from South Korea",
+  "authors": "Holtmann, Svea and Braun, Anna-Sophie and Cho, Jae and Koch, Reinald and Langenmayr, Dominika",
+  "year": "2025",
+  "themes": [
+   "econ-policy",
+   "econ-practice"
+  ],
+  "priority": "important",
+  "kind": "empirical",
+  "oa_pdf": "https://www.econstor.eu/bitstream/10419/335022/1/1948706962.pdf",
+  "bibkey": "holtmann2025investment",
+  "note": "arqus Discussion Paper No. 308 (Nov 2025). Korea cut the Art. 24 RSTA automation credit from 2018: medium 5->3%, large 3->1%, small 7% (pp.6-7); motive tax fairness of new government (p.8); robot installations -28% vs Japan (p.2), -30.2% in one specification (p.18); firm investment -3 pp of assets (p.2); no significant employment change overall, unconstrained firms hired more (p.24). ITIF's summary (7->3%) is wrong on the rates. Fiscal aspect, example and test 3."
+ },
+ {
+  "id": "url:https://budget.lis.virginia.gov/item/2026/2/HB30/Chapter/3/3-5.24/",
+  "title": "HB30 (Chapter 1), Item 3-5.24: Data Center Electricity Consumption Tax",
+  "authors": "{Virginia General Assembly}",
+  "year": "2026",
+  "themes": [
+   "econ-policy"
+  ],
+  "priority": "important",
+  "kind": "policy",
+  "oa_pdf": "https://budget.lis.virginia.gov/item/2026/2/HB30/Chapter/3/3-5.24/PDF/",
+  "bibkey": "assembly2026data",
+  "note": "Enacted 2026 Special Session I budget: $0.011/kWh on all electricity consumed at each data centre, 1 July 2026 to 30 June 2028; up to $600m a year to the general fund, excess refunded pro rata (A.1, C, D). Conference amendment explanation: ~$600m GF a year. Fiscal aspect, example and test 2."
+ },
+ {
+  "id": "url:https://www.governor.virginia.gov/newsroom/news-releases/2026/june-releases/name-1119973-en.html",
+  "title": "Governor Spanberger Statement on Passage of Virginia's Budget",
+  "authors": "{Office of the Governor of Virginia}",
+  "year": "2026",
+  "themes": [
+   "econ-policy"
+  ],
+  "priority": "frontier",
+  "kind": "policy",
+  "oa_pdf": "",
+  "url": "https://www.governor.virginia.gov/newsroom/news-releases/2026/june-releases/name-1119973-en.html",
+  "bibkey": "virginia2026governor",
+  "note": "22 June 2026: 'For the first time anywhere in America, Virginia will institute a statewide energy consumption tax on data centers ... to ensure this industry pays its fair share'. Fiscal aspect example."
+ },
+ {
+  "id": "url:https://www.senat.fr/rap/l17-077-1/l17-077-13.html",
+  "title": "Projet de loi de financement de la sécurité sociale pour 2018: exposé général (Rapport n° 77 (2017-2018), tome I)",
+  "authors": "Vanlerenberghe, Jean-Marie",
+  "year": "2017",
+  "themes": [
+   "econ-policy"
+  ],
+  "priority": "frontier",
+  "kind": "policy",
+  "oa_pdf": "",
+  "url": "https://www.senat.fr/rap/l17-077-1/l17-077-13.html",
+  "bibkey": "vanlerenberghe2017projet",
+  "note": "Sénat, Commission des affaires sociales, section I.B 'L'augmentation de la CSG, principale mesure en recettes': employee health contribution (0.75%, EUR 4.8bn) abolished and employee unemployment contribution (2.4 pts, EUR 9.4bn) removed, financed by +1.7 pts CSG on all incomes; EUR 22.5bn extra revenue; 40% of pensioners pay +1.7 pts without compensation. Fiscal aspect example."
+ },
+ {
+  "id": "url:https://www.europarl.europa.eu/doceo/document/PV-8-2017-02-16-VOT_EN.pdf",
+  "title": "Minutes of the sitting of 16 February 2017: Results of votes (P8_PV(2017)02-16(VOT))",
+  "authors": "{European Parliament}",
+  "year": "2017",
+  "themes": [
+   "econ-policy"
+  ],
+  "priority": "frontier",
+  "kind": "policy",
+  "oa_pdf": "https://www.europarl.europa.eu/doceo/document/PV-8-2017-02-16-VOT_EN.pdf",
+  "bibkey": "parliament2017minutes",
+  "note": "Item 9, Civil Law Rules on Robotics (A8-0005/2017): § 44 second part (debate on sustainability of tax and social systems incl. possible general basic income) rejected by RCV 286/328/8 (p.15; text p.19); amendments 7=12 to § 44 rejected 112/504/10 (p.15); resolution adopted 396/123/85 (p.17). Read from Wayback copy (europarl bot wall)."
+ },
+ {
+  "id": "arxiv:2607.02144",
+  "title": "Taxing Artificial Intelligence",
+  "authors": "Faivre, Juliette and Cen, Sarah H.",
+  "year": "2026",
+  "themes": [
+   "econ-policy"
+  ],
+  "priority": "frontier",
+  "kind": "theory",
+  "oa_pdf": "https://arxiv.org/pdf/2607.02144",
+  "bibkey": "faivre2026taxing",
+  "note": "Survey of AI tax instruments (July 2026). p.3: Sanders' American A.I. Sovereign Wealth Fund Act (one-time stock-based tax on large AI firms, 'if passed'), Kelly's AI Horizon Fund, Warren's call for an AI tax, Virginia data-centre electricity tax; Section 6.2.1 payroll-tax designs for labour displacement. Read intro, related work, Sections 4.2 and 6.2.1."
+ },
+ {
+  "id": "url:https://www.gao.gov/products/gao-25-107795",
+  "title": "Information Technology: Agencies Need to Plan for Modernizing Critical Decades-Old Legacy Systems (GAO-25-107795)",
+  "authors": "{U.S. Government Accountability Office}",
+  "year": "2025",
+  "themes": [
+   "econ-measurement",
+   "econ-policy"
+  ],
+  "priority": "important",
+  "kind": "policy",
+  "oa_pdf": "https://www.gao.gov/assets/gao-25-107795.pdf",
+  "bibkey": "office2025information",
+  "note": "11 most critical federal legacy systems 23-60 years old, $754m/yr; ~80% of >$100bn IT on O&M; 3 of 10 systems from GAO-19-471 modernised by Feb 2025; DOD contract system from 1964, retirement missed in 2002, devs' average age >60, automated code translation proof of concept (pp.49-50). Legacy-systems aspect."
+ },
+ {
+  "id": "url:https://www.gao.gov/products/gao-23-105478",
+  "title": "Unemployment Insurance: DOL Needs to Further Help States Overcome IT Modernization Challenges (GAO-23-105478)",
+  "authors": "{U.S. Government Accountability Office}",
+  "year": "2023",
+  "themes": [
+   "econ-policy"
+  ],
+  "priority": "important",
+  "kind": "policy",
+  "oa_pdf": "https://www.gao.gov/assets/gao-23-105478.pdf",
+  "bibkey": "office2023unemployment",
+  "note": "Eight states' UI IT modernisation: legacy systems 7-50 years old, plans 2-7 years and $35-85m, completed ones ~6 years; Nevada's 2015 system crashed at 350,000 claims/week, Texas and Pennsylvania mainframes performed well; Delaware data in ~10 systems. Legacy-systems aspect."
+ },
+ {
+  "id": "url:https://www.fca.org.uk/publication/final-notices/tsb-bank-plc-2022.pdf",
+  "title": "Final Notice: TSB Bank plc",
+  "authors": "{Financial Conduct Authority}",
+  "year": "2022",
+  "themes": [
+   "econ-policy"
+  ],
+  "priority": "important",
+  "kind": "policy",
+  "oa_pdf": "https://www.fca.org.uk/publication/final-notices/tsb-bank-plc-2022.pdf",
+  "bibkey": "authority2022final",
+  "note": "TSB 2018 migration: £29.75m penalty, 225,492 complaints, £32.7m redress, normal business only from 10 Dec 2018 (pp.1-3). Legacy-systems aspect."
+ },
+ {
+  "id": "url:https://www.tsb.co.uk/content/dam/tsb-public/documents/media-centre/Slaughter-and-May-final-report.pdf",
+  "title": "An Independent Review Following TSB's Migration onto a New IT Platform in April 2018",
+  "authors": "{Slaughter and May}",
+  "year": "2019",
+  "themes": [
+   "econ-practice"
+  ],
+  "priority": "important",
+  "kind": "report",
+  "oa_pdf": "https://www.tsb.co.uk/content/dam/tsb-public/documents/media-centre/Slaughter-and-May-final-report.pdf",
+  "bibkey": "may2019independent",
+  "note": "c.5m customers moved in one weekend; digital channels 'unstable and almost unusable', 90-minute waits, complaints >10x; platform and operator not ready; functional testing 17 months (pp.3-6). PDF text layer is not extractable; read by OCR of pp.1-16. Legacy-systems aspect."
+ },
+ {
+  "id": "arxiv:2501.06972",
+  "title": "How is Google using AI for internal code migrations?",
+  "authors": "Nikolov; Codecasa; Sjövall; Tabachnyk; Chandra; Taneja; Ziftci",
+  "year": "2025",
+  "themes": [
+   "econ-measurement",
+   "econ-practice"
+  ],
+  "priority": "important",
+  "kind": "empirical",
+  "oa_pdf": "https://arxiv.org/pdf/2501.06972",
+  "bibkey": "nikolov2025how",
+  "note": "Experience report: 80% of landed code AI-authored in int32->int64 migration, ~50% time saved (estimate); JUnit3->4 5,359 files in 3 months, 87% unchanged; review the bottleneck. Counter-evidence for legacy-systems aspect."
+ },
+ {
+  "id": "arxiv:2504.09691",
+  "title": "Migrating Code At Scale With LLMs At Google",
+  "authors": "Ziftci; Nikolov; Sjövall; Kim; Codecasa; Kim",
+  "year": "2025",
+  "themes": [
+   "econ-measurement",
+   "econ-practice"
+  ],
+  "priority": "important",
+  "kind": "empirical",
+  "oa_pdf": "https://arxiv.org/pdf/2504.09691",
+  "bibkey": "ziftci2025migrating",
+  "note": "39 migrations by 3 developers over 12 months: 595 changes, 74.45% of changes and 69.46% of edits by LLM; 50% time saving self-estimated; earlier manual migration took ~2 years. Legacy-systems aspect."
+ },
+ {
+  "id": "arxiv:2507.23356",
+  "title": "Quality Evaluation of COBOL to Java Code Transformation",
+  "authors": "Froimovich; Gal; Ibraheem; Ziv",
+  "year": "2025",
+  "themes": [
+   "verification"
+  ],
+  "priority": "useful",
+  "kind": "empirical",
+  "oa_pdf": "https://arxiv.org/pdf/2507.23356",
+  "bibkey": "froimovich2025quality",
+  "note": "IBM watsonx Code Assistant for Z: method-by-method COBOL->Java translation with human approval (p.2); 10 paragraphs at 90% each -> ~34% correct program (p.5). Provider paper. Legacy-systems aspect."
+ },
+ {
+  "id": "arxiv:2604.03986",
+  "title": "COBOL-Coder: Domain-Adapted Large Language Models for COBOL Code Generation and Translation",
+  "authors": "Dau; Tan; Yang; Bui; Nguyen",
+  "year": "2026",
+  "themes": [
+   "econ-generality"
+  ],
+  "priority": "useful",
+  "kind": "empirical",
+  "oa_pdf": "https://arxiv.org/pdf/2604.03986",
+  "bibkey": "dau2026cobol",
+  "note": "COBOL->Java on HumanEval-derived benchmark: GPT-oss-120B 89.51 Pass@1; Java->COBOL near zero for general models, 34.93 for COBOL-Coder-14B (pp.15-16). Legacy-systems aspect."
+ },
+ {
+  "id": "url:https://ec.europa.eu/eurostat/databrowser/view/isoc_e_airnus/default/table",
+  "title": "Enterprises that have ever considered using AI, by reason of not using it and size class (isoc_e_airnus)",
+  "authors": "{Eurostat}",
+  "year": "2026",
+  "themes": [
+   "econ-measurement"
+  ],
+  "priority": "important",
+  "kind": "data",
+  "oa_pdf": null,
+  "bibkey": "eurostat2026enterprises",
+  "note": "2026, EU firms 10+ that considered AI: incompatibility with existing systems 42.6%, data difficulties 40.5%, lack of expertise 67.4%, privacy 55.0%, legal 54.4%. Legacy-systems aspect, test 3."
+ },
+ {
+  "id": "url:https://spectrum.ieee.org/cobol-programmers-answer-call-unemployment-benefits-systems",
+  "title": "Cobol Programmers Answer Call to Shore Up Unemployment Benefits Systems",
+  "authors": "Rafter",
+  "year": "2020",
+  "themes": [
+   "econ-policy"
+  ],
+  "priority": "useful",
+  "kind": "news",
+  "oa_pdf": null,
+  "bibkey": "rafter2020cobol",
+  "note": "IEEE Spectrum, 10 Apr 2020: New Jersey's call for COBOL volunteers; Connecticut processed in three weeks more claims than usually in 18 months on a ~40-year-old COBOL mainframe. Legacy-systems aspect."
+ },
+ {
+  "id": "url:https://www.commbank.com.au/articles/newsroom/2026/03/commonwealth-bank-core-banking-cloud-migration-case-study.html",
+  "title": "Align, focus and believe: Lessons from Commonwealth Bank's core banking transformation",
+  "authors": "{Commonwealth Bank of Australia}",
+  "year": "2026",
+  "themes": [
+   "econ-practice"
+  ],
+  "priority": "useful",
+  "kind": "report",
+  "oa_pdf": null,
+  "bibkey": "australia2026align",
+  "note": "2025 move of SAP core (16m active accounts, installed c.2010) to AWS in 18 months, five dress rehearsals instead of three, 3 hours offline; no AI in migration reported. Firm's own account. Legacy-systems aspect."
+ },
+ {
+  "id": "url:https://www.itnews.com.au/news/commbank-declares-core-bank-overhaul-complete-321165",
+  "title": "CommBank declares core bank overhaul complete",
+  "authors": "Winterford",
+  "year": "2012",
+  "themes": [
+   "econ-practice"
+  ],
+  "priority": "useful",
+  "kind": "news",
+  "oa_pdf": null,
+  "bibkey": "winterford2012commbank",
+  "note": "iTnews, 30 Oct 2012: CBA's core banking replacement took five years and cost over $1 billion. Legacy-systems aspect."
+ }
+]

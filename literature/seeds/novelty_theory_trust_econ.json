@@ -1,0 +1,579 @@
+[
+ {
+  "themes": [
+   "E4",
+   "E5"
+  ],
+  "id": "10.2307/2089193",
+  "title": "Priorities in Scientific Discovery: A Chapter in the Sociology of Science",
+  "authors": "Merton",
+  "year": 1957,
+  "priority": "core",
+  "kind": "theory",
+  "note": "Origin of the priority rule: science pays in recognition for being first, which is the reward channel C13 point 3 says AI shifts toward (priority only) once results become common property at once."
+ },
+ {
+  "themes": [
+   "E4",
+   "E5",
+   "E1"
+  ],
+  "id": "10.1016/0048-7333(94)01002-1",
+  "title": "Toward a new economics of science",
+  "authors": "Dasgupta; David",
+  "year": 1994,
+  "priority": "core",
+  "kind": "theory",
+  "note": "Open science as an institution: priority + disclosure turns knowledge into a public good while giving private (reputational) rewards; the benchmark any 'AI makes theory common property' argument must modify."
+ },
+ {
+  "themes": [
+   "E5",
+   "E1"
+  ],
+  "id": "10.1086/258177",
+  "title": "The Simple Economics of Basic Scientific Research",
+  "authors": "Nelson",
+  "year": 1959,
+  "priority": "important",
+  "kind": "theory",
+  "note": "Basic research is under-provided by markets because its output is non-appropriable and its uses unpredictable; the classic form of C13 point 3's under-provision claim."
+ },
+ {
+  "themes": [
+   "E5",
+   "E1"
+  ],
+  "id": "10.1515/9781400879762-024",
+  "title": "Economic Welfare and the Allocation of Resources for Invention",
+  "authors": "Arrow",
+  "year": 1962,
+  "priority": "important",
+  "kind": "theory",
+  "note": "Information is non-rival and hard to appropriate, and its value cannot be shown to a buyer without giving it away (information paradox); the economic root of point 3."
+ },
+ {
+  "themes": [
+   "E5",
+   "E4"
+  ],
+  "id": "10.1111/j.1756-2171.2008.00031.x",
+  "title": "Academic freedom, private-sector focus, and the process of innovation",
+  "authors": "Aghion; Dewatripont; Stein",
+  "year": 2008,
+  "priority": "important",
+  "kind": "theory",
+  "note": "Academia's value is letting researchers choose their own questions in early-stage research; a formal model of why question choice (C13 point 2) is delegated to scientists rather than directed."
+ },
+ {
+  "themes": [
+   "E1",
+   "E9",
+   "E4"
+  ],
+  "id": "10.1111/j.1467-937x.2008.00531.x",
+  "title": "The Burden of Knowledge and the “Death of the Renaissance Man”: Is Innovation Getting Harder?",
+  "authors": "Jones",
+  "year": 2009,
+  "priority": "core",
+  "kind": "theory",
+  "note": "Growing knowledge forces narrower specialization and teams; if general AI carries the shared stock, the burden falls and depth-by-specialization in derivation loses value (C13 point 1)."
+ },
+ {
+  "themes": [
+   "E1",
+   "E7"
+  ],
+  "id": "10.1038/s41586-022-05543-x",
+  "title": "Papers and patents are becoming less disruptive over time",
+  "authors": "Park; Leahey; Funk",
+  "year": 2023,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "CD-index decline across fields; the measurement baseline against which an AI-driven change in origination (point 3) would have to be detected."
+ },
+ {
+  "themes": [
+   "E5",
+   "E3"
+  ],
+  "id": "10.1257/jep.5.1.29",
+  "title": "Standing on the Shoulders of Giants: Cumulative Research and the Patent Law",
+  "authors": "Scotchmer",
+  "year": 1991,
+  "priority": "core",
+  "kind": "theory",
+  "note": "In cumulative research the first innovator creates value captured by followers and is under-rewarded; point 3 is this externality with AI as an instant, universal follower."
+ },
+ {
+  "themes": [
+   "E4",
+   "E5",
+   "E7"
+  ],
+  "id": "10.1086/733398",
+  "title": "Scooped! Estimating Rewards for Priority in Science",
+  "authors": "Hill; Stein",
+  "year": 2025,
+  "priority": "core",
+  "kind": "empirical",
+  "note": "Measures the priority premium (scooped teams get ~21% fewer citations, fewer top-journal papers; scientists overestimate the penalty); a calibration for how large the 'priority-only' reward of point 3 is."
+ },
+ {
+  "themes": [
+   "E4",
+   "E5"
+  ],
+  "id": "10.5840/jphil2003100224",
+  "title": "The Role of the Priority Rule in Science",
+  "authors": "Strevens",
+  "year": 2003,
+  "priority": "important",
+  "kind": "theory",
+  "note": "Shows the winner-take-all priority rule is efficient for allocating effort across research programmes; the philosophy-of-science counterpart of Dasgupta-David."
+ },
+ {
+  "themes": [
+   "E4",
+   "E7"
+  ],
+  "id": "10.1111/j.1756-2171.2011.00140.x",
+  "title": "Incentives and creativity: evidence from the academic life sciences",
+  "authors": "Azoulay; Graff Zivin; Manso",
+  "year": 2011,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Long-horizon, failure-tolerant funding (HHMI) yields more breakthrough and more novel work; evidence that the value of exploratory question choice is revealed slowly (point 2)."
+ },
+ {
+  "themes": [
+   "E7",
+   "E4"
+  ],
+  "id": "10.1016/j.respol.2017.06.006",
+  "title": "Bias against novelty in science: A cautionary tale for users of bibliometric indicators",
+  "authors": "Wang; Veugelers; Stephan",
+  "year": 2017,
+  "priority": "core",
+  "kind": "empirical",
+  "note": "Novel papers are less cited in short windows but more cited and more often top-1% in the long run (delayed recognition); the closest empirical support for point 2 and a template for the definitions-vs-theorems test."
+ },
+ {
+  "themes": [
+   "E7"
+  ],
+  "id": "10.1073/pnas.1424329112",
+  "title": "Defining and identifying Sleeping Beauties in science",
+  "authors": "Ke; Ferrara; Radicchi; Flammini",
+  "year": 2015,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Beauty coefficient for delayed recognition, computable on any citation graph; ready-made measure for testing whether conceptual/definitional contributions are recognised later than results."
+ },
+ {
+  "themes": [
+   "E4",
+   "E9"
+  ],
+  "id": "10.1257/aer.20161574",
+  "title": "Does Science Advance One Funeral at a Time?",
+  "authors": "Azoulay; Fons-Rosen; Graff Zivin",
+  "year": 2019,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Star deaths open fields to outsiders; evidence that schools/reputation gatekeep which questions and frames are pursued (point 2's 'collective certification')."
+ },
+ {
+  "themes": [
+   "E4",
+   "E9"
+  ],
+  "id": "10.1007/bf01101453",
+  "title": "The Republic of science",
+  "authors": "Polanyi",
+  "year": 1962,
+  "priority": "important",
+  "kind": "theory",
+  "note": "Scientific merit is judged by overlapping neighbourhoods of mutual authority, not by any single checker; the original statement of science as a pooled, reputational certification system (point 2)."
+ },
+ {
+  "themes": [
+   "E4",
+   "E9"
+  ],
+  "id": "10.1093/oso/9780199240531.001.0001",
+  "title": "The Intellectual and Social Organization Of the Sciences",
+  "authors": "Whitley",
+  "year": 2000,
+  "priority": "core",
+  "kind": "book",
+  "note": "Sciences are 'reputational work organizations' that vary by task uncertainty and mutual dependence; high task uncertainty means reputational, school-based control; the closest sociological pre-emption of point 2 and the field-level variation point 1 needs."
+ },
+ {
+  "themes": [
+   "E4",
+   "E9"
+  ],
+  "id": "10.1086/466756",
+  "title": "Free Competition and the Optimal Amount of Fraud",
+  "authors": "Darby; Karni",
+  "year": 1973,
+  "priority": "core",
+  "kind": "theory",
+  "note": "Defines credence goods (quality not verifiable even after use); empirical findings are credence-like and proofs are search-like, which is point 1 in IO vocabulary."
+ },
+ {
+  "themes": [
+   "E4",
+   "E9"
+  ],
+  "id": "10.1257/002205106776162717",
+  "title": "On Doctors, Mechanics, and Computer Specialists: The Economics of Credence Goods",
+  "authors": "Dulleck; Kerschbamer",
+  "year": 2006,
+  "priority": "core",
+  "kind": "survey",
+  "note": "Standard credence-goods framework (verifiability, liability, reputation); lets point 1 be stated as: AI moves theory outputs from credence to search goods, empirical outputs stay credence goods."
+ },
+ {
+  "themes": [
+   "E4"
+  ],
+  "id": "10.2307/2026523",
+  "title": "Epistemic Dependence",
+  "authors": "Hardwig",
+  "year": 1985,
+  "priority": "core",
+  "kind": "theory",
+  "note": "Rational belief in science rests on trust in experts one cannot check; the social-epistemology statement that empirical knowledge is trust in producers (point 1)."
+ },
+ {
+  "themes": [
+   "E4",
+   "E7"
+  ],
+  "id": "10.1177/003803857500900202",
+  "title": "The Seven Sexes: A Study in the Sociology of a Phenomenon, or the Replication of Experiments in Physics",
+  "authors": "Collins",
+  "year": 1975,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Experimenter's regress: whether a replication is competent can only be judged by its result, so empirical findings are certified via trust in the experimenter's skill; the empirical side of point 1."
+ },
+ {
+  "themes": [
+   "E4"
+  ],
+  "id": "10.1093/philmat/nkn032",
+  "title": "Probabilistic Proofs and Transferability",
+  "authors": "Easwaran",
+  "year": 2009,
+  "priority": "core",
+  "kind": "theory",
+  "note": "Deductive proofs are 'transferable': a reader can verify them without trusting the author; the exact philosophical form of point 1's 'a proof certifies itself' (Crossref dates online version 2008)."
+ },
+ {
+  "themes": [
+   "E4"
+  ],
+  "id": "10.1090/s0273-0979-1994-00502-6",
+  "title": "On proof and progress in mathematics",
+  "authors": "Thurston",
+  "year": 1994,
+  "priority": "core",
+  "kind": "theory",
+  "note": "Mathematical progress is human understanding, not theorem output; credit for proofs vs for ideas and the social transmission of understanding; key source for point 2 and an opponent of a pure 'proof as certificate' view."
+ },
+ {
+  "themes": [
+   "E4"
+  ],
+  "id": "10.1093/philmat/7.1.5",
+  "title": "Why Do We Prove Theorems?",
+  "authors": "Rav",
+  "year": 1999,
+  "priority": "important",
+  "kind": "theory",
+  "note": "Proofs matter for the methods and concepts they carry, not as certificates; if so, AI proof output does not automatically deliver the 'shared structure' of point 3."
+ },
+ {
+  "themes": [
+   "E4"
+  ],
+  "id": "10.1145/359104.359106",
+  "title": "Social processes and proofs of theorems and programs",
+  "authors": "De Millo; Lipton; Perlis",
+  "year": 1979,
+  "priority": "important",
+  "kind": "theory",
+  "note": "Proofs are accepted through a social process, not by formal checking; the main opponent of point 1 (trust in mathematics is also social)."
+ },
+ {
+  "themes": [
+   "E4",
+   "E5"
+  ],
+  "id": "10.1090/s0273-0979-1993-00413-0",
+  "title": "“Theoretical mathematics”: toward a cultural synthesis of mathematics and theoretical physics",
+  "authors": "Jaffe; Quinn",
+  "year": 1993,
+  "priority": "important",
+  "kind": "theory",
+  "note": "Proposes splitting credit between speculative 'theoretical' work (conjectures, frameworks) and rigorous proof; an early credit-allocation answer to the point 3 problem of rewarding origination separately from derivation."
+ },
+ {
+  "themes": [
+   "E4"
+  ],
+  "id": "10.1090/bull/1832",
+  "title": "Mathematics and the formal turn",
+  "authors": "Avigad",
+  "year": 2024,
+  "priority": "important",
+  "kind": "theory",
+  "note": "Formal verification and AI change how mathematical results are certified; a mathematician's account of moving trust from referees to the checker (point 1)."
+ },
+ {
+  "themes": [
+   "E4"
+  ],
+  "id": "10.1093/acprof:oso/9780199296453.003.0011",
+  "title": "Mathematical Concepts: Fruitfulness and Naturalness",
+  "authors": "Tappenden",
+  "year": 2008,
+  "priority": "important",
+  "kind": "theory",
+  "note": "Good definitions are judged by fruitfulness, which shows only in later theorems; the philosophical basis of point 2's 'value of abstractions revealed slowly'."
+ },
+ {
+  "themes": [
+   "E4"
+  ],
+  "id": "10.1017/psa.2025.10160",
+  "title": "A Priori Knowledge in an Era of Computational Opacity: The Role of Artificial Intelligence in Mathematical Discovery",
+  "authors": "Duede; Davey",
+  "year": 2025,
+  "priority": "frontier",
+  "kind": "theory",
+  "note": "Opaque LLM output plus a proof checker still yields a priori knowledge: trust in the producer is unnecessary when the artefact is checkable, the philosophical core of point 1 for AI."
+ },
+ {
+  "themes": [
+   "E4"
+  ],
+  "id": "10.3390/philosophies11060224",
+  "title": "Where Does Mathematical Warrant Live? From the Four-Color Theorem to Mass-Released AI “Results”",
+  "authors": "Vallverdú",
+  "year": 2026,
+  "priority": "frontier",
+  "kind": "theory",
+  "note": "Transferability and reliability belong to a 'warrant architecture' (spec, checker, trusted base, replication routes), not to the proof; complicates point 1: the statement-to-intent link still needs trust."
+ },
+ {
+  "themes": [
+   "E1",
+   "E4"
+  ],
+  "id": "10.1016/j.respol.2024.104989",
+  "title": "Artificial intelligence and scientific discovery: a model of prioritized search",
+  "authors": "Agrawal; McHale; Oettl",
+  "year": 2024,
+  "priority": "core",
+  "kind": "theory",
+  "note": "AI as a prediction tool that ranks candidates in a combinatorial search; formal model of AI in discovery where the human role is evaluation/testing, but no distinction between theory and empirics or between trust in producer and artefact."
+ },
+ {
+  "themes": [
+   "E1",
+   "E4"
+  ],
+  "id": "10.1038/s42254-022-00518-3",
+  "title": "On scientific understanding with artificial intelligence",
+  "authors": "Krenn; Pollice; Guo; Aldeghi; Cervera-Lierta; Friederich; dos Passos Gomes; Häse; Jinich; Nigam; Yao; Aspuru-Guzik",
+  "year": 2022,
+  "priority": "important",
+  "kind": "survey",
+  "note": "Separates AI as instrument, muse and agent of understanding; the science-side taxonomy for 'AI derives within frameworks vs AI produces new concepts' (point 2 opponents)."
+ },
+ {
+  "themes": [
+   "E4",
+   "E9"
+  ],
+  "id": "10.1038/s41586-024-07146-0",
+  "title": "Artificial intelligence and illusions of understanding in scientific research",
+  "authors": "Messeri; Crockett",
+  "year": 2024,
+  "priority": "important",
+  "kind": "theory",
+  "note": "AI in science risks monocultures of knowing and illusions of understanding; supports point 3's worry that absorbed shared structure narrows what is originated."
+ },
+ {
+  "themes": [
+   "E4",
+   "E9",
+   "E7"
+  ],
+  "id": "10.1038/s41586-025-09922-y",
+  "title": "Artificial intelligence tools expand scientists’ impact but contract science’s focus",
+  "authors": "Hao; Xu; Li; Evans",
+  "year": 2026,
+  "priority": "core",
+  "kind": "empirical",
+  "note": "AI-using scientists publish and are cited more, but AI research narrows topics and reduces follow-on engagement; the individual-vs-collective split that point 3 predicts."
+ },
+ {
+  "themes": [
+   "E4"
+  ],
+  "id": "10.1093/qje/qjad055",
+  "title": "Machine Learning as a Tool for Hypothesis Generation",
+  "authors": "Ludwig; Mullainathan",
+  "year": 2024,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Opponent to point 2: ML can generate novel, interpretable hypotheses (question generation is not uniquely human), though the hypotheses still need human naming and empirical testing."
+ },
+ {
+  "themes": [
+   "E4",
+   "E5"
+  ],
+  "id": "arXiv:2607.17397",
+  "title": "The unintended consequences of large language models as a labor-augmenting technology in science",
+  "authors": "Duede; Gross; Crockett; Bergstrom",
+  "year": 2026,
+  "priority": "core",
+  "kind": "theory",
+  "note": "Model of how LLMs change the frictions steering research effort (more or less selective publishing depending on where LLMs help); the closest formal economics-of-science model of AI, but about selectivity, not theory vs empirics or trust."
+ },
+ {
+  "themes": [
+   "E4",
+   "E5"
+  ],
+  "id": "arXiv:2605.02566",
+  "title": "AI-Augmented Science and the New Institutional Scarcities",
+  "authors": "Lovén",
+  "year": 2026,
+  "priority": "core",
+  "kind": "theory",
+  "note": "AI makes counterfeit judgment cheap; scarce become verified signal, legitimacy, provenance and 'integration capacity' of certifying institutions; closest pre-emption of point 2's collective-certification claim, without the theory/empirics split."
+ },
+ {
+  "themes": [
+   "E4",
+   "E5"
+  ],
+  "id": "arXiv:2607.13844",
+  "title": "The Value of Peer Review and the Reward to Reputation",
+  "authors": "Fourie",
+  "year": 2026,
+  "priority": "frontier",
+  "kind": "theory",
+  "note": "Model of an editor choosing to reject unread papers or screen them with AI; the value of the journal stamp depends on the base rate of good work; formal tool for point 2's pooled certification under AI."
+ },
+ {
+  "themes": [
+   "E3",
+   "E5"
+  ],
+  "id": "arXiv:2407.19586",
+  "title": "Is Generative AI an Existential Threat to Human Creatives? Insights from Financial Economics",
+  "authors": "Li",
+  "year": 2024,
+  "priority": "core",
+  "kind": "theory",
+  "note": "Grossman-Stiglitz applied to generative AI: if AI supplies all content cheaply nobody pays to create, so AI goes stale and an equilibrium with costly human creation persists; pre-empts the mechanism of point 3 for content, not for science or priority."
+ },
+ {
+  "themes": [
+   "E3",
+   "E5"
+  ],
+  "id": "10.3386/w34318",
+  "title": "The Impact of AI and Digital Platforms on the Information Ecosystem",
+  "authors": "Stiglitz; Ventura-Bolet",
+  "year": 2025,
+  "priority": "core",
+  "kind": "theory",
+  "note": "Cheaper transmission of information via AI/platforms lowers returns to producing it, so information is under-supplied without public intervention; the general-equilibrium version of point 3."
+ },
+ {
+  "themes": [
+   "E3",
+   "E5"
+  ],
+  "id": "arXiv:2606.12260",
+  "title": "Market Design for AI: Beyond the Copyright Binary",
+  "authors": "Dai; Farboodi; Golrezaei; Shahshahani",
+  "year": 2026,
+  "priority": "important",
+  "kind": "theory",
+  "note": "Free-for-all training kills creators' effort and strong IP also under-powers it; proposes a collective intermediary paying by contribution; a remedy template for under-provided origination (point 3)."
+ },
+ {
+  "themes": [
+   "E1",
+   "E7",
+   "E9"
+  ],
+  "id": "arXiv:2609.04872",
+  "title": "The Generative AI Gold Rush in Theoretical and Computational Research",
+  "authors": "Nee; Zhong; Ni",
+  "year": 2026,
+  "priority": "core",
+  "kind": "empirical",
+  "note": "Synthetic control on arXiv: 2026 mathematics output 11.9% above counterfactual, the largest anomaly among archives, with a thickening high-volume author tail; first field-level evidence that verifiable theoretical work is automated first (point 1)."
+ },
+ {
+  "themes": [
+   "E1",
+   "E9"
+  ],
+  "id": "10.1287/mnsc.2023.04115",
+  "title": "Navigating the Rugged Data Landscape: The Impact of Data-Extrapolation Technologies on Knowledge Production",
+  "authors": "Kim",
+  "year": 2026,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "A data-extrapolation tool in structural biology raised research quantity only where prior data were abundant, with rigorous but low-insight output; evidence that AI automates work within established frames first."
+ },
+ {
+  "themes": [
+   "E1",
+   "E4"
+  ],
+  "id": "10.64898/2026.04.06.716821",
+  "title": "AI predictions and the expansion of scientific frontiers: Evidence from structural biology",
+  "authors": "Sun; Choi; Yin",
+  "year": 2026,
+  "priority": "frontier",
+  "kind": "empirical",
+  "note": "Opponent to the narrowing story: after AlphaFold2 the decline in study of novel proteins halted; AI can redirect attention to new targets (bioRxiv preprint)."
+ },
+ {
+  "themes": [
+   "E4"
+  ],
+  "id": "arXiv:2603.14473",
+  "title": "AI Can Learn Scientific Taste",
+  "authors": "Tong; Li; Li; Yang; Mou; Ma; Chen; Liu",
+  "year": 2026,
+  "priority": "frontier",
+  "kind": "empirical",
+  "note": "Opponent to point 2: RL from community feedback (citations) trains a judge of long-run impact; but it learns the community's pooled track record, which is itself point 2's mechanism."
+ },
+ {
+  "themes": [
+   "E4"
+  ],
+  "id": "arXiv:2409.04109",
+  "title": "Can LLMs Generate Novel Research Ideas? A Large-Scale Human Study with 100+ NLP Researchers",
+  "authors": "Si; Yang; Hashimoto",
+  "year": 2024,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "LLM ideas judged more novel but slightly less feasible than experts'; opponent evidence on question generation, limited to short-run judged novelty, not realised fruitfulness."
+ }
+]

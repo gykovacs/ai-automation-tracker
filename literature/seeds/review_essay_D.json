@@ -1,0 +1,576 @@
+[
+ {
+  "id": "arxiv:2611.38136",
+  "themes": [
+   "econ-generality",
+   "verification"
+  ],
+  "title": "On a complete written proof of the Generalized Riemann Hypothesis for Dirichlet L-Functions",
+  "authors": "Liu",
+  "year": 2026,
+  "priority": "core",
+  "kind": "empirical",
+  "note": "A complete written proof of GRH for Dirichlet L-functions following Sernau's shorter arrangement of the Alpöge construction, relying only on the published literature and not on the Lean code. Contradicts the essay's claim that human-readable accounts were still partial weeks after the release."
+ },
+ {
+  "id": "url:https://github.com/lsernau/grh-lean",
+  "themes": [
+   "verification",
+   "econ-generality"
+  ],
+  "title": "A short Lean 4 proof of the Generalized Riemann Hypothesis",
+  "authors": "Sernau",
+  "year": 2026,
+  "priority": "important",
+  "kind": "report",
+  "note": "Rewrite of the Alpöge-Claude proof, made by Anthropic staff with Claude five days after release: about 76,000 lines in its compact edition, against 17 million. People with AI compressed the machine proof fast. Useful for the essay's 'people must understand the proof' point."
+ },
+ {
+  "id": "url:https://openai.com/index/model-disproves-discrete-geometry-conjecture/",
+  "themes": [
+   "econ-generality",
+   "econ-human-role"
+  ],
+  "title": "An OpenAI model has disproved a central conjecture in discrete geometry",
+  "authors": "OpenAI",
+  "year": 2026,
+  "priority": "core",
+  "kind": "report",
+  "note": "May 2026: a general reasoning model disproved Erdős's unit-distance upper-bound conjecture using class field towers and Golod-Shafarevich theory, tools known in number theory but not expected to bear on geometry; checked by external mathematicians. Counter-evidence to 'new frames come from people', short of a new frame. Vendor source."
+ },
+ {
+  "id": "url:https://www.quantamagazine.org/how-ai-tore-through-a-mathematical-community-20260803/",
+  "themes": [
+   "econ-generality",
+   "econ-human-role"
+  ],
+  "title": "Why the Legendary Erdős Problems Are Falling to AI",
+  "authors": "Kakaes",
+  "year": 2026,
+  "priority": "important",
+  "kind": "report",
+  "note": "Journalistic overview (Aug 2026): AI-found Erdős results are a mix of genuine advances (unit distance), rediscoveries of forgotten solutions and literature search. Mathematicians are split on novelty. Gives a balanced status for the frame bet."
+ },
+ {
+  "id": "arxiv:2510.01346",
+  "themes": [
+   "econ-generality",
+   "verification"
+  ],
+  "title": "Aristotle: IMO-level Automated Theorem Proving",
+  "authors": "Achim; Best; Bietti; Der; Fédérico; et al.",
+  "year": 2025,
+  "priority": "frontier",
+  "kind": "empirical",
+  "note": "A Lean-verified prover at IMO gold level, an example of the formal-anchor route to checking that the essay credits in family 4."
+ },
+ {
+  "id": "url:https://arcprize.org/leaderboard",
+  "themes": [
+   "econ-generality",
+   "econ-measurement"
+  ],
+  "title": "ARC Prize - Leaderboard",
+  "authors": "ARC Prize Foundation",
+  "year": 2026,
+  "priority": "core",
+  "kind": "report",
+  "note": "As of December 2026, frontier systems score about 98% on ARC-AGI-1, 94-96% on ARC-AGI-2 and up to 83% on ARC-AGI-3. A Kaggle entry reaches 72.6% on ARC-AGI-3 for about $12. Contradicts the essay's 2024-based claim that models approached human scores only at very large cost."
+ },
+ {
+  "id": "arxiv:2603.24621",
+  "themes": [
+   "econ-generality",
+   "econ-measurement"
+  ],
+  "title": "ARC-AGI-3: A New Challenge for Frontier Agentic Intelligence",
+  "authors": "ARC Prize Foundation",
+  "year": 2026,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Interactive environments that humans solve fully, scored by action efficiency against humans. Frontier AI scored below 1% in March 2026. This is the cleanest public test of the essay's 'efficiency test', and it was largely passed within nine months."
+ },
+ {
+  "id": "doi:10.1038/s41586-023-06668-3",
+  "themes": [
+   "econ-generality"
+  ],
+  "title": "Human-like systematic generalization through a meta-learning neural network",
+  "authors": "Lake; Baroni",
+  "year": 2023,
+  "priority": "core",
+  "kind": "empirical",
+  "note": "A standard transformer trained by meta-learning for compositionality matches human few-shot systematic generalisation and human error patterns. Counter-evidence to the claim that networks cannot learn new concepts from a few examples."
+ },
+ {
+  "id": "doi:10.1016/j.tics.2023.08.007",
+  "themes": [
+   "econ-generality",
+   "human-capacity"
+  ],
+  "title": "Bridging the data gap between children and large language models",
+  "authors": "Frank",
+  "year": 2023,
+  "priority": "important",
+  "kind": "survey",
+  "note": "Children get about 4-5 orders of magnitude less language than LLMs, but also rich multimodal, social and interactive input, plus evolved priors. A fair version of the 'learning from a handful of examples' bet must count these."
+ },
+ {
+  "id": "arxiv:2005.14165",
+  "themes": [
+   "econ-generality"
+  ],
+  "title": "Language Models are Few-Shot Learners",
+  "authors": "Brown; Mann; Ryder; Subbiah; Kaplan; et al.",
+  "year": 2020,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Learning in context from a few examples, without weight updates. Shows that 'models need vast data' conflates pretraining with in-context learning; the bet should be about concepts far from pretraining."
+ },
+ {
+  "id": "arxiv:2411.07279",
+  "themes": [
+   "econ-generality"
+  ],
+  "title": "The Surprising Effectiveness of Test-Time Training for Few-Shot Learning",
+  "authors": "Akyürek; Damani; Zweiger; Qiu; Guo; et al.",
+  "year": 2024,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "A few gradient steps at test time on the task's own examples raise an 8B model's accuracy on ARC sixfold. Combined with program synthesis, it reaches about average human accuracy on the public validation set. Learning from a handful of examples is partly an engineering choice, not a fixed property of networks."
+ },
+ {
+  "id": "doi:10.1038/s41562-025-02203-8",
+  "themes": [
+   "econ-human-role",
+   "econ-generality"
+  ],
+  "title": "Large language models without grounding recover non-sensorimotor but not sensorimotor features of human concepts",
+  "authors": "Xu; Peng; Nastase; Chodorow; Wu; Li",
+  "year": 2025,
+  "priority": "core",
+  "kind": "empirical",
+  "note": "Across about 4,400 words, text-only LLMs match human ratings on emotional and abstract dimensions but fall short on sensory and motor ones; models trained with images do better. The best evidence for 'meaning rests on shared experience', and it shows that the gap narrows with modality."
+ },
+ {
+  "id": "doi:10.1038/s41598-024-72071-1",
+  "themes": [
+   "econ-human-role",
+   "econ-generality"
+  ],
+  "title": "Large language models predict human sensory judgments across six modalities",
+  "authors": "Marjieh; Sucholutsky; van Rijn; Jacoby; Griffiths",
+  "year": 2024,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Text-only models recover much of the structure of human similarity judgements for colour, pitch, loudness, taste and timbre. Counter-evidence to 'second-hand knowledge of cold' being thin."
+ },
+ {
+  "id": "arxiv:2208.02957",
+  "themes": [
+   "econ-human-role"
+  ],
+  "title": "Meaning without reference in large language models",
+  "authors": "Piantadosi; Hill",
+  "year": 2022,
+  "priority": "important",
+  "kind": "theory",
+  "note": "Argues that LLMs capture conceptual role, which is a large part of meaning, without reference. The main philosophical opponent of the grounding arguments the essay uses."
+ },
+ {
+  "id": "doi:10.1016/j.neuron.2021.07.002",
+  "themes": [
+   "econ-generality"
+  ],
+  "title": "Single cortical neurons as deep artificial neural networks",
+  "authors": "Beniaguev; Segev; London",
+  "year": 2021,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Reproducing one cortical neuron's input-output map needs a temporal deep network of 5-8 layers. Supports the essay's claim that a synapse or neuron is richer than a weight, and gives it a citation."
+ },
+ {
+  "id": "doi:10.1073/pnas.172399499",
+  "themes": [
+   "econ-generality"
+  ],
+  "title": "Appraising the brain's energy budget",
+  "authors": "Raichle; Gusnard",
+  "year": 2002,
+  "priority": "important",
+  "kind": "survey",
+  "note": "The source for the human brain's roughly 20 W (about 20% of resting metabolism). A better citation than Attwell and Laughlin (2001), whose budget is for rodent grey matter signalling."
+ },
+ {
+  "id": "doi:10.1002/syn.1083",
+  "themes": [
+   "econ-generality"
+  ],
+  "title": "Total regional and global number of synapses in the human brain neocortex",
+  "authors": "Tang; Nyengaard; De Groot; Gundersen",
+  "year": 2001,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Stereological estimate of about 1.5 x 10^14 neocortical synapses. The missing citation for the essay's '10^14 synapses'."
+ },
+ {
+  "id": "doi:10.1207/s15516709cog0603_1",
+  "themes": [
+   "econ-generality"
+  ],
+  "title": "Connectionist Models and Their Properties",
+  "authors": "Feldman; Ballard",
+  "year": 1982,
+  "priority": "frontier",
+  "kind": "theory",
+  "note": "The '100-step' argument: neurons fire too slowly for more than about a hundred serial steps in a fast recognition. So the brain is not 'deep' in serial layers; it is massively parallel and recurrent. This qualifies the essay's 'wide models, deep brain'."
+ },
+ {
+  "id": "doi:10.1073/pnas.1702261114",
+  "themes": [
+   "econ-generality"
+  ],
+  "title": "Nature does not rely on long-lived electronic quantum coherence for photosynthetic energy transfer",
+  "authors": "Duan; Prokhorenko; Cogdell; Ashraf; Stevens; Thorwart; et al.",
+  "year": 2017,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Long-lived electronic coherence in the FMO complex is far shorter than once reported and plays no functional role. Weakens the essay's photosynthesis example of quantum biology."
+ },
+ {
+  "id": "doi:10.1126/sciadv.aaz4888",
+  "themes": [
+   "econ-generality"
+  ],
+  "title": "Quantum biology revisited",
+  "authors": "Cao; Cogdell; Coker; Duan; Hauer; Kleinekathöfer; et al.",
+  "year": 2020,
+  "priority": "important",
+  "kind": "survey",
+  "note": "Review concluding that early claims of functional quantum coherence in photosynthesis were overstated. The essay should cite it next to Lambert et al. (2012)."
+ },
+ {
+  "id": "doi:10.1038/s41586-021-03618-9",
+  "themes": [
+   "econ-generality"
+  ],
+  "title": "Magnetic sensitivity of cryptochrome 4 from a migratory songbird",
+  "authors": "Xu; Jarocha; Zollitsch; Konowalczyk; Henbest; Richert; et al.",
+  "year": 2021,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "In vitro evidence for a radical-pair mechanism in robin cryptochrome 4. Bird navigation is now the best-supported example of functional quantum effects in biology."
+ },
+ {
+  "id": "doi:10.1037/a0019457",
+  "themes": [
+   "econ-generality"
+  ],
+  "title": "Meta-analysis of free-response studies, 1992-2008: Assessing the noise reduction model in parapsychology",
+  "authors": "Storm; Tressoldi; Di Risio",
+  "year": 2010,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "A later ganzfeld meta-analysis that reports a small effect, against Milton and Wiseman (1999). For honest status the essay must say that meta-analyses disagree, not that the larger one found none."
+ },
+ {
+  "id": "doi:10.1098/rsos.191375",
+  "themes": [
+   "econ-generality"
+  ],
+  "title": "Raising the value of research studies in psychological science by increasing the credibility of research reports: the transparent Psi project",
+  "authors": "Kekecs; Palfi; Szaszi; Szecsi; Zrubka; Kovacs; et al.",
+  "year": 2023,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "A large preregistered replication of Bem's precognition paradigm, with 2,115 participants, found no effect. This is the strongest controlled test of an anomalous-cognition claim."
+ },
+ {
+  "id": "doi:10.1016/j.neubiorev.2005.07.001",
+  "themes": [
+   "human-capacity"
+  ],
+  "title": "The somatic marker hypothesis: A critical evaluation",
+  "authors": "Dunn; Dalgleish; Lawrence",
+  "year": 2006,
+  "priority": "important",
+  "kind": "survey",
+  "note": "Critical review of the Iowa Gambling Task evidence behind Bechara et al. (1997): participants know more consciously, and bodily signals may follow rather than drive choice. The essay's gut-feeling sentence leans on contested evidence."
+ },
+ {
+  "id": "arxiv:2502.08640",
+  "themes": [
+   "oversight",
+   "econ-human-role"
+  ],
+  "title": "Utility Engineering: Analyzing and Controlling Emergent Value Systems in AIs",
+  "authors": "Mazeika; Yin; Tamirisa; Lim; Lee; et al.",
+  "year": 2025,
+  "priority": "core",
+  "kind": "empirical",
+  "note": "LLM preferences become more coherent with scale and form utility functions, including self-preservation-like values. Counter-evidence to 'the model wants nothing' as stated, though the values come from training."
+ },
+ {
+  "id": "arxiv:2510.13939",
+  "themes": [
+   "econ-human-role",
+   "econ-value"
+  ],
+  "title": "Readers Prefer Outputs of AI Trained on Copyrighted Books over Expert Human Writers",
+  "authors": "Chakrabarty; Ginsburg; Dhillon",
+  "year": 2025,
+  "priority": "core",
+  "kind": "empirical",
+  "note": "Preregistered. Expert MFA readers disfavoured prompted AI prose (quality OR 0.13) but favoured AI fine-tuned on an author's works over MFA writers (quality OR 1.87), and detectors flagged only 3% of it. Updates Chakrabarty et al. (2023), which the essay cites, and cuts against 'models lean towards the probable' for literary quality."
+ },
+ {
+  "id": "doi:10.1038/s41598-024-53303-w",
+  "themes": [
+   "econ-human-role"
+  ],
+  "title": "The current state of artificial intelligence generative language models is more creative than humans on divergent thinking tasks",
+  "authors": "Hubert; Awa; Zabelina",
+  "year": 2024,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "GPT-4 beat humans on originality and elaboration in three divergent-thinking tasks. Counter-evidence on individual creativity tests."
+ },
+ {
+  "id": "doi:10.1038/s41598-023-40858-3",
+  "themes": [
+   "econ-human-role"
+  ],
+  "title": "Best humans still outperform artificial intelligence in a creative divergent thinking task",
+  "authors": "Koivisto; Grassini",
+  "year": 2023,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Chatbots beat the average person on the alternate-uses task, but the best humans beat the best chatbot. Supports a scoped claim: AI moves the average, and the tail of human originality remains."
+ },
+ {
+  "id": "arxiv:2505.17241",
+  "themes": [
+   "econ-human-role"
+  ],
+  "title": "Generative AI and Creativity: A Systematic Literature Review and Meta-Analysis",
+  "authors": "Holzner; Maier; Feuerriegel",
+  "year": 2025,
+  "priority": "core",
+  "kind": "empirical",
+  "note": "Meta-analysis: no significant difference between GenAI and human creative performance; human-AI collaboration raises performance but strongly reduces idea diversity. Summary evidence for the creativity items."
+ },
+ {
+  "id": "arxiv:2404.02456",
+  "themes": [
+   "econ-generality"
+  ],
+  "title": "PhonologyBench: Evaluating Phonological Skills of Large Language Models",
+  "authors": "Suvarna; Khandelwal; Peng",
+  "year": 2024,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "LLMs fall well behind humans on syllable counting and rhyme, which supports the prosody item's mechanism (models see tokens, not sounds)."
+ },
+ {
+  "id": "arxiv:2212.10474",
+  "themes": [
+   "econ-generality"
+  ],
+  "title": "ByGPT5: End-to-End Style-conditioned Poetry Generation with Token-free Language Models",
+  "authors": "Belouadi; Eger",
+  "year": 2022,
+  "priority": "frontier",
+  "kind": "empirical",
+  "note": "Token-free (byte-level) models handle meter and rhyme better than token-based ones. The prosody gap is partly an artefact of tokenisation, so it can be engineered away."
+ },
+ {
+  "id": "arxiv:2305.16816",
+  "themes": [
+   "econ-generality"
+  ],
+  "title": "Songs Across Borders: Singable and Controllable Neural Lyric Translation",
+  "authors": "Ou; Ma; Kan; Wang",
+  "year": 2023,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Lyric translation constrained by length, rhyme and word boundaries raises singability. This is the closest research analogue to the author's Hungarian-lyrics test; it narrows but does not close the gap."
+ },
+ {
+  "id": "arxiv:2410.00037",
+  "themes": [
+   "econ-generality"
+  ],
+  "title": "Moshi: a speech-text foundation model for real-time dialogue",
+  "authors": "Défossez; Mazaré; Orsini; Royer; Pérez; et al.",
+  "year": 2024,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "A full-duplex speech model that models prosody and overlapping speech directly from audio. Counter to 'text leaves out sound' for current systems."
+ },
+ {
+  "id": "arxiv:2508.15724",
+  "themes": [
+   "econ-generality",
+   "mt-drift"
+  ],
+  "title": "Numerical models outperform AI weather forecasts of record-breaking extremes",
+  "authors": "Zhang; Fischer; Zscheischler; Engelke",
+  "year": 2025,
+  "priority": "core",
+  "kind": "empirical",
+  "note": "AI weather models underpredict record-breaking heat, cold and wind more than a physics model does, because records lie outside the training range. Strong support for 'the tail is always short of data'."
+ },
+ {
+  "id": "arxiv:1906.02530",
+  "themes": [
+   "verification",
+   "mt-drift"
+  ],
+  "title": "Can You Trust Your Model's Uncertainty? Evaluating Predictive Uncertainty Under Dataset Shift",
+  "authors": "Ovadia; Fertig; Ren; Nado; Sculley; et al.",
+  "year": 2019,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Calibration of deep models degrades steadily with distribution shift, across methods. Supports 'often cannot tell which they are in'."
+ },
+ {
+  "id": "doi:10.1037/apl0000994",
+  "themes": [
+   "human-capacity",
+   "econ-human-role"
+  ],
+  "title": "Revisiting meta-analytic estimates of validity in personnel selection: Addressing systematic overcorrection for restriction of range",
+  "authors": "Sackett; Zhang; Berry; Lievens",
+  "year": 2022,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Structured interviews are among the best predictors of job performance, and unstructured ones are much weaker. Judging people face to face is less accurate than the 'track record' item implies, unless the judgement is structured."
+ },
+ {
+  "id": "doi:10.2139/ssrn.15570",
+  "themes": [
+   "org-econ",
+   "econ-human-role"
+  ],
+  "title": "Toward an Economic Theory of Leadership: Leading by Example",
+  "authors": "Hermalin",
+  "year": 1998,
+  "priority": "core",
+  "kind": "theory",
+  "note": "A leader persuades followers credibly by costly personal commitment, such as working harder or sacrificing. This is the economic mechanism behind 'people follow people'; an AI that cannot bear a cost cannot send this signal."
+ },
+ {
+  "id": "doi:10.1002/smj.3322",
+  "themes": [
+   "econ-human-role",
+   "human-capacity"
+  ],
+  "title": "The Janus face of artificial intelligence feedback: Deployment versus disclosure effects on employee performance",
+  "authors": "Tong; Jia; Luo; Fang",
+  "year": 2021,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Field experiment: AI feedback improves performance, but telling workers it came from AI lowers trust and performance. Evidence that the source, not the content, carries part of the commitment."
+ },
+ {
+  "id": "arxiv:2505.09662",
+  "themes": [
+   "econ-human-role"
+  ],
+  "title": "When Large Language Models are More Persuasive Than Incentivized Humans, and Why",
+  "authors": "Liu; Salvi; Schoenegger; et al.",
+  "year": 2025,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "LLMs out-persuaded humans who were paid for success, both towards truth and towards falsehood. The strongest counter to 'people follow people', though it concerns one-off quiz persuasion, not commitment to a leader."
+ },
+ {
+  "id": "doi:10.1007/s10551-023-05339-7",
+  "themes": [
+   "econ-human-role"
+  ],
+  "title": "The Ethical Implications of Artificial Intelligence (AI) For Meaningful Work",
+  "authors": "Bankins; Formosa",
+  "year": 2023,
+  "priority": "important",
+  "kind": "theory",
+  "note": "Maps how AI deployment can enhance or erode meaningful work, through task integrity, skill use and belonging. A scholarly anchor for 'why the carrying matters' that is not only the author's view."
+ },
+ {
+  "id": "doi:10.1007/s13347-019-00377-4",
+  "themes": [
+   "econ-human-role"
+  ],
+  "title": "Robots in the Workplace: a Threat to—or Opportunity for—Meaningful Work?",
+  "authors": "Smids; Nyholm; Berkers",
+  "year": 2019,
+  "priority": "important",
+  "kind": "theory",
+  "note": "Five dimensions of meaningful work and how robots affect each, both ways. Philosophy-of-work support and qualification for the carrying section."
+ },
+ {
+  "id": "doi:10.1016/j.jhealeco.2019.01.001",
+  "themes": [
+   "econ-labor",
+   "econ-policy"
+  ],
+  "title": "Drivers of the fatal drug epidemic",
+  "authors": "Ruhm",
+  "year": 2019,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Economic conditions explain only a small part of the rise in US drug deaths; the drug environment dominates. Counter-evidence to the causal reading of Case and Deaton that the essay uses."
+ },
+ {
+  "id": "doi:10.1126/science.1240474",
+  "themes": [
+   "econ-generality",
+   "econ-human-role"
+  ],
+  "title": "Atypical Combinations and Scientific Impact",
+  "authors": "Uzzi; Mukherjee; Stringer; Jones",
+  "year": 2013,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "High-impact human science combines conventional prior work with a small dose of atypical combinations. Human novelty is largely recombination too, so the Askianakis finding does not separate AI from people."
+ },
+ {
+  "id": "doi:10.1162/003355398555595",
+  "themes": [
+   "econ-growth",
+   "econ-generality"
+  ],
+  "title": "Recombinant Growth",
+  "authors": "Weitzman",
+  "year": 1998,
+  "priority": "important",
+  "kind": "theory",
+  "note": "Growth model in which new ideas are recombinations of old ones. Theory behind the point that 'reuses earlier arguments' does not show the absence of new ideas."
+ },
+ {
+  "id": "arxiv:2503.05705",
+  "themes": [
+   "econ-growth",
+   "econ-generality"
+  ],
+  "title": "Inference Scaling Reshapes AI Governance",
+  "authors": "Ord",
+  "year": 2025,
+  "priority": "important",
+  "kind": "theory",
+  "note": "Gains from test-time compute come at sharply rising cost per use, which shifts cost from training to deployment. Supports 'each new curve may saturate' and links the bets to family 8 costs."
+ },
+ {
+  "id": "url:https://www.tobyord.com/writing/how-well-does-rl-scale",
+  "themes": [
+   "econ-growth",
+   "econ-generality"
+  ],
+  "title": "How Well Does RL Scale?",
+  "authors": "Ord",
+  "year": 2025,
+  "priority": "important",
+  "kind": "theory",
+  "note": "Argues from published charts that RL training compute must rise about 10,000-fold for gains that 100-fold inference compute gives. Supporting evidence for the stacked-curves bet; not peer reviewed, and disputed."
+ }
+]

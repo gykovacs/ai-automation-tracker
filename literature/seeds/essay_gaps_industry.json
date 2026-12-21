@@ -1,0 +1,464 @@
+[
+ {
+  "id": "doi:10.3386/w35290",
+  "themes": [
+   "econ-growth",
+   "econ-measurement"
+  ],
+  "title": "What Investment Data Implies about the AI Transition",
+  "authors": [
+   "Jessica A. Wachter",
+   "Jonathan D. Wachter"
+  ],
+  "year": "2026",
+  "priority": "core",
+  "kind": "theory",
+  "note": "Five US firms spent $404bn (2022$) on AI infrastructure in 2025 and risk bankruptcy unless profits grow commensurately; calibrating rare productivity booms to this investment implies a 7-53% GDP gain by 2030, i.e. capex as a revealed forecast of large automation."
+ },
+ {
+  "id": "doi:10.3386/w34722",
+  "themes": [
+   "econ-growth",
+   "econ-value"
+  ],
+  "title": "Speculative Growth and the AI \"Bubble\"",
+  "authors": [
+   "Ricardo J. Caballero"
+  ],
+  "year": "2026",
+  "priority": "important",
+  "kind": "theory",
+  "note": "Temporary overvaluation can finance a permanent high-capital AI path if it lasts long enough, while an early correction returns the economy to the low-capital state."
+ },
+ {
+  "id": "doi:10.3386/w35865",
+  "themes": [
+   "econ-policy",
+   "econ-measurement"
+  ],
+  "title": "Financing the AI Buildout",
+  "authors": [
+   "Stijn Van Nieuwerburgh"
+  ],
+  "year": "2026",
+  "priority": "core",
+  "kind": "empirical",
+  "note": "A 1 GW AI campus costs about $41bn and a 188 GW US build-out by 2032 nearly $9tn (3.2% of GDP a year), financed increasingly through leases, JVs, private credit and SPVs exposed to obsolescence and tenant concentration (forthcoming BPEA)."
+ },
+ {
+  "id": "doi:10.3386/w36032",
+  "themes": [
+   "econ-strategic",
+   "econ-policy"
+  ],
+  "title": "Clouds of Credit: Mapping the Financial Web Behind AI Compute",
+  "authors": [
+   "Stijn Van Nieuwerburgh",
+   "Zijin Su"
+  ],
+  "year": "2026",
+  "priority": "core",
+  "kind": "theory",
+  "note": "Maps the AI financing network: debt funds nearly 60% of expansion, investment exceeds the social optimum because firms ignore effects on rivals' revenues, and low-productivity losses reach $16.8tn with about 30% from network spillovers."
+ },
+ {
+  "id": "url:https://www.bis.org/publ/work1367.htm",
+  "themes": [
+   "econ-strategic",
+   "econ-policy"
+  ],
+  "title": "The AI investment race (BIS Working Paper 1367)",
+  "authors": [
+   "Phurichai Rungcharoenkitkul"
+  ],
+  "year": "2026",
+  "priority": "core",
+  "kind": "theory",
+  "note": "Contest model of the AI build-out in which competition for dominant positions yields over-investment of about 1.5-3 times the efficient level, with debt and circular financing making busts likelier and deeper."
+ },
+ {
+  "id": "url:https://www.bis.org/publ/bisbull120.htm",
+  "themes": [
+   "econ-policy"
+  ],
+  "title": "Financing the AI boom: from cash flows to debt (BIS Bulletin 120)",
+  "authors": [
+   "Iñaki Aldasoro",
+   "Sebastian Doerr",
+   "Daniel Rees"
+  ],
+  "year": "2026",
+  "priority": "important",
+  "kind": "policy",
+  "note": "Documents the shift of US AI investment financing from operating cash flows to debt with a fast-growing private-credit role, judging risks moderate but contingent on AI firms meeting high earnings expectations."
+ },
+ {
+  "id": "url:https://www.bis.org/publications/bulletin-137-circular-relationships-among-ai-firms",
+  "themes": [
+   "econ-strategic",
+   "econ-policy"
+  ],
+  "title": "Circular relationships among AI firms (BIS Bulletin 137)",
+  "authors": [
+   "Jon Frost",
+   "Rudraksh Kansal",
+   "Kumar Rishabh",
+   "Vatsala Shreeti",
+   "Leanne Si Ying Zhang"
+  ],
+  "year": "2026",
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Measures circular financing: over half of incoming investment in AI firms comes from other AI firms and much intra-AI deal value also involves a supplier-customer link (figures from abstract and coverage; full PDF not read)."
+ },
+ {
+  "id": "url:https://www.bis.org/publications/bulletin-140-building-ai-credit-structures-and-spillovers.pdf",
+  "themes": [
+   "econ-policy"
+  ],
+  "title": "Building AI on credit: structures and spillovers (BIS Bulletin 140)",
+  "authors": [
+   "Mathias Drehmann",
+   "Egemen Eren"
+  ],
+  "year": "2026",
+  "priority": "important",
+  "kind": "policy",
+  "note": "Top-five hyperscaler capex exceeds $800bn in 2026 with $222bn of bonds by September and $75-100bn of off-balance-sheet vehicle debt, benchmarked against Gorton-Ordonez good and bad credit booms."
+ },
+ {
+  "id": "url:https://www.bis.org/publications/bulletin-143-who-funding-ai-build-out-and-who-bears-risk.pdf",
+  "themes": [
+   "econ-policy"
+  ],
+  "title": "Who is funding the AI build-out and who bears the risk? (BIS Bulletin 143)",
+  "authors": [
+   "Ulf Lewrick",
+   "Christian Schmieder",
+   "Tomas Stastny"
+  ],
+  "year": "2026",
+  "priority": "important",
+  "kind": "empirical",
+  "note": "AI borrowers' funded debt rose to about $1.5tn by mid-2026, held 30% by banks and private credit, 18% by insurers and over a sixth by untraceable holders, with US life insurers exposed through data-centre securitisations."
+ },
+ {
+  "id": "url:https://www.federalreserve.gov/publications/files/financial-stability-report-20261113.pdf",
+  "themes": [
+   "econ-policy"
+  ],
+  "title": "Financial Stability Report, November 2026",
+  "authors": [
+   "Board of Governors of the Federal Reserve System"
+  ],
+  "year": "2026",
+  "priority": "core",
+  "kind": "policy",
+  "note": "Box 'Leverage in the Data Center Buildout': advanced-computing debt issuance above $680bn by October 2026, about 31% of IG issuance, circular financing via residual-value guarantees, and valuations partly driven by enthusiasm for super intelligence."
+ },
+ {
+  "id": "url:https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026",
+  "themes": [
+   "econ-policy"
+  ],
+  "title": "Financial Stability Report, November 2026",
+  "authors": [
+   "Bank of England Financial Policy Committee"
+  ],
+  "year": "2026",
+  "priority": "core",
+  "kind": "policy",
+  "note": "AI financing is increasingly complex, circular and opaque; hyperscaler bonds exceed $305bn in 2026 and hyperscalers' total potential exposure including off-balance-sheet commitments is just over $4tn."
+ },
+ {
+  "id": "url:https://www.imf.org/-/media/files/publications/gfsr/2026/october/english/execsum.pdf",
+  "themes": [
+   "econ-policy"
+  ],
+  "title": "Global Financial Stability Report, October 2026 (Executive Summary)",
+  "authors": [
+   "International Monetary Fund"
+  ],
+  "year": "2026",
+  "priority": "core",
+  "kind": "policy",
+  "note": "Names an AI-related correction, amplified by leverage, concentrated exposures and circular financing, as the first of three salient near-term risks and asks authorities to contain leverage in AI-related exposures."
+ },
+ {
+  "id": "url:https://www.bankofengland.co.uk/financial-stability-report/2025/december-2025",
+  "themes": [
+   "econ-policy"
+  ],
+  "title": "Financial Stability Report, December 2025",
+  "authors": [
+   "Bank of England Financial Policy Committee"
+  ],
+  "year": "2025",
+  "priority": "important",
+  "kind": "policy",
+  "note": "Earlier FPC warning that large tech firms will fund about half of AI infrastructure externally, mostly with debt, and that tech valuations are near their most stretched since the dot-com era."
+ },
+ {
+  "id": "url:https://www.imf.org/en/publications/gfsr/issues/2025/10/14/global-financial-stability-report-october-2025",
+  "themes": [
+   "econ-policy"
+  ],
+  "title": "Global Financial Stability Report, October 2025",
+  "authors": [
+   "International Monetary Fund"
+  ],
+  "year": "2025",
+  "priority": "important",
+  "kind": "policy",
+  "note": "Flags stretched AI-linked valuations and record index concentration with dot-com parallels, while noting the boom was not yet leverage-driven."
+ },
+ {
+  "id": "doi:10.2139/ssrn.7161938",
+  "themes": [
+   "econ-policy",
+   "econ-value"
+  ],
+  "title": "The AI Infrastructure Debt Complex: Where the Leverage Behind Artificial Intelligence Sits, How It Connects, and Who Would Bear the Loss",
+  "authors": [
+   "Stefan Hepp"
+  ],
+  "year": "2026",
+  "priority": "important",
+  "kind": "theory",
+  "note": "Long-term compute commitments act as quasi-credit that supports valuations and borrowing in a reflexive loop, so seemingly diversified investors share one exposure to AI compute demand (Fama-Miller working paper)."
+ },
+ {
+  "id": "url:https://www.basilhalperin.com/papers/agi_emh.pdf",
+  "themes": [
+   "econ-growth",
+   "econ-measurement"
+  ],
+  "title": "Transformative AI, existential risk, and real interest rates",
+  "authors": [
+   "Trevor Chow",
+   "Basil Halperin",
+   "J. Zachary Mazlish"
+  ],
+  "year": "2026",
+  "priority": "core",
+  "kind": "theory",
+  "note": "Aligned or unaligned transformative AI should raise long-term real rates through consumption smoothing, so real rates offer a market test of AI timelines (working paper, version June 2026, first posted January 2023)."
+ },
+ {
+  "id": "doi:10.2139/ssrn.6514781",
+  "themes": [
+   "econ-growth",
+   "econ-measurement"
+  ],
+  "title": "AGI Could Lower Interest Rates",
+  "authors": [
+   "Caleb Maresca"
+  ],
+  "year": "2026",
+  "priority": "important",
+  "kind": "theory",
+  "note": "In a heterogeneous-agent model transformative AI can push the risk-free rate near zero while growth rises to about 11%, so bond yields may be a poor gauge of AGI expectations."
+ },
+ {
+  "id": "arxiv:2604.16997",
+  "themes": [
+   "econ-value",
+   "econ-growth"
+  ],
+  "title": "Hedging the Singularity",
+  "authors": [
+   "Andrew Y. Chen"
+  ],
+  "year": "2026",
+  "priority": "frontier",
+  "kind": "theory",
+  "note": "AI stocks carry a premium as a hedge against displacement by an AI singularity under incomplete markets; the paper states it was generated by AI, so use with care."
+ },
+ {
+  "id": "url:https://ideas.repec.org/p/cam/camdae/2692.html",
+  "themes": [
+   "econ-measurement",
+   "econ-value"
+  ],
+  "title": "Crying Wolf: Media Warnings and the Predictability of Financial Bubbles",
+  "authors": [
+   "Marco Grotteria",
+   "Afonso Alves Monteiro",
+   "Constantine Yannelis"
+  ],
+  "year": "2026",
+  "priority": "important",
+  "kind": "empirical",
+  "note": "LLM-built bubble index from 170 years of The Economist detects 22 historical bubbles and assigns up to a 97% probability to an AI bubble as of September 2026 (Cambridge WP 2692)."
+ },
+ {
+  "id": "doi:10.4337/9781781005323",
+  "themes": [
+   "econ-growth",
+   "econ-policy"
+  ],
+  "title": "Technological Revolutions and Financial Capital: The Dynamics of Bubbles and Golden Ages",
+  "authors": [
+   "Carlota Perez"
+  ],
+  "year": "2002",
+  "priority": "core",
+  "kind": "book",
+  "note": "Installation of each technological revolution is financed by a speculative frenzy that ends in a turning-point crash before the deployment period."
+ },
+ {
+  "id": "doi:10.1017/9781108558440",
+  "themes": [
+   "econ-growth",
+   "econ-policy"
+  ],
+  "title": "Doing Capitalism in the Innovation Economy",
+  "authors": [
+   "William H. Janeway"
+  ],
+  "year": "2018",
+  "priority": "important",
+  "kind": "book",
+  "note": "Speculative 'productive bubbles' fund infrastructure that outlives the investors who paid for it (second edition; first edition 2012)."
+ },
+ {
+  "id": "doi:10.2139/ssrn.1537338",
+  "themes": [
+   "econ-value",
+   "econ-measurement"
+  ],
+  "title": "Collective Hallucinations and Inefficient Markets: The British Railway Mania of the 1840s",
+  "authors": [
+   "Andrew Odlyzko"
+  ],
+  "year": "2010",
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Railway Mania investors and promoters held projections that were demonstrably unrealistic with information available at the time, the closest historical analogue to an infrastructure mania."
+ },
+ {
+  "id": "doi:10.1093/jeea/jvy058",
+  "themes": [
+   "econ-growth",
+   "econ-policy"
+  ],
+  "title": "Good Booms, Bad Booms",
+  "authors": [
+   "Gary Gorton",
+   "Guillermo Ordoñez"
+  ],
+  "year": "2020",
+  "priority": "core",
+  "kind": "theory",
+  "note": "Credit booms look alike in real time and end in crises only when productivity growth fails to arrive; BIS uses this classification to benchmark the AI credit boom."
+ },
+ {
+  "id": "doi:10.1257/aer.99.4.1451",
+  "themes": [
+   "econ-value",
+   "econ-growth"
+  ],
+  "title": "Technological Revolutions and Stock Prices",
+  "authors": [
+   "Ľuboš Pástor",
+   "Pietro Veronesi"
+  ],
+  "year": "2009",
+  "priority": "important",
+  "kind": "theory",
+  "note": "Bubble-like rises and falls in technology stock prices can be rational as uncertainty about a new technology's productivity resolves and adoption shifts risk."
+ },
+ {
+  "id": "doi:10.1017/9781108367677",
+  "themes": [
+   "econ-value",
+   "econ-policy"
+  ],
+  "title": "Boom and Bust: A Global History of Financial Bubbles",
+  "authors": [
+   "William Quinn",
+   "John D. Turner"
+  ],
+  "year": "2020",
+  "priority": "important",
+  "kind": "book",
+  "note": "Bubble triangle of marketability, money and credit, and speculation applied across three centuries of manias including railways and dot-com."
+ },
+ {
+  "id": "doi:10.2139/ssrn.5767103",
+  "themes": [
+   "econ-strategic",
+   "econ-practice"
+  ],
+  "title": "The Latent Role of Open Models in the AI Economy",
+  "authors": [
+   "Frank Nagle",
+   "Daniel Yue"
+  ],
+  "year": "2025",
+  "priority": "core",
+  "kind": "empirical",
+  "note": "Open models are about 84% cheaper and reach frontier parity within months, yet closed models keep most tokens and revenue because of switching costs, so optimal reallocation would save $20-48bn a year."
+ },
+ {
+  "id": "arxiv:2506.04645",
+  "themes": [
+   "econ-value",
+   "econ-measurement"
+  ],
+  "title": "Inference economics of language models",
+  "authors": [
+   "Ege Erdil"
+  ],
+  "year": "2025",
+  "priority": "important",
+  "kind": "theory",
+  "note": "Models the trade-off between serving speed and cost per token for LLM inference, a basis for asking whether prices cover serving costs."
+ },
+ {
+  "id": "doi:10.2139/ssrn.6523802",
+  "themes": [
+   "econ-practice",
+   "org-econ"
+  ],
+  "title": "AI Washing: How Firms Use Artificial Intelligence Narratives to Mask Offshoring, Recessionary Cost-Cutting, and Post-Pandemic Restructuring",
+  "authors": [
+   "Jaafar Noor"
+  ],
+  "year": "2026",
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Of 290 New York WARN filers asked whether technology contributed to their layoffs exactly one said yes, evidence that AI-framed layoff narratives outrun actual AI substitution."
+ },
+ {
+  "id": "doi:10.2307/258919",
+  "themes": [
+   "org-econ",
+   "econ-practice"
+  ],
+  "title": "Managerial Fads and Fashions: The Diffusion and Rejection of Innovations",
+  "authors": [
+   "Eric Abrahamson"
+  ],
+  "year": "1991",
+  "priority": "important",
+  "kind": "theory",
+  "note": "Firms adopt innovations through fashion and imitation rather than efficiency, a mechanism for hype-driven over-automation by adopters."
+ },
+ {
+  "id": "doi:10.1515/9781503607934",
+  "themes": [
+   "econ-value",
+   "econ-growth"
+  ],
+  "title": "Bubbles and Crashes: The Boom and Bust of Technological Innovation",
+  "authors": [
+   "Brent Goldfarb",
+   "David A. Kirsch"
+  ],
+  "year": "2019",
+  "priority": "important",
+  "kind": "book",
+  "note": "Technology bubbles arise from narrative uncertainty about a new technology and are likelier when pure plays and novice investors abound, a frame for reading the AI boom."
+ }
+]

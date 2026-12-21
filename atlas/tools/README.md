@@ -1,0 +1,24 @@
+# Build tools of the atlas
+
+- `build.py`: assembles `src/` (outline, chapters, entries) into `atlas.tex` and `test_status.json`. Fails on unknown
+  pointers, entries used twice or never, malformed tests, and an entry that refers to another. `srclib.py` holds the
+  Markdown-to-LaTeX conversion.
+- `bibsync.py`: appends to `references.bib` every key cited in `atlas.tex` that is in `literature/bibliography.bib`;
+  entries already in `references.bib` (with hand fixes) are kept.
+- `chapterbib.py`: puts a short reference list after each entry, chapter opening and state of research. It runs
+  bibtex once per piece in `refs/` (generated, not tracked) and writes `refs/unit_refs.tex`, which the preamble reads,
+  and `refs/chapter_keys.json` for `lit.py organize`.
+- `tally.py`: counts the test statuses in `atlas.tex`, to update the tallies in the text.
+- `to_markdown.py --read`: writes the atlas as GitHub Markdown into `read/` and the Contents of the root README.
+- `site_data.py`: writes `site/atlas.json` and copies the PDF to `site/pdf/`.
+- `to_markdown.py`: writes the GitHub Markdown version (README, one file per chapter, TESTS.md) into a given folder.
+- `biblinks.py`: gives every entry of `references.bib` a clickable link.
+
+Order, from `atlas/`: `build.py`, `bibsync.py`, `pdflatex atlas`, `chapterbib.py`, `pdflatex atlas` twice, then
+`site_data.py` and `to_markdown.py <folder>`.
+
+## Test statuses
+
+Each test in an entry file is a numbered line starting with its status in bold: `met`, `partly met`, `not met` or
+`untested` (nothing measures it yet). Its Evidence, Basis and Sources lines sit right under it, so status and evidence
+change together in one file.

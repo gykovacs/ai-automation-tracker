@@ -1,0 +1,33 @@
+---
+id: ai-needs-the-human-work-it-displaces
+title: AI needs the human work it displaces
+source: structural
+---
+AI learns from human creative and intellectual work and then competes with it. If creators earn less, fewer new works are made. For knowledge that keeps changing and cannot be checked automatically, AI then loses the fresh material it needs, and the labelling, rating and correcting that adapt it to each new task are ongoing human work too. So rewarding creators and raters is a condition for AI staying current there, not only a matter of fairness. Where answers can be checked automatically, AI can learn without them.
+
+## Example
+
+Six months after ChatGPT was released, activity on Stack Overflow, the question-and-answer site and a source of the public data on which language models are trained, had fallen by about a quarter relative to its Russian- and Chinese-language counterparts, where access to ChatGPT is limited, and to mathematics forums, where ChatGPT is weaker [@riochanona2024large].
+
+On Wikipedia the first step, readers going elsewhere, is already visible. After ChatGPT's launch in November 2022, popular new articles whose content overlapped with its answers lost views relative to dissimilar articles, with weaker, not statistically significant signs of fewer edits; the authors note that some editors may lose motivation as their readers go [@lyu2025wikipedia].
+
+## Tests
+
+1. **untested** † A frontier model trained without new human-written data or human preference labels after a cut-off date stays within 2 points of a human-fed counterpart on a dated benchmark of new events and practices (questions about facts arising after the cut-off) for 18 months.
+   - Basis: No study measures a model's currency after a cut-off without fresh human data or labels.
+2. **partly met** † In non-verifiable domains (writing quality, advice, law), AI-feedback reward models match human-feedback ones on blinded human preference over a fresh, dated test set.
+   - Evidence: AI-feedback reward models matched human-feedback ones on summarisation and dialogue, but not on a fresh, dated test set or in advice or law [@lee2023rlaif]; Constitutional AI removed human labels for harmlessness but still needed them for helpfulness [@bai2022constitutional]; on writing quality most leading LLM judges barely beat random, and the reward model that worked was trained on expert edits [@chakrabarty2025ai].
+   - Basis: RLAIF reward models matched RLHF on summarisation and dialogue, but not on a fresh dated test set or in advice or law, and Constitutional AI still needed human helpfulness labels. On writing quality, most leading LLM judges barely beat random, and the reward model that works is trained on expert edits (Chakrabarty et al., p. 1).
+   - Sources: @lee2023rlaif, @bai2022constitutional, @chakrabarty2025ai
+3. **not met** Public contributions to knowledge platforms stabilise while AI use keeps rising.
+   - Evidence: Stack Overflow activity fell by about a quarter against comparison platforms within six months of ChatGPT, and weekly posts kept falling, from about 60,000 in May 2022 to 30,000 in May 2024 [@riochanona2024large]; ChatGPT sped up a decline already under way [@helic2025stack]; popular new Wikipedia articles close to ChatGPT output lost views, with weaker, not significant signs of fewer edits [@lyu2025wikipedia]. Against this, Wikipedia's aggregate engagement did not fall, though it grew less [@reeves2024exploring].
+   - Basis: Stack Overflow posts fell about 25% against comparison platforms within six months of ChatGPT (Rio-Chanona et al., pp. 1, 4); ChatGPT sped up a decline already under way (Helic and Santos, p. 1); weekly posts kept falling, more slowly, from 60,000 in May 2022 to 30,000 in May 2024 (Rio-Chanona et al., p. 7). On Wikipedia, popular new articles similar to ChatGPT output lost views, with weaker, not statistically significant signs of fewer edits (Lyu et al., pp. 1--2), but aggregate engagement across twelve editions did not fall in the first period studied (Reeves et al., p. 1).
+   - Sources: @riochanona2024large, @helic2025stack, @lyu2025wikipedia, @reeves2024exploring
+
+## Research so far
+
+The commons is thinning. The fall in Stack Overflow activity in the example came with no change in post quality [@riochanona2024large]. A second study of the same period confirms that ChatGPT sped up a decline already under way, but finds that the remaining questions became longer and somewhat harder [@helic2025stack]. Weekly posts kept falling, more slowly, from about 60,000 in May 2022 to 30,000 in May 2024 [@riochanona2024large]. On Wikipedia the picture is mixed: beyond the articles of the example, across twelve language editions page views, visitors, edits and editors did not fall in the period studied, though they grew less where ChatGPT was available [@reeves2024exploring]. Between April 2023 and April 2024, the share of C4 tokens from websites whose robots.txt fully blocks at least one AI crawler rose from about 1% to more than 5%, and to more than 28% among its largest and most actively maintained sources [@longpre2024consent]. Training only on generated data collapses models, but accumulating it alongside real data avoids collapse [@gerstgrasser2024is]. Verifying synthetic data before use, even with imperfect verifiers, prevented collapse in two tasks (matrix eigenvalues and news summarisation) [@feng2024beyond].
+
+On feedback, AI labels can replace human labels where an AI can judge. Reward models trained on AI preferences matched RLHF (reinforcement learning from human feedback) on summarisation and dialogue [@lee2023rlaif]. Constitutional AI removed human labels for harmlessness but still used human labels for helpfulness [@bai2022constitutional]. On writing quality, most leading LLM judges barely beat random, while a reward model trained on expert edits chose revisions that experienced writers preferred 66% of the time [@chakrabarty2025ai]. Where answers can be checked, models learn without fresh human data: by reinforcement learning on checkable rewards [@guo2025deepseek], even by proposing their own tasks [@zhao2025absolute]. Self-improvement is bounded by the gap between generating and verifying [@song2024mind].
+
+How far from the criterion: in verifiable domains, close; in changing, non-verifiable knowledge, untested. No study measures a model's currency after a cut-off without fresh human data. The strongest counter is RLAIF (reinforcement learning from AI feedback) and verifiable rewards. They narrow the entry to knowledge of a changing world that no checker can judge.

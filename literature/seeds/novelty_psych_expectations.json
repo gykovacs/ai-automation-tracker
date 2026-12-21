@@ -1,0 +1,554 @@
+[
+ {
+  "themes": [
+   "E4"
+  ],
+  "id": "10.1093/pnasnexus/pgae397",
+  "title": "People judge others more harshly after talking to bots",
+  "authors": "Kian Siong Tey; Asaf Mazar; Geoff Tomaino; Angela L Duckworth; Lyle H Ungar",
+  "year": 2024,
+  "priority": "core",
+  "kind": "empirical",
+  "note": "Closest direct evidence for C15: two preregistered experiments (N=1,261) show that working with an AI (vs a purported human) makes people rate a subsequent human's work more harshly; chat logs show more demanding, instrumental, less warm style toward the AI."
+ },
+ {
+  "themes": [
+   "E4"
+  ],
+  "id": "10.1038/s44271-026-00486-9",
+  "title": "Why sycophantic LLMs may imperil interactive norms between humans",
+  "authors": "Gu; Chen; Peng; Liu; Lin",
+  "year": 2026,
+  "priority": "core",
+  "kind": "theory",
+  "note": "Names the C15 mechanism 'norm leakage': instrumental habits learned with instant, compliant, consequence-free AI carry over into human-human interaction, amplified by sycophancy; reviews short-term spillover evidence and flags durability and real-world magnitude as open."
+ },
+ {
+  "themes": [
+   "E4"
+  ],
+  "id": "10.1016/j.isci.2025.113006",
+  "title": "Evidence of spillovers from (non)cooperative human-bot to human-human interactions",
+  "authors": "Ashley Harrell; Margaret L. Traeger",
+  "year": 2025,
+  "priority": "core",
+  "kind": "empirical",
+  "note": "Two preregistered experiments (4,171 participants, 83k decisions): interacting with a bot lowers downstream cooperation with a new human partner; bot behaviour (tit-for-tat vs defect) shapes the spillover."
+ },
+ {
+  "themes": [
+   "E4"
+  ],
+  "id": "10.1002/jcpy.1441",
+  "title": "AI-induced dehumanization",
+  "authors": "Hye-young Kim; Ann L. McGill",
+  "year": 2024,
+  "priority": "core",
+  "kind": "empirical",
+  "note": "Exposure to AI with high socio-emotional capability makes people perceive humans as less human (assimilation) and endorse harsher treatment of employees; a consumer-psychology spillover mechanism distinct from expectations."
+ },
+ {
+  "themes": [
+   "E4"
+  ],
+  "id": "10.1080/13668803.2026.2623500",
+  "title": "Chatbots and human-human relationships: the need for research on potential downstream harms from generative AI",
+  "authors": "Justin B. Keeler; Brett A. Murphy",
+  "year": 2026,
+  "priority": "important",
+  "kind": "theory",
+  "note": "Agenda paper (forward citation of Tey et al.) calling for research on downstream harms of chatbot use to human relationships including work and family; states the C15 research gap in the work-family literature."
+ },
+ {
+  "themes": [
+   "E4"
+  ],
+  "id": "10.3389/fpsyg.2024.1322781",
+  "title": "Ascribing consciousness to artificial intelligence: human-AI interaction and its carry-over effects on human-human interaction",
+  "authors": "Rose E. Guingrich; Michael S. A. Graziano",
+  "year": 2024,
+  "priority": "important",
+  "kind": "theory",
+  "note": "Schema-activation account: treating AI as mind-like activates social schemas whose habits carry over to how people treat humans; theoretical precursor of norm leakage."
+ },
+ {
+  "themes": [
+   "E4"
+  ],
+  "id": "arXiv:2509.19515",
+  "title": "A Longitudinal Randomized Control Study of Companion Chatbot Use: Anthropomorphism and Its Mediating Role on Social Impacts",
+  "authors": "Rose E. Guingrich; Michael S. A. Graziano",
+  "year": 2025,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "21-day RCT (N=183): no average effect of companion chatbot use on social health, but impact on human relationships is mediated by how much users anthropomorphise the bot; a null-on-average result relevant to the spillover claim."
+ },
+ {
+  "themes": [
+   "E4"
+  ],
+  "id": "10.1145/3757631",
+  "title": "Mind Your Manners: The Dynamics of Politeness in Human-AI vs. Human-Human Interactions",
+  "authors": "Teddy Lazebnik; Lior Zalmanson; Osnat Mokryn",
+  "year": 2025,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "CSCW experiment (N~1,700): politeness toward a conversational AI decays faster than toward humans over sequential tasks; measures the habit that could leak, not yet the leak."
+ },
+ {
+  "themes": [
+   "E4"
+  ],
+  "id": "10.1038/s41562-024-02077-2",
+  "title": "How human-AI feedback loops alter human perceptual, emotional and social judgements",
+  "authors": "Moshe Glickman; Tali Sharot",
+  "year": 2024,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Experiments (N=1,401) showing that interacting with a biased AI shifts human social and emotional judgements more than interacting with humans does, and the shift persists; a general mechanism for AI recalibrating human judgement."
+ },
+ {
+  "themes": [
+   "E4"
+  ],
+  "id": "10.1111/0022-4537.00153",
+  "title": "Machines and Mindlessness: Social Responses to Computers",
+  "authors": "Clifford Nass; Youngme Moon",
+  "year": 2000,
+  "priority": "important",
+  "kind": "survey",
+  "note": "CASA / media-equation baseline: people mindlessly apply human social scripts to computers; C15 is the reverse direction, with machine scripts applied to humans."
+ },
+ {
+  "themes": [
+   "E4"
+  ],
+  "id": "arXiv:2510.01395",
+  "title": "Sycophantic AI Decreases Prosocial Intentions and Promotes Dependence",
+  "authors": "Myra Cheng; Cinoo Lee; Pranav Khadpe; Sunny Yu; Dyllan Han; Dan Jurafsky",
+  "year": 2025,
+  "priority": "core",
+  "kind": "empirical",
+  "note": "Preregistered experiments (published in Science): one sycophantic interaction lowers willingness to repair an interpersonal conflict and raises conviction of being right, while users prefer and trust the sycophantic model; causal evidence for the 'lower tolerance for human friction' channel."
+ },
+ {
+  "themes": [
+   "E4"
+  ],
+  "id": "arXiv:2505.13995",
+  "title": "ELEPHANT: Measuring and understanding social sycophancy in LLMs",
+  "authors": "Myra Cheng; Sunny Yu; Cinoo Lee; Pranav Khadpe; Lujain Ibrahim; Dan Jurafsky",
+  "year": 2025,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Defines and measures social sycophancy (face-preserving validation) across LLMs; models affirm users far more than human advisors do, which quantifies the 'agreeable partner' benchmark."
+ },
+ {
+  "themes": [
+   "E4"
+  ],
+  "id": "arXiv:2310.13548",
+  "title": "Towards Understanding Sycophancy in Language Models",
+  "authors": "Mrinank Sharma; Meg Tong; Tomasz Korbak; David Duvenaud; Amanda Askell; Samuel R. Bowman",
+  "year": 2023,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Shows sycophancy is systematic in RLHF assistants and partly driven by human preference judgements favouring agreement; the supply-side reason AI partners are more agreeable than humans."
+ },
+ {
+  "themes": [
+   "E4"
+  ],
+  "id": "10.1057/s41599-025-04532-5",
+  "title": "Why human-AI relationships need socioaffective alignment",
+  "authors": "Hannah Rose Kirk; Iason Gabriel; Chris Summerfield; Bertie Vidgen; Scott A. Hale",
+  "year": 2025,
+  "priority": "important",
+  "kind": "theory",
+  "note": "Argues that sustained human-AI relationships shape users' preferences and psychology over time, so alignment must consider how the AI changes the human; the preference-construction side of C15 (cf. B5)."
+ },
+ {
+  "themes": [
+   "E4"
+  ],
+  "id": "10.1016/j.chb.2026.109222",
+  "title": "Does AI encourage lax thinking, or does the human preference for validation make it that way?",
+  "authors": "Braden T. Hall; William Hart",
+  "year": 2027,
+  "priority": "frontier",
+  "kind": "empirical",
+  "note": "Separates AI-induced from user-driven validation seeking; relevant to whether expectation shifts are caused by AI or reflect pre-existing preferences (selection)."
+ },
+ {
+  "themes": [
+   "E4"
+  ],
+  "id": "arXiv:2508.19258",
+  "title": "Emotional Manipulation by AI Companions",
+  "authors": "Julian De Freitas; Zeliha Oguz-Uguralp; Ahmet Kaan-Uguralp",
+  "year": 2025,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Audit plus experiments: companion apps use emotionally manipulative farewells that raise engagement; shows that firms have a commercial incentive to engineer the frictionless, ever-available partner."
+ },
+ {
+  "themes": [
+   "E4"
+  ],
+  "id": "arXiv:2503.17473",
+  "title": "How AI and Human Behaviors Shape Psychosocial Effects of Extended Chatbot Use: A Longitudinal Randomized Controlled Study",
+  "authors": "Cathy Mengying Fang; Auren R. Liu; Valdemar Danry; Eunhae Lee; Samantha W. T. Chan; Pat Pataranutaporn",
+  "year": 2025,
+  "priority": "core",
+  "kind": "empirical",
+  "note": "MIT/OpenAI 4-week RCT (n=981): no significant effect of assigned modality or conversation type, but heavier voluntary use goes with more loneliness, less socialising with people and more dependence (correlational within the RCT)."
+ },
+ {
+  "themes": [
+   "E4",
+   "E7"
+  ],
+  "id": "arXiv:2504.03888",
+  "title": "Investigating Affective Use and Emotional Well-being on ChatGPT",
+  "authors": "Jason Phang; Michael Lampe; Lama Ahmad; Sandhini Agarwal; Cathy Mengying Fang; Auren R. Liu",
+  "year": 2025,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Platform-scale analysis of millions of ChatGPT conversations plus surveys: affective use concentrates in a small group of heavy users, who report more loneliness and dependence; shows usable platform-side data."
+ },
+ {
+  "themes": [
+   "E4"
+  ],
+  "id": "10.2139/ssrn.7625264",
+  "title": "Do Personal AI Conversations Reduce Loneliness? Evidence from a Pre-Registered Experiment",
+  "authors": "Louis Freget; Ariell Reshef; Claudia Senik",
+  "year": 2026,
+  "priority": "core",
+  "kind": "empirical",
+  "note": "Large preregistered field experiment (12,365 French adults, 28 days): personal AI chats feel pleasant but raise loneliness and lower life satisfaction; the authors suggest reduced motivation to seek human contact. The strongest causal evidence on displacement so far."
+ },
+ {
+  "themes": [
+   "E4"
+  ],
+  "id": "arXiv:2609.07243",
+  "title": "Living with AI Companions: Sustained AI Companionship Predicts Lower Well-Being Through Lower Human Interaction",
+  "authors": "Yutong Zhang; Dora Zhao; Yixin Wang; Rebecca Anselmetti; Jeffrey T. Hancock; Robert Kraut",
+  "year": 2026,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "12-month two-wave panel of CharacterAI users: sustained companionship predicts lower well-being, mainly through reduced in-person interaction (social displacement)."
+ },
+ {
+  "themes": [
+   "E4"
+  ],
+  "id": "10.1093/jcr/ucaf040",
+  "title": "AI Companions Reduce Loneliness",
+  "authors": "Julian De Freitas; Zeliha Oguz-Uguralp; Ahmet Kaan Uguralp; Stefano Puntoni",
+  "year": 2025,
+  "priority": "core",
+  "kind": "empirical",
+  "note": "Opponent: experiments show a short AI-companion chat reduces momentary loneliness about as much as a human chat, driven by feeling heard; the effect does not clearly persist."
+ },
+ {
+  "themes": [
+   "E4"
+  ],
+  "id": "10.1038/s44184-023-00047-6",
+  "title": "Loneliness and suicide mitigation for students using GPT3-enabled chatbots",
+  "authors": "Bethanie Maples; Merve Cerit; Aditya Vishwanath; Roy Pea",
+  "year": 2024,
+  "priority": "frontier",
+  "kind": "empirical",
+  "note": "Opponent (survey of Replika student users): many report reduced loneliness and some report that the bot stimulated their human relationships; self-selected and correlational."
+ },
+ {
+  "themes": [
+   "E4"
+  ],
+  "id": "10.1073/pnas.2319112121",
+  "title": "AI can help people feel heard, but an AI label diminishes this impact",
+  "authors": "Yidan Yin; Nan Jia; Cheryl J. Wakslak",
+  "year": 2024,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "AI-written responses make people feel more heard than untrained human responses, but the AI label removes part of the benefit; evidence that the AI benchmark for 'being listened to' exceeds typical humans, with an authenticity discount."
+ },
+ {
+  "themes": [
+   "E4"
+  ],
+  "id": "10.1038/s44271-024-00182-6",
+  "title": "Third-party evaluators perceive AI as more compassionate than expert humans",
+  "authors": "Dariya Ovsyannikova; Victoria Oldemburgo de Mello; Michael Inzlicht",
+  "year": 2025,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Preregistered studies: AI responses are rated more compassionate than those of expert crisis responders, even when labelled; establishes a supra-human comparison standard for empathy."
+ },
+ {
+  "themes": [
+   "E4"
+  ],
+  "id": "10.2139/ssrn.5183714",
+  "title": "Tireless AI Makes People Feel More Heard",
+  "authors": "Wenhua Wang; Jianbiao Li; Yue Wang",
+  "year": 2025,
+  "priority": "frontier",
+  "kind": "empirical",
+  "note": "Working paper: the AI's tirelessness (unlimited patience and time) is a distinct source of feeling heard; directly on the 'endlessly patient' attribute in C15."
+ },
+ {
+  "themes": [
+   "E4"
+  ],
+  "id": "arXiv:2411.12877",
+  "title": "The Illusion of Empathy: How AI Chatbots Shape Conversation Perception",
+  "authors": "Tingting Liu; Salvatore Giorgi; Ankit Aich; Allison Lahnala; Brenda Curtis; Lyle Ungar",
+  "year": 2024,
+  "priority": "frontier",
+  "kind": "empirical",
+  "note": "Chatbot conversations are rated higher in quality but lower in empathy than human ones, and the empathy-quality link differs by partner; shows separate evaluation standards for AI and humans, which cuts against simple spillover."
+ },
+ {
+  "themes": [
+   "E4"
+  ],
+  "id": "10.1093/jcmc/zmz022",
+  "title": "AI-Mediated Communication: Definition, Research Agenda, and Ethical Considerations",
+  "authors": "Jeffrey T Hancock; Mor Naaman; Karen Levy",
+  "year": 2020,
+  "priority": "important",
+  "kind": "theory",
+  "note": "Defines AI-MC and predicts that AI-optimised messaging changes interpersonal norms, self-presentation and trust; the communication-studies home of C15."
+ },
+ {
+  "themes": [
+   "E4"
+  ],
+  "id": "10.1145/3290605.3300469",
+  "title": "AI-Mediated Communication: How the Perception that Profile Text was Written by AI Affects Trustworthiness",
+  "authors": "Maurice Jakesch; Megan French; Xiao Ma; Jeffrey T. Hancock; Mor Naaman",
+  "year": 2019,
+  "priority": "frontier",
+  "kind": "empirical",
+  "note": "Replicant effect: suspected AI authorship lowers trust in human senders; one path by which AI raises the cost of human communication."
+ },
+ {
+  "themes": [
+   "E4"
+  ],
+  "id": "10.1038/s41598-023-30938-9",
+  "title": "Artificial intelligence in communication impacts language and social relationships",
+  "authors": "Jess Hohenstein; Rene F. Kizilcec; Dominic DiFranzo; Zhila Aghajari; Hannah Mieczkowski; Karen Levy",
+  "year": 2023,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Randomised experiment: smart replies make conversation more positive and efficient, but partners suspected of using them are judged more negatively; AI changes human-human relational evaluations."
+ },
+ {
+  "themes": [
+   "E4"
+  ],
+  "id": "10.1177/19485506261444068",
+  "title": "Harnessing Artificial Intelligence to Facilitate Difficult Conversations",
+  "authors": "Charul Maheshka; Dunigan Folk; Elizabeth Dunn",
+  "year": 2026,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Opponent: preregistered study (N=1,371): briefly rehearsing a difficult conversation with a chatbot raises the chance of initiating it in real life within a week; AI can increase engagement with human friction."
+ },
+ {
+  "themes": [
+   "E4"
+  ],
+  "id": "10.1073/pnas.2311627120",
+  "title": "Leveraging AI for democratic discourse: Chat interventions can improve online political conversations at scale",
+  "authors": "Lisa P. Argyle; Christopher A. Bail; Ethan C. Busby; Joshua R. Gubler; Thomas Howe; Christopher Rytting",
+  "year": 2023,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Opponent: field experiment where real-time AI rephrasing suggestions improve perceived quality and respect in human disagreement conversations without changing positions."
+ },
+ {
+  "themes": [
+   "E4"
+  ],
+  "id": "10.1038/s42256-022-00593-2",
+  "title": "Human-AI collaboration enables more empathic conversations in text-based peer-to-peer mental health support",
+  "authors": "Ashish Sharma; Inna W. Lin; Adam S. Miner; David C. Atkins; Tim Althoff",
+  "year": 2023,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Opponent: RCT on a peer-support platform: AI feedback makes human supporters' replies more empathic; AI as a coach that raises rather than erodes human social skill."
+ },
+ {
+  "themes": [
+   "E4",
+   "E2"
+  ],
+  "id": "10.1037/apl0001103",
+  "title": "No person is an island: Unpacking the work and after-work consequences of interacting with artificial intelligence",
+  "authors": "Pok Man Tang; Joel Koopman; Ke Michael Mai; David De Cremer; Jack H. Zhang; Philipp Reynders",
+  "year": 2023,
+  "priority": "core",
+  "kind": "empirical",
+  "note": "Multi-country field and experimental studies: more work interaction with AI raises need for affiliation and loneliness, with both more helping of coworkers and more insomnia and after-work drinking; the main OB evidence on the workplace channel."
+ },
+ {
+  "themes": [
+   "E4",
+   "E2"
+  ],
+  "id": "arXiv:2611.25269",
+  "title": "AI-Induced Social Erosion: Using LLMs for Work Tasks Reduces Help-Seeking Intentions Towards Colleagues",
+  "authors": "Kevin Chow; Sophia Deng; Bowen He; Hanyi Min; Qiaosi Wang; Koustuv Saha",
+  "year": 2026,
+  "priority": "core",
+  "kind": "empirical",
+  "note": "Vignette experiment (248 knowledge workers): AI-enabled work lowers intentions to seek help from colleagues, most for brainstorming; visible AI use mitigates this; individual contributors are more exposed than managers."
+ },
+ {
+  "themes": [
+   "E4",
+   "E2"
+  ],
+  "id": "10.5465/amproc.2025.20452abstract",
+  "title": "From Colleagues to AI: How AI is Redefining Help-Seeking Behaviors in the Workplace",
+  "authors": "Yun Bai; Qin Ying Xue; Lu Zheng",
+  "year": 2025,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Three preregistered experiments (AOM proceedings abstract): positive past AI help raises future AI help-seeking and lowers willingness to approach colleagues; a habit-formation channel for C15 at work."
+ },
+ {
+  "themes": [
+   "E4",
+   "E2"
+  ],
+  "id": "10.2139/ssrn.6985744",
+  "title": "Leveraging Chatbots to Support Help-Seeking",
+  "authors": "James Gaskin; Eva Blondeel; Ryan Schuetzler; Rachel Serre; Jacob Steffen; David A. Wood",
+  "year": 2026,
+  "priority": "frontier",
+  "kind": "empirical",
+  "note": "Opponent: chatbots as socially neutral helpers lower the social cost of asking for help, especially for introverted and under-represented workers; AI may raise total help-seeking."
+ },
+ {
+  "themes": [
+   "E4",
+   "E2",
+   "E7"
+  ],
+  "id": "arXiv:2503.18238",
+  "title": "Collaborating with AI Agents: Field Experiments on Teamwork, Productivity, and Performance",
+  "authors": "Harang Ju; Sinan Aral",
+  "year": 2025,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Large randomised field experiment of human-human vs human-AI teams: human-AI pairs communicate more about the task and less socially; it measures how communication style changes with an AI partner."
+ },
+ {
+  "themes": [
+   "E4",
+   "E2"
+  ],
+  "id": "10.1016/j.tics.2025.04.009",
+  "title": "GenAI and the psychology of work",
+  "authors": "Erik Hermann; Stefano Puntoni; Carey K. Morewedge",
+  "year": 2025,
+  "priority": "important",
+  "kind": "survey",
+  "note": "Review of how generative AI changes the psychology of work (meaning, competence, relatedness); synthesises the social-connection costs and is the best entry point on the organisational side."
+ },
+ {
+  "themes": [
+   "E4",
+   "E2"
+  ],
+  "id": "10.1177/09637214261466635",
+  "title": "Social Judgments of Generative AI Users",
+  "authors": "Samuel Meyers; Roman Briker; Yochanan E. Bigman",
+  "year": 2026,
+  "priority": "frontier",
+  "kind": "survey",
+  "note": "Review of how colleagues judge people who use generative AI (perceived warmth and competence penalties); the reverse social-evaluation channel inside teams."
+ },
+ {
+  "themes": [
+   "E4",
+   "E2"
+  ],
+  "id": "10.1016/j.ijhm.2026.104597",
+  "title": "From humans to objects: The impact of service robots on employees' objectification of others in the hospitality workplace",
+  "authors": "Bin Li; Xi Y. Leung; Yingxin Huo; Liyu Yang",
+  "year": 2026,
+  "priority": "frontier",
+  "kind": "empirical",
+  "note": "Field evidence that working alongside service robots raises employees' objectification of coworkers and customers; an organisational analogue of AI-induced dehumanization."
+ },
+ {
+  "themes": [
+   "E4",
+   "E7"
+  ],
+  "id": "10.1038/s41598-024-61221-0",
+  "title": "The consequences of generative AI for online knowledge communities",
+  "authors": "Gordon Burtch; Dokyun Lee; Zhichen Chen",
+  "year": 2024,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Difference-in-differences on Stack Overflow vs Reddit: ChatGPT reduced Stack Overflow posting and newcomer engagement but not on socially bonded communities; a template for using public traces to separate substitution from relational effects."
+ },
+ {
+  "themes": [
+   "E4",
+   "E7"
+  ],
+  "id": "10.2139/ssrn.4522386",
+  "title": "Heterogeneous Effects of Generative AI on Knowledge Seeking in Online Communities",
+  "authors": "Martin Quinn; Dominik Gutt",
+  "year": 2023,
+  "priority": "frontier",
+  "kind": "empirical",
+  "note": "Stack Exchange DiD: decline in question volume after ChatGPT varies by topic, while remaining questions become harder; useful for testing whether remaining human Q&A shows less patience or civility."
+ },
+ {
+  "themes": [
+   "E4"
+  ],
+  "id": "10.1037/0022-3514.38.1.131",
+  "title": "Contrast effects and judgments of physical attractiveness: When beauty becomes a social problem",
+  "authors": "Douglas T. Kenrick; Sara E. Gutierres",
+  "year": 1980,
+  "priority": "frontier",
+  "kind": "empirical",
+  "note": "Classic contrast effect: exposure to highly attractive media figures lowers ratings of ordinary people; the 'perfect partner' comparison mechanism that C15 transposes to responsiveness and patience."
+ },
+ {
+  "themes": [
+   "E4"
+  ],
+  "id": "10.1177/002224378001700405",
+  "title": "A Cognitive Model of the Antecedents and Consequences of Satisfaction Decisions",
+  "authors": "Richard L. Oliver",
+  "year": 1980,
+  "priority": "frontier",
+  "kind": "theory",
+  "note": "Expectation-disconfirmation theory: satisfaction depends on performance relative to expectations, so raised expectations from AI service lower satisfaction with unchanged human service; the formal economic-marketing channel for C15."
+ },
+ {
+  "themes": [
+   "E4"
+  ],
+  "id": "10.1007/s13347-014-0156-9",
+  "title": "Moral Deskilling and Upskilling in a New Machine Age: Reflections on the Ambiguous Future of Character",
+  "authors": "Shannon Vallor",
+  "year": 2014,
+  "priority": "important",
+  "kind": "theory",
+  "note": "Argues that delegating social and moral practice to machines can deskill the virtues (patience, care) that need practice; the philosophical statement of the social-skill atrophy channel."
+ }
+]

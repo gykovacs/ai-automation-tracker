@@ -1,0 +1,82 @@
+[
+ {
+  "theme": "E10",
+  "id": "10.1162/neco.1996.8.7.1341",
+  "title": "The Lack of A Priori Distinctions Between Learning Algorithms",
+  "authors": "Wolpert",
+  "year": 1996,
+  "priority": "core",
+  "kind": "theory",
+  "note": "Supervised-learning NFL: averaged uniformly over targets, all learners have equal off-training-set error; the base theorem to adapt."
+ },
+ {
+  "theme": "E10",
+  "id": "10.1109/4235.585893",
+  "title": "No free lunch theorems for optimization",
+  "authors": "Wolpert; Macready",
+  "year": 1997,
+  "priority": "important",
+  "kind": "theory",
+  "note": "NFL for search/optimization; performance only via match between algorithm and problem distribution."
+ },
+ {
+  "theme": "E10",
+  "id": "arXiv:2304.05366",
+  "title": "The No Free Lunch Theorem, Kolmogorov Complexity, and the Role of Inductive Biases in Machine Learning",
+  "authors": "Goldblum; Finzi; Rowan; Wilson",
+  "year": 2023,
+  "priority": "core",
+  "kind": "theory",
+  "note": "Main opponent: real-world data are low-complexity and neural nets share a simplicity bias, so NFL has little practical bite; a single general learner can do well broadly."
+ },
+ {
+  "theme": "E10",
+  "id": "10.1007/s11229-021-03233-1",
+  "title": "The no-free-lunch theorems of supervised learning",
+  "authors": "Sterkenburg; Grünwald",
+  "year": 2021,
+  "priority": "important",
+  "kind": "theory",
+  "note": "Philosophical analysis: NFL says learning needs model-relative inductive bias, not that learning is impossible; careful statement to build on."
+ },
+ {
+  "theme": "E10",
+  "id": "10.1023/A:1007618624809",
+  "title": "Some PAC-Bayesian Theorems",
+  "authors": "McAllester",
+  "year": 1999,
+  "priority": "important",
+  "kind": "theory",
+  "note": "Generalization gap scales with KL(posterior||prior)/n: the formal 'price of generality' in local samples."
+ },
+ {
+  "theme": "E10",
+  "id": "arXiv:2207.08815",
+  "title": "Why do tree-based models still outperform deep learning on tabular data?",
+  "authors": "Grinsztajn; Oyallon; Varoquaux",
+  "year": 2022,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Evidence that general deep models did not dominate on tabular data; inductive bias matters."
+ },
+ {
+  "theme": "E10",
+  "id": "10.1038/s41586-024-08328-6",
+  "title": "Accurate predictions on small data with a tabular foundation model",
+  "authors": "Hollmann et al.",
+  "year": 2025,
+  "priority": "core",
+  "kind": "empirical",
+  "note": "TabPFN: a general prior-fitted model beats tuned local methods on small tables; the strongest counter-evidence to measure against."
+ },
+ {
+  "theme": "E10",
+  "id": "10.1016/j.ijforecast.2019.04.014",
+  "title": "The M4 Competition: 100,000 time series and 61 forecasting methods",
+  "authors": "Makridakis; Spiliotis; Assimakopoulos",
+  "year": 2020,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Large forecasting benchmark: no single method dominates; combinations and local tuning matter; data for the test."
+ }
+]

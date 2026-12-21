@@ -1,0 +1,32 @@
+---
+id: a-vision-is-a-bet-against-the-data
+title: A vision is a bet against the data
+source: structural
+---
+Data show how options that were tried have fared; they say little about options nobody has tried. The phones of 2006 did not show that people would want one made almost entirely of screen, without a keyboard. AI can generate and rate candidates, but nobody, human or machine, can show in advance which such bet will work, and most fail. The bet still has to be chosen and the firm committed to it. For improving what already exists, data serve well and this limit is small. This entry covers options with no precedent, not options that were tried but whose results come too late, nor which problem a bet serves.
+
+## Example
+
+In 1903, after recent failures including Samuel Langley's flying machine, which crashed in front of large crowds, the New York Times estimated that human flight would take “from one million to ten million years”. Nine weeks after Langley's failure the Wright brothers flew. The data and the physics of the day were against them, from Otto Lilienthal's fatal crash in 1896 to the arguments of Lord Kelvin and Simon Newcomb, and the authors who tell the story concede that they picked a bet that came off [@felin2024theory].
+
+Medicine has a case of the same kind. In 1982, when Barry Marshall and Robin Warren found a then unknown bacterium in the stomachs of patients with gastritis and ulcers, stress and lifestyle were considered the major causes of peptic ulcer; they proposed that the bacterium, later named *Helicobacter pylori*, was involved, and treatment studies showed that ulcers were cured only when it was eradicated. It is now held to cause more than 90% of duodenal ulcers, and in 2005 the two received the Nobel Prize for work that, in the committee's words, “challenged prevailing dogmas” [@institutet2005nobel]. This case, too, is told because the bet came off.
+
+Felin and Holweg offer a further case as a thought experiment. In 1633 the written record, from Aristotle and Ptolemy to the standard textbooks, overwhelmingly backed an Earth at the centre, and Ptolemy's model predicted the planets' motions with remarkable accuracy; a language model trained on everything written by then, they argue, would have sided against Galileo [@felin2024theory].
+
+## Tests
+
+1. **untested** † In a prospective test, AI-ranked concepts for products in new categories, with no close precedent in the training data, predict market outcomes measured one to three years after launch better than the firm's own managers or concept panels. An example criterion is the rank correlation with realised sales.
+   - Basis: No benchmark tests AI rankings of products in new categories against outcomes years later; concept-test evidence covers only incremental products.
+   - Sources: @maier2025llms
+2. **untested** Firms delegate the choice and staffing of a major new direction to an AI system, without a human sign-off, and the realised return over several years matches that of human-chosen bets of the same size.
+   - Basis: No study observes firms delegating major new directions to AI without sign-off.
+3. **not met** † AI systems that are given only a broad area, and no specific question, choose problems whose results experts later rank as being among the most valuable in the field. An example would be main-track acceptance or citation rank, at or above the rate for human-chosen problems with matched resources; another is research or product lines, started with no human-set objective, that people later adopt at rates comparable to human-started lines. This would also test the claim that the model wants nothing of its own.
+   - Evidence: On a close proxy with topics set by people, blind reviewers scored AI ideas, executed by experts in about 100 hours, below human ideas on excitement, effectiveness, soundness and overall, though not on novelty [@si2025ideation]. No fully AI-generated paper went to a main track, and one of three passed a workshop threshold [@yamada2025ai]; Kosmos starts from an objective and dataset that people supply [@mitchener2025kosmos], and Co-Scientist from a goal stated by scientists [@gottweis2025accelerating].
+   - Basis: On a close proxy, AI-chosen research ideas lose to human-chosen ones once executed with matched effort: 43 experts executed LLM or human ideas on 7 NLP topics (93.7-112.6 h each), and blind reviewers scored AI ideas lower on excitement, effectiveness, soundness and overall (p=0.01 each; novelty p=0.21) (Si et al., Tables 1-3, pp. 3-6; ranking flip Table 4, p. 7). The proxy: topics set and scoped to prompting projects by people, expert review scores instead of acceptance or citations. Kosmos and Co-Scientist take objectives from people, and the AI Scientist workshop paper came from broad prompts aligned with the workshop scope (Yamada et al., p. 9). Merged with the vision test on research or product lines started with no human-set objective, which no system has met: every open-ended research system takes its objective from people.
+   - Sources: @si2025ideation, @mitchener2025kosmos, @gottweis2025accelerating, @yamada2025ai
+
+## Research so far
+
+For improving what exists, AI already serves well. Synthetic respondents built on language models reached 90% of human test–retest reliability on 57 concept tests of personal-care products, with 9,300 human responses as the benchmark [@maier2025llms]. These are incremental products in a known category, which is exactly where this limit is said to be small. No benchmark tests rankings of products in categories nobody has tried against outcomes years later. Forecasting benchmarks resolve in days to years, mostly on questions with a data series behind them [@karger2024forecastbench], and so they test a different skill. Research ideas from a language model, rated more novel than experts' ideas, lost that edge once they were carried out [@si2025ideation].
+
+On the last test, and on whether the model wants anything of its own, the execution study is the closest evidence, and on it the test is not met [@si2025ideation]. Every system found that runs “open-ended” research takes its objective from people [@mitchener2025kosmos; @gottweis2025accelerating]. So was AI Scientist-v2, whose authors chose its topics [@yamada2025ai]. No deployed system that sets its own objectives has been found. Such a system would weaken this entry and sharpen the problem of controlling it. The distance to the criteria is large, but it is mostly unmeasured.

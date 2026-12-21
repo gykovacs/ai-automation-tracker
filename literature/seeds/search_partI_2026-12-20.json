@@ -1,0 +1,203 @@
+[
+ {
+  "id": "arxiv:2506.20803",
+  "title": "The Ideation-Execution Gap: Execution Outcomes of LLM-Generated versus Human Research Ideas",
+  "authors": "Si; Hashimoto; Yang",
+  "year": 2025,
+  "themes": [
+   "econ-human-role",
+   "verification",
+   "econ-measurement"
+  ],
+  "priority": "core",
+  "kind": "empirical",
+  "oa_pdf": "https://arxiv.org/pdf/2506.20803",
+  "note": "43 experts execute AI vs human ideas blind; AI effectiveness 6.00->4.13 vs human 4.83->4.78; proxy measure for Purpose/Deciding test 3 -> not met"
+ },
+ {
+  "id": "arxiv:2507.17216",
+  "title": "The Pluralistic Moral Gap: Understanding Judgment and Value Differences between Humans and Large Language Models",
+  "authors": "Russo; Nozza; Röttger; Hovy",
+  "year": 2026,
+  "themes": [
+   "econ-human-role",
+   "econ-value"
+  ],
+  "priority": "core",
+  "kind": "empirical",
+  "oa_pdf": "https://arxiv.org/pdf/2507.17216",
+  "note": "1,618 AITA dilemmas; best model Delta=0.22-0.25 from human judgement distribution, worse under disagreement; Morals test 1 -> not met"
+ },
+ {
+  "id": "arxiv:2406.20087",
+  "title": "ProgressGym: Alignment with a Millennium of Moral Progress",
+  "authors": "Qiu; Zhang; Huang; Li; Ji; Yang",
+  "year": 2024,
+  "themes": [
+   "econ-human-role",
+   "econ-value"
+  ],
+  "priority": "core",
+  "kind": "empirical",
+  "oa_pdf": "https://arxiv.org/pdf/2406.20087",
+  "note": "PG-Predict benchmark of anticipating moral change; extrapolation does not reliably beat following; Morals test 2 reason must cite it"
+ },
+ {
+  "id": "arxiv:2604.02592",
+  "title": "AI Fact-Checking in the Wild: A Field Evaluation of LLM-Written Community Notes on X",
+  "authors": "Li; Bakker",
+  "year": 2026,
+  "themes": [
+   "coordination",
+   "econ-human-role",
+   "verification"
+  ],
+  "priority": "core",
+  "kind": "empirical",
+  "oa_pdf": "https://arxiv.org/pdf/2604.02592",
+  "note": "1,614 LLM vs 1,332 human notes; higher cross-partisan ratings but lower CRH rate in full sample (13.07% vs 18.02%); field proxy for Morals test 3 / Many principals test 1"
+ },
+ {
+  "id": "arxiv:2604.17283",
+  "title": "HorizonBench: Long-Horizon Personalization with Evolving Preferences",
+  "authors": "Li; Paranjape; Oktar; Ma; Zhou; Guan; Zhang; Park; Chen; Yang; Tsvetkov; Celikyilmaz",
+  "year": 2026,
+  "themes": [
+   "econ-human-role",
+   "econ-measurement"
+  ],
+  "priority": "core",
+  "kind": "empirical",
+  "oa_pdf": "https://arxiv.org/pdf/2604.17283",
+  "note": "Unstated preference changes after life events; best of 25 frontier models 52.8%; Goals test 1 -> not met"
+ },
+ {
+  "id": "arxiv:2612.06323",
+  "title": "Why Personalized LLM Agents Fail at Implicit Preference Updates",
+  "authors": "Reza",
+  "year": 2026,
+  "themes": [
+   "econ-human-role",
+   "econ-measurement"
+  ],
+  "priority": "core",
+  "kind": "empirical",
+  "oa_pdf": "https://arxiv.org/pdf/2612.06323",
+  "note": "Implicit preference updates recognised 2.2-13.3% by 9 models vs 93.3% human annotators; Goals test 1 human baseline (workshop paper)"
+ },
+ {
+  "id": "url:https://openaccess.thecvf.com/content/CVPR2025/papers/Zhang_On_the_Out-Of-Distribution_Generalization_of_Large_Multimodal_Models_CVPR_2025_paper.pdf",
+  "title": "On the Out-Of-Distribution Generalization of Large Multimodal Models",
+  "authors": "Zhang; Li; Chu; Hai; Xu; Yang; Guan; Xu; Jing; Cui",
+  "year": 2025,
+  "themes": [
+   "econ-generality",
+   "econ-measurement"
+  ],
+  "priority": "core",
+  "kind": "empirical",
+  "oa_pdf": "https://openaccess.thecvf.com/content/CVPR2025/papers/Zhang_On_the_Out-Of-Distribution_Generalization_of_Large_Multimodal_Models_CVPR_2025_paper.pdf",
+  "note": "14 general LMMs zero-shot at chance on Camelyon17 (GPT-4 0.472, Gemini-1.5 0.485 vs SOTA 0.948); WILDS test 1 -> not met"
+ },
+ {
+  "id": "url:https://www.lesswrong.com/posts/aE2tGcQ3gxgWRjkvf/futureeval-summer-2026-results-pros-beat-bots-gap-remains",
+  "title": "FutureEval Summer 2026 Results: Pros Beat Bots, Gap Remains Small",
+  "authors": "Wilson",
+  "year": 2026,
+  "themes": [
+   "econ-human-role",
+   "econ-measurement",
+   "econ-strategic"
+  ],
+  "priority": "core",
+  "kind": "empirical",
+  "oa_pdf": null,
+  "note": "Live Pro team vs bot team, 97 questions, head-to-head -0.26 CI [-6.47,5.96]: parity at short horizons; corrects 'no live-team comparison' in Forecasting test 1"
+ },
+ {
+  "id": "url:https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirements",
+  "title": "Foundry Models lifecycle and support policy",
+  "authors": "{Microsoft}",
+  "year": 2026,
+  "themes": [
+   "econ-practice",
+   "verification",
+   "econ-policy"
+  ],
+  "priority": "core",
+  "kind": "legal",
+  "oa_pdf": null,
+  "note": "GA weights fixed, 6/12-month minimum lifecycle, 60-day notice, no extensions; Checks go stale test 1 -> partly met (hold-back exists, notice short)"
+ },
+ {
+  "id": "arxiv:2505.10241",
+  "title": "Predicting Beyond Training Data via Extrapolation versus Translocation: AI Weather Models and Dubai's Unprecedented 2024 Rainfall",
+  "authors": "Sun; Hassanzadeh; Shaw; Pahlavan",
+  "year": 2026,
+  "themes": [
+   "econ-generality",
+   "econ-strategic"
+  ],
+  "priority": "core",
+  "kind": "empirical",
+  "oa_pdf": "https://arxiv.org/pdf/2505.10241",
+  "note": "GraphCast/AIFS forecast record Dubai rain via translocation, no evidence of extrapolation; supports Tail test 1 against the obvious counter-example"
+ },
+ {
+  "id": "arxiv:2509.14448",
+  "title": "VCBench: Benchmarking LLMs in Venture Capital",
+  "authors": "Chen; Ternasky; Kwesi; Griffin; Yin; Salifu; Amoaba; Mu; Alican; Ihlamur",
+  "year": 2025,
+  "themes": [
+   "econ-strategic",
+   "econ-human-role",
+   "econ-measurement"
+  ],
+  "priority": "core",
+  "kind": "empirical",
+  "oa_pdf": "https://arxiv.org/pdf/2509.14448",
+  "note": "Retrospective founder-success prediction; LLM precision 29-59% vs rescaled VC baselines; not prospective, so Bets-on-people test 1 stays untested"
+ },
+ {
+  "id": "arxiv:2508.07995",
+  "title": "DIVER: A Multi-Stage Approach for Reasoning-intensive Information Retrieval",
+  "authors": "Long; et al.",
+  "year": 2026,
+  "themes": [
+   "info-theory",
+   "econ-measurement"
+  ],
+  "priority": "core",
+  "kind": "empirical",
+  "oa_pdf": "https://arxiv.org/pdf/2508.07995",
+  "note": "BRIGHT nDCG@10 46.8 (31.9 original queries); updates the numbers for Selection test 2, still below about 0.59 (authors unverified)"
+ },
+ {
+  "id": "arxiv:2604.27082",
+  "title": "When Your LLM Reaches End-of-Life: A Framework for Confident Model Migration in Production Systems",
+  "authors": "Casey; Roberts; Sim; Beaver",
+  "year": 2026,
+  "themes": [
+   "econ-practice",
+   "verification"
+  ],
+  "priority": "core",
+  "kind": "empirical",
+  "oa_pdf": "https://arxiv.org/pdf/2604.27082",
+  "note": "Migration framework calibrating auto-metrics to human labels; no cost ratio or catch rate, so Checks go stale test 2 stays untested"
+ },
+ {
+  "id": "url:https://www.intercom.com/blog/automate-customer-service-while-improving-customer-experience/",
+  "title": "Transformation in action: What it takes to automate 81% of your customer service while improving CX",
+  "authors": "{Intercom}",
+  "year": 2026,
+  "themes": [
+   "econ-practice",
+   "oversight"
+  ],
+  "priority": "core",
+  "kind": "news",
+  "oa_pdf": null,
+  "note": "Vendor reports Fin average resolution rising monthly to 67%; definitional change; weak trend proxy for Nothing-fully-specified test 1"
+ }
+]

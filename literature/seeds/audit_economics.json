@@ -1,0 +1,394 @@
+[
+ {
+  "id": "arxiv:2612.25861",
+  "themes": [
+   "econ-strategic",
+   "mt-deferral",
+   "org-econ"
+  ],
+  "title": "Autonomy Levels of AI in Business Operations",
+  "authors": "Dai; Swaminathan",
+  "year": 2026,
+  "priority": "core",
+  "kind": "theory",
+  "note": "PRE-EMPTS/EXTENDS term (c): delegation share with post-hoc human verification as scarce resource",
+  "oa_pdf": null
+ },
+ {
+  "id": "arxiv:2608.25602",
+  "themes": [
+   "econ-strategic",
+   "econ-labor"
+  ],
+  "title": "The Reverse Big Push: Generative AI and Self-Fulfilling Automation",
+  "authors": "Banerjee; Wang",
+  "year": 2026,
+  "priority": "important",
+  "kind": "theory",
+  "note": "Multiple equilibria: all keep humans vs all automate",
+  "oa_pdf": null
+ },
+ {
+  "id": "nber:w34423",
+  "themes": [
+   "econ-growth",
+   "econ-labor",
+   "econ-human-role"
+  ],
+  "title": "We Won't Be Missed: Work and Growth in the AGI World",
+  "authors": "Restrepo",
+  "year": 2025,
+  "priority": "core",
+  "kind": "theory",
+  "note": "CONTRADICTS: bottleneck work automated, labor share -> 0",
+  "oa_pdf": "https://conference.nber.org/conf_papers/f227505.pdf"
+ },
+ {
+  "id": "nber:w34316",
+  "themes": [
+   "econ-human-role",
+   "econ-labor"
+  ],
+  "title": "Genius on Demand: The Value of Transformative AI",
+  "authors": "Agrawal; Gans; Goldfarb",
+  "year": 2025,
+  "priority": "core",
+  "kind": "theory",
+  "note": "CONTRADICTS/EXTENDS: routine displaced, experts move to novel questions",
+  "oa_pdf": "https://conference.nber.org/conf_papers/f227491.pdf"
+ },
+ {
+  "id": "arxiv:2609.38459",
+  "themes": [
+   "verification",
+   "human-capacity",
+   "econ-human-role"
+  ],
+  "title": "Maintaining Human Verification Capacity under Automation",
+  "authors": "Gan; Gan",
+  "year": 2026,
+  "priority": "important",
+  "kind": "theory",
+  "note": "Upkeep of verifier skill decays with better automated checks",
+  "oa_pdf": null
+ },
+ {
+  "id": "arxiv:2607.20807",
+  "themes": [
+   "econ-labor",
+   "econ-human-role"
+  ],
+  "title": "Execution and Evaluation: Task Content, Labor Demand, and the Evaluator Pipeline",
+  "authors": "Gan",
+  "year": 2026,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "O*NET execution vs evaluation; evaluation as residual",
+  "oa_pdf": null
+ },
+ {
+  "id": "arxiv:2603.02961",
+  "themes": [
+   "econ-strategic",
+   "verification"
+  ],
+  "title": "Delegation and Verification Under AI",
+  "authors": "Huang; Xiao; Vishnoi",
+  "year": 2026,
+  "priority": "important",
+  "kind": "theory",
+  "note": "Weaker verifiers over-rely",
+  "oa_pdf": null
+ },
+ {
+  "id": "arxiv:2602.16078",
+  "themes": [
+   "org-econ",
+   "econ-human-role"
+  ],
+  "title": "AI as Coordination-Compressing Capital",
+  "authors": "Farach",
+  "year": 2026,
+  "priority": "core",
+  "kind": "theory",
+  "note": "PRE-EMPTS floor in form: residual coordination floors bound span of control",
+  "oa_pdf": null
+ },
+ {
+  "id": "arxiv:2609.38262",
+  "themes": [
+   "econ-strategic",
+   "verification"
+  ],
+  "title": "When Does Randomized Oversight Align AI Agents That Can Conceal?",
+  "authors": "Gans; Holden",
+  "year": 2026,
+  "priority": "important",
+  "kind": "theory",
+  "note": "Adversarial audit",
+  "oa_pdf": null
+ },
+ {
+  "id": "nber:w35490",
+  "themes": [
+   "mt-deferral",
+   "econ-strategic"
+  ],
+  "title": "Training AI for When Humans Will Use It",
+  "authors": "Bryan; Gans",
+  "year": 2026,
+  "priority": "important",
+  "kind": "theory",
+  "note": "arXiv:2608.12538",
+  "oa_pdf": null
+ },
+ {
+  "id": "arxiv:2507.16078",
+  "themes": [
+   "econ-growth",
+   "econ-human-role"
+  ],
+  "title": "Automation, AI, and the Intergenerational Transmission of Knowledge",
+  "authors": "Ide",
+  "year": 2025,
+  "priority": "important",
+  "kind": "theory",
+  "note": "Entry-level automation erodes tacit knowledge transmission",
+  "oa_pdf": null
+ },
+ {
+  "id": "arxiv:2611.02265",
+  "themes": [
+   "verification",
+   "econ-strategic"
+  ],
+  "title": "The Verification Bottleneck",
+  "authors": "Achim",
+  "year": 2026,
+  "priority": "frontier",
+  "kind": "theory",
+  "note": "",
+  "oa_pdf": null
+ },
+ {
+  "id": "nber:w32536",
+  "themes": [
+   "econ-labor",
+   "econ-policy"
+  ],
+  "title": "Automation and Rent Dissipation: Implications for Wages, Inequality, and Productivity",
+  "authors": "Acemoglu; Restrepo",
+  "year": 2024,
+  "priority": "important",
+  "kind": "theory",
+  "note": "Excessive automation of rent tasks",
+  "oa_pdf": null
+ },
+ {
+  "id": "doi:10.1093/restud/rdae019",
+  "themes": [
+   "econ-policy",
+   "econ-strategic"
+  ],
+  "title": "Inefficient Automation",
+  "authors": "Beraja; Zorzi",
+  "year": 2025,
+  "priority": "important",
+  "kind": "theory",
+  "note": "",
+  "oa_pdf": "https://www.nber.org/system/files/working_papers/w30154/w30154.pdf"
+ },
+ {
+  "id": "nber:w34994",
+  "themes": [
+   "econ-policy"
+  ],
+  "title": "Steering Technological Progress",
+  "authors": "Korinek; Stiglitz",
+  "year": 2026,
+  "priority": "important",
+  "kind": "theory",
+  "note": "",
+  "oa_pdf": null
+ },
+ {
+  "id": "nber:w23928",
+  "themes": [
+   "econ-growth"
+  ],
+  "title": "Artificial Intelligence and Economic Growth",
+  "authors": "Aghion; Jones; Jones",
+  "year": 2017,
+  "priority": "core",
+  "kind": "theory",
+  "note": "Baumol bottleneck: macro analogue of floor",
+  "oa_pdf": "https://web.stanford.edu/~chadj/AJJ-AIandGrowth.pdf"
+ },
+ {
+  "id": "doi:10.1093/jeea/jvaf023",
+  "themes": [
+   "econ-labor",
+   "econ-human-role"
+  ],
+  "title": "Expertise",
+  "authors": "Autor; Thompson",
+  "year": 2025,
+  "priority": "important",
+  "kind": "theory",
+  "note": "NBER w33941",
+  "oa_pdf": null
+ },
+ {
+  "id": "doi:10.1257/jep.33.2.31",
+  "themes": [
+   "econ-labor",
+   "econ-human-role"
+  ],
+  "title": "Artificial Intelligence: The Ambiguous Labor Market Impact of Automating Prediction",
+  "authors": "Agrawal; Gans; Goldfarb",
+  "year": 2019,
+  "priority": "core",
+  "kind": "theory",
+  "note": "",
+  "oa_pdf": null
+ },
+ {
+  "id": "arxiv:2609.01595",
+  "themes": [
+   "econ-strategic",
+   "oversight"
+  ],
+  "title": "Mechanism Design for Alignment and Control",
+  "authors": "Bergemann; Koh; Morris",
+  "year": 2026,
+  "priority": "important",
+  "kind": "theory",
+  "note": "Principals vs AI agents of unknown alignment",
+  "oa_pdf": null
+ },
+ {
+  "id": "arxiv:2611.34271",
+  "themes": [
+   "econ-strategic",
+   "oversight"
+  ],
+  "title": "AI Misalignment and the Limits of Market Discipline",
+  "authors": "Pinter",
+  "year": 2026,
+  "priority": "frontier",
+  "kind": "theory",
+  "note": "",
+  "oa_pdf": null
+ },
+ {
+  "id": "arxiv:2611.37517",
+  "themes": [
+   "econ-strategic",
+   "mt-deferral"
+  ],
+  "title": "Delegation and Oversight: The Design of AI Products",
+  "authors": "Caro-Burnett",
+  "year": 2026,
+  "priority": "frontier",
+  "kind": "theory",
+  "note": "",
+  "oa_pdf": null
+ },
+ {
+  "id": "arxiv:2611.38254",
+  "themes": [
+   "econ-policy",
+   "econ-labor"
+  ],
+  "title": "Too fast to adjust",
+  "authors": "Levy Yeyati",
+  "year": 2026,
+  "priority": "frontier",
+  "kind": "theory",
+  "note": "Adoption-speed externality",
+  "oa_pdf": null
+ },
+ {
+  "id": "arxiv:2506.12337",
+  "themes": [
+   "econ-agents",
+   "org-econ"
+  ],
+  "title": "AI in Team Dynamics",
+  "authors": "Cheng; Dogan; Yildirim",
+  "year": 2025,
+  "priority": "frontier",
+  "kind": "theory",
+  "note": "",
+  "oa_pdf": null
+ },
+ {
+  "id": "doi:10.1287/orsc.2025.21838",
+  "themes": [
+   "econ-measurement",
+   "econ-human-role"
+  ],
+  "title": "Navigating the Jagged Technological Frontier",
+  "authors": "Dell'Acqua et al.",
+  "year": 2026,
+  "priority": "core",
+  "kind": "empirical",
+  "note": "",
+  "oa_pdf": null
+ },
+ {
+  "id": "nber:w25682",
+  "themes": [
+   "econ-labor",
+   "econ-policy"
+  ],
+  "title": "The Wrong Kind of AI? Artificial Intelligence and the Future of Labor Demand",
+  "authors": "Acemoglu; Restrepo",
+  "year": 2019,
+  "priority": "core",
+  "kind": "theory",
+  "note": "",
+  "oa_pdf": null
+ },
+ {
+  "id": "arxiv:2201.04200",
+  "themes": [
+   "econ-labor",
+   "econ-policy"
+  ],
+  "title": "The Turing Trap: The Promise & Peril of Human-Like Artificial Intelligence",
+  "authors": "Brynjolfsson",
+  "year": 2022,
+  "priority": "core",
+  "kind": "policy",
+  "note": "",
+  "oa_pdf": null
+ },
+ {
+  "id": "nber:w34468",
+  "themes": [
+   "econ-agents"
+  ],
+  "title": "The Coasean Singularity? Demand, Supply, and Market Design with AI Agents",
+  "authors": "Shahidi et al.",
+  "year": 2025,
+  "priority": "core",
+  "kind": "theory",
+  "note": "",
+  "oa_pdf": null
+ },
+ {
+  "id": "arxiv:2611.27210",
+  "themes": [
+   "econ-labor",
+   "econ-measurement"
+  ],
+  "title": "The Rise of Agents and the Labor Market",
+  "authors": "Borri et al.",
+  "year": 2026,
+  "priority": "frontier",
+  "kind": "empirical",
+  "note": "",
+  "oa_pdf": null
+ }
+]

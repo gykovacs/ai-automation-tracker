@@ -1,0 +1,455 @@
+[
+ {
+  "id": "doi:10.5962/bhl.title.5851",
+  "themes": [
+   "info-theory",
+   "coordination"
+  ],
+  "title": "An Introduction to Cybernetics",
+  "authors": "Ashby",
+  "year": 1956,
+  "priority": "core",
+  "kind": "book",
+  "note": "Ch. 11, the law of requisite variety: only variety in the regulator can absorb variety in the disturbances. The formal basis of 'a few people cannot oversee it all'; C24 must cite it as the origin of the steering half."
+ },
+ {
+  "id": "doi:10.1080/00207727008920220",
+  "themes": [
+   "info-theory",
+   "oversight"
+  ],
+  "title": "Every good regulator of a system must be a model of that system",
+  "authors": "Conant; Ashby",
+  "year": 1970,
+  "priority": "core",
+  "kind": "theory",
+  "note": "Good-regulator theorem: an optimal regulator must contain a model of what it regulates. Executives steering an agent organisation need a model of it; a summary is such a model, and its omissions are a choice."
+ },
+ {
+  "id": "doi:10.1109/tssc.1969.300226",
+  "themes": [
+   "info-theory"
+  ],
+  "title": "The Information Transfer Required in Regulatory Processes",
+  "authors": "Conant",
+  "year": 1969,
+  "priority": "important",
+  "kind": "theory",
+  "note": "Information-theoretic form of requisite variety: regulation needs a channel rate from disturbance to regulator at least the entropy to be removed. Links Ashby to Paper 1's rate-based attention bound."
+ },
+ {
+  "id": "book:9780471948391",
+  "themes": [
+   "org-econ",
+   "coordination"
+  ],
+  "title": "Brain of the Firm (2nd ed.)",
+  "authors": "Beer",
+  "year": 1981,
+  "priority": "core",
+  "kind": "book",
+  "note": "Viable system model: variety is attenuated upward and amplified downward; autonomy of operational units is how a small top copes with variety. The canonical answer to the overview dilemma (recursion plus algedonic bypass), so C24 must engage it; The Heart of Enterprise (1979) gives the full variety engineering. Wiley 1994 reprint ISBN."
+ },
+ {
+  "id": "doi:10.1057/jors.1984.2",
+  "themes": [
+   "org-econ",
+   "coordination"
+  ],
+  "title": "The Viable System Model: Its Provenance, Development, Methodology and Pathology",
+  "authors": "Beer",
+  "year": 1984,
+  "priority": "important",
+  "kind": "review",
+  "note": "Citable journal summary of the VSM and its pathologies (e.g. metasystem overload, over-centralisation). Short reference for the VSM in a paper."
+ },
+ {
+  "id": "book:9780684835822",
+  "themes": [
+   "org-econ",
+   "human-capacity"
+  ],
+  "title": "Administrative Behavior (4th ed.)",
+  "authors": "Simon",
+  "year": 1997,
+  "priority": "core",
+  "kind": "book",
+  "note": "Bounded rationality of administrators and the critique of span-of-control 'proverbs' (narrow span vs. few levels contradict each other). Origin of the overview dilemma stated as a trade-off; C24 must credit it."
+ },
+ {
+  "id": "book:9780262691918",
+  "themes": [
+   "org-econ",
+   "coordination"
+  ],
+  "title": "The Sciences of the Artificial (3rd ed.)",
+  "authors": "Simon",
+  "year": 1996,
+  "priority": "core",
+  "kind": "book",
+  "note": "Near-decomposability and hierarchy as the way complex systems are made manageable; reprints 'The Architecture of Complexity' (1962). Where coupling is high, decomposition into layers fails: the condition under which C24 bites."
+ },
+ {
+  "id": "book:9780801811357",
+  "themes": [
+   "human-capacity",
+   "org-econ"
+  ],
+  "title": "Designing Organizations for an Information-Rich World (in Greenberger, ed., Computers, Communications, and the Public Interest)",
+  "authors": "Simon",
+  "year": 1971,
+  "priority": "core",
+  "kind": "theory",
+  "note": "'A wealth of information creates a poverty of attention'; the design problem is to filter, and the scarce resource is executive attention. Pre-empts the verbal core of C24 and the 'AI summarises' reply; ID is the edited volume (pp. 37-72)."
+ },
+ {
+  "id": "book:9780631186311",
+  "themes": [
+   "org-econ",
+   "human-capacity"
+  ],
+  "title": "Organizations (2nd ed.)",
+  "authors": "March; Simon",
+  "year": 1993,
+  "priority": "core",
+  "kind": "book",
+  "note": "Uncertainty absorption: information is summarised as it moves up, and receivers must take the summary on trust. Exactly the 'layers lose information' mechanism; must be credited. Original 1958."
+ },
+ {
+  "id": "book:9780415279864",
+  "themes": [
+   "org-econ",
+   "coordination"
+  ],
+  "title": "Papers on the Science of Administration (incl. Graicunas, 'Relationship in Organization', 1933)",
+  "authors": "Gulick; Urwick",
+  "year": 1937,
+  "priority": "core",
+  "kind": "book",
+  "note": "Graicunas: a manager's potential relationships grow as n(2^(n-1)+n-1), so span must be small; Gulick on span of control. Ancestor of Paper 1's span limit. Routledge 2003 reprint ISBN."
+ },
+ {
+  "id": "book:9780201025590",
+  "themes": [
+   "org-econ",
+   "coordination"
+  ],
+  "title": "Designing Complex Organizations",
+  "authors": "Galbraith",
+  "year": 1973,
+  "priority": "core",
+  "kind": "book",
+  "note": "Information-processing view: uncertainty overloads hierarchy; the designer must either reduce the need for information (slack, self-contained units) or raise capacity (vertical IS, lateral relations). The menu that agent organisations also face. (The 1974 Interfaces article is already catalogued.)"
+ },
+ {
+  "id": "doi:10.2307/257550",
+  "themes": [
+   "org-econ",
+   "coordination"
+  ],
+  "title": "Information Processing as an Integrating Concept in Organizational Design",
+  "authors": "Tushman; Nadler",
+  "year": 1978,
+  "priority": "important",
+  "kind": "theory",
+  "note": "Fit between information-processing requirements and capacity determines performance; requirements rise with task uncertainty and interdependence. Formalises the mismatch C24 asserts."
+ },
+ {
+  "id": "book:9780765809919",
+  "themes": [
+   "org-econ",
+   "coordination"
+  ],
+  "title": "Organizations in Action",
+  "authors": "Thompson",
+  "year": 1967,
+  "priority": "core",
+  "kind": "book",
+  "note": "Pooled, sequential and reciprocal interdependence need standardisation, plans and mutual adjustment; boundary-spanning units buffer the core. Coordination cost is set by interdependence, as in family 5. Transaction 2003 reprint ISBN."
+ },
+ {
+  "id": "doi:10.2307/2391211",
+  "themes": [
+   "org-econ",
+   "coordination"
+  ],
+  "title": "Differentiation and Integration in Complex Organizations",
+  "authors": "Lawrence; Lorsch",
+  "year": 1967,
+  "priority": "important",
+  "kind": "theory+empirical",
+  "note": "More varied environments need more differentiation, which needs more integration effort. Variety at many levels raises integration demand, the empirical side of 'inputs at every level'."
+ },
+ {
+  "id": "doi:10.1017/cbo9780511817410.007",
+  "themes": [
+   "org-econ",
+   "c4-route"
+  ],
+  "title": "The Use of Knowledge in Society",
+  "authors": "Hayek",
+  "year": 1945,
+  "priority": "core",
+  "kind": "theory",
+  "note": "Knowledge of particular circumstances is dispersed and cannot be conveyed to a centre; prices coordinate without it. The economic form of 'a few cannot oversee it all'. AER 35(4):519-530; DOI is the CUP reprint."
+ },
+ {
+  "id": "book:9780393093230",
+  "themes": [
+   "org-econ",
+   "info-theory"
+  ],
+  "title": "The Limits of Organization",
+  "authors": "Arrow",
+  "year": 1974,
+  "priority": "core",
+  "kind": "book",
+  "note": "Information channels are costly and capacity-limited; organisations develop codes that make them efficient but blind; authority economises on communication. Directly anticipates 'summaries decide what is left out'."
+ },
+ {
+  "id": "book:9780029353608",
+  "themes": [
+   "org-econ"
+  ],
+  "title": "Markets and Hierarchies: Analysis and Antitrust Implications",
+  "authors": "Williamson",
+  "year": 1975,
+  "priority": "important",
+  "kind": "book",
+  "note": "Bounded rationality and information impactedness limit hierarchy; the M-form as a fix for top-management overload (separating strategic from operating decisions). The 1967 control-loss paper is already catalogued."
+ },
+ {
+  "id": "book:9780465053179",
+  "themes": [
+   "org-econ",
+   "human-capacity"
+  ],
+  "title": "Organizational Intelligence: Knowledge and Policy in Government and Industry",
+  "authors": "Wilensky",
+  "year": 1967,
+  "priority": "important",
+  "kind": "book",
+  "note": "Hierarchy, specialisation and secrecy distort and block intelligence on its way to the top; more layers, more distortion. Classic source for 'layers lose information' to executives."
+ },
+ {
+  "id": "url:https://ideas.repec.org/a/aea/aecrev/v76y1986i4p716-27.html",
+  "themes": [
+   "org-econ",
+   "verification"
+  ],
+  "title": "The Architecture of Economic Systems: Hierarchies and Polyarchies",
+  "authors": "Sah; Stiglitz",
+  "year": 1986,
+  "priority": "important",
+  "kind": "theory",
+  "note": "AER 76(4):716-727. Hierarchies screen out good projects, polyarchies admit bad ones; architecture sets how individual errors aggregate. Formal model of the error cost of layering."
+ },
+ {
+  "id": "book:9780138552701",
+  "themes": [
+   "org-econ",
+   "coordination"
+  ],
+  "title": "The Structuring of Organizations",
+  "authors": "Mintzberg",
+  "year": 1979,
+  "priority": "core",
+  "kind": "book",
+  "note": "Coordination mechanisms (mutual adjustment, direct supervision, standardisation of work, outputs, skills) and the empirical review of span of control: span depends on how much coordination is by standardisation. Opponent hint: standardised agent work allows wide spans."
+ },
+ {
+  "id": "book:9780060445553",
+  "themes": [
+   "human-capacity",
+   "org-econ"
+  ],
+  "title": "The Nature of Managerial Work",
+  "authors": "Mintzberg",
+  "year": 1973,
+  "priority": "important",
+  "kind": "book",
+  "note": "Executives work in brief, fragmented, verbal episodes and rely on soft, current information rather than reports. Evidence that executive attention is the binding input and that summaries are not how executives steer."
+ },
+ {
+  "id": "doi:10.2307/257693",
+  "themes": [
+   "org-econ",
+   "human-capacity"
+  ],
+  "title": "A History of the Span of Management",
+  "authors": "Van Fleet; Bedeian",
+  "year": 1977,
+  "priority": "important",
+  "kind": "review",
+  "note": "History of the span-of-control idea from antiquity to Graicunas and its critics. Entry point to the span literature that Paper 1 extends to agents."
+ },
+ {
+  "id": "doi:10.1111/1540-6210.00264",
+  "themes": [
+   "org-econ"
+  ],
+  "title": "Span of Control and Public Organizations: Implementing Luther Gulick's Research Design",
+  "authors": "Meier; Bohte",
+  "year": 2003,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Spans at different levels have different, non-monotone effects on performance in Texas school districts; Gulick's question tested with data. Empirical precedent for span limits at every level."
+ },
+ {
+  "id": "doi:10.1093/qje/qje029",
+  "themes": [
+   "org-econ",
+   "econ-practice"
+  ],
+  "title": "The Organization of Firms Across Countries",
+  "authors": "Bloom; Sadun; Van Reenen",
+  "year": 2012,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Decentralisation from CEO to plant managers rises with trust and firm size; centralised firms are constrained in scale. Evidence that top capacity limits size and is relieved by delegation."
+ },
+ {
+  "id": "doi:10.1109/tsmca.2007.914757",
+  "themes": [
+   "human-capacity",
+   "oversight"
+  ],
+  "title": "Predicting Controller Capacity in Supervisory Control of Multiple UAVs",
+  "authors": "Cummings; Mitchell",
+  "year": 2008,
+  "priority": "core",
+  "kind": "theory+empirical",
+  "note": "Fan-out model: one operator can supervise about (neglect time / interaction time) + 1 vehicles, minus wait times; validated in experiments. The human-factors predecessor of Paper 1's span for agents; must be credited."
+ },
+ {
+  "id": "doi:10.1109/tsmca.2005.850587",
+  "themes": [
+   "human-capacity",
+   "oversight"
+  ],
+  "title": "Validating Human-Robot Interaction Schemes in Multitasking Environments",
+  "authors": "Crandall; Goodrich; Olsen; Nielsen",
+  "year": 2005,
+  "priority": "important",
+  "kind": "theory+empirical",
+  "note": "Neglect tolerance and interaction efficiency predict how many robots one human can manage (fan-out). The original fan-out formalism."
+ },
+ {
+  "id": "doi:10.1109/thms.2013.2293535",
+  "themes": [
+   "human-capacity",
+   "oversight"
+  ],
+  "title": "Human-Agent Teaming for Multirobot Control: A Review of Human Factors Issues",
+  "authors": "Chen; Barnes",
+  "year": 2014,
+  "priority": "important",
+  "kind": "review",
+  "note": "Review of operator limits in multi-robot control, including intelligent-agent aids (the 'agent manager' remedy) and their automation-bias costs. Prior evidence on the opponent reply."
+ },
+ {
+  "id": "doi:10.1109/icra55743.2025.11128358",
+  "themes": [
+   "human-capacity",
+   "oversight"
+  ],
+  "title": "Fan-Out Revisited: The Impact of the Human Element on Scalability of Human Multi-Robot Teams",
+  "authors": "Perkins; Johnson; Sevil; Goodrich",
+  "year": 2025,
+  "priority": "frontier",
+  "kind": "empirical",
+  "note": "Recent revisit of fan-out: human factors limit how far multi-robot teams scale. Recent support for a human span limit outside LLM agents (abstract only seen)."
+ },
+ {
+  "id": "doi:10.2139/ssrn.7630858",
+  "themes": [
+   "org-econ",
+   "oversight",
+   "econ-agents"
+  ],
+  "title": "The Agentic Organization: From Span of Control to Span of Evaluation",
+  "authors": "Baumann; Wu",
+  "year": 2026,
+  "priority": "core",
+  "kind": "theory",
+  "note": "Closest prior work to C24: agentic AI loosens span of control, but 'span of evaluation' (expertise, authority, attention of accountable reviewers) binds; activities compete for reviewers. Pre-empts the verbal claim at firm level; must be credited."
+ },
+ {
+  "id": "arxiv:2608.10153",
+  "themes": [
+   "oversight",
+   "coordination"
+  ],
+  "title": "The CASE Framework: A Multi-Disciplinary Control Architecture for Governing Enterprise Agentic AI",
+  "authors": "Telukunta; Lilis; Baron",
+  "year": 2026,
+  "priority": "important",
+  "kind": "theory+empirical",
+  "note": "Applies the law of requisite variety to enterprise agent fleets: unaided human oversight fails structurally; human variety times engineered amplification must match agent variety. Close prior statement of C24's steering half (abstract only)."
+ },
+ {
+  "id": "arxiv:2606.12442",
+  "themes": [
+   "oversight",
+   "org-econ"
+  ],
+  "title": "Reframing AI Loss of Control: What Control Is, How to Have It, How to Lose It",
+  "authors": "Chin; Chiodo; Müller; Snell",
+  "year": 2026,
+  "priority": "important",
+  "kind": "theory",
+  "note": "Defines control via cybernetics and management control; requisite variety is one requirement, and organisations can lose control to AI well below superintelligence. Prior statement of the cybernetic framing (abstract only)."
+ },
+ {
+  "id": "doi:10.3386/w33662",
+  "themes": [
+   "human-capacity",
+   "econ-practice"
+  ],
+  "title": "Measuring Human Leadership Skills with AI Agents",
+  "authors": "Weidmann; Xu; Deming",
+  "year": 2025,
+  "priority": "core",
+  "kind": "empirical",
+  "note": "Lab experiment: leading AI-agent teams draws on the same leadership skill as leading human teams, which varies widely. Direct evidence for family 7's 'few people can steer agents'; must be credited."
+ },
+ {
+  "id": "arxiv:2609.33113",
+  "themes": [
+   "human-capacity",
+   "llm-mas"
+  ],
+  "title": "ParallelPilot: Supporting Coordination and Monitoring in Parallel AI Coding",
+  "authors": "Long; Shi; Mozannar; Murad; Hosn",
+  "year": 2026,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Developers running parallel coding agents; a supervisory dashboard raised throughput 63% but peak concurrent agents by only about one. Evidence that tools shift but do not remove the per-person agent span."
+ },
+ {
+  "id": "arxiv:2610.06406",
+  "themes": [
+   "oversight",
+   "verification"
+  ],
+  "title": "What Did the Agent Actually Do? Evidence-Grounded Oversight for Long-Horizon Agents",
+  "authors": "Sun; Yan; Zhao; Ding; Zhang",
+  "year": 2026,
+  "priority": "frontier",
+  "kind": "theory+empirical",
+  "note": "Opponent-side remedy: AI monitors pick out consequential agent decisions for the human (AgentMonBench). The 'AI summarises for executives' reply in benchmark form."
+ },
+ {
+  "id": "doi:10.3386/w31325",
+  "themes": [
+   "econ-labor",
+   "org-econ"
+  ],
+  "title": "Firm Investments in Artificial Intelligence Technologies and Changes in Workforce Composition",
+  "authors": "Babina; Fedyk; He; Hodson",
+  "year": 2023,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "AI-investing firms flatten: fewer middle-management and senior roles. Opponent evidence (pre-agent AI) that AI removes layers."
+ }
+]

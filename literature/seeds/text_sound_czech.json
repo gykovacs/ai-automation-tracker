@@ -1,0 +1,5 @@
+[
+ {"id": "arxiv:2407.12790", "themes": ["econ-generality"], "title": "GPT Czech Poet: Generation of Czech Poetic Strophes with Language Models",
+  "authors": "Chudoba; Rosa", "year": 2024, "priority": "frontier", "kind": "empirical",
+  "note": "Czech (fixed initial stress) metrical strophe generation: GPT-4 prompted struggles with strophe parameters; a fine-tuned small model with syllable and ending hints does better. Evidence for 'Text leaves out sound'."}
+]

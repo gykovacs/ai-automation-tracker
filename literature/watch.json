@@ -1,0 +1,41 @@
+{
+ "last_run": "2026-12-18",
+ "queries": [
+  {
+   "label": "automation-econ",
+   "q": "(cat:econ.TH OR cat:econ.GN) AND (abs:automation OR abs:\"artificial intelligence\" OR abs:AGI)"
+  },
+  {
+   "label": "human-verification",
+   "q": "(abs:\"human oversight\" OR abs:\"human verification\" OR abs:\"human-in-the-loop\") AND (abs:economics OR abs:equilibrium OR abs:bound OR abs:theorem)"
+  },
+  {
+   "label": "human-AI-complementarity",
+   "q": "abs:\"human-AI\" AND (abs:complementarity OR abs:delegation OR abs:defer)"
+  },
+  {
+   "label": "game-theory-AI",
+   "q": "cat:cs.GT AND (abs:\"AI agents\" OR abs:\"language model\" OR abs:delegation OR abs:alignment)"
+  },
+  {
+   "label": "agent-economy",
+   "q": "(abs:\"AI agents\" OR abs:agentic) AND (cat:econ.GN OR cat:econ.TH OR cat:cs.GT OR cat:cs.CY)"
+  },
+  {
+   "label": "preference-drift",
+   "q": "(abs:\"preference drift\" OR abs:\"preference change\" OR abs:\"pluralistic alignment\" OR abs:\"diverse preferences\")"
+  },
+  {
+   "label": "correlated-errors",
+   "q": "(abs:monoculture OR abs:\"correlated errors\" OR abs:\"error correlation\") AND (abs:model OR abs:AI)"
+  },
+  {
+   "label": "model-collapse-human-data",
+   "q": "abs:\"model collapse\" AND (abs:human OR abs:\"real data\")"
+  },
+  {
+   "label": "labor-genAI-empirics",
+   "q": "(abs:\"generative AI\" OR abs:LLM) AND (abs:employment OR abs:wages OR abs:productivity) AND (abs:evidence OR abs:experiment)"
+  }
+ ]
+}

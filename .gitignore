@@ -1,0 +1,37 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+*:Zone.Identifier
+
+# Raw data of the archived modelling programme (never commit; contains salts and downloaded records)
+data/raw/
+archive/modelling/data/raw/
+
+# LaTeX build output
+archive/modelling/paper/*.aux
+archive/modelling/paper/*.log
+archive/modelling/paper/*.bbl
+archive/modelling/paper/*.blg
+archive/modelling/paper/*.out
+archive/modelling/paper/*.fls
+archive/modelling/paper/*.fdb_latexmk
+archive/modelling/paper/*.synctex.gz
+archive/modelling/paper/*.pdf
+!archive/modelling/paper/informs_Logo.pdf
+archive/essay-v1/*.aux
+archive/essay-v1/*.log
+archive/essay-v1/*.bbl
+archive/essay-v1/*.blg
+archive/essay-v1/*.out
+archive/essay-v1/*.toc
+archive/essay-v1/*.pdf
+atlas/*.aux
+atlas/*.log
+atlas/*.bbl
+atlas/*.blg
+atlas/*.out
+atlas/*.fls
+atlas/*.fdb_latexmk
+atlas/*.toc
+atlas/*.pdf
+atlas/refs/

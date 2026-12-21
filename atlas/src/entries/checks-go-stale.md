@@ -1,0 +1,28 @@
+---
+id: checks-go-stale
+title: Checks go stale
+source: structural
+---
+Providers update and retire models on their own schedule, and a firm's own data, tools and instructions change too. A check holds only for the version and setting it was run on, so each change can break what was checked and working, and the checking has to be repeated. Pinning a version only delays this until the version is retired. The cost is highest where a firm builds many processes on one model. This entry covers revalidation after change, not why some decisions deserve a check at all.
+
+## Example
+
+Between March and June 2023, the version of GPT-4 served under the same name went from 84% to 51% accuracy on telling prime from composite numbers [@chen2023is]. A firm that had checked it in March was relying on a check that no longer held in June.
+
+In 2026, two vendor model updates were run on fixed credit-analysis prompts for 100 large US companies, 14,400 calls in all, each returning a rating of safe, watch or distress. The share of ratings that changed went beyond the noise of repeated runs of one version by 11.2 percentage points for one update and by 38.1 for the other; after the second, the share rated safe rose from 39% to 71%, with no clear gain among the decisions that changed [@chincholikar2026version].
+
+## Tests
+
+1. **not met** Providers give contractual guarantees on behaviour across updates. For example, the share of decisions that change on a customer's registered test suite stays below the noise floor, or the update is held back, and notice periods are longer than the customer's time to revalidate.
+   - Evidence: No provider guarantees behaviour across a version change. Microsoft fixes a version's weights only until it retires, with at least 60 days' notice and no extension [@microsoft2026foundry]; two vendor updates changed 11.2 and 38.1 points more credit decisions than repeated runs of one version [@chincholikar2026version]; GPT-4 under one name fell from 84% to 51% on telling primes from composites in three months [@chen2023is]; and a vendor reports a forced migration roughly every 12 months [@casey2026your].
+   - Basis: No provider guarantees behaviour across a version change. Microsoft's published policy fixes the weights of a GA version ('Weights and APIs are fixed') with a minimum 6- or 12-month lifecycle and at least 60 days' notice, but retirement dates are not extendable and a retired version stops serving (Microsoft Foundry lifecycle policy, Lifecycle stages and FAQ), so the hold-back lasts only until retirement. Measured updates changed 11.2 and 38.1 points more credit decisions than repeated runs of the same version, well above the noise floor; deprecation notice is limited and deprecation pages can be revised without notice (Chincholikar et al., pp. 7, 12). Whether notice exceeds the time to revalidate is unmeasured; a vendor reports forced migrations roughly every 12 months (Casey et al., p. 1).
+   - Sources: @chincholikar2026version, @chen2023is, @microsoft2026foundry, @casey2026your
+2. **untested** † An automated pre-migration parallel run revalidates a firm's processes at under a tenth of the cost of the first validation, and audits show it catches the regressions people would have caught. Before the firm moves its whole decision pipeline to the new version, the run shows that the share of decisions that change stays at the within-version noise floor, or flags every material shift, with no person reviewing the changed cases.
+   - Basis: A parallel-run check has been proposed but not validated against human review or costed (Chincholikar et al.); a production migration framework that calibrates automated metrics against human labels, on a system with 5.3M monthly chats, reports neither a cost ratio to the first validation nor a regression catch rate (Casey et al., p. 1). Merged with the parallel-run test of the reach entry (also untested): no parallel run has been shown to keep changed decisions at the within-version noise floor without people.
+   - Sources: @chincholikar2026version, @casey2026your
+
+## Research so far
+
+Behaviour shifts with versions, even under the same name. The authors of the credit study in the example propose a parallel-run check before cutover [@chincholikar2026version]. That is the second criterion's tool, but it is not yet validated against human review. A vendor whose question-answering system handles 5.3 million chats a month reports a forced migration roughly every 12 months, and calibrates automated scores against a small set of human judgements to choose the replacement; it reports neither the cost against the first validation nor the share of regressions caught [@casey2026your]. Providers commit to part of the first criterion. Microsoft's published policy fixes the weights of a generally available model version and gives it at least 6 or 12 months and 60 days' notice before retirement, but retirement dates cannot be extended, and a retired version stops serving requests [@microsoft2026foundry]. That covers a version until it retires, not behaviour across the change, and whether 60 days exceed a firm's time to revalidate has not been measured.
+
+So the entry stands, and its cost grows with the number of processes built on one model. The obvious answer is open weights that a firm runs on its own hardware: it can then keep a version as long as it likes, at the cost of trailing the frontier by a few months, and only its own data, tools and instructions move. A partial counter is that the parallel run can itself be largely automated; then the human work moves to deciding which changes are acceptable.

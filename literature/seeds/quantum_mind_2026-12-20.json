@@ -1,0 +1,769 @@
+[
+ {
+  "id": "doi:10.1016/j.plrev.2013.08.002",
+  "themes": [
+   "quantum-mind"
+  ],
+  "title": "Consciousness in the universe: A review of the 'Orch OR' theory",
+  "authors": "Hameroff; Penrose",
+  "year": 2014,
+  "priority": "core",
+  "kind": "review",
+  "oa_pdf": null,
+  "note": "Fullest statement of Orch OR (Phys Life Rev 11:39-78, online 2013): consciousness as Diosi-Penrose objective reduction of tubulin superpositions; lists 20 testable predictions. Theory, not evidence."
+ },
+ {
+  "id": "doi:10.1103/physreve.65.061901",
+  "themes": [
+   "quantum-mind"
+  ],
+  "title": "Quantum computation in brain microtubules: Decoherence and biological feasibility",
+  "authors": "Hagan; Hameroff; Tuszynski",
+  "year": 2002,
+  "priority": "core",
+  "kind": "theory",
+  "oa_pdf": "https://arxiv.org/pdf/quant-ph/0005025",
+  "note": "Reply to Tegmark: with corrected parameters and shielding (ordered water, Debye layers, actin gel) decoherence times of 10-100 microseconds to 10-100 ms are argued possible. Order-of-magnitude modelling; no measurement."
+ },
+ {
+  "id": "doi:10.1016/j.aop.2015.08.020",
+  "themes": [
+   "quantum-mind"
+  ],
+  "title": "Quantum cognition: The possibility of processing with nuclear spins in the brain",
+  "authors": "Fisher",
+  "year": 2015,
+  "priority": "core",
+  "kind": "theory",
+  "oa_pdf": "https://arxiv.org/pdf/1508.05929",
+  "note": "Phosphorus-31 nuclear spins in Posner molecules (Ca9(PO4)6) could stay coherent for hours or longer and entangle across neurons; proposes lithium-isotope and other tests. Most physically careful pro-side proposal; untested in vivo."
+ },
+ {
+  "id": "doi:10.1098/rsif.2018.0494",
+  "themes": [
+   "quantum-mind"
+  ],
+  "title": "Posner qubits: spin dynamics of entangled Ca9(PO4)6 molecules and their role in neural processing",
+  "authors": "Player; Hore",
+  "year": 2018,
+  "priority": "important",
+  "kind": "theory",
+  "oa_pdf": null,
+  "note": "Spin-dynamics calculation of Fisher's mechanism: coherence is plausible only if the Posner molecule has its assumed symmetry and rotates slowly; lifetimes far shorter than Fisher's if not. Sympathetic but constraining."
+ },
+ {
+  "id": "doi:10.1021/acs.jpclett.2c03945",
+  "themes": [
+   "quantum-mind"
+  ],
+  "title": "The Biological Qubit: Calcium Phosphate Dimers, Not Trimers",
+  "authors": "Agarwal; Kattnig; Aiello; Banerjee",
+  "year": 2023,
+  "priority": "important",
+  "kind": "theory",
+  "oa_pdf": null,
+  "note": "Ab initio and spin-dynamics work: Posner trimers lose the symmetry needed for long coherence; calcium phosphate dimers might keep spin coherence for seconds. Narrows Fisher's proposal; computation only."
+ },
+ {
+  "id": "doi:10.1097/aln.0000000000002226",
+  "themes": [
+   "quantum-mind"
+  ],
+  "title": "Nuclear Spin Attenuates the Anesthetic Potency of Xenon Isotopes in Mice: Implications for the Mechanisms of Anesthesia and Consciousness",
+  "authors": "Li; Lu; Yang; Tao; et al.",
+  "year": 2018,
+  "priority": "core",
+  "kind": "empirical",
+  "oa_pdf": null,
+  "note": "Mice: xenon isotopes with nuclear spin (129Xe, 131Xe) were less potent anaesthetics than spin-zero isotopes (132Xe, 134Xe). Single lab, small samples, not independently replicated."
+ },
+ {
+  "id": "doi:10.1007/bf01940701",
+  "themes": [
+   "quantum-mind"
+  ],
+  "title": "Stable isotopes of lithium: dissimilar biochemical and behavioral effects",
+  "authors": "Lieberman; Alexander; Sechzer",
+  "year": 1986,
+  "priority": "frontier",
+  "kind": "empirical",
+  "oa_pdf": null,
+  "note": "Old rat study reporting different effects of 6Li and 7Li (the Sechzer et al. 1986 work Fisher cites). Small samples; cited as motivation for nuclear-spin effects."
+ },
+ {
+  "id": "doi:10.1016/j.pbb.2020.172875",
+  "themes": [
+   "quantum-mind"
+  ],
+  "title": "Differential effects of lithium isotopes in a ketamine-induced hyperactivity model of mania",
+  "authors": "Ettenberg; Ayala; Krug; Collins; et al.",
+  "year": 2020,
+  "priority": "important",
+  "kind": "empirical",
+  "oa_pdf": null,
+  "note": "Rats: 7Li but not 6Li (or reverse, check) suppressed ketamine-induced hyperactivity; read as consistent with a nuclear-spin effect, but isotope mass also differs. One lab."
+ },
+ {
+  "id": "doi:10.3389/fphys.2024.1354091",
+  "themes": [
+   "quantum-mind"
+  ],
+  "title": "Effects of lithium isotopes on sodium/lithium co-transport and calcium efflux through the sodium/calcium/lithium exchanger in mitochondria",
+  "authors": "Bukhteeva; et al.",
+  "year": 2024,
+  "priority": "frontier",
+  "kind": "empirical",
+  "oa_pdf": null,
+  "note": "Mitochondrial exchanger NCLX: reports isotope-dependent lithium transport, a candidate classical (mass/kinetic) explanation or a spin effect site for the behavioural isotope differences."
+ },
+ {
+  "id": "doi:10.31083/j.jin.2020.04.250",
+  "themes": [
+   "quantum-mind"
+  ],
+  "title": "Experimental evidence refuting the assumption of phosphorus-31 nuclear-spin entanglement-mediated consciousness",
+  "authors": "Chen; et al.",
+  "year": 2020,
+  "priority": "important",
+  "kind": "empirical",
+  "oa_pdf": null,
+  "note": "Reports experiments (lithium isotopes / phosphorus spin manipulation in animals) that found no effect predicted by Fisher's mechanism. Minor journal; check design."
+ },
+ {
+  "id": "doi:10.1523/eneuro.0291-24.2024",
+  "themes": [
+   "quantum-mind"
+  ],
+  "title": "Microtubule-Stabilizer Epothilone B Delays Anesthetic-Induced Unconsciousness in Rats",
+  "authors": "Khan; Huang; Timucin; Bailey; et al.; Wiest",
+  "year": 2024,
+  "priority": "core",
+  "kind": "empirical",
+  "oa_pdf": null,
+  "note": "Rats given epothilone B took longer to lose righting reflex under isoflurane (about 69 s, Cohen's d about 1.9). Consistent with anaesthetics acting on microtubules; does not show anything quantum."
+ },
+ {
+  "id": "doi:10.1186/s12871-025-02956-9",
+  "themes": [
+   "quantum-mind"
+  ],
+  "title": "Microtubule-modulating drugs alter sensitivity to isoflurane in mice",
+  "authors": "Li; et al.",
+  "year": 2025,
+  "priority": "important",
+  "kind": "empirical",
+  "oa_pdf": null,
+  "note": "Mice: microtubule stabilisers and destabilisers shift isoflurane sensitivity; partial independent support for a microtubule role in anaesthesia, not for quantum effects."
+ },
+ {
+  "id": "doi:10.1016/j.neuropharm.2026.110834",
+  "themes": [
+   "quantum-mind"
+  ],
+  "title": "Brain-penetrant microtubule-stabilizer epothilone B delays isoflurane-induced unconsciousness in mice",
+  "authors": "Huang; Qiu; Yu; Lee; et al.",
+  "year": 2026,
+  "priority": "important",
+  "kind": "empirical",
+  "oa_pdf": null,
+  "note": "Extends Khan et al. 2024 to mice. Check whether it comes from the same group (likely Wiest lab), which would make it a within-lab extension, not an independent replication."
+ },
+ {
+  "id": "doi:10.1016/j.yexcr.2026.114938",
+  "themes": [
+   "quantum-mind"
+  ],
+  "title": "Microtubule-stabilizer epothilone B counteracts anesthetic-induced slowed swimming in Tetrahymena pyriformis",
+  "authors": "Yu; Qiu; Nashrah; Garg; et al.",
+  "year": 2026,
+  "priority": "frontier",
+  "kind": "empirical",
+  "oa_pdf": null,
+  "note": "Single-celled ciliate: epothilone B counteracts anaesthetic slowing, suggesting a microtubule action of anaesthetics that does not need neurons."
+ },
+ {
+  "id": "doi:10.1038/s41598-017-09992-7",
+  "themes": [
+   "quantum-mind"
+  ],
+  "title": "Anesthetic Alterations of Collective Terahertz Oscillations in Tubulin Correlate with Clinical Potency: Implications for Anesthetic Action and Post-Operative Cognitive Dysfunction",
+  "authors": "Craddock; Kurian; Preto; Sahu; et al.",
+  "year": 2017,
+  "priority": "important",
+  "kind": "theory",
+  "oa_pdf": null,
+  "note": "Simulation: anaesthetics damp terahertz collective modes in tubulin in proportion to clinical potency. Computational correlation, not a measurement in brain."
+ },
+ {
+  "id": "doi:10.1038/s41598-021-85673-w",
+  "themes": [
+   "quantum-mind"
+  ],
+  "title": "Radical pairs may play a role in xenon-induced general anesthesia",
+  "authors": "Smith; Zadeh-Haghighi; Salahub; Simon",
+  "year": 2021,
+  "priority": "important",
+  "kind": "theory",
+  "oa_pdf": null,
+  "note": "Radical-pair model reproduces the Li et al. 2018 xenon isotope ordering through hyperfine coupling with 129Xe/131Xe. A model that fits one unreplicated result."
+ },
+ {
+  "id": "doi:10.1098/rsif.2022.0325",
+  "themes": [
+   "quantum-mind"
+  ],
+  "title": "Magnetic field effects in biology from the perspective of the radical pair mechanism",
+  "authors": "Zadeh-Haghighi; Simon",
+  "year": 2022,
+  "priority": "important",
+  "kind": "review",
+  "oa_pdf": null,
+  "note": "Review of weak magnetic-field and isotope effects across biology read through the radical-pair mechanism; strongest general case that spin chemistry, a quantum effect, reaches physiology."
+ },
+ {
+  "id": "doi:10.1021/acs.jpcb.3c07936",
+  "themes": [
+   "quantum-mind"
+  ],
+  "title": "Ultraviolet Superradiance from Mega-Networks of Tryptophan in Biological Architectures",
+  "authors": "Babcock; Montes-Cabrera; Oberhofer; Chergui; et al.; Kurian",
+  "year": 2024,
+  "priority": "core",
+  "kind": "empirical",
+  "oa_pdf": null,
+  "note": "Measured fluorescence quantum yield rises in larger tryptophan networks (tubulin to microtubules) as predicted for collective superradiant states at room temperature. A real collective quantum-optical effect; function in neurons unshown."
+ },
+ {
+  "id": "doi:10.1021/acscentsci.2c01114",
+  "themes": [
+   "quantum-mind"
+  ],
+  "title": "Electronic Energy Migration in Microtubules",
+  "authors": "Kalra; Benny; Travis; Zizzi; et al.; Scholes",
+  "year": 2023,
+  "priority": "important",
+  "kind": "empirical",
+  "oa_pdf": null,
+  "note": "Tryptophan photoexcitation in microtubules migrates about 6.6 nm, more than Forster theory predicts; anaesthetics (etomidate, isoflurane) shorten it. Unexpected transport, small in absolute terms."
+ },
+ {
+  "id": "doi:10.3389/fphy.2024.1387271",
+  "themes": [
+   "quantum-mind"
+  ],
+  "title": "Quantum-enhanced photoprotection in neuroprotein architectures emerges from collective light-matter interactions",
+  "authors": "Patwa; Babcock; Kurian",
+  "year": 2024,
+  "priority": "frontier",
+  "kind": "theory",
+  "oa_pdf": null,
+  "note": "Proposes that superradiant tryptophan networks protect neurons from UV/oxidative damage; a functional role suggested, not demonstrated."
+ },
+ {
+  "id": "doi:10.1088/2399-6528/ac94be",
+  "themes": [
+   "quantum-mind"
+  ],
+  "title": "Experimental indications of non-classical brain functions",
+  "authors": "Kerskens; Lopez Perez",
+  "year": 2022,
+  "priority": "core",
+  "kind": "empirical",
+  "oa_pdf": null,
+  "note": "MRI of 40 subjects: heartbeat-evoked signals in a zero-quantum-coherence sequence, read as entanglement mediated by brain water protons. Disputed; not replicated."
+ },
+ {
+  "id": "doi:10.1088/2399-6528/acc4a8",
+  "themes": [
+   "quantum-mind"
+  ],
+  "title": "Comment on: 'Experimental indications of non-classical brain function' 2022 Journal of Physics Communications 6 105001",
+  "authors": "Warren",
+  "year": 2023,
+  "priority": "core",
+  "kind": "review",
+  "oa_pdf": null,
+  "note": "NMR expert: the signal is explained by classical intermolecular multiple-quantum coherence and pulsatile flow/motion artefacts; no entanglement needed."
+ },
+ {
+  "id": "doi:10.1088/2399-6528/acc636",
+  "themes": [
+   "quantum-mind"
+  ],
+  "title": "Reply to Comment on: 'Experimental indications of non-classical brain function' (2022 Journal of Physics Communications 6 105001)",
+  "authors": "Kerskens; Lopez Perez",
+  "year": 2023,
+  "priority": "frontier",
+  "kind": "review",
+  "oa_pdf": null,
+  "note": "Authors' reply maintaining their reading; the dispute is unresolved and no independent replication exists."
+ },
+ {
+  "id": "doi:10.1093/nc/niaf011",
+  "themes": [
+   "quantum-mind"
+  ],
+  "title": "A quantum microtubule substrate of consciousness is experimentally supported and solves the binding and epiphenomenalism problems",
+  "authors": "Wiest",
+  "year": 2025,
+  "priority": "important",
+  "kind": "review",
+  "oa_pdf": null,
+  "note": "Advocacy review by the Khan et al. senior author: anaesthesia-microtubule, superradiance, isotope and MRI results taken together as support for a quantum microtubule substrate. The strongest current pro-side synthesis; one-sided by design."
+ },
+ {
+  "id": "doi:10.3390/e26060460",
+  "themes": [
+   "quantum-mind"
+  ],
+  "title": "Testing the Conjecture That Quantum Processes Create Conscious Experience",
+  "authors": "Neven; Zalcman; Read; et al.",
+  "year": 2024,
+  "priority": "important",
+  "kind": "theory",
+  "oa_pdf": null,
+  "note": "Google Quantum AI authors propose experiments (entangling brain tissue or organoids with qubits; xenon isotopes) to test whether quantum processes create experience. Proposal only."
+ },
+ {
+  "id": "doi:10.1126/sciadv.adt4623",
+  "themes": [
+   "quantum-mind"
+  ],
+  "title": "Computational capacity of life in relation to the universe",
+  "authors": "Kurian",
+  "year": 2025,
+  "priority": "frontier",
+  "kind": "theory",
+  "oa_pdf": null,
+  "note": "Argues collective superradiant states in cytoskeletal filaments could give life a computational rate far above neural-spike estimates. Speculative upper bound."
+ },
+ {
+  "id": "doi:10.1073/pnas.2531134123",
+  "themes": [
+   "quantum-mind"
+  ],
+  "title": "What is quantum biology?",
+  "authors": "Scholes; et al.",
+  "year": 2026,
+  "priority": "important",
+  "kind": "review",
+  "oa_pdf": null,
+  "note": "2026 PNAS perspective defining when a biological effect counts as quantum and functional; useful to separate trivial from non-trivial quantum effects."
+ },
+ {
+  "id": "doi:10.1038/s41586-021-03618-9",
+  "themes": [
+   "quantum-mind"
+  ],
+  "title": "Magnetic sensitivity of cryptochrome 4 from a migratory songbird",
+  "authors": "Xu; et al.; Hore; Mouritsen",
+  "year": 2021,
+  "priority": "important",
+  "kind": "empirical",
+  "oa_pdf": null,
+  "note": "Purified robin CRY4 shows radical-pair magnetic field effects in vitro; strongest molecular evidence for a quantum compass, though in vivo proof is still incomplete."
+ },
+ {
+  "id": "doi:10.1146/annurev-biophys-032116-094545",
+  "themes": [
+   "quantum-mind"
+  ],
+  "title": "The Radical-Pair Mechanism of Magnetoreception",
+  "authors": "Hore; Mouritsen",
+  "year": 2016,
+  "priority": "important",
+  "kind": "review",
+  "oa_pdf": null,
+  "note": "Standard review of the radical-pair compass in birds: behavioural evidence (radio-frequency disruption) and the cryptochrome hypothesis; lists open problems."
+ },
+ {
+  "id": "doi:10.1038/s41586-023-05735-z",
+  "themes": [
+   "quantum-mind"
+  ],
+  "title": "Essential elements of radical pair magnetosensitivity in Drosophila",
+  "authors": "Bradlaugh; Fedele; Munro; Hansen; et al.",
+  "year": 2023,
+  "priority": "important",
+  "kind": "empirical",
+  "oa_pdf": null,
+  "note": "Reports magnetic-field responses in fly neurons needing only part of cryptochrome (the C-terminus) and FAD."
+ },
+ {
+  "id": "doi:10.1038/s41586-023-06397-7",
+  "themes": [
+   "quantum-mind"
+  ],
+  "title": "No evidence for magnetic field effects on the behaviour of Drosophila",
+  "authors": "Bassetto; Reichl; Kobylkov; Kattnig; et al.; Hore; Mouritsen",
+  "year": 2023,
+  "priority": "important",
+  "kind": "empirical",
+  "oa_pdf": null,
+  "note": "Large, blinded replications found no magnetic effects on fly behaviour; a warning that even the best quantum-biology case has fragile animal-level evidence."
+ },
+ {
+  "id": "doi:10.1103/physreve.61.4194",
+  "themes": [
+   "quantum-mind"
+  ],
+  "title": "Importance of quantum decoherence in brain processes",
+  "authors": "Tegmark",
+  "year": 2000,
+  "priority": "core",
+  "kind": "theory",
+  "oa_pdf": null,
+  "note": "Decoherence estimates of 1e-13 to 1e-20 s for neuron firing superpositions and microtubule kinks, against 1e-3 to 1e-1 s neural dynamics: the brain is classical."
+ },
+ {
+  "id": "doi:10.1038/440611a",
+  "themes": [
+   "quantum-mind"
+  ],
+  "title": "Quantum mechanics in the brain",
+  "authors": "Koch; Hepp",
+  "year": 2006,
+  "priority": "important",
+  "kind": "review",
+  "oa_pdf": null,
+  "note": "Nature essay: no evidence that neurons use quantum entanglement; the warm, wet brain decoheres too fast, and classical neuroscience explains what is known."
+ },
+ {
+  "id": "doi:10.1073/pnas.0806273106",
+  "themes": [
+   "quantum-mind"
+  ],
+  "title": "Weak, strong, and coherent regimes of Frohlich condensation and their applications to terahertz medicine and quantum consciousness",
+  "authors": "Reimers; McKemmish; McKenzie; Mark; Hush",
+  "year": 2009,
+  "priority": "important",
+  "kind": "theory",
+  "oa_pdf": null,
+  "note": "Only weak Frohlich condensation is plausible in biology; coherent condensation needed by Orch OR is not."
+ },
+ {
+  "id": "doi:10.1103/physreve.80.021912",
+  "themes": [
+   "quantum-mind"
+  ],
+  "title": "Penrose-Hameroff orchestrated objective-reduction proposal for human consciousness is not biologically feasible",
+  "authors": "McKemmish; Reimers; McKenzie; Mark; Hush",
+  "year": 2009,
+  "priority": "core",
+  "kind": "theory",
+  "oa_pdf": null,
+  "note": "Tubulin conformational switching cannot be driven by electrons as Orch OR needs, GTP hydrolysis is too slow, and the required coherence is not feasible."
+ },
+ {
+  "id": "doi:10.1016/j.plrev.2013.11.003",
+  "themes": [
+   "quantum-mind"
+  ],
+  "title": "The revised Penrose-Hameroff orchestrated objective-reduction proposal for human consciousness is not scientifically justified",
+  "authors": "Reimers; McKemmish; McKenzie; Mark; Hush",
+  "year": 2014,
+  "priority": "important",
+  "kind": "review",
+  "oa_pdf": null,
+  "note": "Commentary on the 2014 revision: the new elements (megahertz vibrations, Bandyopadhyay data) do not rescue feasibility."
+ },
+ {
+  "id": "doi:10.1207/s15516709cog0000_59",
+  "themes": [
+   "quantum-mind"
+  ],
+  "title": "Is the Brain a Quantum Computer?",
+  "authors": "Litt; Eliasmith; Kroon; Weinstein; Thagard",
+  "year": 2006,
+  "priority": "important",
+  "kind": "theory",
+  "oa_pdf": null,
+  "note": "Neural information processing and its timescales are explained classically; quantum computation would add nothing that cognitive science needs."
+ },
+ {
+  "id": "doi:10.7551/mitpress/5123.003.0015",
+  "themes": [
+   "quantum-mind"
+  ],
+  "title": "Gaps in Penrose's Toilings",
+  "authors": "Grush; Churchland",
+  "year": 1998,
+  "priority": "important",
+  "kind": "theory",
+  "oa_pdf": null,
+  "note": "Originally J Consciousness Studies 2(1):10-29 (1995). Attacks Penrose's Godel argument and the microtubule biology; reprinted in Churchland & Churchland, On the Contrary."
+ },
+ {
+  "id": "doi:10.1038/s41567-020-1008-4",
+  "themes": [
+   "quantum-mind"
+  ],
+  "title": "Underground test of gravity-related wave function collapse",
+  "authors": "Donadi; Piscicchia; Curceanu; Diosi; et al.",
+  "year": 2021,
+  "priority": "core",
+  "kind": "empirical",
+  "oa_pdf": "https://arxiv.org/pdf/2111.13490",
+  "note": "Germanium detector at Gran Sasso: no spontaneous radiation, ruling out the simplest parameter-free Diosi-Penrose collapse model (effective mass-density radius below 0.54e-10 m excluded). Removes one version of the physics Orch OR assumes."
+ },
+ {
+  "id": "doi:10.1103/physrevlett.129.080401",
+  "themes": [
+   "quantum-mind"
+  ],
+  "title": "Search for Spontaneous Radiation from Wave Function Collapse in the Majorana Demonstrator",
+  "authors": "Arnquist; et al.",
+  "year": 2022,
+  "priority": "important",
+  "kind": "empirical",
+  "oa_pdf": "https://arxiv.org/pdf/2202.01343",
+  "note": "Tighter bounds on radiation from collapse models, consistent with Donadi et al.; tightens constraints on gravity-related collapse."
+ },
+ {
+  "id": "doi:10.1093/oso/9780197501665.003.0002",
+  "themes": [
+   "quantum-mind"
+  ],
+  "title": "Consciousness and the Collapse of the Wave Function",
+  "authors": "Chalmers; McQueen",
+  "year": 2022,
+  "priority": "important",
+  "kind": "theory",
+  "oa_pdf": null,
+  "note": "Philosophy of mind: a consciousness-collapse view is coherent and in principle testable, but quantum mechanics by itself does not explain why experience exists."
+ },
+ {
+  "id": "doi:10.1016/j.neuron.2024.03.002",
+  "themes": [
+   "quantum-mind"
+  ],
+  "title": "Anesthesia and the Neurobiology of Consciousness",
+  "authors": "Mashour",
+  "year": 2024,
+  "priority": "important",
+  "kind": "review",
+  "oa_pdf": null,
+  "note": "Mainstream neuroscience of anaesthesia: receptor, circuit and network accounts (GABA-A, NMDA, thalamocortical and frontoparietal connectivity) explain anaesthetic unconsciousness without quantum assumptions."
+ },
+ {
+  "id": "doi:10.3389/fnmol.2017.00366",
+  "themes": [
+   "quantum-mind"
+  ],
+  "title": "Revisiting the Quantum Brain Hypothesis: Toward Quantum (Neuro)biology?",
+  "authors": "Jedlicka",
+  "year": 2017,
+  "priority": "frontier",
+  "kind": "review",
+  "oa_pdf": null,
+  "note": "Balanced review: quantum brain hypotheses are speculative but quantum biology makes them worth testing."
+ },
+ {
+  "id": "doi:10.1116/1.5135170",
+  "themes": [
+   "quantum-mind"
+  ],
+  "title": "Quantum effects in the brain: A review",
+  "authors": "Adams; Petruccione",
+  "year": 2020,
+  "priority": "important",
+  "kind": "review",
+  "oa_pdf": null,
+  "note": "Survey of proposals (Orch OR, Posner, radical pairs, ion channels) with an even-handed assessment that none is experimentally established."
+ },
+ {
+  "id": "doi:10.3389/fpsyg.2026.1730965",
+  "themes": [
+   "quantum-mind"
+  ],
+  "title": "Quantum theories of consciousness: a critical review of feasibility, philosophical sufficiency, and empirical status",
+  "authors": "Ma; et al.",
+  "year": 2026,
+  "priority": "frontier",
+  "kind": "review",
+  "oa_pdf": null,
+  "note": "2026 critical review covering the 2022-2025 results; check conclusions."
+ },
+ {
+  "id": "doi:10.1098/rsos.191375",
+  "themes": [
+   "quantum-mind"
+  ],
+  "title": "Raising the value of research studies in psychological science by increasing the credibility of research reports: the transparent Psi project",
+  "authors": "Kekecs; Palfi; Szaszi; et al.",
+  "year": 2023,
+  "priority": "core",
+  "kind": "empirical",
+  "oa_pdf": null,
+  "note": "Preregistered multi-lab replication of Bem's precognition design, 2,115 participants, 37,836 trials: 49.89% hits against 50% chance; Bayes factors supported no effect."
+ },
+ {
+  "id": "doi:10.1371/journal.pone.0335330",
+  "themes": [
+   "quantum-mind"
+  ],
+  "title": "Metascientific replication project with the advanced meta-experimental protocol of the transparent psi project",
+  "authors": "Walleczek; et al.",
+  "year": 2025,
+  "priority": "important",
+  "kind": "empirical",
+  "oa_pdf": null,
+  "note": "Follow-up replication with a meta-experimental protocol (2025). Check result and design."
+ },
+ {
+  "id": "doi:10.1037/amp0000236",
+  "themes": [
+   "quantum-mind"
+  ],
+  "title": "The experimental evidence for parapsychological phenomena: A review",
+  "authors": "Cardena",
+  "year": 2018,
+  "priority": "core",
+  "kind": "review",
+  "oa_pdf": null,
+  "note": "American Psychologist review: across meta-analyses (ganzfeld, presentiment, precognition) effects are small but persistent; argues they meet usual standards. The strongest mainstream-venue pro case."
+ },
+ {
+  "id": "doi:10.1037/amp0000486",
+  "themes": [
+   "quantum-mind"
+  ],
+  "title": "Searching for the impossible: Parapsychology's elusive quest",
+  "authors": "Reber; Alcock",
+  "year": 2020,
+  "priority": "core",
+  "kind": "review",
+  "oa_pdf": null,
+  "note": "Reply to Cardena: psi violates established physics, so data must be judged against that; small effects reflect bias and flexibility in analysis."
+ },
+ {
+  "id": "doi:10.1037/a0021524",
+  "themes": [
+   "quantum-mind"
+  ],
+  "title": "Feeling the future: Experimental evidence for anomalous retroactive influences on cognition and affect",
+  "authors": "Bem",
+  "year": 2011,
+  "priority": "important",
+  "kind": "empirical",
+  "oa_pdf": null,
+  "note": "Nine experiments, over 1,000 participants, eight significant precognition effects (mean d about 0.22). Triggered the replication-crisis debate."
+ },
+ {
+  "id": "doi:10.1037/a0022790",
+  "themes": [
+   "quantum-mind"
+  ],
+  "title": "Why psychologists must change the way they analyze their data: The case of psi: Comment on Bem (2011)",
+  "authors": "Wagenmakers; Wetzels; Borsboom; van der Maas",
+  "year": 2011,
+  "priority": "important",
+  "kind": "review",
+  "oa_pdf": null,
+  "note": "Bayesian reanalysis of Bem 2011: evidence is weak or favours the null; exploratory analyses presented as confirmatory."
+ },
+ {
+  "id": "doi:10.1371/journal.pone.0033423",
+  "themes": [
+   "quantum-mind"
+  ],
+  "title": "Failing the Future: Three Unsuccessful Attempts to Replicate Bem's 'Retroactive Facilitation of Recall' Effect",
+  "authors": "Ritchie; Wiseman; French",
+  "year": 2012,
+  "priority": "important",
+  "kind": "empirical",
+  "oa_pdf": null,
+  "note": "Three preregistered replications of Bem's recall experiment, all null."
+ },
+ {
+  "id": "doi:10.12688/f1000research.7177.2",
+  "themes": [
+   "quantum-mind"
+  ],
+  "title": "Feeling the future: A meta-analysis of 90 experiments on the anomalous anticipation of random future events",
+  "authors": "Bem; Tressoldi; Rabeyron; Duggan",
+  "year": 2016,
+  "priority": "important",
+  "kind": "review",
+  "oa_pdf": null,
+  "note": "Meta-analysis of 90 experiments, 33 labs: z = 6.40, effect size g about 0.09; replications by independent labs reported significant. Pro side."
+ },
+ {
+  "id": "doi:10.1037/a0019457",
+  "themes": [
+   "quantum-mind"
+  ],
+  "title": "Meta-analysis of free-response studies, 1992-2008: Assessing the noise reduction model in parapsychology",
+  "authors": "Storm; Tressoldi; Di Risio",
+  "year": 2010,
+  "priority": "important",
+  "kind": "review",
+  "oa_pdf": null,
+  "note": "Ganzfeld meta-analysis, 29 studies, hit rate about 32% against 25% chance."
+ },
+ {
+  "id": "doi:10.1037/a0029008",
+  "themes": [
+   "quantum-mind"
+  ],
+  "title": "A Bayes factor meta-analysis of recent extrasensory perception experiments: Comment on Storm, Tressoldi, and Di Risio (2010)",
+  "authors": "Rouder; Morey; Province",
+  "year": 2013,
+  "priority": "important",
+  "kind": "review",
+  "oa_pdf": null,
+  "note": "Bayesian reanalysis: the Storm et al. evidence is driven by a few studies and selection; with them excluded, support collapses."
+ },
+ {
+  "id": "doi:10.12688/f1000research.51746.1",
+  "themes": [
+   "quantum-mind"
+  ],
+  "title": "Stage 2 Registered Report: Anomalous perception in a Ganzfeld condition - A meta-analysis of more than 40 years investigation",
+  "authors": "Tressoldi; Storm",
+  "year": 2021,
+  "priority": "core",
+  "kind": "review",
+  "oa_pdf": null,
+  "note": "Preregistered ganzfeld meta-analysis of 1974-2020 studies: hit rate about 31.5% against 25%, small effect stable over time. The latest pro-side meta-analysis."
+ },
+ {
+  "id": "doi:10.3389/fpsyg.2012.00390",
+  "themes": [
+   "quantum-mind"
+  ],
+  "title": "Predictive Physiological Anticipation Preceding Seemingly Unpredictable Stimuli: A Meta-Analysis",
+  "authors": "Mossbridge; Tressoldi; Utts",
+  "year": 2012,
+  "priority": "frontier",
+  "kind": "review",
+  "oa_pdf": null,
+  "note": "Presentiment meta-analysis, 26 studies: small effect (ES about 0.21); critics point to expectation bias in the designs."
+ },
+ {
+  "id": "doi:10.1016/j.neuroimage.2026.121937",
+  "themes": [
+   "quantum-mind"
+  ],
+  "title": "Neuroimaging studies of extra-sensory perception: A systematic and critical review",
+  "authors": "Acunzo; et al.",
+  "year": 2026,
+  "priority": "important",
+  "kind": "review",
+  "oa_pdf": null,
+  "note": "2026 systematic review of EEG/fMRI ESP studies; check conclusions."
+ },
+ {
+  "id": "doi:10.1038/s41562-026-02463-y",
+  "themes": [
+   "quantum-mind"
+  ],
+  "title": "The emerging disenchantment with retrospective meta-analysis",
+  "authors": "Kennedy",
+  "year": 2026,
+  "priority": "frontier",
+  "kind": "review",
+  "oa_pdf": null,
+  "note": "2026 Nature Human Behaviour piece: retrospective meta-analyses (including in parapsychology) cannot settle contested effects; preregistered confirmatory studies are needed."
+ }
+]

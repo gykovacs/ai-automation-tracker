@@ -1,0 +1,500 @@
+[
+ {
+  "themes": [
+   "E3"
+  ],
+  "id": "arXiv:2311.01550",
+  "title": "Market Concentration Implications of Foundation Models",
+  "authors": "Jai Vipra; Anton Korinek",
+  "year": 2023,
+  "priority": "important",
+  "kind": "theory",
+  "note": "Brookings paper: fixed training costs, scale and scope economies make foundation models a natural oligopoly with risks of vertical integration into downstream markets; companion to Korinek-Vipra 2024."
+ },
+ {
+  "themes": [
+   "E3"
+  ],
+  "id": "arXiv:2403.07918",
+  "title": "On the Societal Impact of Open Foundation Models",
+  "authors": "Sayash Kapoor; Rishi Bommasani; Kevin Klyman; Shayne Longpre; Ashwin Ramaswami; Peter Cihon; et al.",
+  "year": 2024,
+  "priority": "important",
+  "kind": "survey",
+  "note": "Framework for the marginal risk and benefit of open-weight models; open weights as distributed innovation and a check on concentration of the shared (general) layer."
+ },
+ {
+  "themes": [
+   "E3",
+   "E7"
+  ],
+  "id": "arXiv:2405.21015",
+  "title": "The rising costs of training frontier AI models",
+  "authors": "Ben Cottier; Robi Rahman; Loredana Fattorini; Nestor Maslej; Tamay Besiroglu; David Owen",
+  "year": 2024,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Amortised frontier training cost grows about 2.4x a year; the fixed-cost fact behind the natural-oligopoly argument."
+ },
+ {
+  "themes": [
+   "E3",
+   "E7"
+  ],
+  "id": "10.3386/w34608",
+  "title": "The Emerging Market for Intelligence: Pricing, Supply, and Demand for LLMs",
+  "authors": "Mert Demirer; Andrey Fradkin; Nadav Tadelis; Sida Peng",
+  "year": 2025,
+  "priority": "core",
+  "kind": "empirical",
+  "note": "OpenRouter/Azure API data: price per unit of capability falls fast, open models about 90% cheaper at equal capability, short-run price elasticity just above one (little Jevons), most firms use one model; the best evidence on how commoditised the general layer is (JEP 2026 version)."
+ },
+ {
+  "themes": [
+   "E3"
+  ],
+  "id": "10.3386/w32474",
+  "title": "Old Moats for New Models: Openness, Control, and Competition in Generative AI",
+  "authors": "Pierre Azoulay; Joshua Krieger; Abhishek Nagaraj",
+  "year": 2024,
+  "priority": "core",
+  "kind": "theory",
+  "note": "Argues the technology itself is weakly protectable and value capture will run through old complementary assets (distribution, compute, data, customer relationships); a Teece-style view of where the non-commoditised part sits."
+ },
+ {
+  "themes": [
+   "E3",
+   "E9"
+  ],
+  "id": "10.1016/j.jfineco.2023.103745",
+  "title": "Artificial intelligence, firm growth, and product innovation",
+  "authors": "Tania Babina; Anastassia Fedyk; Alex He; James Hodson",
+  "year": 2024,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "AI investment (measured from resumes) raises sales, employment and product innovation, concentrated in already large firms, raising industry concentration; evidence that AI gains accrue to firms with scale."
+ },
+ {
+  "themes": [
+   "E3",
+   "E9"
+  ],
+  "id": "10.1111/joie.12259",
+  "title": "Competing with Big Data",
+  "authors": "Jens Prüfer; Christoph Schottmüller",
+  "year": 2021,
+  "priority": "important",
+  "kind": "theory",
+  "note": "Data-driven indirect network effects make markets tip to the firm with more user data, with leveraging into adjacent markets; the formal case for data moats, against which Hagiu-Wright's saturation argument is set."
+ },
+ {
+  "themes": [
+   "E3"
+  ],
+  "id": "10.1111/1756-2171.12407",
+  "title": "The economics of social data",
+  "authors": "Dirk Bergemann; Alessandro Bonatti; Tan Gan",
+  "year": 2022,
+  "priority": "important",
+  "kind": "theory",
+  "note": "Data on one consumer is informative about others, so intermediaries acquire it cheaply and gain market power; formal source of the data-externality underpricing result."
+ },
+ {
+  "themes": [
+   "E3"
+  ],
+  "id": "10.1146/annurev-economics-080315-015439",
+  "title": "Markets for Information: An Introduction",
+  "authors": "Dirk Bergemann; Alessandro Bonatti",
+  "year": 2019,
+  "priority": "important",
+  "kind": "survey",
+  "note": "Survey of how information is priced and sold (direct and indirect sale, versioning, data intermediaries); the theory base for pricing local data or verified track records."
+ },
+ {
+  "themes": [
+   "E3"
+  ],
+  "id": "arXiv:1805.08125",
+  "title": "A Marketplace for Data: An Algorithmic Solution",
+  "authors": "Anish Agarwal; Munther Dahleh; Tuhin Sarkar",
+  "year": 2018,
+  "priority": "frontier",
+  "kind": "theory",
+  "note": "Designs a data market with Shapley-based revenue allocation and robustness to replication of freely copyable data; the market-design answer to data's nonrivalry."
+ },
+ {
+  "themes": [
+   "E3"
+  ],
+  "id": "arXiv:1904.02868",
+  "title": "Data Shapley: Equitable Valuation of Data for Machine Learning",
+  "authors": "Amirata Ghorbani; James Zou",
+  "year": 2019,
+  "priority": "frontier",
+  "kind": "theory",
+  "note": "Shapley-value valuation of individual training points; the standard tool for measuring how much a given piece of local data contributes."
+ },
+ {
+  "themes": [
+   "E3",
+   "E4"
+  ],
+  "id": "arXiv:2404.18445",
+  "title": "AI and the Dynamic Supply of Training Data",
+  "authors": "Christian Peukert; Florian Abeillon; Jérémie Haese; Franziska Kaiser; Alexander Staub",
+  "year": 2024,
+  "priority": "core",
+  "kind": "empirical",
+  "note": "Content owners respond to AI scraping by blocking crawlers and changing what they publish; the supply of human training data is endogenous to AI deployment."
+ },
+ {
+  "themes": [
+   "E3",
+   "E4"
+  ],
+  "id": "10.1038/s41598-024-61221-0",
+  "title": "The consequences of generative AI for online knowledge communities",
+  "authors": "Gordon Burtch; Dokyun Lee; Zhichen Chen",
+  "year": 2024,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "ChatGPT cut Stack Overflow activity, with weaker effects where communities have social fabric (Reddit); complements del Rio-Chanona et al. on the erosion of public knowledge commons."
+ },
+ {
+  "themes": [
+   "E3",
+   "E4"
+  ],
+  "id": "arXiv:2409.05506",
+  "title": "Braess's Paradox of Generative AI",
+  "authors": "Boaz Taitler; Omer Ben-Porat",
+  "year": 2024,
+  "priority": "important",
+  "kind": "theory",
+  "note": "GenAI that answers questions draws users from a human Q&A forum that also supplies its training data; adding the AI can lower everyone's welfare, a formal content-ecosystem feedback loop."
+ },
+ {
+  "themes": [
+   "E3",
+   "E4"
+  ],
+  "id": "arXiv:2402.15467",
+  "title": "Human vs. Generative AI in Content Creation Competition: Symbiosis or Conflict?",
+  "authors": "Fan Yao; Chuanhao Li; Denis Nekipelov; Hongning Wang; Haifeng Xu",
+  "year": 2024,
+  "priority": "important",
+  "kind": "theory",
+  "note": "Tullock-contest model where GenAI trains on human content and competes with it; conditions for coexistence versus crowding out of human creators."
+ },
+ {
+  "themes": [
+   "E3",
+   "E6"
+  ],
+  "id": "10.1287/mnsc.40.12.1628",
+  "title": "Does Information Technology Lead to Smaller Firms?",
+  "authors": "Erik Brynjolfsson; Thomas W. Malone; Vijay Gurbaxani; Ajit Kambil",
+  "year": 1994,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "IT investment was followed by smaller firms (1-2 year lag), read as lower coordination costs moving activity to markets; the classic precedent for the AI firm-boundary claims."
+ },
+ {
+  "themes": [
+   "E6",
+   "E3"
+  ],
+  "id": "arXiv:2512.06506",
+  "title": "AI as \"Co-founder\": GenAI for Entrepreneurship",
+  "authors": "Junhui Jeff Cai; Xian Gu; Liugang Sheng; Mengjia Xia; Linda Zhao; Wu Zhu",
+  "year": 2025,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Chinese firm registrations: places with more AI-specific human capital saw a surge of new firms after GenAI, all small, with smaller capital and founding teams; the nearest evidence on 'one-person firm' formation."
+ },
+ {
+  "themes": [
+   "E6"
+  ],
+  "id": "10.1111/1756-2171.12383",
+  "title": "Autonomous algorithmic collusion: Q-learning under sequential pricing",
+  "authors": "Timo Klein",
+  "year": 2021,
+  "priority": "important",
+  "kind": "theory",
+  "note": "Q-learners in sequential-move pricing learn supracompetitive Edgeworth-cycle or focal-price outcomes; extends Calvano et al."
+ },
+ {
+  "themes": [
+   "E6"
+  ],
+  "id": "10.1287/mnsc.2022.4623",
+  "title": "Artificial Intelligence: Can Seemingly Collusive Outcomes Be Avoided?",
+  "authors": "Ibrahim Abada; Xavier Lambin",
+  "year": 2023,
+  "priority": "important",
+  "kind": "theory",
+  "note": "Opponent: supracompetitive prices of Q-learning agents come largely from imperfect exploration, not reward-punishment collusion, and can be dissipated by design; contests the reading of Calvano et al."
+ },
+ {
+  "themes": [
+   "E6"
+  ],
+  "id": "10.1287/mksc.2020.1276",
+  "title": "Frontiers: Algorithmic Collusion: Supra-competitive Prices via Independent Algorithms",
+  "authors": "Karsten T. Hansen; Kanishka Misra; Mallesh M. Pai",
+  "year": 2021,
+  "priority": "important",
+  "kind": "theory",
+  "note": "Independent bandit pricing algorithms that ignore rivals reach supracompetitive prices through correlated misspecification; collusion without intent or communication."
+ },
+ {
+  "themes": [
+   "E6"
+  ],
+  "id": "10.1257/mic.20210158",
+  "title": "Competition in Pricing Algorithms",
+  "authors": "Zach Y. Brown; Alexander MacKay",
+  "year": 2023,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Faster repricing technology acts as commitment and raises prices even without collusion; online retail data show heterogeneous pricing frequencies; a competitive (not collusive) route to higher markups."
+ },
+ {
+  "themes": [
+   "E6"
+  ],
+  "id": "arXiv:2612.11150",
+  "title": "Agentic Demand Curves: When Large Language Models Become Consumers",
+  "authors": "Manon Reusens; Sofie Goethals; Nathalie Dens; David Martens",
+  "year": 2026,
+  "priority": "frontier",
+  "kind": "empirical",
+  "note": "Replacing 2,058 survey respondents by LLM agents yields demand curves with higher buy rates and more violations of downward slope; agent buyers do not transmit human preferences faithfully."
+ },
+ {
+  "themes": [
+   "E6"
+  ],
+  "id": "arXiv:2503.06416",
+  "title": "Advancing AI Negotiations: A Large-Scale Autonomous Negotiation Competition",
+  "authors": "Michelle Vaccaro; Michael Caosun; Harang Ju; Sinan Aral; Jared R. Curhan",
+  "year": 2025,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Tournament of thousands of agent-agent negotiations: warmth and dominance strategies matter as for humans, plus AI-specific tactics; evidence on who wins value when agents bargain."
+ },
+ {
+  "themes": [
+   "E6"
+  ],
+  "id": "arXiv:2506.00073",
+  "title": "The Automated but Risky Game: Modeling and Benchmarking LLM-Based Agent-to-Agent Negotiations and Transactions in Consumer Markets",
+  "authors": "Shenzhe Zhu; Jiao Sun; Yi Nian; Tobin South; Alex Pentland; Jiaxin Pei",
+  "year": 2025,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Agent-to-agent consumer negotiations: stronger models extract better deals and agents make costly anomalies (overpaying, exceeding budgets); capability asymmetry becomes a new source of unequal outcomes."
+ },
+ {
+  "themes": [
+   "E6"
+  ],
+  "id": "arXiv:2310.10826",
+  "title": "Mechanism Design for Large Language Models",
+  "authors": "Paul Duetting; Vahab Mirrokni; Renato Paes Leme; Haifeng Xu; Song Zuo",
+  "year": 2023,
+  "priority": "important",
+  "kind": "theory",
+  "note": "Token auction in which advertisers' LLM agents bid to influence a jointly generated output; mechanism design when the good is generated text."
+ },
+ {
+  "themes": [
+   "E6",
+   "E7"
+  ],
+  "id": "10.3386/w32381",
+  "title": "Automated Social Science: Language Models as Scientist and Subjects",
+  "authors": "Benjamin Manning; Kehang Zhu; John J. Horton",
+  "year": 2024,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "LLMs generate and test hypotheses on simulated agents (negotiation, auctions, bail); simulated agents reproduce directions but miss magnitudes, a measured limit of homo silicus."
+ },
+ {
+  "themes": [
+   "E4",
+   "E6"
+  ],
+  "id": "10.1287/mnsc.2024.07027",
+  "title": "Does AI Cheapen Talk? Theory and Evidence from Global Entrepreneurship and Hiring",
+  "authors": "Bo Cowgill; Pablo Hernández-Lagos; Nataliya Langburd Wright",
+  "year": 2026,
+  "priority": "core",
+  "kind": "empirical",
+  "note": "Experiments with 800+ hiring managers and investors: senders' access to ChatGPT lowers screening accuracy by 4-9%; experimental companion to Galdin-Silbert on signalling collapse."
+ },
+ {
+  "themes": [
+   "E4",
+   "E6"
+  ],
+  "id": "10.3386/w30886",
+  "title": "Algorithmic Writing Assistance on Jobseekers' Resumes Increases Hires",
+  "authors": "Emma Wiles; Zanele Munyikwa; John J. Horton",
+  "year": 2023,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Opponent to signalling collapse: field experiment where AI resume help raised hires without lowering employer satisfaction, read as removing noise rather than destroying signal."
+ },
+ {
+  "themes": [
+   "E3"
+  ],
+  "id": "10.2307/1879431",
+  "title": "The Market for \"Lemons\": Quality Uncertainty and the Market Mechanism",
+  "authors": "George A. Akerlof",
+  "year": 1970,
+  "priority": "important",
+  "kind": "theory",
+  "note": "Unobservable quality drives out good goods; the base model for markets flooded with cheap AI content of unknown quality."
+ },
+ {
+  "themes": [
+   "E3"
+  ],
+  "id": "arXiv:2509.13729",
+  "title": "The Economics of Information Pollution in the Age of AI: General Equilibrium, Welfare, and Policy Design",
+  "authors": "Yukun Zhang; Tianyang Zhang",
+  "year": 2025,
+  "priority": "frontier",
+  "kind": "theory",
+  "note": "Models GenAI as a cost shock biased toward low-quality content in a lemons-type equilibrium and derives a Pigouvian tax plus provenance standards; formal but unrefereed."
+ },
+ {
+  "themes": [
+   "E3",
+   "E4"
+  ],
+  "id": "10.1287/mksc.2022.1353",
+  "title": "The Market for Fake Reviews",
+  "authors": "Sherry He; Brett Hollenbeck; Davide Proserpio",
+  "year": 2022,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Documents paid fake-review markets on Amazon: they raise short-run ratings and sales, then quality falls; evidence that cheap signals of quality get manufactured at scale."
+ },
+ {
+  "themes": [
+   "E3",
+   "E7"
+  ],
+  "id": "arXiv:2403.07183",
+  "title": "Monitoring AI-Modified Content at Scale: A Case Study on the Impact of ChatGPT on AI Conference Peer Reviews",
+  "authors": "Weixin Liang; Zachary Izzo; Yaohui Zhang; Haley Lepp; Hancheng Cao; Xuandong Zhao; et al.",
+  "year": 2024,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Distributional estimate that 7-17% of ML-conference review text was substantially LLM-modified, more so near deadlines; measured spread of cheap content into a certification process."
+ },
+ {
+  "themes": [
+   "E3"
+  ],
+  "id": "arXiv:2303.11156",
+  "title": "Can AI-Generated Text be Reliably Detected?",
+  "authors": "Vinu Sankar Sadasivan; Aounon Kumar; Sriram Balasubramanian; Wenxiao Wang; Soheil Feizi",
+  "year": 2023,
+  "priority": "important",
+  "kind": "theory",
+  "note": "As model and human text distributions converge, the best detector's AUROC is bounded via total variation, and paraphrasing defeats watermarks; limits on ex-post provenance."
+ },
+ {
+  "themes": [
+   "E3",
+   "E5"
+  ],
+  "id": "arXiv:2206.04737",
+  "title": "Outsider Oversight: Designing a Third Party Audit Ecosystem for AI Governance",
+  "authors": "Inioluwa Deborah Raji; Peggy Xu; Colleen Honigsberg; Daniel E. Ho",
+  "year": 2022,
+  "priority": "important",
+  "kind": "survey",
+  "note": "Lessons from financial and other audit regimes for third-party AI audit: independence, access, accreditation; institutional design of AI certification intermediaries."
+ },
+ {
+  "themes": [
+   "E3"
+  ],
+  "id": "10.1257/jel.20171452",
+  "title": "Digital Economics",
+  "authors": "Avi Goldfarb; Catherine Tucker",
+  "year": 2019,
+  "priority": "core",
+  "kind": "survey",
+  "note": "Digital technology lowers five costs: search, replication, transport, tracking and verification; verification is the cost that did not fall to zero, which is the frame for 'AI makes doing cheap, not knowing'."
+ },
+ {
+  "themes": [
+   "E3"
+  ],
+  "id": "10.1145/3359552",
+  "title": "Some simple economics of the blockchain",
+  "authors": "Christian Catalini; Joshua S. Gans",
+  "year": 2020,
+  "priority": "important",
+  "kind": "theory",
+  "note": "Separates the cost of verification from the cost of networking; the verification-cost lens that Catalini-Hui-Wu 2026 later apply to AGI."
+ },
+ {
+  "themes": [
+   "E3"
+  ],
+  "id": "10.1287/mnsc.45.12.1613",
+  "title": "Bundling Information Goods: Pricing, Profits, and Efficiency",
+  "authors": "Yannis Bakos; Erik Brynjolfsson",
+  "year": 1999,
+  "priority": "important",
+  "kind": "theory",
+  "note": "With near-zero marginal cost, large bundles (subscriptions) extract surplus by the law of large numbers; the pricing logic of flat-rate AI subscriptions."
+ },
+ {
+  "themes": [
+   "E3"
+  ],
+  "id": "10.1086/720793",
+  "title": "Personalized Pricing and Consumer Welfare",
+  "authors": "Jean-Pierre Dubé; Sanjog Misra",
+  "year": 2023,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Large price experiment at ZipRecruiter with ML-targeted prices: personalised pricing raises profit, harms most consumers but not all; identified evidence on AI-enabled price discrimination."
+ },
+ {
+  "themes": [
+   "E3",
+   "E4"
+  ],
+  "id": "10.1111/j.1756-2171.2011.00155.x",
+  "title": "Competition for attention in the Information (overload) Age",
+  "authors": "Simon P. Anderson; André de Palma",
+  "year": 2012,
+  "priority": "important",
+  "kind": "theory",
+  "note": "Senders compete for a limited attention budget; cheaper messages crowd the channel and lower its value for all, a formal model of abundance under scarce attention."
+ },
+ {
+  "themes": [
+   "E3",
+   "E5"
+  ],
+  "id": "arXiv:2404.13964",
+  "title": "An Economic Solution to Copyright Challenges of Generative AI",
+  "authors": "Jiachen T. Wang; Zhun Deng; Hiroaki Chiba-Okabe; Boaz Barak; Weijie J. Su",
+  "year": 2024,
+  "priority": "important",
+  "kind": "theory",
+  "note": "Shapley-based royalty sharing among copyright owners according to their probabilistic contribution to generated outputs; a concrete compensation mechanism for training data."
+ }
+]

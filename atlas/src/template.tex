@@ -1,0 +1,82 @@
+\documentclass[11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=1in]{geometry}
+\usepackage{microtype}
+\usepackage[round,authoryear]{natbib}
+\usepackage{etoolbox}
+\usepackage{xurl}
+\usepackage[hidelinks]{hyperref}
+\usepackage{enumitem}
+\usepackage[most]{tcolorbox}
+\definecolor{testrule}{RGB}{38,84,124}
+\definecolor{stmet}{RGB}{30,120,60}
+\definecolor{stpart}{RGB}{170,110,0}
+\definecolor{stnot}{RGB}{170,40,40}
+\definecolor{stunt}{RGB}{110,110,110}
+\setlist{itemsep=2pt,topsep=4pt}
+\usepackage{booktabs}
+\usepackage{tabularx}
+
+% Run-in heads for the two parts that follow each entry.
+\newcommand{\aspecthead}[1]{\par\medskip\noindent\textbf{#1}\enspace\ignorespaces}
+\newcommand{\example}{\aspecthead{Example.}}
+\newcounter{testitem}
+\newtcolorbox{testbox}{breakable, enhanced, frame hidden, interior hidden, boxrule=0pt, arc=0pt,
+  left=0pt, right=0pt, top=1pt, bottom=1pt,
+  before skip=6pt, after skip=8pt}
+\newcommand{\tests}[1][the limit giving way]{\par\medskip\noindent\textbf{Tests: what would show #1.}%
+  \begin{testbox}\setcounter{testitem}{0}%
+  \setlist[itemize]{leftmargin=1.4em, labelsep=0.5em, itemsep=4pt, topsep=0pt,
+    label={\stepcounter{testitem}\alph{testitem}.}}}
+\newcommand{\testsdone}{\end{testbox}}
+\newcommand{\testwhy}[1]{\par\smallskip{\small\emph{Evidence:} #1\par}}
+\newcommand{\evidence}{\aspecthead{Research so far.}}
+\newcommand{\group}[1]{\par\medskip\noindent\textsc{#1}\par\nopagebreak}
+% A short reference list closes each part of the text that cites something: every entry
+% (subsection), the opening of each chapter, and the chapter's state of research. The lists
+% are written by tools/chapterbib.py; each \section or \subsection first prints the list of
+% the text before it.
+\newif\ifrefson
+\newcounter{refunit}
+\newcommand{\flushrefs}{\ifrefson\stepcounter{refunit}\csname unitrefs@\arabic{refunit}\endcsname\fi}
+\pretocmd{\section}{\flushrefs}{}{}
+\pretocmd{\subsection}{\flushrefs}{}{}
+\AtEndDocument{\flushrefs}
+\renewcommand{\bibsection}{\par\smallskip\noindent\textit{References}\par\nopagebreak}
+\renewcommand{\bibfont}{\footnotesize}
+\setlength{\bibsep}{1pt plus 0.5pt}
+\InputIfFileExists{refs/unit_refs.tex}{}{}
+% DOIs in the reference lists link to doi.org.
+\makeatletter
+\newcommand{\status}[1]{{\sffamily\scriptsize\bfseries
+  \ifstrequal{#1}{met}{\color{stmet}}{\ifstrequal{#1}{partly met}{\color{stpart}}{\ifstrequal{#1}{not met}{\color{stnot}}{\color{stunt}}}}%
+  \MakeUppercase{#1}}\enspace}
+\newcommand{\limitsource}[1]{\noindent\textsf{\footnotesize Source of the limit: #1.}\par\noindent\ignorespaces}
+\newcommand{\doi}{\begingroup\catcode`\_=12 \catcode`\%=12 \catcode`\#=12 \catcode`\&=12 \doi@}
+\newcommand{\doi@}[1]{\endgroup doi:~\href{https://doi.org/#1}{\nolinkurl{#1}}}
+\makeatother
+
+\title{Someone Has to Check\\[0.4em]\large An Atlas of the Limits of Full Automation by AI}
+\author{Gyorgy Kovacs\\\normalsize\texttt{gyuriofkovacs@gmail.com}\thanks{Draft of 21 December 2026. The atlas was
+researched and drafted with the help of Claude, an AI model made by Anthropic. Anthropic is one of the providers the
+atlas discusses, and its claims and filings were treated with the same scepticism as the others'.}}
+\date{}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+\noindent %%ABSTRACT%%
+\end{abstract}
+
+
+\clearpage
+\setcounter{tocdepth}{1}
+\tableofcontents
+\refsontrue
+\clearpage
+
+%%BODY%%
+\end{document}

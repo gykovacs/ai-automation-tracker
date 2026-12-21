@@ -1,0 +1,846 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Automation Tracker</title>
+<meta name="description" content="Someone Has to Check: why full automation by AI could fall short. An atlas and an evidence tracker: the reasons, the tests that would show each limit giving way, and the research so far.">
+<meta name="claude:search" content="An evidence tracker for an atlas of why full automation by AI could fall short. The centrepiece is a map: the five questions any work must answer are islands, chapters are clusters of hexagons, each hexagon an entry striped by the status of its tests, recoloured by status, source of the limit or weight, regrouped and filtered. Readers can list and filter the entries and all tests, download the atlas as a PDF, and read each entry with its example, tests and the research so far, with author-year citations that open their reference. Warm paper and sea-chart colours, serif headings, light and dark mode.">
+<style>
+:root{color-scheme:light dark;
+--paper:light-dark(#f6f2ea,#0f141d);--paper2:light-dark(#eee7d9,#151c28);--card:light-dark(#fffdf8,#1a2230);
+--ink:light-dark(#1c1f26,#ece8e0);--soft:light-dark(#555a68,#a9aebb);--faint:light-dark(#686d7b,#868d9c);
+--line:light-dark(#ddd4c3,#2a3344);--link:light-dark(#2348a0,#9db8ff);--accent:light-dark(#b23f28,#ff8f70);
+--sea:light-dark(#dce7e9,#0b1823);--grat:light-dark(#cddcdf,#11222f);--c2:light-dark(#c3d5d9,#173243);--c1:light-dark(#adc4ca,#1f4054);
+--shadow:light-dark(#c2d2d6,#050d14);--coast:light-dark(#98b0b8,#3a5b70);--land:light-dark(#fbf8f2,#1c2737);--title:light-dark(#29445a,#bfd4e2);
+--met:light-dark(#c83c23,#e8573a);--pm:light-dark(#e0a030,#d9a335);--nm:light-dark(#3b5fb0,#7090e0);--un:light-dark(#ebe4d6,#273142);--unl:light-dark(#c4b9a2,#475670);
+--s0:light-dark(#257de0,#338ced);--s1:light-dark(#f47230,#e76624);--s2:light-dark(#00b894,#00a888);--s3:light-dark(#f2a600,#d28e05);
+--w0:light-dark(#1d3270,#c8d6ff);--w1:light-dark(#4a6fc0,#7d9be6);--w2:light-dark(#a2b7e4,#3f5a9c);
+--focus:light-dark(#111111,#ffd84a);
+--serif:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua","URW Palladio L",P052,Georgia,serif;
+--sans:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Noto Sans","Liberation Sans",sans-serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:76px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 var(--sans);overflow-x:clip}
+h1,h2,h3,h4{font-family:var(--serif);font-weight:600;line-height:1.12;margin:0;letter-spacing:-.005em}
+a{color:var(--link);text-underline-offset:.18em;text-decoration-thickness:1px}
+button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--focus);outline-offset:2px;border-radius:3px}
+[tabindex="-1"]:focus{outline:none}
+.wrap{max-width:1240px;margin:0 auto;padding-inline:max(4vw,16px)}
+.wrap.wide{max-width:1600px}
+.vh{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.skip{position:absolute;left:8px;top:-60px;background:var(--ink);color:var(--paper);padding:10px 14px;z-index:20;border-radius:6px}.skip:focus{top:8px}
+/* header */
+header.top{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--paper) 88%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header.top .wrap{display:flex;align-items:center;gap:10px 20px;min-height:60px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font:600 16px/1.1 var(--sans);letter-spacing:.01em;margin-right:auto;white-space:nowrap}
+.brand svg{flex:none}
+nav.main{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none}
+nav.main::-webkit-scrollbar{display:none}
+nav.main a{color:var(--soft);text-decoration:none;padding:8px 12px;border-radius:999px;min-height:40px;display:inline-flex;align-items:center;font-size:15px;white-space:nowrap}
+nav.main a:hover{color:var(--ink);background:var(--paper2)}
+nav.main a[aria-current]{color:var(--ink);background:var(--paper2);font-weight:600}
+#theme{border:1px solid var(--line);background:none;border-radius:999px;width:40px;height:40px;display:grid;place-items:center;cursor:pointer;color:var(--soft);flex:none}
+#theme:hover{color:var(--ink)}
+#load{padding:80px 0;color:var(--soft)}
+/* buttons */
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:10px 20px;border-radius:999px;text-decoration:none;font-weight:600;font-size:15.5px;border:1.5px solid var(--ink);color:var(--ink);background:none;cursor:pointer;transition:transform .15s}
+.btn.pri{background:var(--ink);color:var(--paper)}
+.btn:hover{transform:translateY(-1px)}
+/* home */
+.hero{padding-block:clamp(36px,7vw,92px) 36px;display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(28px,5vw,72px);align-items:end}
+.over{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);font-weight:600;margin-bottom:18px}
+.hero h1{font-size:clamp(46px,8.2vw,104px);line-height:.95;letter-spacing:-.025em;font-weight:600}
+.hero .sub{font-family:var(--serif);font-style:italic;font-size:clamp(20px,2.3vw,28px);line-height:1.25;color:var(--soft);margin:18px 0 0;max-width:36ch}
+.byline{margin:22px 0 0;font-size:15px;color:var(--soft)}
+.byline b{color:var(--ink);font-weight:600}
+.lede{font-family:var(--serif);font-size:clamp(18px,1.6vw,21px);line-height:1.55;margin:26px 0 0;max-width:60ch}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.ledger{border-top:2px solid var(--ink);padding-top:16px}
+.ann{background:var(--ink);color:var(--paper);font-size:14.5px}
+.ann .wrap{display:flex;align-items:center;gap:14px;min-height:42px;padding-block:6px}
+.ann a{color:inherit;font-weight:600}
+.ann button{margin-left:auto;background:none;border:0;color:inherit;font-size:20px;line-height:1;cursor:pointer;padding:4px 8px;opacity:.8}
+.ann button:hover,.ann button:focus-visible{opacity:1}
+.help{border:1.5px solid var(--ink);border-radius:18px;padding:clamp(20px,3vw,36px);display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(20px,3vw,44px)}
+.help ul{margin:0;padding-left:1.1em}.help li{margin-bottom:8px}
+.help .cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.help small{display:block;color:var(--soft);margin-top:14px;font-size:13.5px}
+@media (max-width:760px){.help{grid-template-columns:1fr}}
+a.fix{font-size:14px;color:var(--soft);margin-top:10px;display:inline-block}
+.ledger .big{font-family:var(--serif);font-size:clamp(56px,7vw,88px);line-height:.9;font-weight:600;letter-spacing:-.03em}
+.ledger .bigl{font-size:15px;color:var(--soft);margin:8px 0 18px;max-width:36ch}
+.hbar{display:flex;gap:2px;height:22px;border-radius:5px;overflow:hidden}
+.hbar span{display:block;min-width:3px}
+.hnums{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:12px}
+.hnums div{border-left:3px solid var(--c);padding-left:9px}
+.hnums b{display:block;font:600 26px/1 var(--serif)}
+.hnums span{font-size:12.5px;color:var(--soft);line-height:1.3;display:block;margin-top:4px}
+.facts{display:flex;gap:6px 22px;flex-wrap:wrap;margin-top:18px;font-size:14px;color:var(--soft)}
+.facts b{color:var(--ink);font-weight:600}
+.sec{padding-block:clamp(40px,6vw,72px)}
+.sec h2{font-size:clamp(28px,3.4vw,40px);margin-bottom:10px}
+.sec .intro{color:var(--soft);max-width:62ch;margin:0 0 26px;font-size:17px}
+.kick{font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);font-weight:600;margin-bottom:10px}
+.qs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}
+.q{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 18px 16px;text-decoration:none;color:var(--ink);display:flex;flex-direction:column;gap:10px;transition:transform .15s,box-shadow .15s}
+.q:hover{transform:translateY(-2px);box-shadow:0 10px 30px -12px rgba(20,30,50,.3)}
+.q .n{font:600 34px/1 var(--serif);color:var(--accent)}
+.q h3{font-size:19px;line-height:1.2}
+.q .m{font-size:13px;color:var(--soft);margin-top:auto}
+.how{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,44px)}
+.how h3{font-size:22px;margin-bottom:8px}
+.how p{margin:0;color:var(--soft)}
+.how .i{font:600 15px/1 var(--sans);color:var(--accent);margin-bottom:12px;letter-spacing:.08em}
+.dls{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;list-style:none;margin:0;padding:0}
+.dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:16px;align-items:start;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;text-decoration:none;color:var(--ink);height:100%;transition:transform .15s,box-shadow .15s}
+.dl:hover{transform:translateY(-2px);box-shadow:0 10px 30px -12px rgba(20,30,50,.3)}
+.dl .doc{width:44px;height:56px;border-radius:4px 14px 4px 4px;background:var(--paper2);border:1.5px solid var(--ink);display:grid;place-items:end center;font:700 10px/1 var(--sans);padding-bottom:7px;letter-spacing:.06em}
+.dl b{font:600 20px/1.2 var(--serif);display:block}
+.dl span{display:block;font-size:14px;color:var(--soft);margin-top:4px}
+.dl small{display:block;font-size:12.5px;color:var(--faint);margin-top:8px}
+.abs{columns:2 340px;column-gap:44px;font-family:var(--serif);font-size:18px;line-height:1.6}
+.abs p{margin:0 0 14px}
+/* the map */
+.mapsec{background:var(--sea);border-block:1px solid var(--line)}
+.mapsec .head{display:flex;flex-wrap:wrap;gap:14px 28px;align-items:end;justify-content:space-between;padding-top:30px;margin-bottom:16px}
+.mapsec h2{font-size:clamp(26px,3vw,36px)}
+.mapsec .head p{margin:6px 0 0;color:var(--soft);max-width:60ch}
+.ctl{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center}
+fieldset.seg{display:inline-flex;align-items:center;border:1px solid var(--coast);border-radius:999px;padding:3px;background:var(--land);gap:2px;margin:0;min-inline-size:0;flex-wrap:wrap}
+.seg legend{float:left;font-size:13px;color:var(--soft);padding:0 6px 0 10px}
+.seg label{position:relative;display:inline-flex}
+.seg input{position:absolute;opacity:0;inset:0;margin:0;cursor:pointer}
+.seg span{display:inline-flex;align-items:center;min-height:36px;padding:6px 13px;border-radius:999px;font-size:14px;color:var(--soft);cursor:pointer;white-space:nowrap}
+.seg input:checked+span{background:var(--ink);color:var(--paper);font-weight:600}
+.seg input:focus-visible+span{outline:3px solid var(--focus);outline-offset:1px}
+.filters{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:12px}
+.filters select,.filters input[type=search]{min-height:42px;border:1px solid var(--coast);background:var(--land);border-radius:10px;padding:8px 12px;font-size:15px;color:var(--ink)}
+.filters input[type=search]{flex:1 1 220px;max-width:340px}
+.ck{display:inline-flex;align-items:center;gap:8px;font-size:14px;color:var(--soft);min-height:42px;cursor:pointer}
+.ck input{width:19px;height:19px;accent-color:var(--ink);margin:0}
+.filters output{font-size:14px;color:var(--soft);margin-left:auto}
+.fdet summary::before{content:'▸';margin-right:8px;transition:transform .15s;display:inline-block}.fdet[open] summary::before{transform:rotate(90deg)}
+.fdet summary{cursor:pointer;font-size:14px;font-weight:600;min-height:40px;display:inline-flex;align-items:center;margin-top:8px;color:var(--ink)}
+@media (min-width:601px){.fdet summary{display:none}}
+.linkish{background:none;border:0;padding:8px 4px;color:var(--link);text-decoration:underline;cursor:pointer;font-size:14px}
+.mapwrap{position:relative;margin-top:10px}
+.mapsvg svg{display:block;width:100%;height:auto}
+.mapsvg .sea{fill:var(--sea)}.gr{stroke:var(--grat);stroke-width:1;fill:none}
+.mapsvg .c2{fill:var(--c2)}.mapsvg .c1{fill:var(--c1)}.mapsvg .sh{fill:var(--shadow)}.mapsvg .co{fill:var(--coast)}.mapsvg .ld{fill:var(--land)}
+.it{font-family:var(--serif);fill:var(--title);paint-order:stroke;stroke:var(--sea);stroke-width:5px;stroke-linejoin:round}
+.it .num{font-weight:700;fill:var(--accent)}
+.it .ttl{font-style:italic;font-weight:600}
+.it .meta{font-family:var(--sans);font-style:normal;font-size:11px;letter-spacing:.12em;fill:var(--soft);font-weight:600}
+a.itl:hover .ttl,a.itl:focus-visible .ttl{text-decoration:underline}
+a.itl:focus-visible{outline:none}a.itl:focus-visible .it{stroke:var(--focus)}
+.cl{font-family:var(--sans);fill:var(--soft)}
+.cl .num{font-weight:700;fill:var(--ink)}
+a.cll:hover .cl{fill:var(--ink);text-decoration:underline}
+.hx{cursor:pointer;transition:opacity .2s}
+.hx .ho{fill:none;stroke:color-mix(in srgb,var(--ink) 30%,transparent);stroke-width:.8}
+.hx.apart .ho{stroke:var(--soft);stroke-dasharray:2.5 2;stroke-width:1.1}
+.hx rect{stroke:var(--land);stroke-width:1;vector-effect:non-scaling-stroke}
+.hx:hover .ho,.hx.on .ho{stroke:var(--ink);stroke-width:2.4;stroke-dasharray:none}
+.hx:focus{outline:none}.hx:focus-visible .ho{stroke:var(--focus);stroke-width:3.5}
+.hx.dim{opacity:.12}
+.hx.hit .ho{stroke:var(--ink);stroke-width:2;stroke-dasharray:none}
+.dgb circle{fill:var(--land);stroke:var(--ink);stroke-width:.9}.dgb text{fill:var(--ink);font-family:var(--serif);font-weight:700;text-anchor:middle}
+.f-met{fill:var(--met)}.f-pm{fill:var(--pm)}.f-nm{fill:var(--nm)}.f-un{fill:url(#hatch)}
+.f-s0{fill:var(--s0)}.f-s1{fill:var(--s1)}.f-s2{fill:var(--s2)}.f-s3{fill:var(--s3)}
+.f-w0{fill:var(--w0)}.f-w1{fill:var(--w1)}.f-w2{fill:var(--w2)}
+.hb{fill:var(--un)}.hl{fill:var(--unl)}
+.card{position:absolute;z-index:6;left:0;top:0;width:min(340px,calc(100vw - 24px));background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:14px;box-shadow:0 18px 44px -14px rgba(10,20,40,.45);padding:15px 17px 14px;pointer-events:none;opacity:0;visibility:hidden;transform:translateY(4px);transition:opacity .12s,transform .12s,visibility .12s}
+.card.show{opacity:1;visibility:visible;transform:none}
+.card .ck2{font-size:12px;color:var(--soft);margin-bottom:6px;padding-right:20px}
+.card h3{font-size:19px;line-height:1.2;margin-bottom:8px}
+.card p{margin:0 0 12px;font-size:14px;line-height:1.5;color:var(--soft)}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.tag{display:inline-flex;align-items:center;gap:6px;font-size:12px;border:1px solid var(--line);border-radius:999px;padding:3px 9px;color:var(--soft);white-space:nowrap;font-family:var(--sans);font-weight:400;letter-spacing:0}
+.tag i{width:9px;height:9px;border-radius:2px;display:inline-block}
+.card .go{display:none;margin-top:12px;font-weight:600}
+.card .hint{margin-top:10px;font-size:12px;color:var(--faint)}
+.card .x{display:none}
+@media (hover:none){.card{pointer-events:auto}.card .go{display:inline-flex;min-height:40px;align-items:center}.card .hint{display:none}.card .x{display:block;position:absolute;right:4px;top:4px;border:0;background:none;font-size:22px;width:40px;height:40px;color:var(--soft);cursor:pointer}}
+.sbar{display:flex;gap:2px;height:10px;border-radius:3px;overflow:hidden}
+.sbar span{display:block}
+.scount{font-size:12.5px;color:var(--soft);margin-top:5px}
+.legend{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;padding:12px 0 28px;font-size:13.5px;color:var(--soft)}
+.legend .li{display:inline-flex;align-items:center;gap:7px}
+.legend .sep{width:1px;height:22px;background:var(--coast)}
+.legend svg{display:block}
+.c-met{background:var(--met)}.c-pm{background:var(--pm)}.c-nm{background:var(--nm)}.c-un{background:repeating-linear-gradient(45deg,var(--un) 0 3px,var(--unl) 3px 4.5px)}
+/* reading */
+.rd{display:grid;grid-template-columns:250px minmax(0,1fr);gap:56px;padding-block:36px 70px}
+.side{position:sticky;top:76px;align-self:start;max-height:calc(100vh - 92px);overflow:auto;font-size:14px;padding-right:6px}
+.side .pt{font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--faint);font-weight:600;margin:16px 0 4px}
+.side a{display:block;text-decoration:none;color:var(--soft);padding:5px 0 5px 11px;border-left:2px solid var(--line);line-height:1.35}
+.side a:hover{color:var(--ink);border-color:var(--coast)}
+.side a.cur{color:var(--ink);border-color:var(--accent);font-weight:600}
+.side a.sub{padding-left:22px;font-size:13px}
+.art{max-width:780px}
+.art h1{font-size:clamp(34px,4.4vw,52px);margin-bottom:18px;letter-spacing:-.015em}
+.pintro{font-family:var(--serif);font-style:italic;color:var(--soft);font-size:18px;border-left:3px solid var(--accent);padding-left:16px;margin:0 0 22px}
+.pintro p{margin:0}
+.txt{font-family:var(--serif);font-size:18.5px;line-height:1.65}
+.txt p,.txt .p{margin:0 0 15px}
+.txt.lead{font-size:20px}
+.asp{margin-top:54px;padding-top:26px;border-top:1px solid var(--line)}
+.ahead{display:grid;grid-template-columns:auto minmax(0,1fr);gap:16px;align-items:start;margin-bottom:14px}
+.ahead h2{font-size:clamp(24px,2.8vw,32px)}
+.ahead a.self{color:var(--faint);text-decoration:none;font:400 .6em var(--sans);margin-left:8px;vertical-align:.15em}
+.ahead a.self:hover{color:var(--link)}
+.dag{color:var(--accent)}
+.lab{font:600 12.5px/1.3 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin:26px 0 10px}
+.ex{background:var(--paper2);border-radius:12px;padding:16px 22px 4px;margin:20px 0}
+.ex .lab{margin-top:2px}
+.tests{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.tests li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--c,var(--line));border-radius:8px;padding:12px 14px;font-size:15.5px;line-height:1.55}
+.tests .id{font:600 13px/1.6 var(--sans);color:var(--faint);white-space:nowrap}
+.tev{display:block;margin-top:6px;font-size:14px;color:var(--soft)}
+.tev em{color:var(--ink)}
+.st{display:inline-block;font:700 11px/1 var(--sans);text-transform:uppercase;letter-spacing:.05em;padding:4px 7px;margin-right:8px;border-radius:4px;white-space:nowrap;vertical-align:1px;color:light-dark(#fff,#0f141d)}
+.st.met{background:var(--met)}.st.pm{background:var(--pm);color:#1c1f26}.st.nm{background:var(--nm)}
+.st.un{background:none;border:1px dashed var(--faint);color:var(--soft);padding:3px 6px}
+.tnote{font-size:15px;color:var(--soft);margin-top:12px}
+details.rf{margin-top:16px;font-size:14px;color:var(--soft)}
+details.rf summary{cursor:pointer;min-height:40px;display:inline-flex;align-items:center;color:var(--ink);font-weight:600}
+details.rf ol{margin:4px 0 0;padding-left:22px}
+details.rf li{margin-bottom:6px;overflow-wrap:anywhere}
+#popt{overflow-wrap:anywhere}
+.box{background:var(--paper2);border-radius:14px;padding:22px 26px 10px;margin-top:48px}
+.box h2{font-size:24px;margin-bottom:12px}
+.pn{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:56px}
+.pn a{text-decoration:none;border:1px solid var(--line);border-radius:12px;padding:14px 16px;color:var(--ink);background:var(--card)}
+.pn a small{display:block;color:var(--faint);font-size:12px;letter-spacing:.1em;text-transform:uppercase;margin-bottom:4px}
+.pn a.nx{text-align:right;grid-column:2}
+a.ci{text-decoration:none;color:var(--link);border-bottom:1px dotted currentColor}
+table.status{border-collapse:collapse;margin:12px 0;font:14px var(--sans)}
+table.status caption{caption-side:bottom;text-align:left;padding-top:6px;color:var(--soft);font-size:.9em}
+table.status th,table.status td{border-bottom:1px solid var(--line);padding:5px 12px 5px 0;text-align:right}
+table.status th:first-child,table.status td:first-child{text-align:left}
+/* list and tests */
+.pg{padding-block:36px 70px}
+.pg h1{font-size:clamp(34px,4.4vw,52px);margin-bottom:10px}
+.pg .intro{color:var(--soft);max-width:66ch;margin:0 0 22px;font-size:16.5px}
+.pg .filters select,.pg .filters input[type=search]{border-color:var(--line);background:var(--card)}
+.bar{display:inline-flex;gap:4px;flex-wrap:wrap;vertical-align:middle}
+.bar i{display:block;width:8px;height:13px;border-radius:2px}
+.bar i.met{background:var(--met)}.bar i.pm{background:var(--pm)}.bar i.nm{background:var(--nm)}.bar i.un{background:repeating-linear-gradient(45deg,var(--un) 0 3px,var(--unl) 3px 4.5px)}
+.bar i.c{outline:1.5px solid var(--ink);outline-offset:1px}
+.grp{margin-top:30px}
+.grp>h2{font-size:22px;padding-bottom:8px;border-bottom:2px solid var(--ink);display:flex;gap:12px;align-items:baseline}
+.grp>h2 small{font:400 14px var(--sans);color:var(--soft)}
+.rows{list-style:none;margin:0;padding:0}
+.rows li a{display:grid;grid-template-columns:24px minmax(0,1fr) minmax(0,170px) 150px;gap:14px;align-items:center;padding:11px 6px;border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink)}
+.rows li a:hover{background:var(--paper2)}
+.rows .t{font-family:var(--serif);font-size:17px;line-height:1.3}
+.rows .m{font-size:13px;color:var(--soft);line-height:1.35}
+.rows .cnt{display:block;font-size:12px;color:var(--soft);margin-top:4px}
+.tg{margin-top:30px}
+.tg h2{font-size:22px;margin-bottom:6px}
+.tg h3{font:600 17px/1.3 var(--serif);margin:16px 0 8px}
+mark{background:#ffd84a;color:#000;border-radius:2px}
+footer{border-top:1px solid var(--line);padding-block:30px;font-size:14px;color:var(--soft)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-between}
+#pop{position:fixed;z-index:30;max-width:min(460px,calc(100vw - 24px));background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:12px;box-shadow:0 18px 44px -14px rgba(10,20,40,.45);padding:14px 16px;font-size:14px;display:none}
+#pop button{float:right;border:0;background:none;color:var(--soft);font-size:22px;min-width:40px;min-height:40px;margin:-10px -10px 0 0;cursor:pointer}
+@media (max-width:1000px){.qs{grid-template-columns:repeat(2,minmax(0,1fr))}.qs .q:last-child{grid-column:1/-1}.dls{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:900px){.hero{grid-template-columns:minmax(0,1fr)}.rd{grid-template-columns:minmax(0,1fr)}.side{display:none}.how{grid-template-columns:minmax(0,1fr)}.rows li a{grid-template-columns:22px minmax(0,1fr) 104px}.rows .hm{display:none}}
+@media (max-width:600px){
+ .brand .bn{display:none}
+ nav.main a{padding:8px 9px;font-size:14.5px}
+ .qs{grid-template-columns:minmax(0,1fr)}
+ .hnums{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .card{position:fixed;left:12px!important;right:12px;top:auto!important;bottom:12px;width:auto;pointer-events:auto}
+ .card .x{display:block;position:absolute;right:4px;top:4px;border:0;background:none;font-size:22px;width:40px;height:40px;color:var(--soft);cursor:pointer}
+ .card .go{display:inline-flex;min-height:40px;align-items:center}.card .hint{display:none}
+ .seg legend{display:none}
+ .filters output{margin-left:0;width:100%}
+ .tests li{grid-template-columns:minmax(0,1fr);gap:4px}
+ .pn{grid-template-columns:minmax(0,1fr)}.pn a.nx{grid-column:1}
+ .txt{font-size:17.5px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+@media print{header.top,.mapsec,footer{display:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#app">Skip to content</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>
+<clipPath id="hc" clipPathUnits="objectBoundingBox"><polygon points="0.5,0 1,0.25 1,0.75 0.5,1 0,0.75 0,0.25"/></clipPath>
+<pattern id="hatch" width="4.5" height="4.5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect class="hb" width="4.5" height="4.5"/><rect class="hl" width="1.5" height="4.5"/></pattern>
+<pattern id="grat" width="90" height="90" patternUnits="userSpaceOnUse"><path class="gr" d="M90 0H0V90"/></pattern>
+</defs></svg>
+<header class="top"><div class="wrap">
+<a class="brand" href="#home" aria-label="AI Automation Tracker, home"><svg width="26" height="28" viewBox="-13 -14 26 28" aria-hidden="true"><path d="M0-13 11.3-6.5V6.5L0 13-11.3 6.5V-6.5Z" fill="var(--nm)"/><path d="M0-13 11.3-6.5V6.5L0 13Z" fill="var(--met)"/><path d="M0-6 5.2-3V3L0 6-5.2 3V-3Z" fill="var(--paper)"/></svg><span class="bn" id="sitename">AI Automation Tracker</span></a>
+<nav class="main" aria-label="Main"><a href="#home" id="n-home">Home</a><a href="#map" id="n-map">Map</a><a href="#list" id="n-list">Entries</a><a href="#tests" id="n-tests">Tests</a><a href="#introduction" id="n-read">Read</a></nav>
+<button id="theme" type="button" aria-label="Colour theme: automatic"></button>
+</div></header>
+<div class="ann" id="ann" hidden><div class="wrap"><span>This tracker is meant to be improved. Know a study that settles a test, or think a status is wrong?</span> <a href="#help">Help improve it →</a><button type="button" id="annx" aria-label="Hide this notice">×</button></div></div>
+<main id="app" tabindex="-1"><div class="wrap"><p id="load">Loading the atlas…</p></div></main>
+<footer><div class="wrap"><span id="foot">Evidence as it stood in December 2026.</span><span>Built from the atlas’s source text, so the site and the PDF say the same thing. Visits are counted anonymously with GoatCounter, without cookies. <a href="#help">Help improve it</a>.</span></div></footer>
+<div id="pop" role="dialog" aria-label="Reference"><button type="button" id="popx" aria-label="Close">×</button><div id="popt"></div></div>
+<script>
+{
+{ const ann = document.getElementById('ann'), k = 'aat-ann-hidden';
+  try { if (!localStorage.getItem(k)) ann.hidden = false; } catch (e) { ann.hidden = false; }
+  document.getElementById('annx').addEventListener('click', () => { ann.hidden = true; try { localStorage.setItem(k, '1'); } catch (e) {} }); }
+const app = document.getElementById('app');
+const $ = id => document.getElementById(id);
+let D = null, A = [], VIEW = '', EXPORT = null, CLEAN = [];
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c]));
+const plain = h => { const d = document.createElement('div'); d.innerHTML = h; return d.textContent; };
+const P = a => (a || []).map(p => /^<(ul|ol|table)/.test(p) ? `<div class="p">${p}</div>` : `<p>${p}</p>`).join('');
+const cap1 = s => s ? s.charAt(0).toUpperCase() + s.slice(1) : s;
+const ss = (k, d) => { try { const v = sessionStorage.getItem(k); return v == null ? d : v; } catch (e) { return d; } };
+const sset = (k, v) => { try { sessionStorage.setItem(k, v); } catch (e) {} };
+const tid = (c, j, k) => `${c.n}.${j + 1}${'abcdefghijkl'[k]}`;
+
+// ---------- vocabulary
+const STK = ['met', 'partly met', 'not met', 'untested'];
+const SCL = {'met': 'met', 'partly met': 'pm', 'not met': 'nm', 'untested': 'un'};
+const SLAB = {'met': 'met: the limit gives way', 'partly met': 'partly met', 'not met': 'not met: the limit holds', 'untested': 'untested: nothing measures it yet'};
+const stKey = s => STK.includes(s) ? s : 'untested';
+const SRC = ['structural', 'institutional', 'market', 'capability'];
+const SRCV = k => SRC.indexOf(k) >= 0 ? `var(--s${SRC.indexOf(k)})` : 'var(--unl)';
+const WSCALE = [1, .84, .7, .58];
+const wIdx = w => { const k = D.weights.indexOf(w); return k < 0 ? 3 : k; };
+const WV = w => wIdx(w) < 3 ? `var(--w${wIdx(w)})` : 'var(--unl)';
+const count = st => Object.fromEntries(STK.map(s => [s, st.filter(t => t.s === s).length]));
+const stText = st => { const n = count(st); const parts = STK.filter(s => n[s]).map(s => `${n[s]} ${s}`); return parts.length ? parts.join(' · ') : 'no tests'; };
+const partOf = id => D.parts.find(p => p.id === id);
+const chName = c => c.n ? `${c.n}. ${c.title}` : c.kind === 'coda' ? `Coda: ${c.title}` : c.kind === 'note' ? `Author’s note: ${c.title}` : cap1(c.title);
+
+function prep() {
+  A = [];
+  D.chapters.forEach(c => (c.aspects || []).forEach((a, j) => {
+    const st = (a.tests || []).map((t, k) => ({s: stKey((a.status || [])[k]), cap: !!(a.cap || [])[k]}));
+    const t = plain(a.title).replace(/\s*†\s*/g, ' ').trim();
+    A.push({a, c, j, i: A.length, t, st, src: a.source || 'not stated', w: a.weight || 'Counted apart', part: c.part || '',
+      sum: a.summary || '', href: `#${c.slug}/a${j + 1}`, q: (t + ' ' + c.title + ' ' + plain((a.claim || []).join(' '))).toLowerCase()});
+  }));
+}
+
+// ---------- theme
+const TH = ['auto', 'light', 'dark'];
+const thIcon = {auto: '<svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 4a8 8 0 0 1 0 16z" fill="currentColor"/></svg>',
+  light: '<svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="currentColor"/><g stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></g></svg>',
+  dark: '<svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z" fill="currentColor"/></svg>'};
+function setTheme(t) {
+  if (t === 'auto') document.documentElement.removeAttribute('data-theme'); else document.documentElement.dataset.theme = t;
+  $('theme').innerHTML = thIcon[t]; $('theme').setAttribute('aria-label', `Colour theme: ${t === 'auto' ? 'automatic' : t}. Change`);
+  try { localStorage.setItem('theme', t); } catch (e) {}
+}
+{ let t = 'auto'; try { t = localStorage.getItem('theme') || 'auto'; } catch (e) {} setTheme(TH.includes(t) ? t : 'auto');
+  $('theme').addEventListener('click', () => { const cur = document.documentElement.dataset.theme || 'auto'; setTheme(TH[(TH.indexOf(cur) + 1) % 3]); }); }
+
+// ---------- small marks
+function hexD(cx, cy, r) {
+  let d = '';
+  for (let k = 0; k < 6; k++) { const an = Math.PI / 180 * (60 * k - 90); d += (k ? 'L' : 'M') + (cx + r * Math.cos(an)).toFixed(2) + ',' + (cy + r * Math.sin(an)).toFixed(2); }
+  return d + 'Z';
+}
+function hexFill(x, mode, cx, cy, r) {
+  const d = hexD(cx, cy, r);
+  if (mode === 'source') { const k = SRC.indexOf(x.src); return `<path d="${d}" class="${k < 0 ? 'f-un' : 'f-s' + k}"/>`; }
+  if (mode === 'weight') { const k = wIdx(x.w); return `<path d="${d}" class="${k > 2 ? 'f-un' : 'f-w' + k}"/>`; }
+  const n = x.st.length;
+  if (!n) return `<path d="${d}" class="f-un"/>`;
+  const w = Math.sqrt(3) * r; let cum = 0, out = '';
+  for (const s of STK) {
+    const k = x.st.filter(t => t.s === s).length; if (!k) continue;
+    out += `<rect x="${(cx - w / 2 + w * cum / n).toFixed(2)}" y="${(cy - r).toFixed(2)}" width="${(w * k / n).toFixed(2)}" height="${(2 * r).toFixed(2)}" class="f-${SCL[s]}"/>`;
+    cum += k;
+  }
+  return `<g clip-path="url(#hc)">${out}</g>`;
+}
+const vb = r => { const w = Math.sqrt(3) * r; return `${(-w / 2 - 1).toFixed(2)} ${-r - 1} ${(w + 2).toFixed(2)} ${2 * r + 2}`; };
+const glyph = (x, size = 40) => `<svg width="${(size * .88).toFixed(1)}" height="${size}" viewBox="${vb(10)}" aria-hidden="true" class="hx" style="cursor:inherit;flex:none">${hexFill(x, 'status', 0, 0, 10)}<path class="ho" d="${hexD(0, 0, 10)}"/></svg>`;
+const swatch = (cls, size = 16) => `<svg width="${(size * .88).toFixed(1)}" height="${size}" viewBox="${vb(10)}" aria-hidden="true"><path d="${hexD(0, 0, 10)}" class="${cls}" style="stroke:color-mix(in srgb,var(--ink) 30%,transparent);stroke-width:1"/></svg>`;
+const ORD = {'met': 0, 'partly met': 1, 'not met': 2, 'untested': 3};
+const ticks = st => `<span class="bar" aria-hidden="true">${st.slice().sort((p, q) => ORD[p.s] - ORD[q.s] || (q.cap - p.cap)).map(t => `<i class="${SCL[t.s]}${t.cap ? ' c' : ''}"></i>`).join('')}</span>`;
+const sbar = (st, withCount = true) => { const n = count(st);
+  return `<div class="sbar" aria-hidden="true">${STK.filter(s => n[s]).map(s => `<span class="c-${SCL[s]}" style="flex:${n[s]}"></span>`).join('')}</div>${withCount ? `<div class="scount">Tests: ${esc(stText(st))}</div>` : ''}`; };
+const tags = x => `<span class="tag"><i style="background:${SRCV(x.src)}"></i>${esc(cap1(x.src))}</span><span class="tag"><i style="background:${WV(x.w)}"></i>${esc(x.w)}</span>${x.a.dag ? '<span class="tag">† rests partly on present capability</span>' : ''}`;
+
+// ---------- map layout: islands (a question, a source or a weight), clusters (chapters or questions), hexagons (entries)
+function spiral(n) {
+  const dirs = [[1, 0], [1, -1], [0, -1], [-1, 0], [-1, 1], [0, 1]], out = [[0, 0]];
+  for (let k = 1; out.length < n; k++) {
+    const ring = []; let q = -k, r = k;
+    for (let i = 0; i < 6; i++) for (let j = 0; j < k; j++) { ring.push([q, r]); q += dirs[i][0]; r += dirs[i][1]; }
+    const m = Math.min(n - out.length, ring.length);
+    if (m === ring.length) out.push(...ring);
+    else { const used = new Set(); for (let i = 0; i < m; i++) { let x = Math.round(i * ring.length / m) % ring.length; while (used.has(x)) x = (x + 1) % ring.length; used.add(x); out.push(ring[x]); } }
+  }
+  return out.slice(0, n);
+}
+function wrapText(s, max) {
+  const lines = []; let cur = '';
+  for (const w of s.split(/\s+/)) { if (cur && (cur + ' ' + w).length > max) { lines.push(cur); cur = w; } else cur = cur ? cur + ' ' + w : w; }
+  if (cur) lines.push(cur);
+  return lines;
+}
+function islandsFor(group) {
+  if (group === 'part') return D.parts.map(p => ({num: p.id, title: p.title, href: (D.chapters.find(c => c.part === p.id) || {}).slug,
+    clusters: D.chapters.filter(c => c.part === p.id && c.aspects.length).map(c => ({num: String(c.n), label: c.title, href: c.slug, items: A.filter(x => x.c === c)}))}))
+    .filter(I => I.clusters.length);
+  const keys = group === 'source' ? [...SRC, 'not stated'] : D.weights, of = x => group === 'source' ? x.src : x.w;
+  return keys.map(k => ({num: '', title: cap1(k), clusters: D.parts.map(p => ({num: p.id, label: p.title, href: '', items: A.filter(x => of(x) === k && x.part === p.id)})).filter(c => c.items.length)}))
+    .filter(I => I.clusters.length);
+}
+function layoutMap(W, group) {
+  // try several shapes for the islands and keep the most compact map
+  let best = null;
+  for (const tgt of (W >= 760 ? [.9, 1.2, 1.5, 1.9, 2.4, 3.2, 4.5] : [.7, 1, 1.3, 1.8])) { const L = layoutOnce(W, group, tgt); if (!best || L.H < best.H - 1) best = L; }
+  return best;
+}
+function layoutOnce(W, group, tgt) {
+  const big = W >= 760, R = W >= 1100 ? 19 : big ? 17 : 15, hw = Math.sqrt(3) * R;
+  const fsL = big ? 12.5 : 11.5, fsT = big ? 19 : 16, m = big ? 24 : 8, gx = R * 1.5, gy = R * 1.3, gI = R * 3.4, gIy = R * 2.8;
+  const IS = islandsFor(group);
+  for (const I of IS) {
+    for (const C of I.clusters) {
+      const cells = spiral(C.items.length).map(([q, r]) => [hw * (q + r / 2), 1.5 * R * r]);
+      const xs = cells.map(c => c[0]), ys = cells.map(c => c[1]);
+      const x0 = Math.min(...xs) - hw / 2, y0 = Math.min(...ys) - R;
+      C.bw = Math.max(...xs) + hw / 2 - x0; C.bh = Math.max(...ys) + R - y0;
+      C.cells = cells.map(([x, y]) => [x - x0, y - y0]);
+      C.cw = Math.max(C.bw, R * (big ? 7.6 : 7.2));
+      C.lines = wrapText((C.num ? C.num + ' ' : '') + C.label, Math.floor(C.cw / (fsL * .54)));
+      C.h = C.bh + R * .75 + C.lines.length * fsL * 1.25;
+    }
+    let best = null;
+    for (let k = 1; k <= I.clusters.length; k++) {
+      const rows = []; for (let i = 0; i < I.clusters.length; i += k) rows.push(I.clusters.slice(i, i + k));
+      const w = Math.max(...rows.map(r => r.reduce((s, c) => s + c.cw, 0) + gx * (r.length - 1)));
+      const h = rows.reduce((s, r) => s + Math.max(...r.map(c => c.h)), 0) + gy * (rows.length - 1);
+      if (w > W - 2 * m && k > 1) break;
+      const sc = Math.abs(Math.log((w / h) / tgt));
+      if (!best || sc < best.sc) best = {k, rows, w, h, sc};
+    }
+    Object.assign(I, best);
+    const tw = Math.min(W - 2 * m, Math.max(I.w, big ? 260 : 220));
+    I.tlines = wrapText(I.title, Math.floor(tw / (fsT * .5)));
+    I.th = I.tlines.length * fsT * 1.2 + 16 + R * 1.6;
+    const n = I.clusters.reduce((t, c) => t + c.items.length, 0), nt = I.clusters.reduce((t, c) => t + c.items.reduce((u, x) => u + x.st.length, 0), 0);
+    I.meta = `${n} ENTR${n > 1 ? 'IES' : 'Y'} · ${nt} TESTS`;
+    I.W = Math.max(I.w, Math.min(tw, Math.max(Math.max(...I.tlines.map(l => l.length)) * fsT * .52, I.meta.length * 8.4)));
+    I.H = I.th + I.h;
+  }
+  const rows = []; let row = [], rw = 0;
+  for (const I of IS) { if (row.length && rw + gI + I.W > W - 2 * m) { rows.push(row); row = []; rw = 0; } rw += (row.length ? gI : 0) + I.W; row.push(I); }
+  if (row.length) rows.push(row);
+  let y = big ? R * 1.8 : R * 1.2;
+  const hexes = [], land = [], pads = [], labels = [], titles = [];
+  rows.forEach((r, ri) => {
+    const tot = r.reduce((s, I) => s + I.W, 0) + gI * (r.length - 1);
+    let x = (W - tot) / 2, rh = 0;
+    r.forEach((I, ii) => {
+      const dy = big && r.length > 1 ? ((ii + ri) % 2 ? R * 1.6 : 0) : 0;
+      const ix = x, iy = y + dy;
+      titles.push({I, x: ix + I.W / 2, y: iy});
+      let cy = iy + I.th; const centres = [];
+      I.rows.forEach(cr => {
+        const crw = cr.reduce((s, c) => s + c.cw, 0) + gx * (cr.length - 1), crh = Math.max(...cr.map(c => c.h));
+        let cx = ix + (I.W - crw) / 2; const rowC = [];
+        for (const C of cr) {
+          const bx = cx + (C.cw - C.bw) / 2, by = cy;
+          C.items.forEach((it, n) => { const [hx, hy] = C.cells[n]; hexes.push({x: it, cx: bx + hx, cy: by + hy}); land.push([bx + hx, by + hy, R * 1.55]); });
+          const ly = by + C.bh + R * .75 + fsL * .9;
+          labels.push({C, x: cx + C.cw / 2, y: ly});
+          const lw = Math.min(C.cw, Math.max(...C.lines.map(l => l.length)) * fsL * .54);
+          for (let li = 0; li < C.lines.length; li++) for (let px = cx + C.cw / 2 - lw / 2 + R * .5; px <= cx + C.cw / 2 + lw / 2 - R * .5 + .1; px += R * .8) pads.push([px, ly - fsL * .35 + li * fsL * 1.25, R * 1.05]);
+          rowC.push([cx + C.cw / 2, by + C.bh / 2]);
+          cx += C.cw + gx;
+        }
+        centres.push(rowC);
+        cy += crh + gy;
+      });
+      // isthmuses join neighbouring clusters, so each island is one landmass
+      const bridge = (a, b) => { const d = Math.hypot(b[0] - a[0], b[1] - a[1]), n = Math.ceil(d / (R * .8)); for (let i = 1; i < n; i++) pads.push([a[0] + (b[0] - a[0]) * i / n, a[1] + (b[1] - a[1]) * i / n, R * (1.35 - .3 * Math.sin(Math.PI * i / n))]); };
+      centres.forEach((rc, k) => {
+        for (let i = 1; i < rc.length; i++) bridge(rc[i - 1], rc[i]);
+        if (k) { const up = centres[k - 1]; bridge(up[0], rc[0]); if (rc.length > 1 && up.length > 1) bridge(up[up.length - 1], rc[rc.length - 1]);
+          for (let i = 1; i < Math.min(rc.length, up.length); i++) { const q = [up[i - 1], up[i], rc[i - 1], rc[i]], mx = q.reduce((t, c) => t + c[0], 0) / 4, my = q.reduce((t, c) => t + c[1], 0) / 4; const hx2 = Math.abs(up[i][0] - up[i - 1][0]) * .42, hy2 = Math.abs(rc[0][1] - up[0][1]) * .45;
+            for (let gx2 = -hx2; gx2 <= hx2 + .1; gx2 += R * .9) for (let gy2 = -hy2; gy2 <= hy2 + .1; gy2 += R * .9) pads.push([mx + gx2, my + gy2, R * 1.3]); } }
+      });
+      rh = Math.max(rh, dy + I.H);
+      x += I.W + gI;
+    });
+    y += rh + gIy;
+  });
+  return {W, H: y - gIy + R * 2.6, R, fsL, fsT, big, hexes, land: land.concat(pads), labels, titles};
+}
+const circ = (L, d) => L.map(([x, y, r]) => { const rr = (r + d).toFixed(1); return `M${(x - r - d).toFixed(1)},${y.toFixed(1)}a${rr},${rr} 0 1,0 ${(2 * (r + d)).toFixed(1)},0a${rr},${rr} 0 1,0 ${(-2 * (r + d)).toFixed(1)},0Z`; }).join('');
+function renderMap(L, o) {
+  const {R} = L, H = L.H.toFixed(0);
+  let s = `<svg viewBox="0 0 ${L.W} ${H}" width="${L.W}" height="${H}" role="group" aria-label="Map of the ${A.length} entries">`;
+  s += `<g aria-hidden="true"><rect class="sea" width="${L.W}" height="${H}"/><rect width="${L.W}" height="${H}" fill="url(#grat)"/>`;
+  s += `<path class="c2" d="${circ(L.land, R * 2.3 + 1.2)}"/><path class="sea" d="${circ(L.land, R * 2.3)}"/>`;
+  s += `<path class="c1" d="${circ(L.land, R * 1.1 + 1.2)}"/><path class="sea" d="${circ(L.land, R * 1.1)}"/>`;
+  s += `<path class="sh" transform="translate(0 ${(R * .3).toFixed(1)})" d="${circ(L.land, 1)}"/><path class="co" d="${circ(L.land, 1.6)}"/><path class="ld" d="${circ(L.land, 0)}"/></g>`;
+  for (const t of L.titles) {
+    const {I} = t, n = I.clusters.reduce((a, c) => a + c.items.length, 0), nt = I.clusters.reduce((a, c) => a + c.items.reduce((b, x) => b + x.st.length, 0), 0);
+    let tx = `<text class="it" x="${t.x.toFixed(1)}" y="${(t.y + L.fsT).toFixed(1)}" text-anchor="middle" font-size="${L.fsT}">`;
+    I.tlines.forEach((ln, k) => { tx += `<tspan x="${t.x.toFixed(1)}" dy="${k ? L.fsT * 1.2 : 0}">${k === 0 && I.num ? `<tspan class="num">${esc(I.num)}</tspan> ` : ''}<tspan class="ttl">${esc(ln)}</tspan></tspan>`; });
+    tx += `<tspan class="meta" x="${t.x.toFixed(1)}" dy="${L.fsT * .95 + 4}">${n} ENTR${n > 1 ? 'IES' : 'Y'} · ${nt} TESTS</tspan></text>`;
+    s += I.href ? `<a class="itl" href="#${I.href}" aria-label="Part ${esc(I.num)}: ${esc(I.title)}. Read the part">${tx}</a>` : tx;
+  }
+  for (const l of L.labels) {
+    const {C} = l; let tx = `<text class="cl" x="${l.x.toFixed(1)}" y="${l.y.toFixed(1)}" text-anchor="middle" font-size="${L.fsL}">`;
+    C.lines.forEach((ln, k) => { let body = esc(ln); if (k === 0 && C.num) { const sp = ln.indexOf(' '); body = `<tspan class="num">${esc(ln.slice(0, sp))}</tspan>${esc(ln.slice(sp))}`; }
+      tx += `<tspan x="${l.x.toFixed(1)}" dy="${k ? L.fsL * 1.25 : 0}">${body}</tspan>`; });
+    tx += '</text>';
+    s += C.href ? `<a class="cll" href="#${C.href}" tabindex="-1" aria-hidden="true">${tx}</a>` : `<g aria-hidden="true">${tx}</g>`;
+  }
+  for (const h of L.hexes) {
+    const x = h.x, wi = wIdx(x.w), r = R * .93 * (o.size ? WSCALE[wi] : 1);
+    s += `<a class="hx${wi === 3 && o.size ? ' apart' : ''}" href="${x.href}" data-i="${x.i}" aria-label="${esc(x.t)}. Chapter ${esc(chName(x.c))}. Tests: ${esc(stText(x.st))}. ${esc(cap1(x.src))}; ${esc(x.w)}${x.a.dag ? '; rests partly on present capability' : ''}.">`;
+    s += hexFill(x, o.color, h.cx, h.cy, r) + `<path class="ho" d="${hexD(h.cx, h.cy, r)}"/>`;
+    if (x.a.dag) { const br = Math.max(5.5, R * .33), bx = h.cx + r * .66, by = h.cy - r * .66; s += `<g class="dgb" aria-hidden="true"><circle cx="${bx.toFixed(1)}" cy="${by.toFixed(1)}" r="${br.toFixed(1)}"/><text x="${bx.toFixed(1)}" y="${(by + br * .5).toFixed(1)}" font-size="${(br * 1.4).toFixed(1)}">†</text></g>`; }
+    s += '</a>';
+  }
+  return s + '</svg>';
+}
+
+// ---------- the map component, on the front page (compact) and on #map (with grouping and filters)
+const seg = (name, label, opts, val) => `<fieldset class="seg"><legend>${label}</legend>${opts.map(([v, t]) => `<label><input type="radio" name="${name}" value="${v}"${v === val ? ' checked' : ''}><span>${t}</span></label>`).join('')}</fieldset>`;
+function mountMap(host, full) {
+  const o = {color: ss('mcol', 'status'), group: full ? ss('mgrp', 'part') : 'part', size: ss('msize', '1') !== '0', src: '', w: '', s: '', dag: false, q: ''};
+  if (!['status', 'source', 'weight'].includes(o.color)) o.color = 'status';
+  if (!['part', 'source', 'weight'].includes(o.group)) o.group = 'part';
+  const ctl = seg('mcol', 'Colour', [['status', 'Status of tests'], ['source', 'Source of limit'], ['weight', 'Weight']], o.color)
+    + (full ? seg('mgrp', 'Islands', [['part', 'Questions'], ['source', 'Sources'], ['weight', 'Weights']], o.group) : '')
+    + `<label class="ck"><input type="checkbox" id="msize"${o.size ? ' checked' : ''}> Size by weight</label>`;
+  const flt = full ? `<details class="fdet"${innerWidth > 600 ? ' open' : ''}><summary>Highlight and filter</summary><div class="filters" role="search" aria-label="Highlight entries">
+      <input type="search" id="mq" placeholder="Highlight a word, e.g. liability" aria-label="Highlight entries by word">
+      <select id="msrc" aria-label="Source of the limit"><option value="">Any source</option>${[...SRC, 'not stated'].filter(k => A.some(x => x.src === k)).map(k => `<option value="${k}">${cap1(k)}</option>`).join('')}</select>
+      <select id="mw" aria-label="Weight"><option value="">Any weight</option>${D.weights.map(k => `<option>${esc(k)}</option>`).join('')}</select>
+      <select id="mst" aria-label="Status"><option value="">Any status</option>${STK.map(k => `<option value="${k}">A test ${k}</option>`).join('')}</select>
+      <label class="ck"><input type="checkbox" id="mdag"> † only</label>
+      <button type="button" class="linkish" id="mclr" hidden>Clear</button>
+      <output id="mcnt" aria-live="polite"></output></div></details>` : '';
+  host.innerHTML = `<div class="ctl">${ctl}</div>${flt}<div class="mapwrap" id="mwrap"><div class="mapsvg" id="msvg"></div><div class="card" id="mcard" aria-live="polite"></div></div><div class="legend" id="mleg"></div>`;
+  const wrap = $('mwrap'), svgh = $('msvg'), card = $('mcard');
+  let L = null, W = 0, shown = null;
+  const match = x => (!o.src || x.src === o.src) && (!o.w || x.w === o.w) && (!o.s || x.st.some(t => t.s === o.s)) && (!o.dag || x.a.dag) && (!o.q || x.q.includes(o.q));
+  const filtering = () => !!(o.src || o.w || o.s || o.dag || o.q);
+  const apply = () => {
+    const f = filtering(); let n = 0;
+    svgh.querySelectorAll('a.hx').forEach(el => { const ok = match(A[+el.dataset.i]); if (ok) n++; el.classList.toggle('dim', f && !ok); el.classList.toggle('hit', f && ok); });
+    if ($('mcnt')) $('mcnt').textContent = f ? `${n} of ${A.length} entries highlighted` : `${A.length} entries`;
+    if ($('mclr')) $('mclr').hidden = !f;
+  };
+  const legend = () => {
+    let h = '';
+    const b = n => ` <b style="color:var(--ink)">${n}</b>`;
+    if (o.color === 'status') { const n = count(A.flatMap(x => x.st));
+      h += STK.map(s => `<span class="li">${swatch('f-' + SCL[s])}${esc(SLAB[s])}${b(n[s])}</span>`).join('');
+      h += `<span class="sep"></span><span class="li">One hexagon per entry, one stripe per test</span>`; }
+    else if (o.color === 'source') h += [...SRC, 'not stated'].filter(k => A.some(x => x.src === k)).map(k => `<span class="li">${swatch(SRC.includes(k) ? 'f-s' + SRC.indexOf(k) : 'f-un')}${esc(cap1(k))}${b(A.filter(x => x.src === k).length)}</span>`).join('');
+    else h += D.weights.map((k, i) => `<span class="li">${swatch(i < 3 ? 'f-w' + i : 'f-un')}${esc(k)}${b(A.filter(x => x.w === k).length)}</span>`).join('');
+    if (o.size) h += `<span class="sep"></span><span class="li">Size: ${D.weights.map((k, i) => `${swatch('f-un', Math.round(20 * WSCALE[i]))}`).join('')} load-bearing to counted apart</span>`;
+    h += `<span class="sep"></span><span class="li"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true" class="dgb"><circle r="7"/><text y="3.6" font-size="10">†</text></svg>rests partly on present capability</span>`;
+    $('mleg').innerHTML = h;
+  };
+  function hide() { card.classList.remove('show'); shown = null; svgh.querySelectorAll('.hx.on').forEach(e => e.classList.remove('on')); }
+  const draw = () => { W = Math.round(wrap.clientWidth); if (!W) return; const fd = host.querySelector('.fdet'); if (fd && innerWidth > 600) fd.open = true; L = layoutMap(W, o.group); svgh.innerHTML = renderMap(L, o); apply(); legend(); hide(); };
+  const recolour = () => { svgh.innerHTML = renderMap(L, o); apply(); legend(); hide(); };
+  const show = (el, x) => {
+    const p = partOf(x.part);
+    card.innerHTML = `<button type="button" class="x" aria-label="Close">×</button><div class="ck2">${p ? `Part ${p.id} · ` : ''}Chapter ${esc(chName(x.c))}</div><h3>${esc(x.t)}${x.a.dag ? ' <span class="dag">†</span>' : ''}</h3><p>${esc(x.sum)}</p>${sbar(x.st)}<div class="tags">${tags(x)}</div><a class="go" href="${x.href}">Read this entry →</a><div class="hint">Select the hexagon to read the entry</div>`;
+    svgh.querySelectorAll('.hx.on').forEach(e => e.classList.remove('on')); el.classList.add('on');
+    shown = x;
+    if (innerWidth > 600) {
+      const wr = wrap.getBoundingClientRect(), hr = el.getBoundingClientRect(), cw = card.offsetWidth, ch = card.offsetHeight;
+      let left = hr.right - wr.left + 14; if (left + cw > wr.width) left = hr.left - wr.left - cw - 14; if (left < 0) left = Math.max(0, Math.min(wr.width - cw, hr.left - wr.left - cw / 2));
+      let top = hr.top - wr.top - 20; top = Math.max(Math.min(top, innerHeight - wr.top - ch - 12), 72 - wr.top);
+      card.style.left = left + 'px'; card.style.top = top + 'px';
+    }
+    void card.offsetWidth;
+    card.classList.add('show');
+  };
+  const hexOf = e => e.target.closest && e.target.closest('a.hx');
+  svgh.addEventListener('mouseover', e => { const el = hexOf(e); if (el) show(el, A[+el.dataset.i]); });
+  svgh.addEventListener('mouseleave', () => { if (!matchMedia('(hover: none)').matches) hide(); });
+  svgh.addEventListener('focusin', e => { const el = hexOf(e); if (el) show(el, A[+el.dataset.i]); });
+  svgh.addEventListener('focusout', () => { if (!matchMedia('(hover: none)').matches) hide(); });
+  svgh.addEventListener('click', e => { const el = hexOf(e); if (!el) return; const x = A[+el.dataset.i];
+    if (matchMedia('(hover: none)').matches && shown !== x) { e.preventDefault(); show(el, x); } });
+  card.addEventListener('click', e => { if (e.target.closest('.x')) hide(); });
+  host.addEventListener('change', e => {
+    const t = e.target;
+    if (t.name === 'mcol') { o.color = t.value; sset('mcol', o.color); recolour(); }
+    else if (t.name === 'mgrp') { o.group = t.value; sset('mgrp', o.group); draw(); }
+    else if (t.id === 'msize') { o.size = t.checked; sset('msize', o.size ? '1' : '0'); recolour(); }
+    else if (t.id === 'msrc') { o.src = t.value; apply(); } else if (t.id === 'mw') { o.w = t.value; apply(); }
+    else if (t.id === 'mst') { o.s = t.value; apply(); } else if (t.id === 'mdag') { o.dag = t.checked; apply(); }
+  });
+  if ($('mq')) $('mq').addEventListener('input', e => { o.q = e.target.value.trim().toLowerCase(); apply(); });
+  if ($('mclr')) $('mclr').addEventListener('click', () => { o.src = o.w = o.s = o.q = ''; o.dag = false; ['mq', 'msrc', 'mw', 'mst'].forEach(id => { $(id).value = ''; }); $('mdag').checked = false; apply(); });
+  draw();
+  let tm = 0; const ro = new ResizeObserver(() => { if (Math.abs(Math.round(wrap.clientWidth) - W) > 6) { clearTimeout(tm); tm = setTimeout(draw, 90); } });
+  ro.observe(wrap); CLEAN.push(() => ro.disconnect());
+}
+
+// ---------- home
+function homeView() {
+  const ch = D.chapters.filter(c => c.kind === 'chapter'), all = A.flatMap(x => x.st), n = count(all), nt = all.length;
+  const sents = plain((D.abstract || [''])[0]).match(/[^.!?]+[.!?]+(\s|$)/g) || [];
+  const lede = sents.slice(0, 3).join('').trim();
+  const dls = (D.downloads || []).filter(d => d.present);
+  const qs = D.parts.slice(0, 5).map(p => { const xs = A.filter(x => x.part === p.id), st = xs.flatMap(x => x.st), first = ch.find(c => c.part === p.id);
+    return `<a class="q" href="#${first ? first.slug : 'map'}"><span class="n">${p.id}</span><h3>${esc(p.title)}</h3><span class="m">${xs.length} entries · ${st.length} tests</span>${sbar(st, false)}</a>`; }).join('');
+  app.innerHTML = `
+  <div class="wrap"><section class="hero" aria-labelledby="ttl">
+    <div>
+      <div class="over">${esc(D.site || 'AI Automation Tracker')} · an atlas and a tracker</div>
+      <h1 id="ttl">${esc(D.title)}</h1>
+      <p class="sub">${esc(D.subtitle || '')}</p>
+      ${D.author ? `<p class="byline">By <b>${esc(D.author)}</b>${D.email ? ` · <a href="mailto:${esc(D.email)}">${esc(D.email)}</a>` : ''}${D.date ? ` · ${esc(D.date)}` : ''}</p>` : ''}
+      <p class="lede">${esc(lede)}</p>
+      <div class="cta"><a class="btn pri" href="#map">Explore the map</a>${dls[0] ? `<a class="btn" href="${esc(dls[0].file)}">Download the atlas</a>` : ''}<a class="btn" href="#introduction">Start reading</a></div>
+    </div>
+    <div class="ledger">
+      <div class="big">${nt}</div>
+      <div class="bigl">tests that would show a limit giving way, each with its status as research stood in December 2026. A met test counts against the atlas.</div>
+      <div class="hbar" aria-hidden="true">${STK.map(s => `<span class="c-${SCL[s]}" style="flex:${n[s]}"></span>`).join('')}</div>
+      <div class="hnums">${STK.map(s => `<div style="--c:var(--${SCL[s]})"><b>${n[s]}</b><span>${esc(SLAB[s])}</span></div>`).join('')}</div>
+      <div class="facts"><span><b>${A.length}</b> entries</span><span><b>${ch.length}</b> chapters</span><span><b>${Object.keys(D.refs).length}</b> works cited</span></div>
+    </div>
+  </section></div>
+  <section class="mapsec" aria-labelledby="mh"><div class="wrap wide">
+    <div class="head"><div><div class="kick">The map</div><h2 id="mh">Every reason, and where it stands</h2>
+      <p>The five questions any work must answer are islands, chapters are clusters, and each hexagon is one reason, striped by the status of its tests. Point at one to see it; select it to read it.</p></div>
+      <a class="btn" href="#map">Full map with filters</a></div>
+    <div id="homemap"></div></div></section>
+  <div class="wrap">
+  <section class="sec" aria-labelledby="qh"><div class="kick">The argument</div><h2 id="qh">Five questions any work must answer</h2>
+    <p class="intro">Before work can run without people, it must answer all five. Each question is a part of the atlas, and each holds the reasons why the answer may still need a person. Two further parts take the reasons together and draw the consequences.</p>
+    <div class="qs">${qs}</div></section>
+  <section class="sec" style="padding-top:0" aria-label="How the tracker works"><div class="how">
+    <div><div class="i">01</div><h3>Each entry makes one claim</h3><p>Something work needs from people, stated where it bites and where it is small, with one real example.</p></div>
+    <div><div class="i">02</div><h3>Each claim names its tests</h3><p>What would show that the limit falls after all: that AI can do it, or that the law, the market or people stop requiring it. Met always means the limit gives way, so a met test counts against the atlas.</p></div>
+    <div><div class="i">03</div><h3>Each test meets the evidence</h3><p>Where research stood in December 2026, with the strongest counter-evidence and every source cited.</p></div>
+  </div></section>
+  <section class="sec" style="padding-top:0" id="help" aria-labelledby="hh"><div class="help">
+    <div><div class="kick">Help improve the tracker</div><h2 id="hh">Every status is open to challenge</h2>
+      <p class="intro">The atlas is meant to be updated: a status that changes, with the evidence for it, matters more than any argument in it. If you know research that meets a test, or that shows a status is wrong, please send it.</p>
+      <div class="cta">${D.repo ? `<a class="btn pri" href="${esc(D.repo)}/issues/new?title=${encodeURIComponent('Suggestion: ')}">Open an issue on GitHub</a><a class="btn" href="${esc(D.repo)}">Edit the sources</a>` : ''}${D.email ? `<a class="btn" href="mailto:${esc(D.email)}?subject=${encodeURIComponent((D.site || 'AI Automation Tracker') + ': suggestion')}">Email the author</a>` : ''}</div></div>
+    <div><ul>
+      <li><b>A source</b> that meets, or fails, one of the ${nt} tests.</li>
+      <li><b>A status</b> you think is wrong, with the work that shows it.</li>
+      <li><b>An entry</b> the atlas misses: a reason work may still need people.</li>
+      <li><b>A correction</b> of a figure, a citation or a sentence.</li></ul>
+      <small>Sources are used only when read in full; a proxy does not decide a test; and “met” always means the limit gives way, so evidence against the atlas is as welcome as evidence for it. Each entry is one Markdown file, so a change is one small pull request.</small></div>
+  </div></section>
+  ${dls.length ? `<section class="sec" style="padding-top:0" aria-labelledby="dlh"><div class="kick">Download</div><h2 id="dlh">Read the atlas</h2><p class="intro">The whole atlas as one PDF, built from the same source as this site.</p>
+  <ul class="dls">${dls.map(d => `<li><a class="dl" href="${esc(d.file)}"><span class="doc" aria-hidden="true">PDF</span><span><b>${esc(d.name)}</b><span>${esc(d.how)}</span><small>PDF${d.kb ? `, ${(d.kb / 1024).toFixed(1)} MB` : ''}</small></span></a></li>`).join('')}</ul></section>` : ''}
+  <section class="sec" style="padding-top:0" aria-labelledby="abh"><div class="kick">Abstract</div><h2 id="abh" style="margin-bottom:18px">What the atlas argues</h2><div class="abs">${P(D.abstract)}</div>
+  <p style="margin-top:20px"><a href="#introduction">Start with the introduction</a> · <a href="#list">all ${A.length} entries in a list</a> · <a href="#tests">all ${nt} tests</a></p></section>
+  </div>`;
+  mountMap($('homemap'), false);
+}
+
+function mapView() {
+  app.innerHTML = `<section class="mapsec" style="border-top:0;min-height:80vh" aria-labelledby="mh"><div class="wrap wide">
+    <div class="head" style="padding-top:28px"><div><div class="kick">The map</div><h1 id="mh" style="font-size:clamp(32px,4vw,46px)">Map of the ${A.length} entries</h1>
+    <p>Each hexagon is one reason why full automation could fall short; its stripes are its tests. Recolour it, regroup the islands, or highlight what you are looking for. Point at or tab to a hexagon for a summary; select it to read the entry. <a href="#list">The same entries as a list</a>.</p></div></div>
+    <div id="fullmap"></div></div></section>`;
+  mountMap($('fullmap'), true);
+}
+
+// ---------- reading
+function refList(keys) {
+  if (!keys || !keys.length) return '';
+  const li = keys.map(k => { const r = D.refs[k]; if (!r) return ''; const t = esc(r.text); return `<li>${r.url ? `<a href="${esc(r.url)}">${t}</a>` : t}</li>`; }).join('');
+  return `<details class="rf"><summary>References (${keys.length})</summary><ol>${li}</ol></details>`;
+}
+const chip = s => `<span class="st ${SCL[stKey(s)]}">${esc(stKey(s))}</span>`;
+const ev = t => t.includes('<em>Evidence:</em>') ? t.replace(/\s*<em>Evidence:<\/em>/, '<span class="tev"><em>Evidence:</em>') + '</span>' : t;
+const daggerT = t => t.replace(/^†\s*/, '<span class="dag" title="A threshold of present capability: a better model could meet it alone">† </span>');
+function chapterView(c) {
+  const i = D.chapters.indexOf(c), prev = D.chapters[i - 1], next = D.chapters[i + 1], part = partOf(c.part);
+  let side = '', lastP = null;
+  for (const x of D.chapters) {
+    if ((x.part || '') !== lastP) { lastP = x.part || ''; const p = partOf(lastP); if (p) side += `<div class="pt">Part ${p.id}</div>`; else if (x.kind === 'conclusion') side += '<div class="pt">After the parts</div>'; }
+    side += `<a href="#${x.slug}"${x === c ? ' class="cur" aria-current="page"' : ''}>${esc(chName(x))}</a>`;
+    if (x === c) side += A.filter(y => y.c === x).map(y => `<a class="sub" href="${y.href}">${esc(y.t)}${y.a.dag ? ' †' : ''}</a>`).join('');
+  }
+  const asp = A.filter(x => x.c === c).map(x => { const a = x.a, j = x.j;
+    return `<section class="asp" id="a${j + 1}" aria-labelledby="h${j + 1}">
+      <div class="ahead">${glyph(x, 46)}<div><h2 id="h${j + 1}">${esc(x.t)}${a.dag ? ' <span class="dag" title="Rests partly on present capability">†</span>' : ''}<a class="self" href="${x.href}" aria-label="Link to this entry">#</a></h2><div class="tags">${tags(x)}</div></div></div>
+      <div class="txt">${P(a.claim)}</div>
+      ${a.example ? `<div class="ex"><div class="lab">Example</div><div class="txt">${P(a.example)}</div></div>` : ''}
+      ${a.tests && a.tests.length ? `<div class="lab">${esc(plain(a.tests_head || 'Tests: what would show the limit giving way'))}${a.tests_qual ? ` <span style="text-transform:none;letter-spacing:0;font-weight:400;color:var(--soft)">(${a.tests_qual})</span>` : ''}</div>
+        <ul class="tests">${a.tests.map((t, k) => { const s = x.st[k].s; return `<li style="--c:var(--${SCL[s]})"><span class="id">${tid(c, j, k)}</span><span>${chip(s)}${ev(daggerT(t))}</span></li>`; }).join('')}</ul>${a.tests_note ? `<div class="tnote">${P(a.tests_note)}</div>` : ''}` : ''}
+      ${a.evidence ? `<div class="lab">Research so far</div><div class="txt">${P(a.evidence)}</div>` : ''}
+      ${refList(a.refs)}
+      ${D.repo || D.email ? `<a class="fix" href="${D.repo ? `${esc(D.repo)}/issues/new?title=${encodeURIComponent('Entry: ' + x.t)}` : `mailto:${esc(D.email)}?subject=${encodeURIComponent('Entry: ' + x.t)}`}">Suggest a correction or a source for this entry</a>` : ''}
+    </section>`; }).join('');
+  const box = b => b ? `<section class="box"><h2>${esc(b.title)}</h2><div class="txt">${P(b.text)}</div>${refList(b.refs)}</section>` : '';
+  const kick = part ? `Part ${part.id} · ${esc(part.title)}` : c.kind === 'coda' ? 'Coda' : c.kind === 'conclusion' ? 'After the parts' : c.kind === 'note' ? 'Author’s note, outside the argument' : 'Before Part I';
+  app.innerHTML = `<div class="wrap"><div class="rd">
+    <nav class="side" aria-label="Chapters">${side}</nav>
+    <article class="art">
+      <div class="kick">${kick}</div>
+      ${part && part.intro && D.chapters.find(x => x.part === c.part) === c ? `<div class="pintro">${P(part.intro)}</div>` : ''}
+      <h1>${esc(c.n ? `${c.n}. ${c.title}` : cap1(c.title))}</h1>
+      <div class="txt lead">${P(c.intro)}</div>${refList(c.intro_refs)}
+      ${asp}
+      ${box(c.stands)}${(c.other || []).map(box).join('')}${box(c.research)}
+      <nav class="pn" aria-label="Previous and next">${prev ? `<a href="#${prev.slug}"><small>Previous</small>${esc(chName(prev))}</a>` : ''}${next ? `<a class="nx" href="#${next.slug}"><small>Next</small>${esc(chName(next))}</a>` : ''}</nav>
+    </article></div></div>`;
+}
+
+// ---------- list of entries
+const GROUPS = {part: 'Question', source: 'Source of the limit', weight: 'Weight'};
+function groupsOf(g) {
+  if (g === 'source') return [...SRC, 'not stated'].map(k => ({id: k, label: cap1(k), of: x => x.src}));
+  if (g === 'weight') return D.weights.map(k => ({id: k, label: k, of: x => x.w}));
+  return D.parts.map(p => ({id: p.id, label: `${p.id}. ${p.title}`, of: x => x.part}));
+}
+function listView() {
+  const g0 = GROUPS[ss('lg', 'part')] ? ss('lg', 'part') : 'part';
+  app.innerHTML = `<div class="wrap"><section class="pg">
+    <div class="kick">Entries</div><h1>All ${A.length} entries</h1>
+    <p class="intro">Every reason in one list, grouped as you choose, with its chapter, the source of its limit, its weight in the argument and one mark per test. A mark with a dark ring is a capability test (†).</p>
+    <div class="filters">
+      <input id="lq" type="search" placeholder="Search titles and claims, e.g. attention" aria-label="Search the entries">
+      <select id="lg" aria-label="Group by">${Object.keys(GROUPS).map(k => `<option value="${k}"${k === g0 ? ' selected' : ''}>Group by ${GROUPS[k].toLowerCase()}</option>`).join('')}</select>
+      <select id="ls" aria-label="Status"><option value="">Any status</option>${STK.map(s => `<option value="${s}"${s === ss('ls', '') ? ' selected' : ''}>A test ${s}</option>`).join('')}</select>
+      <select id="lo" aria-label="Order"><option value="essay">As in the atlas</option><option value="nm"${ss('lo', '') === 'nm' ? ' selected' : ''}>Most tests not met first</option><option value="met"${ss('lo', '') === 'met' ? ' selected' : ''}>Most tests met first</option></select>
+      <label class="ck"><input id="lc" type="checkbox"${ss('lc', '') === '1' ? ' checked' : ''}> capability tests only</label>
+      <output id="lcnt" aria-live="polite"></output>
+    </div><div id="alist"></div></section></div>`;
+  const lq = $('lq'), lg = $('lg'), ls = $('ls'), lo = $('lo'), lc = $('lc');
+  lq.value = ss('lqv', '');
+  const draw = () => {
+    sset('lqv', lq.value); sset('lg', lg.value); sset('ls', ls.value); sset('lo', lo.value); sset('lc', lc.checked ? '1' : '');
+    const w = lq.value.trim().toLowerCase();
+    const rows = A.map(x => ({x, st: lc.checked ? x.st.filter(t => t.cap) : x.st}))
+      .filter(r => (!lc.checked || r.st.length) && (!ls.value || r.st.some(t => t.s === ls.value)) && (!w || r.x.q.includes(w)));
+    const k = s => r => r.st.filter(t => t.s === s).length;
+    let h = '';
+    for (const g of groupsOf(lg.value)) {
+      const rs = rows.filter(r => g.of(r.x) === g.id); if (!rs.length) continue;
+      if (lo.value !== 'essay') { const f = k(lo.value === 'nm' ? 'not met' : 'met'); rs.sort((p, q) => f(q) - f(p) || p.x.i - q.x.i); }
+      h += `<div class="grp"><h2>${esc(g.label)}<small>${rs.length}</small></h2><ul class="rows">` + rs.map(({x, st}) => `<li><a href="${x.href}">${glyph(x, 26)}<span><span class="t">${esc(x.t)}${x.a.dag ? ' <span class="dag">†</span>' : ''}</span><span class="m" style="display:block">${esc(chName(x.c))}</span></span><span class="m hm">${esc(cap1(x.src))}<br>${esc(x.w)}</span><span>${ticks(st)}<span class="cnt">${esc(stText(st))}</span></span></a></li>`).join('') + '</ul></div>';
+    }
+    $('alist').innerHTML = h || '<p>No entry matches.</p>';
+    $('lcnt').textContent = `${rows.length} of ${A.length} entries`;
+  };
+  lq.addEventListener('input', draw); [lg, ls, lo, lc].forEach(el => el.addEventListener('change', draw)); draw();
+  EXPORT = () => A.map(x => ({Entry: x.t, Chapter: chName(x.c), Part: x.part, Source: x.src, Weight: x.w, Tests: stText(x.st), Summary: x.sum}));
+}
+
+// ---------- all tests
+function testsView() {
+  const rows = [];
+  A.forEach(x => (x.a.tests || []).forEach((t, k) => rows.push({x, id: tid(x.c, x.j, k), t, st: x.st[k].s, s: plain(t).toLowerCase()})));
+  app.innerHTML = `<div class="wrap"><section class="pg">
+    <div class="kick">Tests</div><h1>All ${rows.length} tests</h1>
+    <p class="intro">Every entry names what would show that its limit falls: that AI can do what the entry says it cannot, or that the law, the market or people stop requiring it. Together they are a list of things to watch. Each carries its status as of December 2026 (met, partly met, not met, or untested: nothing measures it yet) and links back to its entry.</p>
+    <div class="filters">
+      <input id="q" type="search" placeholder="Search the tests, e.g. calibration, liability, price" aria-label="Search the tests">
+      <select id="pf" aria-label="Part"><option value="">All parts</option>${D.parts.filter(p => A.some(x => x.part === p.id)).map(p => `<option value="${p.id}">Part ${p.id}. ${esc(p.title)}</option>`).join('')}</select>
+      <select id="sf" aria-label="Status"><option value="">All statuses</option>${STK.map(s => `<option value="${s}">${s} (${rows.filter(r => r.st === s).length})</option>`).join('')}</select>
+      <output id="cnt" aria-live="polite"></output>
+    </div><div id="list"></div></section></div>`;
+  const q = $('q'), pf = $('pf'), sf = $('sf');
+  q.value = ss('tq', ''); pf.value = ss('tp', ''); sf.value = ss('ts', '');
+  const draw = () => {
+    const w = q.value.trim().toLowerCase(), p = pf.value, sv = sf.value;
+    sset('tq', q.value); sset('tp', p); sset('ts', sv);
+    const hit = rows.filter(r => (!p || r.x.part === p) && (!sv || r.st === sv) && (!w || r.s.includes(w) || r.x.t.toLowerCase().includes(w)));
+    $('cnt').textContent = `${hit.length} of ${rows.length} tests`;
+    let html = '', lc = null, la = null;
+    const hl = t => w ? t.replace(new RegExp(`(${w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')})(?![^<]*>)`, 'gi'), '<mark>$1</mark>') : t;
+    for (const r of hit) {
+      if (r.x.c !== lc) { if (lc) html += '</ul></div>'; html += `<div class="tg"><h2>${esc(chName(r.x.c))}</h2>`; lc = r.x.c; la = null; }
+      if (r.x !== la) { if (la) html += '</ul>'; html += `<h3><a href="${r.x.href}">${esc(r.x.t)}</a></h3><ul class="tests">`; la = r.x; }
+      html += `<li style="--c:var(--${SCL[r.st]})"><span class="id">${r.id}</span><span>${chip(r.st)}${ev(daggerT(hl(r.t)))}</span></li>`;
+    }
+    if (lc) html += '</ul></div>';
+    $('list').innerHTML = html || '<p>No test matches.</p>';
+  };
+  q.addEventListener('input', draw); pf.addEventListener('change', draw); sf.addEventListener('change', draw); draw();
+  EXPORT = () => rows.map(r => ({Test: r.id, Chapter: chName(r.x.c), Entry: r.x.t, Status: r.st, 'What would show the limit falls': plain(r.t)}));
+}
+addEventListener('claude:export', e => { if (EXPORT && e.detail && e.detail.setRows) e.detail.setRows(VIEW === 'tests' ? '#list' : '#alist', EXPORT()); });
+
+// ---------- routing: #home, #map, #list, #tests, #<chapter slug>, #<chapter slug>/a<N> (entry N of the chapter)
+// Visit counting (GoatCounter, no cookies; it skips localhost). Each view and entry counts as a page, PDF downloads as events.
+let GC_LAST = '';
+function gcCount(path, title, event, tries = 0) {
+  const g = window.goatcounter;
+  if (g && g.count) { g.count({path, title, event: !!event}); return; }
+  if (tries < 20) setTimeout(() => gcCount(path, title, event, tries + 1), 500);
+}
+
+function route() {
+  if (!D) return;
+  let h = decodeURIComponent(location.hash.slice(1)) || 'home';
+  if (h === 'grid' || h === 'network') { history.replaceState(null, '', '#map'); h = 'map'; }
+  const [slug, sub] = h.split('/'), c = D.chapters.find(x => x.slug === slug);
+  const key = c ? 'ch:' + slug : (['map', 'list', 'tests'].includes(h) ? h : 'home');
+  pop.style.display = 'none';
+  if (key !== VIEW) {
+    CLEAN.forEach(f => f()); CLEAN = []; EXPORT = null; VIEW = key;
+    document.querySelectorAll('nav.main a').forEach(a => a.removeAttribute('aria-current'));
+    $({home: 'n-home', map: 'n-map', list: 'n-list', tests: 'n-tests'}[key] || 'n-read').setAttribute('aria-current', 'page');
+    if (c) chapterView(c); else ({home: homeView, map: mapView, list: listView, tests: testsView}[key])();
+    document.title = c ? `${chName(c)} · ${D.site}` : key === 'home' ? `${D.site}: ${D.title}` : `${{map: 'Map', list: 'Entries', tests: 'Tests'}[key]} · ${D.site}`;
+    const cur = document.querySelector('.side a.cur'); if (cur) { const sd = cur.closest('.side'); sd.scrollTop = cur.offsetTop - sd.clientHeight / 3; }
+  }
+  if (c) document.querySelectorAll('.side a.sub').forEach(a => a.classList.toggle('cur', a.getAttribute('href') === '#' + h));
+  const el = sub && document.getElementById(sub);
+  const hp = h === 'help' && document.getElementById('help');
+  if (el) { el.scrollIntoView(); el.setAttribute('tabindex', '-1'); el.focus({preventScroll: true}); }
+  else if (hp) hp.scrollIntoView();
+  else scrollTo(0, 0);
+  const gp = location.pathname + (h === 'home' ? '' : '#' + h);
+  if (gp !== GC_LAST) { GC_LAST = gp; gcCount(gp, document.title); }
+}
+
+async function load() {
+  const r = await fetch('atlas.json');
+  if (!r.ok) throw new Error(r.status + ' ' + r.statusText);
+  D = await r.json();
+  D.site = D.site || 'AI Automation Tracker';
+  $('sitename').textContent = D.site;
+  $('foot').textContent = `${D.author ? D.author + ' · ' : ''}${D.date ? 'Draft of ' + D.date + '. ' : ''}Evidence as it stood in December 2026.`;
+  prep();
+  route();
+}
+
+const pop = $('pop'), popt = $('popt');
+document.addEventListener('click', e => {
+  const pdf = e.target.closest('a[href$=".pdf"]');
+  if (pdf) gcCount('download: ' + pdf.getAttribute('href').split('/').pop(), 'PDF download', true);
+  const ci = e.target.closest('a.ci');
+  if (ci) {
+    e.preventDefault();
+    popt.innerHTML = ci.dataset.k.split(',').map(k => D.refs[k]).filter(Boolean).map(r => `<p style="margin:0 0 8px">${esc(r.text)}${r.url ? ` <a href="${esc(r.url)}">Open</a>` : ''}</p>`).join('');
+    pop.style.display = 'block';
+    const b = ci.getBoundingClientRect(), ph = pop.offsetHeight, pw = pop.offsetWidth;
+    pop.style.left = Math.max(12, Math.min(b.left, innerWidth - pw - 12)) + 'px';
+    pop.style.top = (b.bottom + 8 + ph < innerHeight ? b.bottom + 8 : Math.max(12, b.top - ph - 8)) + 'px';
+    return;
+  }
+  if (!pop.contains(e.target)) pop.style.display = 'none';
+});
+$('popx').addEventListener('click', () => { pop.style.display = 'none'; });
+addEventListener('keydown', e => { if (e.key === 'Escape') { pop.style.display = 'none'; const c = $('mcard'); if (c) c.classList.remove('show'); } });
+addEventListener('scroll', () => { pop.style.display = 'none'; }, {passive: true});
+addEventListener('hashchange', route);
+load().catch(err => { app.innerHTML = `<div class="wrap"><p id="load">The atlas data could not be loaded: ${esc(err.message)}</p></div>`; });
+}
+</script>
+<script data-goatcounter="https://gykovacs.goatcounter.com/count" data-goatcounter-settings='{"no_onload": true}' async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>

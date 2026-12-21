@@ -1,0 +1,480 @@
+[
+ {
+  "theme": "E10",
+  "id": "arXiv:2612.05032",
+  "title": "The Price of Generality in Time Series Foundation Models: GRAIN for Yearly Forecasting",
+  "authors": "Xueying Long; Che-Yu Wu; Angus Dempster; Daniel F. Schmidt; Christoph Bergmeir",
+  "year": 2026,
+  "priority": "core",
+  "kind": "theory",
+  "note": "Uses the phrase 'price of generality' and defines it as excess risk of a corpus-prior (empirical-Bayes) rule on a target domain, with a James-Stein argument and a yearly-forecasting test; closest pre-emption of the thesis name and of the statistical core of point 2."
+ },
+ {
+  "theme": "E10",
+  "id": "arXiv:2609.34458",
+  "title": "Understanding Generalization Requires Universal Induction",
+  "authors": "Aram Ebtekar; Marcus Hutter; Danica J. Sutherland",
+  "year": 2026,
+  "priority": "core",
+  "kind": "theory",
+  "note": "NFL also binds meta-learning; relativised Solomonoff induction shows a learner can outpredict only by the information its code carries about the data, the learning-theory core of 'the local part is irreducible'."
+ },
+ {
+  "theme": "E10",
+  "id": "arXiv:2608.16438",
+  "title": "The Value of a Prompt: An LLM-Relative Kolmogorov-Complexity Approach",
+  "authors": "Rafael Pass",
+  "year": 2026,
+  "priority": "core",
+  "kind": "theory",
+  "note": "Defines the value of a prompt as LLM-relative Levin-Kolmogorov mutual information (b bits = 2^b cheaper to obtain), explicitly as the economic value of human inputs to an LLM: close to point 2's 'local part costs its description length'.",
+  "themes": [
+   "E10",
+   "E3"
+  ]
+ },
+ {
+  "theme": "E10",
+  "id": "10.1016/j.ijforecast.2021.03.004",
+  "title": "Principles and algorithms for forecasting groups of time series: Locality and globality",
+  "authors": "Pablo Montero-Manso; Rob J. Hyndman",
+  "year": 2021,
+  "priority": "core",
+  "kind": "theory",
+  "note": "Proves that global (pooled) and local forecasting models have equal expressive power and gives complexity-based generalisation bounds for the trade-off; the forecasting-literature version of shared vs local structure."
+ },
+ {
+  "theme": "E10",
+  "id": "arXiv:2002.04747",
+  "title": "On the Value of Target Data in Transfer Learning",
+  "authors": "Steve Hanneke; Samory Kpotufe",
+  "year": 2020,
+  "priority": "core",
+  "kind": "theory",
+  "note": "Minimax rates in both source and target sample size via 'transfer exponents': the formal value of local (target) data given abundant global (source) data."
+ },
+ {
+  "theme": "E10",
+  "id": "arXiv:2102.01293",
+  "title": "Scaling Laws for Transfer",
+  "authors": "Danny Hernandez; Jared Kaplan; Tom Henighan; Sam McCandlish",
+  "year": 2021,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Measures 'effective data transferred' from pre-training as a power law in model size and fine-tuning data: a direct unit for how much local data a general model substitutes for."
+ },
+ {
+  "theme": "E10",
+  "id": "10.1007/s10994-009-5152-4",
+  "title": "A theory of learning from different domains",
+  "authors": "Shai Ben-David; John Blitzer; Koby Crammer; Alex Kulesza; Fernando Pereira; Jennifer Wortman Vaughan",
+  "year": 2010,
+  "priority": "important",
+  "kind": "theory",
+  "note": "Domain-adaptation bound: target error <= source error + divergence + lambda, where lambda (joint optimal error) is the part no amount of source data removes."
+ },
+ {
+  "theme": "E10",
+  "id": "10.1613/jair.731",
+  "title": "A Model of Inductive Bias Learning",
+  "authors": "J. Baxter",
+  "year": 2000,
+  "priority": "important",
+  "kind": "theory",
+  "note": "Learning a shared inductive bias from many tasks reduces per-task sample complexity, but only for the shared part of the task environment; formal ancestor of the shared/local split."
+ },
+ {
+  "theme": "E10",
+  "id": "arXiv:1311.2838",
+  "title": "A PAC-Bayesian bound for Lifelong Learning",
+  "authors": "Anastasia Pentina; Christoph H. Lampert",
+  "year": 2013,
+  "priority": "important",
+  "kind": "theory",
+  "note": "PAC-Bayes lifelong-learning bound where the per-task cost is KL(Q||P) to a learned prior, i.e. the local part priced in bits relative to the global prior."
+ },
+ {
+  "theme": "E10",
+  "id": "arXiv:1711.01244",
+  "title": "Meta-Learning by Adjusting Priors Based on Extended PAC-Bayes Theory",
+  "authors": "Ron Amit; Ron Meir",
+  "year": 2017,
+  "priority": "frontier",
+  "kind": "theory",
+  "note": "Meta-learning PAC-Bayes bound with a learned hyper-prior; gives the per-task KL term that point 2 would interpret economically."
+ },
+ {
+  "theme": "E10",
+  "id": "arXiv:2006.11650",
+  "title": "On the Theory of Transfer Learning: The Importance of Task Diversity",
+  "authors": "Nilesh Tripuraneni; Michael I. Jordan; Chi Jin",
+  "year": 2020,
+  "priority": "important",
+  "kind": "theory",
+  "note": "Transfer bound with a shared representation plus task-specific head: target risk ~ (representation complexity)/(N tasks * n) + (head complexity)/n_target, separating global and local costs."
+ },
+ {
+  "theme": "E10",
+  "id": "arXiv:1505.06279",
+  "title": "The Benefit of Multitask Representation Learning",
+  "authors": "Andreas Maurer; Massimiliano Pontil; Bernardino Romera-Paredes",
+  "year": 2015,
+  "priority": "frontier",
+  "kind": "theory",
+  "note": "Multitask representation learning bound separating shared-representation cost (amortised over tasks) from task-specific cost."
+ },
+ {
+  "theme": "E10",
+  "id": "10.1109/18.720554",
+  "title": "The minimum description length principle in coding and modeling",
+  "authors": "A. Barron; J. Rissanen;  Bin Yu",
+  "year": 1998,
+  "priority": "important",
+  "kind": "theory",
+  "note": "MDL survey: description length as the code-length cost of a model given data; the technical basis for pricing the local part in bits."
+ },
+ {
+  "theme": "E10",
+  "id": "arXiv:2303.13506",
+  "title": "The Quantization Model of Neural Scaling",
+  "authors": "Eric J. Michaud; Ziming Liu; Uzay Girit; Max Tegmark",
+  "year": 2023,
+  "priority": "frontier",
+  "kind": "theory",
+  "note": "Scaling arises from learning discrete 'quanta' in order of frequency; rare quanta (the long tail) are learned last, a mechanistic picture of why rare local structure resists general scaling."
+ },
+ {
+  "theme": "E10",
+  "id": "10.1111/1756-2171.12453",
+  "title": "Data‐enabled learning, network effects, and competitive advantage",
+  "authors": "Andrei Hagiu; Julian Wright",
+  "year": 2023,
+  "priority": "important",
+  "kind": "theory",
+  "note": "Data-enabled learning: when customer data improve the product, competitive advantage depends on how fast learning saturates and on whether it is firm-specific or transferable.",
+  "themes": [
+   "E10",
+   "E3"
+  ]
+ },
+ {
+  "theme": "E10",
+  "id": "10.1257/pandp.20191000",
+  "title": "The Impact of Big Data on Firm Performance: An Empirical Investigation",
+  "authors": "Patrick Bajari; Victor Chernozhukov; Ali Hortaçsu; Junichi Suzuki",
+  "year": 2019,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Amazon forecasting: accuracy improves with longer history per product (local data) but not with more products (global breadth), a rare direct measurement of local vs global data returns.",
+  "themes": [
+   "E10",
+   "E3"
+  ]
+ },
+ {
+  "theme": "E10",
+  "id": "10.1257/pandp.20181019",
+  "title": "What Can Machines Learn and What Does It Mean for Occupations and the Economy?",
+  "authors": "Erik Brynjolfsson; Tom Mitchell; Daniel Rock",
+  "year": 2018,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Suitability-for-ML rubric lists clear feedback, well-defined goals and tolerance of error as automation criteria: point 1's verifiability argument as a task-level rubric.",
+  "themes": [
+   "E10",
+   "E2"
+  ]
+ },
+ {
+  "theme": "E10",
+  "id": "10.3386/w20485",
+  "title": "Polanyi's Paradox and the Shape of Employment Growth",
+  "authors": "David Autor",
+  "year": 2014,
+  "priority": "important",
+  "kind": "theory",
+  "note": "Polanyi's paradox: tasks whose rules are tacit resist codification; the human-capital ancestor of 'local knowledge not in the problem statement'.",
+  "themes": [
+   "E10",
+   "E2"
+  ]
+ },
+ {
+  "theme": "E10",
+  "id": "arXiv:2308.04399",
+  "title": "Fine-Tuning Games: Bargaining and Adaptation for General-Purpose Models",
+  "authors": "Benjamin Laufer; Jon Kleinberg; Hoda Heidari",
+  "year": 2023,
+  "priority": "important",
+  "kind": "theory",
+  "note": "Generalist and domain specialist bargain over who invests in adapting a general-purpose model; value capture by the holder of domain-specific adaptation.",
+  "themes": [
+   "E10",
+   "E3"
+  ]
+ },
+ {
+  "theme": "E10",
+  "id": "arXiv:2510.15200",
+  "title": "The Economics of AI Foundation Models: Openness, Competition, and Governance",
+  "authors": "Fasheng Xu; Xiaoyu Wang; Wei Chen; Karen Xie",
+  "year": 2025,
+  "priority": "frontier",
+  "kind": "theory",
+  "note": "Foundation-model openness game where usage builds model-specific experience lowering adaptation cost (data flywheel); local adaptation is the competitive lever.",
+  "themes": [
+   "E10",
+   "E3"
+  ]
+ },
+ {
+  "theme": "E10",
+  "id": "arXiv:2603.12630",
+  "title": "The Economics of AI Supply Chain Regulation",
+  "authors": "Sihan Qian; Amit Mehra; Dengpan Liu",
+  "year": 2026,
+  "priority": "frontier",
+  "kind": "theory",
+  "note": "Downstream firms fine-tune a provider's model with proprietary data; models how proprietary-data contributions and inference fees split value.",
+  "themes": [
+   "E10",
+   "E3",
+   "E5"
+  ]
+ },
+ {
+  "theme": "E10",
+  "id": "arXiv:2408.16443",
+  "title": "The Turing Valley: How AI Capabilities Shape Labor Income",
+  "authors": "Enrique Ide; Eduard Talamàs",
+  "year": 2024,
+  "priority": "important",
+  "kind": "theory",
+  "note": "AI better than humans in some knowledge dimensions and worse in others; labour income depends on that split and on communication, an economic model of partial generality.",
+  "themes": [
+   "E10",
+   "E2",
+   "E3"
+  ]
+ },
+ {
+  "theme": "E10",
+  "id": "arXiv:2001.08361",
+  "title": "Scaling Laws for Neural Language Models",
+  "authors": "Jared Kaplan; Sam McCandlish; Tom Henighan; Tom B. Brown; Benjamin Chess; Rewon Child; et al.",
+  "year": 2020,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Opponent: smooth power-law gains from scale suggest general models keep absorbing structure without task-specific data."
+ },
+ {
+  "theme": "E10",
+  "id": "arXiv:2108.07258",
+  "title": "On the Opportunities and Risks of Foundation Models",
+  "authors": "Rishi Bommasani; Drew A. Hudson; Ehsan Adeli; Russ Altman; Simran Arora; Sydney von Arx; et al.",
+  "year": 2021,
+  "priority": "important",
+  "kind": "survey",
+  "note": "Opponent/framing: foundation models as general bases adapted downstream; discusses homogenisation and adaptation costs."
+ },
+ {
+  "theme": "E10",
+  "id": "arXiv:2511.08667",
+  "title": "TabPFN-2.5: Advancing the State of the Art in Tabular Foundation Models",
+  "authors": "Léo Grinsztajn; Klemens Flöge; Oscar Key; Felix Birkel; Philipp Jund; Brendan Roof; et al.",
+  "year": 2025,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Opponent: tabular foundation model reported to beat tuned tree ensembles on TabArena in a forward pass (developer-reported, up to 100k rows)."
+ },
+ {
+  "theme": "E10",
+  "id": "arXiv:2506.16791",
+  "title": "TabArena: A Living Benchmark for Machine Learning on Tabular Data",
+  "authors": "Nick Erickson; Lennart Purucker; Andrej Tschalzev; David Holzmüller; Prateek Mutalik Desai; David Salinas; et al.",
+  "year": 2025,
+  "priority": "core",
+  "kind": "empirical",
+  "note": "Living tabular benchmark with public leaderboard and per-dataset results of tuned vs default vs foundation models: main data source for the point 3 test on tabular data."
+ },
+ {
+  "theme": "E10",
+  "id": "arXiv:2403.07815",
+  "title": "Chronos: Learning the Language of Time Series",
+  "authors": "Abdul Fatir Ansari; Lorenzo Stella; Caner Turkmen; Xiyuan Zhang; Pedro Mercado; Huibin Shen; et al.",
+  "year": 2024,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Opponent: pre-trained time-series model competitive zero-shot with locally fitted models on many datasets."
+ },
+ {
+  "theme": "E10",
+  "id": "arXiv:2310.10688",
+  "title": "A decoder-only foundation model for time-series forecasting",
+  "authors": "Abhimanyu Das; Weihao Kong; Rajat Sen; Yichen Zhou",
+  "year": 2023,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Opponent: TimesFM zero-shot forecasting close to supervised per-dataset models."
+ },
+ {
+  "theme": "E10",
+  "id": "arXiv:2410.10393",
+  "title": "GIFT-Eval: A Benchmark For General Time Series Forecasting Model Evaluation",
+  "authors": "Taha Aksu; Gerald Woo; Juncheng Liu; Xu Liu; Chenghao Liu; Silvio Savarese; et al.",
+  "year": 2024,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "General time-series forecasting benchmark with a public leaderboard including statistical baselines; data source for point 3."
+ },
+ {
+  "theme": "E10",
+  "id": "arXiv:2509.26468",
+  "title": "fev-bench: A Realistic Benchmark for Time Series Forecasting",
+  "authors": "Oleksandr Shchur; Abdul Fatir Ansari; Caner Turkmen; Lorenzo Stella; Nick Erickson; Pablo Guerron; et al.",
+  "year": 2025,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "fev-bench: forecasting benchmark with covariates and statistical baselines, public results; data source for point 3."
+ },
+ {
+  "theme": "E10",
+  "id": "arXiv:2509.19465",
+  "title": "A More Realistic Evaluation of Cross-Frequency Transfer Learning and Foundation Forecasting Models",
+  "authors": "Kin G. Olivares; Malcolm Wolff; Tatiana Konstantinova; Shankar Ramasubramanian; Boris Oreshkin; Andrew Gordon Wilson; et al.",
+  "year": 2025,
+  "priority": "core",
+  "kind": "empirical",
+  "note": "With leakage controlled and properly tuned statistical models, statistical models and ensembles beat foundation forecasting models by >8% sCRPS on 15 competition datasets: evidence that the local gain persists."
+ },
+ {
+  "theme": "E10",
+  "id": "arXiv:2510.00742",
+  "title": "How Foundational are Foundation Models for Time Series Forecasting?",
+  "authors": "Nouha Karaouli; Denis Coquenet; Elisa Fromont; Martial Mermillod; Marina Reyboz",
+  "year": 2025,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Zero-shot TSFM accuracy tied to pretraining domains; fine-tuned TSFMs do not consistently beat small dedicated models."
+ },
+ {
+  "theme": "E10",
+  "id": "arXiv:2406.16964",
+  "title": "Are Language Models Actually Useful for Time Series Forecasting?",
+  "authors": "Mingtian Tan; Mike A. Merrill; Vinayak Gupta; Tim Althoff; Thomas Hartvigsen",
+  "year": 2024,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Ablations show the LLM component adds little to LLM-based time-series forecasters: general language pretraining does not transfer to local numerical structure."
+ },
+ {
+  "theme": "E10",
+  "id": "10.1016/j.ijforecast.2021.11.013",
+  "title": "M5 accuracy competition: Results, findings, and conclusions",
+  "authors": "Spyros Makridakis; Evangelos Spiliotis; Vassilios Assimakopoulos",
+  "year": 2022,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "M5: global LightGBM models trained across many series won; public data (Walmart hierarchy) usable for local vs global tests."
+ },
+ {
+  "theme": "E10",
+  "id": "arXiv:2409.19839",
+  "title": "ForecastBench: A Dynamic Benchmark of AI Forecasting Capabilities",
+  "authors": "Ezra Karger; Houtan Bastani; Chen Yueh-Han; Zachary Jacobs; Danny Halawi; Fred Zhang; et al.",
+  "year": 2024,
+  "priority": "core",
+  "kind": "empirical",
+  "note": "Dynamic forecasting benchmark of future events; experts beat the best LLM at launch; public, regularly updated leaderboard allows tracking the gap over time."
+ },
+ {
+  "theme": "E10",
+  "id": "arXiv:2402.18563",
+  "title": "Approaching Human-Level Forecasting with Language Models",
+  "authors": "Danny Halawi; Fred Zhang; Chen Yueh-Han; Jacob Steinhardt",
+  "year": 2024,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Opponent: retrieval-augmented LLM forecasting near crowd level on resolved questions; shows how much local information retrieval can supply."
+ },
+ {
+  "theme": "E10",
+  "id": "arXiv:2405.00732",
+  "title": "LoRA Land: 310 Fine-tuned LLMs that Rival GPT-4, A Technical Report",
+  "authors": "Justin Zhao; Timothy Wang; Wael Abid; Geoffrey Angus; Arnav Garg; Jeffery Kinnison; et al.",
+  "year": 2024,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "310 LoRA fine-tunes on 31 tasks beat GPT-4 by ~10 points on average; gains larger on language than STEM tasks; per-task gains usable for point 3 (vendor report)."
+ },
+ {
+  "theme": "E10",
+  "id": "arXiv:2311.16452",
+  "title": "Can Generalist Foundation Models Outcompete Special-Purpose Tuning? Case Study in Medicine",
+  "authors": "Harsha Nori; Yin Tat Lee; Sheng Zhang; Dean Carignan; Richard Edgar; Nicolo Fusi; et al.",
+  "year": 2023,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Opponent: prompting a generalist model (Medprompt) beats domain-tuned models on medical QA benchmarks."
+ },
+ {
+  "theme": "E10",
+  "id": "arXiv:2312.05934",
+  "title": "Fine-Tuning or Retrieval? Comparing Knowledge Injection in LLMs",
+  "authors": "Oded Ovadia; Menachem Brief; Moshik Mishaeli; Oren Elisha",
+  "year": 2023,
+  "priority": "frontier",
+  "kind": "empirical",
+  "note": "Compares fine-tuning with retrieval for injecting new knowledge; retrieval usually better, so local information enters through context rather than weights."
+ },
+ {
+  "theme": "E10",
+  "id": "arXiv:2504.13837",
+  "title": "Does Reinforcement Learning Really Incentivize Reasoning Capacity in LLMs Beyond the Base Model?",
+  "authors": "Yang Yue; Zhiqi Chen; Rui Lu; Andrew Zhao; Zhaokai Wang; Yang Yue; et al.",
+  "year": 2025,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "RL with verifiable rewards mostly sharpens what the base model already samples rather than adding new capability; bears on how far verifiability alone carries."
+ },
+ {
+  "theme": "E10",
+  "id": "10.1038/s41586-023-06747-5",
+  "title": "Solving olympiad geometry without human demonstrations",
+  "authors": "Trieu H. Trinh; Yuhuai Wu; Quoc V. Le; He He; Thang Luong",
+  "year": 2024,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Olympiad geometry solved with synthetic data and a symbolic verifier: the self-contained, cheaply verifiable regime of point 1."
+ },
+ {
+  "theme": "E10",
+  "id": "arXiv:2205.12615",
+  "title": "Autoformalization with Large Language Models",
+  "authors": "Yuhuai Wu; Albert Q. Jiang; Wenda Li; Markus N. Rabe; Charles Staats; Mateja Jamnik; et al.",
+  "year": 2022,
+  "priority": "frontier",
+  "kind": "empirical",
+  "note": "LLM autoformalization of competition math into Isabelle; the step that makes math answers machine-checkable."
+ },
+ {
+  "theme": "E10",
+  "id": "arXiv:2012.07421",
+  "title": "WILDS: A Benchmark of in-the-Wild Distribution Shifts",
+  "authors": "Pang Wei Koh; Shiori Sagawa; Henrik Marklund; Sang Michael Xie; Marvin Zhang; Akshay Balsubramani; et al.",
+  "year": 2020,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Benchmark of real distribution shifts across hospitals, regions and time; measures the loss when a model is used outside its local data source."
+ },
+ {
+  "theme": "E10",
+  "id": "10.1038/s41598-022-15245-z",
+  "title": "Temporal quality degradation in AI models",
+  "authors": "Daniel Vela; Andrew Sharp; Richard Zhang; Trang Nguyen; An Hoang; Oleg S. Pianykh",
+  "year": 2022,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "91% of model-dataset pairs degrade over time; drift makes the local part recur, as point 2 claims."
+ }
+]

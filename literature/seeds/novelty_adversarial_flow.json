@@ -1,0 +1,439 @@
+[
+ {
+  "themes": [
+   "mt-drift",
+   "verification"
+  ],
+  "id": "doi:10.1016/j.automatica.2017.04.047",
+  "title": "Data-injection attacks in stochastic control systems: Detectability and performance tradeoffs",
+  "authors": "Bai; Pasqualetti; Gupta",
+  "year": 2017,
+  "priority": "core",
+  "kind": "theory",
+  "note": "Closest pre-emption of C17 claim 1: epsilon-stealthiness defined by the KL divergence rate (Chernoff-Stein), tight bound on the Kalman-filter MMSE degradation an epsilon-stealthy attacker can cause; strict stealth (epsilon=0) causes none. Degradation is measured in units of the innovation covariance, which grows with process noise. arXiv:1704.00748."
+ },
+ {
+  "themes": [
+   "mt-drift",
+   "verification"
+  ],
+  "id": "doi:10.1145/1653662.1653666",
+  "title": "False data injection attacks against state estimation in electric power grids",
+  "authors": "Liu; Ning; Reiter",
+  "year": 2009,
+  "priority": "core",
+  "kind": "theory+empirical",
+  "note": "Coordinated injection in the column space of the measurement matrix passes every residual test: the founding undetectable-attack result. Static (no drift); undetectability comes from structure, not from drift masking."
+ },
+ {
+  "themes": [
+   "mt-drift",
+   "verification"
+  ],
+  "id": "arxiv:2111.06395",
+  "title": "Kalman Filtering with Adversarial Corruptions",
+  "authors": "Chen; Koehler; Moitra; Yau",
+  "year": 2022,
+  "priority": "core",
+  "kind": "theory",
+  "note": "Huber-contaminated observations of a linear dynamical system: a filter competitive with the oracle that knows which measurements are corrupted, for a constant corruption fraction. The technical home of claim 3 (contamination floor in a drifting state). STOC 2022."
+ },
+ {
+  "themes": [
+   "mt-drift",
+   "info-theory"
+  ],
+  "id": "arxiv:2012.02009",
+  "title": "Fundamental Stealthiness-Distortion Tradeoffs in Dynamical Systems under Injection Attacks: A Power Spectral Analysis",
+  "authors": "Fang; Zhu; et al.",
+  "year": 2020,
+  "priority": "important",
+  "kind": "theory",
+  "note": "KL-rate stealthiness versus achievable distortion expressed through power spectra of the system and noise: an attacker hides in the frequency bands where natural variation is large. Frequency-domain form of claim 1 (shift hidden in drift); found by forward snowball from Bai et al. 2017. Authors to be confirmed by lit.py."
+ },
+ {
+  "themes": [
+   "mt-drift"
+  ],
+  "id": "arxiv:2009.09497",
+  "title": "Adversarial Concept Drift Detection under Poisoning Attacks for Robust Data Stream Mining",
+  "authors": "Korycki; Krawczyk",
+  "year": 2023,
+  "priority": "core",
+  "kind": "method",
+  "note": "States verbally that injected false data can simulate concept drift, causing premature adaptation to fake change or slowing adaptation to real drift: the qualitative content of claims 1-2. Machine Learning 2023, doi:10.1007/s10994-022-06177-w."
+ },
+ {
+  "themes": [
+   "mt-drift"
+  ],
+  "id": "arxiv:2411.16591",
+  "title": "Adversarial Attacks for Drift Detection",
+  "authors": "Hinder; Vaquet; Hammer",
+  "year": 2024,
+  "priority": "important",
+  "kind": "theory+method",
+  "note": "Drift adversarials: necessary and sufficient conditions for streams that drift without triggering detectors; most common detectors are vulnerable. The converse direction of claim 1 (real change hidden rather than fake change faked)."
+ },
+ {
+  "themes": [
+   "mt-drift"
+  ],
+  "id": "arxiv:1803.09160",
+  "title": "Handling Adversarial Concept Drift in Streaming Data",
+  "authors": "Sethi; Kantardzic",
+  "year": 2018,
+  "priority": "important",
+  "kind": "method",
+  "note": "Adversarial drift as targeted, classifier-dependent drift that evades unsupervised drift detectors. Companion to Kantchelian et al. 2013 already in references."
+ },
+ {
+  "themes": [
+   "mt-drift"
+  ],
+  "id": "doi:10.52202/075280-2197",
+  "title": "Online robust non-stationary estimation",
+  "authors": "Sankararaman; Narayanaswamy",
+  "year": 2023,
+  "priority": "important",
+  "kind": "theory",
+  "note": "Clipped SGD tracking a drifting parameter under heavy tails and arbitrary corruption; learning rate T^-alpha, alpha<1, balances adaptivity to drift against noise. Closest ML statement of the responsiveness side of claim 2, but without a manipulability lower bound. NeurIPS 2023."
+ },
+ {
+  "themes": [
+   "mt-drift"
+  ],
+  "id": "arxiv:1808.08994",
+  "title": "Data Poisoning Attacks against Online Learning",
+  "authors": "Wang; Chaudhuri",
+  "year": 2018,
+  "priority": "important",
+  "kind": "theory+empirical",
+  "note": "Attack severity depends on the learning-rate schedule; online learners with rapidly decaying rates are more susceptible in the semi-online setting. Learning rate as the lever of manipulability (claim 2), with the timing twist that early points matter under fast decay."
+ },
+ {
+  "themes": [
+   "mt-drift"
+  ],
+  "id": "arxiv:1903.01666",
+  "title": "Online Data Poisoning Attacks",
+  "authors": "Zhang; Zhu; Lessard",
+  "year": 2020,
+  "priority": "frontier",
+  "kind": "theory+method",
+  "note": "Poisoning an online gradient learner with step size eta as a stochastic optimal control problem. Attacker side of claim 2. L4DC 2020."
+ },
+ {
+  "themes": [
+   "econ-strategic",
+   "mt-drift"
+  ],
+  "id": "doi:10.1111/1467-937X.00083",
+  "title": "Managerial Incentive Problems: A Dynamic Perspective",
+  "authors": "Holmstrom",
+  "year": 1999,
+  "priority": "core",
+  "kind": "theory",
+  "note": "Career concerns: the agent jams the market's Kalman inference about ability. With fixed ability the incentive to influence the signal vanishes as the market learns; with ability following a random walk it persists in steady state, scaled by the stationary Kalman weight. Economics pre-emption of claim 2's q=0 vs q>0 contrast (self-manipulation, not a third-party campaign)."
+ },
+ {
+  "themes": [
+   "econ-strategic"
+  ],
+  "id": "doi:10.1093/jeea/jvab017",
+  "title": "Improving Information from Manipulable Data",
+  "authors": "Frankel; Kartik",
+  "year": 2022,
+  "priority": "core",
+  "kind": "theory",
+  "note": "A receiver should commit to under-respond to manipulable data: flattening the allocation rule reduces manipulation and improves accuracy. The design answer to claim 2's responsiveness-manipulability trade-off, in a static setting. arXiv:1908.10330."
+ },
+ {
+  "themes": [
+   "econ-strategic",
+   "econ-value"
+  ],
+  "id": "doi:10.1093/restud/rdz046",
+  "title": "Consumer Scores and Price Discrimination",
+  "authors": "Bonatti; Cisternas",
+  "year": 2020,
+  "priority": "important",
+  "kind": "theory",
+  "note": "Gaussian score aggregating past signals with exponential weights; consumers manipulate demand to move the score; score persistence and transparency change manipulation incentives. A drifting-state score with strategic manipulation, i.e. claim 2 with the manipulator inside the data."
+ },
+ {
+  "themes": [
+   "econ-strategic"
+  ],
+  "id": "doi:10.1093/restud/rdaa070",
+  "title": "Motivational Ratings",
+  "authors": "Horner; Lambert",
+  "year": 2021,
+  "priority": "important",
+  "kind": "theory",
+  "note": "Optimal rating design under career concerns with persistent Gaussian ability: optimal ratings are linear in past observations (sum of two Markov processes), trading off information and incentives. Rating-design analogue of choosing the gain G in claim 2."
+ },
+ {
+  "themes": [
+   "econ-value",
+   "econ-human-role"
+  ],
+  "id": "doi:10.1093/ej/ueaa124",
+  "title": "Fake Reviews",
+  "authors": "Glazer; Herrera; Perry",
+  "year": 2021,
+  "priority": "important",
+  "kind": "theory",
+  "note": "Dynamic model with genuine and fake reviews each period: learning continues in every period but fakes slow it; platform manipulation of reviews is counterproductive. Fixed quality, no drift; opponent-adjacent to claim 1 (with a fixed truth learning still succeeds)."
+ },
+ {
+  "themes": [
+   "econ-value",
+   "econ-human-role"
+  ],
+  "id": "doi:10.1287/mnsc.1060.0567",
+  "title": "Strategic Manipulation of Internet Opinion Forums: Implications for Consumers and Firms",
+  "authors": "Dellarocas",
+  "year": 2006,
+  "priority": "important",
+  "kind": "theory",
+  "note": "Signal-jamming model: when all firms manipulate in proportion to quality, forums can stay informative or become more so. Opponent to the claim that manipulation necessarily destroys the signal."
+ },
+ {
+  "themes": [
+   "econ-value"
+  ],
+  "id": "doi:10.1257/aer.104.8.2421",
+  "title": "Promotional Reviews: An Empirical Investigation of Online Review Manipulation",
+  "authors": "Mayzlin; Dover; Chevalier",
+  "year": 2014,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Hotels near independent competitors post more fake positive reviews on TripAdvisor (no verified stay) than on Expedia (verified purchase): verification cost raises the cost of fakes. Empirical anchor for claim 4's certified-signal mechanism."
+ },
+ {
+  "themes": [
+   "econ-value"
+  ],
+  "id": "doi:10.1287/mnsc.2015.2304",
+  "title": "Fake It Till You Make It: Reputation, Competition, and Yelp Review Fraud",
+  "authors": "Luca; Zervas",
+  "year": 2016,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "About 16% of Yelp reviews filtered as suspicious; fraud rises when reputation is weak or recently hurt and with competition. Who supplies the adversarial mass alpha."
+ },
+ {
+  "themes": [
+   "econ-strategic"
+  ],
+  "id": "doi:10.1111/j.1468-0335.2008.00734.x",
+  "title": "A Manipulator Can Aid Prediction Market Accuracy",
+  "authors": "Hanson; Oprea",
+  "year": 2009,
+  "priority": "important",
+  "kind": "theory",
+  "note": "Kyle model: a manipulator with an uncertain target does not move mean prices and raises the return to informed trading, so accuracy can rise. Strongest opponent to claims 2-3 where honest participants respond strategically to manipulation rather than being passive reporters."
+ },
+ {
+  "themes": [
+   "verification"
+  ],
+  "id": "doi:10.1214/aoms/1177703732",
+  "title": "Robust Estimation of a Location Parameter",
+  "authors": "Huber",
+  "year": 1964,
+  "priority": "important",
+  "kind": "theory",
+  "note": "Epsilon-contamination model and minimax M-estimation; the bias floor of order epsilon that no sample size removes. Source of claim 3's floor."
+ },
+ {
+  "themes": [
+   "verification"
+  ],
+  "id": "arxiv:1604.06443",
+  "title": "Robust Estimators in High Dimensions without the Computational Intractability",
+  "authors": "Diakonikolas; Kamath; Kane; Li; Moitra; Stewart",
+  "year": 2016,
+  "priority": "important",
+  "kind": "theory",
+  "note": "Efficient robust mean estimation with error O(epsilon sqrt(log 1/epsilon)) independent of dimension; contamination error does not vanish with n. Claim 3 is textbook here."
+ },
+ {
+  "themes": [
+   "verification"
+  ],
+  "id": "arxiv:1611.02315",
+  "title": "Learning from Untrusted Data",
+  "authors": "Charikar; Steinhardt; Valiant",
+  "year": 2017,
+  "priority": "important",
+  "kind": "theory",
+  "note": "When the adversarial share exceeds one half, only list-decoding is possible: some trusted data or a verified seed is required. Formal version of claim 4's 'certified human signal' as the escape when alpha is large."
+ },
+ {
+  "themes": [
+   "verification",
+   "oversight"
+  ],
+  "id": "arxiv:1706.03691",
+  "title": "Certified Defenses for Data Poisoning Attacks",
+  "authors": "Steinhardt; Koh; Liang",
+  "year": 2017,
+  "priority": "important",
+  "kind": "theory+empirical",
+  "note": "Upper bounds on worst-case loss under an epsilon fraction of poisoned training points for outlier-removal defenses; some datasets are robust, others not."
+ },
+ {
+  "themes": [
+   "verification",
+   "llm-mas"
+  ],
+  "id": "arxiv:2510.07192",
+  "title": "Poisoning Attacks on LLMs Require a Near-constant Number of Poison Samples",
+  "authors": "Souly; et al.",
+  "year": 2025,
+  "priority": "core",
+  "kind": "empirical",
+  "note": "About 250 poisoned documents backdoor models from 600M to 13B parameters regardless of clean-data volume. Direct opponent to claim 4's dilution: for backdoor-type attacks the attack cost is an absolute count, not a share, so pooling volume m does not raise it. Does not apply to shifting an average belief (claim 3 type), which is share-based."
+ },
+ {
+  "themes": [
+   "verification",
+   "llm-mas"
+  ],
+  "id": "arxiv:2408.02946",
+  "title": "Scaling Laws for Data Poisoning in LLMs",
+  "authors": "Bowen; Murphy; Cai; Khachaturov; Gleave; Pelrine",
+  "year": 2024,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Larger models in most series learn harmful behaviour from poisoned data faster. Opponent to the view that concentration into bigger providers protects against fixed adversarial mass."
+ },
+ {
+  "themes": [
+   "verification",
+   "llm-mas"
+  ],
+  "id": "arxiv:2302.10149",
+  "title": "Poisoning Web-Scale Training Datasets is Practical",
+  "authors": "Carlini; Jagielski; Choquette-Choo; Paleka; Pearce; Anderson; Terzis; Thomas; Tramer",
+  "year": 2023,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Split-view and frontrunning poisoning of LAION/Wikipedia-scale data at low cost (0.01% for $60). Feasible alpha in pooled web data."
+ },
+ {
+  "themes": [
+   "oversight",
+   "verification"
+  ],
+  "id": "arxiv:2311.14455",
+  "title": "Universal Jailbreak Backdoors from Poisoned Human Feedback",
+  "authors": "Rando; Tramer",
+  "year": 2023,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Poisoning RLHF preference data plants a universal backdoor; RLHF is fairly robust, needing a few percent poisoned annotations. Coordinated false feedback into the human-signal channel itself."
+ },
+ {
+  "themes": [
+   "oversight",
+   "verification"
+  ],
+  "id": "arxiv:2404.05530",
+  "title": "Best-of-Venom: Attacking RLHF by Injecting Poisoned Preference Data",
+  "authors": "Baumgartner; Gao; Alon; Metzler",
+  "year": 2024,
+  "priority": "frontier",
+  "kind": "empirical",
+  "note": "1-5% poisoned preference pairs steer the reward model and the policy toward a target sentiment. Coordinated preference campaigns against preference learners."
+ },
+ {
+  "themes": [
+   "verification"
+  ],
+  "id": "arxiv:1803.01498",
+  "title": "Byzantine-Robust Distributed Learning: Towards Optimal Statistical Rates",
+  "authors": "Yin; Chen; Ramchandran; Bartlett",
+  "year": 2018,
+  "priority": "frontier",
+  "kind": "theory",
+  "note": "Median and trimmed-mean aggregation attain error with an irreducible term of order alpha/sqrt(n) per machine plus the usual rate; Byzantine version of claim 3's floor."
+ },
+ {
+  "themes": [
+   "econ-human-role",
+   "verification"
+  ],
+  "id": "doi:10.1007/3-540-45748-8_24",
+  "title": "The Sybil Attack",
+  "authors": "Douceur",
+  "year": 2002,
+  "priority": "core",
+  "kind": "theory",
+  "note": "Without a logically centralised certifying authority, Sybil attacks are always possible in a distributed system: identity must be certified or made costly. The classical form of claim 4's 'certified or staked human signals'."
+ },
+ {
+  "themes": [
+   "econ-human-role",
+   "econ-policy"
+  ],
+  "id": "arxiv:2408.07892",
+  "title": "Personhood credentials: Artificial intelligence and the value of privacy-preserving tools to distinguish who is real online",
+  "authors": "Adler; Hitzig; Jain; et al.",
+  "year": 2024,
+  "priority": "core",
+  "kind": "position",
+  "note": "AI makes deception cheaper and harder to detect; proposes privacy-preserving personhood credentials. Pre-empts the policy half of claim 4 (AI raises feasible alpha, pushes toward certified human signals) without the tracking model."
+ },
+ {
+  "themes": [
+   "econ-agents",
+   "econ-value"
+  ],
+  "id": "arxiv:2605.17698",
+  "title": "Agent Bazaar: Enabling Economic Alignment in Multi-Agent Marketplaces",
+  "authors": "Karten; Crow; Jin",
+  "year": 2026,
+  "priority": "frontier",
+  "kind": "empirical+simulation",
+  "note": "In C2C agent markets one deceptive principal can cheaply run many seller identities; reputation manipulation is rational when identity cost is low, which LLMs satisfy. Frontier evidence for claim 4's AI-lowers-identity-cost premise."
+ },
+ {
+  "themes": [
+   "verification"
+  ],
+  "id": "doi:10.1145/2488388.2488400",
+  "title": "CopyCatch: Stopping Group Attacks by Spotting Lockstep Behavior in Social Networks",
+  "authors": "Beutel; Xu; Guruswami; Palow; Faloutsos",
+  "year": 2013,
+  "priority": "important",
+  "kind": "method",
+  "note": "Synchronised (lockstep) fake likes are detectable from timing and target overlap. Opponent to claims 1 and 3: synchrony is itself a detectable signature, so coordination is not free; the attacker must trade synchrony for stealth (spread in time, which reduces impact over T)."
+ },
+ {
+  "themes": [
+   "econ-value"
+  ],
+  "id": "doi:10.1145/988672.988726",
+  "title": "Shilling Recommender Systems for Fun and Profit",
+  "authors": "Lam; Riedl",
+  "year": 2004,
+  "priority": "frontier",
+  "kind": "empirical",
+  "note": "Fake-profile (shilling) attacks on collaborative filtering; user-based CF more vulnerable than item-based. Coordinated false users in recommender data."
+ },
+ {
+  "themes": [
+   "econ-strategic"
+  ],
+  "id": "doi:10.1016/j.geb.2010.01.005",
+  "title": "Spread of (mis)information in social networks",
+  "authors": "Acemoglu; Ozdaglar; ParandehGheibi",
+  "year": 2010,
+  "priority": "frontier",
+  "kind": "theory",
+  "note": "Forceful agents that do not update shift consensus beliefs away from truth; misinformation persists. Network-learning analogue of a persistent campaign being followed (claim 2, fixed truth)."
+ }
+]

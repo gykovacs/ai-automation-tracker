@@ -1,0 +1,489 @@
+[
+ {
+  "id": "arxiv:2410.13341",
+  "themes": [
+   "oversight",
+   "verification"
+  ],
+  "title": "Limits to scalable evaluation at the frontier: LLM as Judge won't beat twice the data",
+  "authors": "Dorner; Nastl; Hardt",
+  "year": 2024,
+  "priority": "core",
+  "kind": "theory",
+  "note": "PRE-EMPTS Cor.1: judge no better than evaluated model saves at most a factor 2 of ground-truth labels"
+ },
+ {
+  "id": "arxiv:2612.04420",
+  "themes": [
+   "oversight",
+   "mt-ends"
+  ],
+  "title": "The Impossibility of Universal Alignment",
+  "authors": "Sarker; Zilberstein; Choudhury; Nakamura",
+  "year": 2026,
+  "priority": "core",
+  "kind": "theory",
+  "note": "PRE-EMPTS framing of goal set-up/upkeep qualitatively: alignment as ongoing resource-bounded multi-stakeholder process; impossibility"
+ },
+ {
+  "id": "arxiv:2405.17713",
+  "themes": [
+   "oversight",
+   "mt-drift"
+  ],
+  "title": "AI Alignment with Changing and Influenceable Reward Functions",
+  "authors": "Carroll; Foote; Siththaranjan; Russell; Dragan",
+  "year": 2024,
+  "priority": "core",
+  "kind": "theory",
+  "note": "EXTENDS upkeep term: dynamic-reward MDPs"
+ },
+ {
+  "id": "arxiv:2007.09540",
+  "themes": [
+   "oversight",
+   "mt-ends",
+   "econ-strategic"
+  ],
+  "title": "Multi-Principal Assistance Games",
+  "authors": "Fickinger; Zhuang; Hadfield-Menell; Russell",
+  "year": 2020,
+  "priority": "core",
+  "kind": "theory",
+  "note": "PRE-EMPTS part of set-up term: Gibbard impossibility with N principals"
+ },
+ {
+  "id": "arxiv:2310.16048",
+  "themes": [
+   "oversight",
+   "mt-ends"
+  ],
+  "title": "AI Alignment and Social Choice: Fundamental Limitations and Policy Implications",
+  "authors": "Mishra",
+  "year": 2023,
+  "priority": "important",
+  "kind": "theory",
+  "note": "Arrow/Sen impossibility for RLHF with diverse principals"
+ },
+ {
+  "id": "arxiv:2102.03896",
+  "themes": [
+   "oversight"
+  ],
+  "title": "Consequences of Misaligned AI",
+  "authors": "Zhuang; Hadfield-Menell",
+  "year": 2020,
+  "priority": "core",
+  "kind": "theory",
+  "note": "Incomplete proxy can drive utility arbitrarily low; interactive updating prevents it"
+ },
+ {
+  "id": "arxiv:2501.16946",
+  "themes": [
+   "oversight",
+   "econ-human-role"
+  ],
+  "title": "Gradual Disempowerment: Systemic Existential Risks from Incremental AI Development",
+  "authors": "Kulveit; Douglas; Ammann; Turan; Krueger; Duvenaud",
+  "year": 2025,
+  "priority": "core",
+  "kind": "policy",
+  "note": "CONTRADICTS thesis: human participation becomes unnecessary; main opponent"
+ },
+ {
+  "id": "arxiv:2609.18878",
+  "themes": [
+   "oversight",
+   "econ-human-role"
+  ],
+  "title": "Preventing Model Collapse: A Fisher-Rao Perspective",
+  "authors": "Marchi; Silvestre; Gharesifard; Tabuada",
+  "year": 2026,
+  "priority": "important",
+  "kind": "theory",
+  "note": "EXTENDS: non-vanishing minimum fresh-human-data share"
+ },
+ {
+  "id": "arxiv:2404.01413",
+  "themes": [
+   "oversight",
+   "econ-human-role"
+  ],
+  "title": "Is Model Collapse Inevitable? Breaking the Curse of Recursion by Accumulating Real and Synthetic Data",
+  "authors": "Gerstgrasser et al.",
+  "year": 2024,
+  "priority": "important",
+  "kind": "theory",
+  "note": "CONTRADICTS human-data floor: accumulating data avoids collapse"
+ },
+ {
+  "id": "arxiv:2505.19046",
+  "themes": [
+   "oversight"
+  ],
+  "title": "",
+  "authors": "Barzilai; Shamir",
+  "year": 2025,
+  "priority": "frontier",
+  "kind": "theory",
+  "note": "Iterative MLE need not collapse as real share -> 0"
+ },
+ {
+  "id": "arxiv:2410.04840",
+  "themes": [
+   "oversight",
+   "econ-human-role"
+  ],
+  "title": "Strong Model Collapse",
+  "authors": "Dohmatob et al.",
+  "year": 2024,
+  "priority": "important",
+  "kind": "theory",
+  "note": "Small synthetic fraction can cause collapse"
+ },
+ {
+  "id": "arxiv:2601.22513",
+  "themes": [
+   "oversight"
+  ],
+  "title": "Why Self-Rewarding Works: Theoretical Guarantees for Iterative Alignment",
+  "authors": "Fu; Wang; Hu; Wang",
+  "year": 2026,
+  "priority": "frontier",
+  "kind": "theory",
+  "note": "Apparent CONTRADICTION: self-improvement without feedback, fixed target"
+ },
+ {
+  "id": "arxiv:2405.15116",
+  "themes": [
+   "oversight",
+   "verification"
+  ],
+  "title": "Quantifying the Gain in Weak-to-Strong Generalization",
+  "authors": "Charikar; Pabbaraju; Shiragur",
+  "year": 2024,
+  "priority": "important",
+  "kind": "theory",
+  "note": "Gain >= misfit: low disagreement -> low gain; EXTENDS Cor.1"
+ },
+ {
+  "id": "arxiv:2405.16043",
+  "themes": [
+   "oversight"
+  ],
+  "title": "",
+  "authors": "Lang; Sontag; Vijayaraghavan",
+  "year": 2024,
+  "priority": "frontier",
+  "kind": "theory",
+  "note": "Weak-to-strong theory companion"
+ },
+ {
+  "id": "arxiv:2407.18676",
+  "themes": [
+   "oversight",
+   "mt-drift"
+  ],
+  "title": "Right Now, Wrong Then: Non-Stationary Direct Preference Optimization under Preference Drift",
+  "authors": "Son et al.",
+  "year": 2024,
+  "priority": "important",
+  "kind": "theory",
+  "note": "Regret scales with total preference drift"
+ },
+ {
+  "id": "arxiv:2607.18506",
+  "themes": [
+   "oversight",
+   "mt-drift"
+  ],
+  "title": "AI Value Alignment for Evolving Social Norms",
+  "authors": "Tomasev; Franklin; Osindero",
+  "year": 2026,
+  "priority": "frontier",
+  "kind": "theory",
+  "note": "Norm drift under widespread AI use"
+ },
+ {
+  "id": "arxiv:2609.26264",
+  "themes": [
+   "oversight",
+   "human-capacity"
+  ],
+  "title": "Doctrine as a Fixed Point",
+  "authors": "Bauer",
+  "year": 2026,
+  "priority": "frontier",
+  "kind": "theory",
+  "note": "Art.14 oversight capability decays when system is good: human-side upkeep cost"
+ },
+ {
+  "id": "arxiv:2510.26752",
+  "themes": [
+   "oversight",
+   "mt-deferral",
+   "econ-strategic"
+  ],
+  "title": "The Oversight Game",
+  "authors": "Overman; Bayati",
+  "year": 2025,
+  "priority": "important",
+  "kind": "theory",
+  "note": "Markov game act/ask vs trust/oversee; EXTENDS Thm 1"
+ },
+ {
+  "id": "arxiv:2605.28807",
+  "themes": [
+   "oversight",
+   "mt-deferral"
+  ],
+  "title": "Calibrating Conservatism for Scalable Oversight",
+  "authors": "Overman; Bayati",
+  "year": 2026,
+  "priority": "frontier",
+  "kind": "theory",
+  "note": ""
+ },
+ {
+  "id": "arxiv:2404.10271",
+  "themes": [
+   "oversight",
+   "mt-ends"
+  ],
+  "title": "Social Choice Should Guide AI Alignment in Dealing with Diverse Human Feedback",
+  "authors": "Conitzer et al.",
+  "year": 2024,
+  "priority": "important",
+  "kind": "theory",
+  "note": ""
+ },
+ {
+  "id": "arxiv:2405.14758",
+  "themes": [
+   "oversight",
+   "mt-ends"
+  ],
+  "title": "Axioms for AI Alignment from Human Feedback",
+  "authors": "Ge et al.",
+  "year": 2024,
+  "priority": "frontier",
+  "kind": "theory",
+  "note": ""
+ },
+ {
+  "id": "arxiv:2402.05070",
+  "themes": [
+   "oversight",
+   "mt-ends"
+  ],
+  "title": "A Roadmap to Pluralistic Alignment",
+  "authors": "Sorensen et al.",
+  "year": 2024,
+  "priority": "important",
+  "kind": "survey",
+  "note": ""
+ },
+ {
+  "id": "arxiv:2410.14632",
+  "themes": [
+   "mt-ends"
+  ],
+  "title": "Diverging Preferences: When do Annotators Disagree and do Models Know?",
+  "authors": "Zhang et al.",
+  "year": 2024,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Most preference disagreement systematic; EXTENDS noise-vs-ends"
+ },
+ {
+  "id": "arxiv:2404.13076",
+  "themes": [
+   "verification"
+  ],
+  "title": "LLM Evaluators Recognize and Favor Their Own Generations",
+  "authors": "Panickssery; Bowman; Feng",
+  "year": 2024,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Self-preference of judges"
+ },
+ {
+  "id": "doi:10.1080/17579961.2023.2245683",
+  "themes": [
+   "oversight",
+   "econ-policy"
+  ],
+  "title": "Human oversight in the EU artificial intelligence act",
+  "authors": "Enqvist",
+  "year": 2023,
+  "priority": "important",
+  "kind": "policy",
+  "note": "Art.14"
+ },
+ {
+  "id": "doi:10.1007/s00146-023-01777-z",
+  "themes": [
+   "oversight",
+   "econ-policy"
+  ],
+  "title": "Institutionalised distrust and human oversight of artificial intelligence",
+  "authors": "Laux",
+  "year": 2023,
+  "priority": "important",
+  "kind": "policy",
+  "note": "Art.14"
+ },
+ {
+  "id": "arxiv:2404.04059",
+  "themes": [
+   "oversight",
+   "econ-policy"
+  ],
+  "title": "On the Quest for Effectiveness in Human Oversight",
+  "authors": "Sterz et al.",
+  "year": 2024,
+  "priority": "important",
+  "kind": "policy",
+  "note": "Effective oversight conditions"
+ },
+ {
+  "id": "arxiv:2504.03300",
+  "themes": [
+   "oversight"
+  ],
+  "title": "",
+  "authors": "Langer; Lazar; Baum",
+  "year": 2025,
+  "priority": "frontier",
+  "kind": "policy",
+  "note": "Human oversight"
+ },
+ {
+  "id": "arxiv:2609.24242",
+  "themes": [
+   "oversight",
+   "econ-agents"
+  ],
+  "title": "Anticipatory Human Oversight of Agentic AI",
+  "authors": "Baum; Kiener; Langer; Laux",
+  "year": 2026,
+  "priority": "frontier",
+  "kind": "policy",
+  "note": ""
+ },
+ {
+  "id": "arxiv:2203.10525",
+  "themes": [
+   "oversight",
+   "mt-drift"
+  ],
+  "title": "Recognising the importance of preference change",
+  "authors": "Franklin; Ashton; Gorman; Armstrong",
+  "year": 2022,
+  "priority": "important",
+  "kind": "theory",
+  "note": ""
+ },
+ {
+  "id": "arxiv:2408.16984",
+  "themes": [
+   "oversight",
+   "mt-ends"
+  ],
+  "title": "Beyond Preferences in AI Alignment",
+  "authors": "Zhi-Xuan; Carroll; Franklin; Ashton",
+  "year": 2024,
+  "priority": "important",
+  "kind": "theory",
+  "note": ""
+ },
+ {
+  "id": "arxiv:2411.17749",
+  "themes": [
+   "oversight"
+  ],
+  "title": "The Partially Observable Off-Switch Game",
+  "authors": "Garber et al.",
+  "year": 2024,
+  "priority": "frontier",
+  "kind": "theory",
+  "note": ""
+ },
+ {
+  "id": "arxiv:2507.07341",
+  "themes": [
+   "oversight",
+   "verification"
+  ],
+  "title": "",
+  "authors": "Ball; Gluch; Goldwasser; Kreuter",
+  "year": 2025,
+  "priority": "frontier",
+  "kind": "theory",
+  "note": "Impossibility of efficient filtering"
+ },
+ {
+  "id": "arxiv:2603.08761",
+  "themes": [
+   "oversight",
+   "verification"
+  ],
+  "title": "No Certificate for Alignment",
+  "authors": "Agarwal",
+  "year": 2026,
+  "priority": "frontier",
+  "kind": "theory",
+  "note": ""
+ },
+ {
+  "id": "arxiv:2609.24895",
+  "themes": [
+   "oversight",
+   "verification"
+  ],
+  "title": "",
+  "authors": "Zhang; Foster; Sedoc",
+  "year": 2026,
+  "priority": "frontier",
+  "kind": "theory",
+  "note": "Human-LLM deliberation as interactive proof"
+ },
+ {
+  "id": "arxiv:2606.08919",
+  "themes": [
+   "oversight",
+   "human-capacity"
+  ],
+  "title": "Oversight Has a Capacity",
+  "authors": "Turan",
+  "year": 2026,
+  "priority": "frontier",
+  "kind": "theory",
+  "note": ""
+ },
+ {
+  "id": "arxiv:2307.15217",
+  "themes": [
+   "oversight"
+  ],
+  "title": "Open Problems and Fundamental Limitations of Reinforcement Learning from Human Feedback",
+  "authors": "Casper et al.",
+  "year": 2023,
+  "priority": "important",
+  "kind": "survey",
+  "note": ""
+ },
+ {
+  "id": "arxiv:2303.16200",
+  "themes": [
+   "oversight",
+   "econ-human-role"
+  ],
+  "title": "Natural Selection Favors AIs over Humans",
+  "authors": "Hendrycks",
+  "year": 2023,
+  "priority": "important",
+  "kind": "policy",
+  "note": "Disempowerment argument"
+ }
+]

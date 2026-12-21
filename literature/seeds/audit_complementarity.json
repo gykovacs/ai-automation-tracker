@@ -1,0 +1,447 @@
+[
+ {
+  "id": "nber:w33949",
+  "themes": [
+   "mt-deferral",
+   "econ-human-role"
+  ],
+  "title": "Designing Human-AI Collaboration: A Sufficient-Statistic Approach",
+  "authors": "Agarwal; Moehring; Wolitzky",
+  "year": 2025,
+  "priority": "core",
+  "kind": "theory",
+  "note": "PRE-EMPTS partly Thm 1: AI-alone/human-alone/both design from experiments"
+ },
+ {
+  "id": "nber:w31422",
+  "themes": [
+   "mt-deferral",
+   "econ-measurement"
+  ],
+  "title": "Combining Human Expertise with Artificial Intelligence: Experimental Evidence from Radiology",
+  "authors": "Agarwal; Moehring; Rajpurkar; Salz",
+  "year": 2023,
+  "priority": "core",
+  "kind": "empirical",
+  "note": "CONTRADICTS Bayesian integration: automation neglect; AI-alone optimal for many cases"
+ },
+ {
+  "id": "doi:10.1038/s41562-024-02024-1",
+  "themes": [
+   "mt-deferral",
+   "econ-human-role"
+  ],
+  "title": "When combinations of humans and AI are useful: A systematic review and meta-analysis",
+  "authors": "Vaccaro; Almaatouq; Malone",
+  "year": 2024,
+  "priority": "core",
+  "kind": "empirical",
+  "note": "Human-AI combos worse than best alone on average (106 studies); gains in creation tasks"
+ },
+ {
+  "id": "arxiv:2607.01904",
+  "themes": [
+   "econ-measurement",
+   "llm-mas"
+  ],
+  "title": "AI Writes Faster Than Humans Can Review",
+  "authors": "He; Agarwal; Denisov-Blanch et al.",
+  "year": 2026,
+  "priority": "core",
+  "kind": "empirical",
+  "note": "CALIBRATES: 802 devs, 196k PRs; throughput +12%, per-reviewer load doubled"
+ },
+ {
+  "id": "arxiv:2610.32313",
+  "themes": [
+   "econ-measurement",
+   "llm-mas"
+  ],
+  "title": "Large-Scale Study of GitHub Copilot Trajectories",
+  "authors": "Sohail; Kurmantayev; Mahmoud; Nadi",
+  "year": 2026,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "CALIBRATES h: 58% of 7,581 agent PRs no human intervention"
+ },
+ {
+  "id": "url:https://www.anthropic.com/research/measuring-agent-autonomy",
+  "themes": [
+   "econ-measurement"
+  ],
+  "title": "Measuring AI agent autonomy in practice",
+  "authors": "Anthropic",
+  "year": 2026,
+  "priority": "important",
+  "kind": "data",
+  "note": "Interventions per session 5.4->3.3 Aug-Dec while hard-task success doubled (verify)"
+ },
+ {
+  "id": "url:https://metr.org/notes/2026-03-10-many-swe-bench-passing-prs-would-not-be-merged-into-main/",
+  "themes": [
+   "econ-measurement",
+   "verification"
+  ],
+  "title": "Many SWE-bench-passing PRs would not be merged into main",
+  "authors": "METR",
+  "year": 2026,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "CALIBRATES tau: maintainer merge ~24pp below grader; golden patches ~68%"
+ },
+ {
+  "id": "arxiv:2410.02091",
+  "themes": [
+   "econ-measurement",
+   "llm-mas"
+  ],
+  "title": "The Impact of Generative AI on Collaborative Open-Source Software Development",
+  "authors": "Song; Agarwal; Wen",
+  "year": 2024,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "ISR 2026 doi:10.1287/isre.2024.1361; contributions +5.9%, coordination time +8%"
+ },
+ {
+  "id": "arxiv:2507.09089",
+  "themes": [
+   "econ-measurement"
+  ],
+  "title": "Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity",
+  "authors": "Becker; Rush; Barnes; Rein",
+  "year": 2025,
+  "priority": "core",
+  "kind": "empirical",
+  "note": "RCT: 19% slower, believed 20% faster"
+ },
+ {
+  "id": "arxiv:2507.15003",
+  "themes": [
+   "llm-mas",
+   "econ-measurement"
+  ],
+  "title": "The Rise of AI Teammates in Software Engineering (SE) 3.0",
+  "authors": "Li; Zhang; Hassan",
+  "year": 2025,
+  "priority": "core",
+  "kind": "data",
+  "note": "AIDev dataset paper (data provenance)"
+ },
+ {
+  "id": "doi:10.1145/3798166",
+  "themes": [
+   "llm-mas",
+   "econ-measurement"
+  ],
+  "title": "On the Use of Agentic Coding: An Empirical Study of Pull Requests on GitHub",
+  "authors": "Watanabe et al.",
+  "year": 2026,
+  "priority": "important",
+  "kind": "empirical",
+  "note": ""
+ },
+ {
+  "id": "doi:10.1145/3822180",
+  "themes": [
+   "llm-mas",
+   "econ-measurement"
+  ],
+  "title": "Agentic Much? Adoption of Coding Agents on GitHub",
+  "authors": "Robbes et al.",
+  "year": 2026,
+  "priority": "frontier",
+  "kind": "empirical",
+  "note": ""
+ },
+ {
+  "id": "arxiv:2608.25241",
+  "themes": [
+   "mt-drift",
+   "econ-measurement"
+  ],
+  "title": "A Few Pages of Markdown",
+  "authors": "Denisov-Blanch; Agarwal; Azaletskiy; He",
+  "year": 2026,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "73.8% of agent config artifacts never modified: set-up vs upkeep"
+ },
+ {
+  "id": "arxiv:2511.04427",
+  "themes": [
+   "econ-measurement",
+   "verification"
+  ],
+  "title": "Speed at the Cost of Quality: How Cursor AI Increases Short-Term Velocity and Long-Term Complexity in Open-Source Projects",
+  "authors": "He; Miller; Agarwal; Kastner",
+  "year": 2025,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Unchecked residual accumulates"
+ },
+ {
+  "id": "arxiv:2601.20245",
+  "themes": [
+   "human-capacity",
+   "econ-human-role"
+  ],
+  "title": "How AI Impacts Skill Formation",
+  "authors": "Shen; Tamkin",
+  "year": 2026,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "RCT: AI use impairs conceptual understanding/debugging"
+ },
+ {
+  "id": "doi:10.1016/S2468-1253(25)00133-5",
+  "themes": [
+   "human-capacity",
+   "econ-human-role"
+  ],
+  "title": "Endoscopist deskilling risk after exposure to artificial intelligence in colonoscopy",
+  "authors": "Budzyn et al.",
+  "year": 2025,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Deskilling field evidence"
+ },
+ {
+  "id": "doi:10.25300/misq/2021/16553",
+  "themes": [
+   "verification",
+   "human-capacity"
+  ],
+  "title": "Will Humans-in-the-Loop Become Borgs? Merits and Pitfalls of Working with AI",
+  "authors": "Fugener; Grahl; Gupta; Ketter",
+  "year": 2021,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "AI advice homogenises human judgments"
+ },
+ {
+  "id": "doi:10.1287/isre.2021.1079",
+  "themes": [
+   "mt-deferral",
+   "human-capacity"
+  ],
+  "title": "Cognitive Challenges in Human-Artificial Intelligence Collaboration: Investigating the Path Toward Productive Delegation",
+  "authors": "Fugener; Grahl; Gupta; Ketter",
+  "year": 2022,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Humans delegate badly; AI-to-human delegation works"
+ },
+ {
+  "id": "doi:10.1287/mnsc.2022.03850",
+  "themes": [
+   "mt-deferral",
+   "econ-human-role"
+  ],
+  "title": "Human-Algorithm Collaboration with Private Information: Naive Advice-Weighting Behavior and Mitigation",
+  "authors": "Balakrishnan; Ferreira; Tong",
+  "year": 2025,
+  "priority": "core",
+  "kind": "empirical",
+  "note": "Private info blended naively: overrides add noise"
+ },
+ {
+  "id": "doi:10.1145/3613904.3641936",
+  "themes": [
+   "human-capacity",
+   "econ-measurement"
+  ],
+  "title": "Reading Between the Lines: Modeling User Behavior and Costs in AI-Assisted Programming",
+  "authors": "Mozannar; Bansal; Fourney; Horvitz",
+  "year": 2024,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Verification time per suggestion"
+ },
+ {
+  "id": "doi:10.1287/mnsc.2025.00535",
+  "themes": [
+   "econ-measurement",
+   "econ-labor"
+  ],
+  "title": "The Effects of Generative AI on High-Skilled Work: Evidence from Three Field Experiments with Software Developers",
+  "authors": "Cui; Demirer; Jaffe; Musolff; Peng; Salz",
+  "year": 2026,
+  "priority": "core",
+  "kind": "empirical",
+  "note": "Copilot +26% tasks"
+ },
+ {
+  "id": "ssrn:5046259",
+  "themes": [
+   "econ-measurement",
+   "econ-labor"
+  ],
+  "title": "Generative AI and the Nature of Work",
+  "authors": "Hoffmann; Boysel; Nagle; Peng",
+  "year": 2024,
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Shift from project management to coding"
+ },
+ {
+  "id": "arxiv:2611.10058",
+  "themes": [
+   "human-capacity",
+   "econ-measurement"
+  ],
+  "title": "From Delegation to Action Approval",
+  "authors": "Wu; Wermke; Li; Stolee",
+  "year": 2026,
+  "priority": "frontier",
+  "kind": "empirical",
+  "note": "61% approve agent actions without close review: tau<1"
+ },
+ {
+  "id": "arxiv:2610.27965",
+  "themes": [
+   "mt-deferral",
+   "verification"
+  ],
+  "title": "When Do Humans and Machines Truly Complement Each Other?",
+  "authors": "Campagner; Cabitza; Crupi",
+  "year": 2026,
+  "priority": "core",
+  "kind": "theory",
+  "note": "PRE-EMPTS part of Cor.1/Prop.6: synergy conditions via error correlation"
+ },
+ {
+  "id": "arxiv:2607.06656",
+  "themes": [
+   "mt-deferral"
+  ],
+  "title": "Robust Human-AI Complementarity under Uncertainty",
+  "authors": "Byun; Wilder",
+  "year": 2026,
+  "priority": "important",
+  "kind": "theory",
+  "note": ""
+ },
+ {
+  "id": "doi:10.1287/orsc.2021.1549",
+  "themes": [
+   "econ-human-role"
+  ],
+  "title": "To Engage or Not to Engage with AI for Critical Judgments",
+  "authors": "Lebovitz; Lifshitz-Assaf; Levina",
+  "year": 2022,
+  "priority": "important",
+  "kind": "empirical",
+  "note": ""
+ },
+ {
+  "id": "doi:10.1287/orsc.2025.20702",
+  "themes": [
+   "econ-measurement",
+   "org-econ"
+  ],
+  "title": "The Cybernetic Teammate",
+  "authors": "Dell'Acqua et al.",
+  "year": 2026,
+  "priority": "important",
+  "kind": "empirical",
+  "note": ""
+ },
+ {
+  "id": "doi:10.1287/mnsc.2024.08994",
+  "themes": [
+   "mt-deferral"
+  ],
+  "title": "",
+  "authors": "Caplin et al.",
+  "year": 2025,
+  "priority": "frontier",
+  "kind": "empirical",
+  "note": "Calibration determines who benefits"
+ },
+ {
+  "id": "doi:10.1126/science.adh2586",
+  "themes": [
+   "econ-measurement",
+   "econ-labor"
+  ],
+  "title": "Experimental evidence on the productivity effects of generative artificial intelligence",
+  "authors": "Noy; Zhang",
+  "year": 2023,
+  "priority": "core",
+  "kind": "empirical",
+  "note": ""
+ },
+ {
+  "id": "arxiv:2302.06590",
+  "themes": [
+   "econ-measurement"
+  ],
+  "title": "The Impact of AI on Developer Productivity: Evidence from GitHub Copilot",
+  "authors": "Peng; Kalliamvakou; Cihon; Demirer",
+  "year": 2023,
+  "priority": "important",
+  "kind": "empirical",
+  "note": ""
+ },
+ {
+  "id": "doi:10.1080/0960085X.2025.2475962",
+  "themes": [
+   "mt-deferral"
+  ],
+  "title": "",
+  "authors": "Hemmer et al.",
+  "year": 2025,
+  "priority": "frontier",
+  "kind": "empirical",
+  "note": "Human-AI complementarity IS"
+ },
+ {
+  "id": "doi:10.1145/3706598.3713778",
+  "themes": [
+   "human-capacity"
+  ],
+  "title": "The Impact of Generative AI on Critical Thinking",
+  "authors": "Lee; Sarkar et al.",
+  "year": 2025,
+  "priority": "important",
+  "kind": "empirical",
+  "note": ""
+ },
+ {
+  "id": "arxiv:2609.24234",
+  "themes": [
+   "human-capacity",
+   "llm-mas"
+  ],
+  "title": "",
+  "authors": "Park et al.",
+  "year": 2026,
+  "priority": "frontier",
+  "kind": "theory",
+  "note": "Supervisory-control stages for coding agents"
+ },
+ {
+  "id": "arxiv:2503.04761",
+  "themes": [
+   "econ-measurement"
+  ],
+  "title": "Which Economic Tasks are Performed with AI? Evidence from Millions of Claude Conversations",
+  "authors": "Handa et al.",
+  "year": 2025,
+  "priority": "core",
+  "kind": "data",
+  "note": "Anthropic Economic Index"
+ },
+ {
+  "id": "doi:10.1126/science.adz9311",
+  "themes": [
+   "econ-measurement"
+  ],
+  "title": "",
+  "authors": "Daniotti et al.",
+  "year": 2026,
+  "priority": "frontier",
+  "kind": "empirical",
+  "note": ""
+ }
+]
