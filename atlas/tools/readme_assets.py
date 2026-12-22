@@ -65,7 +65,7 @@ PAGES = {
 \end{minipage}""",
     'map': r"""\begin{minipage}{17cm}
 \key\par\vspace{4pt}
-{\sffamily\small\color{soft}Each row is a part, each cluster a chapter, each hexagon an entry, one stripe per test; smaller hexagons carry less weight.\par}\vspace{12pt}
+{\sffamily\small\color{soft}Each band is a ring of questions, each heading a part, each cluster a chapter, each hexagon an entry, one stripe per test; smaller hexagons carry less weight.\par}\vspace{12pt}
 \resizebox{17cm}{!}{\fig{atlasmap}}
 \end{minipage}""",
 }
