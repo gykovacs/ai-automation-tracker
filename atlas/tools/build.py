@@ -145,7 +145,8 @@ def build(aspects, outdir):
         if kind == 'chapter':
             head = '\\section{%s}\n' % title + ''.join('\\label{%s}' % l for l in front.get('labels', [])) + '\n'
         elif kind == 'part':
-            head = '\\section*{%s}\n\\addcontentsline{toc}{part}{%s}\n' % (title, title)
+            ring = '\\partring{%s}\n' % md2tex(front['ring'], ctx) if front.get('ring') else '\\partring{}\n'
+            head = ring + '\\section*{%s}\n\\addcontentsline{toc}{part}{%s}\n' % (title, title)
         elif kind == 'plain':
             head = '\\section*{%s}\n' % title
         elif kind == 'unnumbered':

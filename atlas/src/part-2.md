@@ -1,5 +1,6 @@
 ---
 kind: part
-title: Part II. Can we trust what was done?
+title: Part II. Who answers for it?
+ring: At the edge of the work
 ---
-A well-aimed result is of use only if it can be trusted. This part asks what a check must rest on, including the signals that cheap output and cheap fakes erode; why the person kept in the loop is a fragile check; and what agents must be watched for.
+When work goes wrong, someone must answer for it, and someone must own the bet that it was worth doing. This part asks who that can be when AI did the work: the law's duties of care, the decisions licences reserve, and the owners who carry the risk.

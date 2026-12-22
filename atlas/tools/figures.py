@@ -149,37 +149,65 @@ def cluster(items, r):
     return [(x - x0, y - y1) for x, y in cells], max(xs) + hw / 2 - x0, y1 - (min(ys) - r)
 
 
+def groups(doc):
+    """Parts grouped by ring, in order: [(ring or None, [parts])]. Consecutive parts without a ring form one group."""
+    out = []
+    for p in doc['parts']:
+        ring = p.get('ring') or None
+        if out and out[-1][0] == ring:
+            out[-1][1].append(p)
+        else:
+            out.append((ring, [p]))
+    return out
+
+
 def atlas_map(doc):
-    """Rows are parts; within a row, chapters are clusters of hexagons, labelled below."""
-    r, labw, gapx, width = .3, 3.4, .45, 16.6
+    """A band per ring, its name above; in a band, parts flow left to right, each a heading over its chapters' clusters."""
+    r, gapx, gapp, width, slot0 = .3, .3, .5, 17.2, 2.4
     out = ['\\begin{tikzpicture}[x=1cm, y=1cm]']
     y = 0
-    for p in doc['parts']:
-        chs = [c for c in doc['chapters'] if c['part'] == p['id'] and c['aspects']]
-        if not chs:
+    for ring, parts in groups(doc):
+        blocks = []
+        for p in parts:
+            chs = [c for c in doc['chapters'] if c['part'] == p['id'] and c['aspects']]
+            if not chs:
+                continue
+            cl = []
+            for c in chs:
+                cells, w, h = cluster(c['aspects'], r)
+                cl.append((c, cells, max(w, slot0), w, h))
+            cw = sum(sl for _, _, sl, _, _ in cl) + gapx * (len(cl) - 1)
+            hw = .2 * len(p['id']) + .155 * len(p['title']) + .3   # rough width of the heading
+            blocks.append((p, cl, max(cw, hw), max(h for *_, h in cl)))
+        if not blocks:
             continue
-        cl = []
-        for c in chs:
-            cells, w, h = cluster(c['aspects'], r)
-            cl.append((c, cells, max(w, 2.75), w, h))
-        rowh = max(h for *_, h in cl) + 1.3
-        # part label
-        n_e = sum(len(c['aspects']) for c in chs)
-        n_t = sum(len(a['status']) for c in chs for a in c['aspects'])
-        out.append(f'\\node[anchor=north west, text width={f(labw - .3)}cm, align=left, inner sep=0pt] at (0,{f(y)}) '
-                   f'{{{{\\sffamily\\bfseries\\color{{accent}}\\large {p["id"]}}}\\par\\smallskip'
-                   f'{{\\rmfamily\\itshape\\normalsize\\color{{ink}} {tex(p["title"])}}}\\par\\smallskip'
-                   f'{{\\sffamily\\scriptsize\\color{{soft}}\\MakeUppercase{{{n_e} entries\\enspace{n_t} tests}}}}}};')
-        x = labw
-        for c, cells, slot, w, h in cl:
-            ox = x + (slot - w) / 2
-            for a, (cx, cy) in zip(c['aspects'], cells):
-                out.append(hexagon(a, ox + cx, y + cy, r * .94 * WSCALE.get(a.get('weight'), .64)))
-            out.append(f'\\node[anchor=north, text width={f(slot)}cm, align=center, inner sep=0pt, font=\\sffamily\\scriptsize, '
-                       f'text=soft] at ({f(x + slot / 2)},{f(y - h - .14)}) {{{{\\bfseries\\color{{ink}}{c["n"]}}}\\enspace {nohyph(tex(c["title"]))}}};')
-            x += slot + gapx
-        y -= rowh
-        out.append(f'\\draw[rulec, line width=.4pt] (0,{f(y + .3)}) -- ({f(width)},{f(y + .3)});')
+        if ring:
+            chs = [c for p in parts for c in doc['chapters'] if c['part'] == p['id']]
+            n_e = sum(len(c['aspects']) for c in chs)
+            n_t = sum(len(a['status']) for c in chs for a in c['aspects'])
+            out.append(f'\\node[anchor=north west, inner sep=0pt] at (0,{f(y)}) {{{{\\rmfamily\\itshape\\large\\color{{ink}} {tex(ring)}}}'
+                       f'\\quad{{\\sffamily\\scriptsize\\color{{soft}}\\MakeUppercase{{{n_e} entries\\enspace{n_t} tests}}}}}};')
+            y -= .75
+        x, lineh, top, hy = 0, 0, y, .5
+        for p, cl, bw, h in blocks:
+            if x > 0 and x + bw > width:
+                top -= lineh
+                x, lineh = 0, 0
+            out.append(f'\\node[anchor=north west, inner sep=0pt, font=\\sffamily\\footnotesize] at ({f(x)},{f(top)}) '
+                       f'{{{{\\bfseries\\color{{accent}}{p["id"]}}}\\enspace{{\\color{{ink}}{nohyph(tex(p["title"]))}}}}};')
+            cx0 = x
+            for c, cells, slot, w, ch in cl:
+                ox = cx0 + (slot - w) / 2
+                for a, (hx, hyy) in zip(c['aspects'], cells):
+                    out.append(hexagon(a, ox + hx, top - hy + hyy, r * .94 * WSCALE.get(a.get('weight'), .64)))
+                out.append(f'\\node[anchor=north, text width={f(slot)}cm, align=center, inner sep=0pt, font=\\sffamily\\scriptsize, '
+                           f'text=soft] at ({f(cx0 + slot / 2)},{f(top - hy - ch - .14)}) {{{{\\bfseries\\color{{ink}}{c["n"]}}}\\enspace {nohyph(tex(c["title"]))}}};')
+                cx0 += slot + gapx
+            lineh = max(lineh, hy + h + 1.45)
+            x += bw + gapp
+        y = top - lineh
+        out.append(f'\\draw[rulec, line width=.4pt] (0,{f(y + .25)}) -- ({f(width)},{f(y + .25)});')
+        y -= .3
     out.append('\\end{tikzpicture}')
     return '\n'.join(out)
 

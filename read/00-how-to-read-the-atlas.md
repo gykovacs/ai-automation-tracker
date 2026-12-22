@@ -1,0 +1,46 @@
+# How to read the atlas
+
+**Tests and their status.** Every entry ends with *Tests*: what would show that its limit falls, either that AI can do what the entry says it cannot, or that the law, the market or people stop requiring it.
+Each test carries its status as of December 2026. *Met* means the limit gives way, so a met test counts against this atlas and for full automation. *Not met* says that AI, or the institutions around it, cannot yet do what the test asks, measured directly or on a close proxy, which the text names. *Partly met* may rest on a proxy that already points against the limit; the text then names the proxy. *Untested* says that the question is open, including where the period a test names has not yet passed.
+An open question is a reason to look, not a reason for comfort.
+The criteria are meant to be measurable, and the text says where a test is met only in part.
+
+**Two chapters are counted apart.** The 15 tests of Chapter [22](22-will-capability-itself-stall.md) concern capability itself, not a limit: there a met test means capability continues.
+The 8 tests of Chapter [21](21-what-being-needed-is-worth.md) concern claims about pay: there a met test means the claim is wrong.
+
+**The tally.** Of the 231 tests, 208 test the reasons.
+Of these, 3 are met, 22 met in part, 87 not met and 96 untested.
+Of the 87 not met, 13 concern limits at the edge of the work, 42 limits inside it, and 32 limits around it, which mostly delay automation or warn.
+
+**The source of a limit.** Each entry names the source of its limit.
+A *structural* limit follows from the situation itself and holds at any level of capability.
+An *institutional* one holds because of law, norms or preferences, which can change, though slowly.
+A *market* limit holds because of today’s prices, finance and industry structure, which can change fast.
+A *capability* limit rests on what AI cannot do yet.
+Not every reason, then, says that AI cannot.
+Some say that AI may not, because law and legitimacy stand in the way.
+Some say that it does not pay.
+Some warn that automation will go ahead, but badly.
+
+**The dagger.** An entry whose title is marked † rests partly on present capability: its consequence is the same, but it would weaken as capability improves.
+A † inside an entry’s text marks the part that rests on present capability.
+A test marked † is a threshold of present capability: a better model could meet it on its own, with no change in law, markets or behaviour.
+Of the 208 tests of the reasons, 75 are of this kind, among them 41 of the 87 that are not met.
+A capability test that is not met says that the limit holds today, not that it will hold; the 46 tests that are not met and are not capability thresholds are the stronger evidence.
+Eleven entries whose source is given as structural, and whose title carries no †, have only capability thresholds among their tests, among them *Verification needs an independent anchor*; for these the structural claim is argued here, not yet tested.
+
+**Two cautions.** Many thresholds are set near perfection and without a human baseline; where people would fail them too, “not met” says only that AI has not cleared a high bar.
+Two tests in Chapter [6](06-decisions-no-data-can-settle.md) have no human baseline at all, and say so.
+And a human input that remains can be fixed, such as a policy set once, or grow with activity, such as a person per case.
+Only the second keeps people inside the work, and where the answer to a reason is a policy set once, it tells against that reason, not for it.
+
+**Weight.** The reasons differ in weight.
+Chapter [19](19-how-the-reasons-act-together.md) ranks them as load-bearing, real but bounded, or delaying and warning; the ranking follows the evidence only in part, and is open to dispute.
+
+**The end of each chapter.** *Research so far*, under each entry, is the evidence on that entry’s tests.
+Each chapter ends with *Where the chapter stands*, a summary of its tests, and *Where the ideas come from*, the literature its argument draws on.
+Every number was checked against the cited work; works available only as an abstract are not used for numbers.
+
+---
+
+[← Introduction](00-introduction.md) · [Contents](../README.md#contents) · [1. Purpose comes from people →](01-purpose-comes-from-people.md)

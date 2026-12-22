@@ -1,5 +1,6 @@
 ---
 kind: part
-title: Part IV. Does it pay?
+title: Part IV. What can be known?
+ring: Inside the work
 ---
-Where the work is aimed, trusted and owned, it must still pay. This part asks what the slowest part of a process does to the gain, what AI itself costs, how far cheaper output raises demand, and why competition can push automation further and faster than pays for firms as a group.
+A model can use only what reaches it. This part asks what never does: a world that moves past the data, decisions for which no data can exist, and knowledge that stays with people, in their heads, their sound or their files.

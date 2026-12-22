@@ -1,6 +1,6 @@
 # Where this leads
 
-Full automation by AI asks a great deal of every piece of work at once: that it knows what it is for, that what it did can be trusted, that someone stands behind it, that it pays, and that it lasts.
+Full automation by AI asks a great deal of every piece of work at once: that someone has decided what it is for and answers for it, that people accept it, that what it needs to know can be known, that it can be checked and kept under control, that it adds up, that it survives everyone doing it at once, and that it keeps working.
 The entries give reasons why much work will fail at least one of these for some time, and why several of the failures do not shrink as AI gets better.
 What they support is modest.
 People keep a role in the work: at its edge, as those who set its purpose, answer for it and own it, a role the strongest takeover models also leave to people; and, where checking has no independent test and where the pool of human attention binds, inside it too.
@@ -8,8 +8,8 @@ That second part is where the atlas and those models disagree.
 The entries do not show that this role is large, well paid or safe for any given job.
 
 The record is uneven, and the tests say where.
-Of the 208 tests of the reasons, 3 are met, 22 met in part, 87 not met and 96 untested, as of December 2026.
-Of the 87 not met, 56 concern limits that keep people in the work and 31 limits that mostly delay automation or warn. 75 of the 208 are thresholds of present capability, and many may be met one by one as models improve; each one met weakens the entry it belongs to.
+Of all 231 tests, 6 are met, 26 met in part, 89 not met and 110 untested, as of December 2026.
+Of the 208 that test the reasons, 87 are not met: 13 concern limits at the edge of the work, 42 limits inside it, and 32 limits around it, which mostly delay automation or warn. 75 of the 208 are thresholds of present capability, and many may be met one by one as models improve; each one met weakens the entry it belongs to.
 The 46 tests that are not met and do not depend on capability, and the 68 untested tests that are not capability thresholds either, are where the question will be decided.
 
 Most of them will not be decided by AI developers.

@@ -4,21 +4,17 @@ title: The world keeps moving
 labels:
 - ch:goals
 ---
-Even a purpose that is clear today does not stay put. What AI must hit does not stand still. Goals shift, data drift, and the models and tools around a system change, and AI itself keeps all of this moving. Each change needs someone to notice it and to say what it means.
-
-{{entry what-people-want-changes-and-only-they-can-say-so}}
+What a model knows was true of the world it learned from, and that world does not stand still. Data drift, places and times differ from those in the training data, and AI itself changes the behaviour it predicts. Each change needs someone to notice it and to say what it means.
 
 {{entry ai-moves-the-target}}
 
 {{entry a-model-trained-elsewhere-fails-silently-on-local-data}}
 
-{{entry checks-go-stale}}
-
 {{entry todays-ai-does-not-learn-on-the-job}}
 
 ## Where the chapter stands
 
-None of the tests is met, and most have not been run. Models lose accuracy as the world moves past their data and do not track changed preferences on their own; performance falls on data from new places and times; a model update can change many decisions without notice; and deployed models still learn little on the job. The cost of keeping specifications and checks current has not been measured. The target also moves because of AI itself, which no benchmark tests end to end.
+None of the tests is met, and most have not been run. Models lose accuracy as the world moves past their data; performance falls on data from new places and times; and deployed models still learn little on the job. The target also moves because of AI itself, which no benchmark tests end to end.
 
 ## Where the ideas come from
 

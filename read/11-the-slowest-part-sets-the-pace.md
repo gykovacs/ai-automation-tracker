@@ -1,9 +1,9 @@
 # 11. The slowest part sets the pace
 
-*Part IV. Does it pay?*
+*Part VII. Does it add up?*
 
-> Where the work is aimed, trusted and owned, it must still pay.
-> This part asks what the slowest part of a process does to the gain, what AI itself costs, how far cheaper output raises demand, and why competition can push automation further and faster than pays for firms as a group.
+> Work that can be automated must still be worth automating.
+> This part asks what the slowest step does to the gain, what AI itself costs, and how far cheaper output raises demand.
 
 The parts of work depend on one another, and the slowest part sets the pace.
 Speeding up what AI does well leaves the rest as the limit: review, coordination, the people who can steer agents, and the physical work.
@@ -327,4 +327,4 @@ Robot foundation models promise to speed up the physical side ([Gemini Robotics 
 
 ---
 
-[← 10. People prefer people](10-people-prefer-people.md) · [Contents](../README.md#contents) · [12. AI is not free →](12-ai-is-not-free.md)
+[← 10. Agents must be watched](10-agents-must-be-watched.md) · [Contents](../README.md#contents) · [12. AI is not free →](12-ai-is-not-free.md)

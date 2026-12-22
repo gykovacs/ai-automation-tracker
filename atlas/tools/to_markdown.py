@@ -142,7 +142,7 @@ def anchor(a):
 def write_contents(repo, D, ch, cv, title_of):
     """The table of contents of README.md: every chapter and entry, linked into read/."""
     L = []
-    before = [c for c in ch if not c.get('part') and c['kind'] in ('introduction',)]
+    before = [c for c in ch if not c.get('part') and c['kind'] in ('introduction', 'reading')]
     after = [c for c in ch if not c.get('part') and c not in before]
     for c in before:
         L.append(f"**[{cv.text(title_of(c))}](read/{c['file']})**")
@@ -182,7 +182,7 @@ def main():
         if c['kind'] == 'chapter':
             c['num'] = c['n']
             num = c['n']
-        elif c['kind'] == 'introduction':
+        elif c['kind'] in ('introduction', 'reading'):
             c['num'] = 0
         else:
             num += 1

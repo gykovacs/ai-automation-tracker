@@ -1,6 +1,6 @@
 # 13. Demand is finite
 
-*Part IV. Does it pay?*
+*Part VII. Does it add up?*
 
 Even where AI is cheap, cheaper output is worth only as much as people use.
 AI can multiply output, but people’s time and wants set how much of it is used.

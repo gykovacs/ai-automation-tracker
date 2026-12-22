@@ -116,16 +116,23 @@
 \newcommand{\atlas@overview}{\clearpage
   \thispagestyle{plain}\noindent\kicker{Figure 1\quad The atlas at a glance}\par\vspace{4pt}
   {\noindent\fontsize{22}{26}\selectfont Every reason, and where it stands\par}\vspace{8pt}
-  \atlas@standfirst{Each row is a part, each cluster a chapter, each hexagon an entry. A hexagon is split
+  \atlas@standfirst{Each band is a ring of questions, each heading a part, each cluster a chapter, each hexagon an entry. A hexagon is split
   into one stripe per test, coloured by its status as of December 2026; smaller hexagons carry less weight in
   the argument, and \dag\ marks an entry that rests partly on present capability.}
-  \noindent\adjustbox{max width=\textwidth, max totalheight=.74\textheight}{\fig{atlasmap}}\par
+  \noindent\adjustbox{max width=\textwidth, max totalheight=.8\textheight}{\fig{atlasmap}}\par
   \clearpage
   \thispagestyle{plain}\noindent\kicker{Figure 2\quad The tests at a glance}\par\vspace{4pt}
   {\noindent\fontsize{22}{26}\selectfont Where the \tally{all} tests stand\par}\vspace{8pt}
   \atlas@standfirst{One square per test, a row per chapter, sorted by status. A square with a dot is a
   threshold of present capability (\dag): a better model could meet it on its own.}
   \noindent\adjustbox{max width=\textwidth, max totalheight=.74\textheight}{\fig{testledger}}\par}
+% \partring{ring} comes before a part's heading: the group of questions the part belongs to. A new ring
+% also gets a line of its own in the contents.
+\def\atlas@ring{}\def\atlas@lastring{}
+\newcommand{\partring}[1]{\gdef\atlas@ring{#1}%
+  \ifx\atlas@ring\atlas@lastring\else\ifx\atlas@ring\@empty\else
+    \addtocontents{toc}{\protect\ringline{#1}}\fi\fi\global\let\atlas@lastring\atlas@ring}
+\newcommand{\ringline}[1]{\par\addvspace{18pt}\noindent{\rmfamily\itshape\large\color{ink}#1}\par\nopagebreak\vspace{-4pt}}
 \newcommand{\atlas@sectionbreak}{\atlas@flushpart\clearpage}
 \let\sectionbreak\atlas@sectionbreak
 
@@ -138,11 +145,11 @@
 \newcommand{\sectionstarfmt}[1]{\noexpandarg
   \IfBeginWith{#1}{Part }{\StrBetween{#1}{Part }{.}[\atlas@pid]\StrBehind{#1}{. }[\atlas@pq]%
     \vspace*{1.1in}{\rmfamily\fontsize{80}{80}\selectfont\color{accent}\atlas@pid\par}\vspace{10pt}
-    \kicker{Part \atlas@pid}\par\vspace{6pt}
+    \kicker{Part \atlas@pid\ifx\atlas@ring\@empty\else\quad{\mdseries\atlas@ring}\fi}\par\vspace{6pt}
     {\fontsize{30}{35}\selectfont\itshape\color{ink}\atlas@pq\par}\vspace{8pt}
     {\color{rulec}\rule{\textwidth}{.5pt}}\par
     \xdef\atlas@pendingpart{\atlas@pid}\thispagestyle{plain}\xdef\atlas@mk{Part \atlas@pid}\expandafter\markboth\expandafter{\atlas@mk}{}}%
-  {\IfStrEq{#1}{Introduction}{\global\@afterintrotrue}{}%
+  {\IfStrEq{#1}{How to read the atlas}{\global\@afterintrotrue}{}%
    \fontsize{26}{30}\selectfont\color{ink}#1\markboth{#1}{}\par\vspace{10pt}{\color{rulec}\titlerule[.5pt]}}}
 \titleformat{name=\section,numberless}[block]{\normalfont\raggedright}{}{0pt}{\sectionstarfmt}
 \titlespacing*{name=\section,numberless}{0pt}{0pt}{18pt}

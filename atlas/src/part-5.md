@@ -1,5 +1,6 @@
 ---
 kind: part
-title: Part V. Does it last?
+title: Part V. Who checks it?
+ring: Inside the work
 ---
-What pays today must still work tomorrow. This part asks what it takes to keep automated systems working, what becomes of the human work that AI learns from, why shared models fail together, and what dependence on a few providers risks. Its reasons say less that automation cannot happen than that what is automated may not last.
+A result is of use only if it can be trusted, and a check is only as good as what it rests on. This part asks what a check must end in, outside the AI, and what happens to the signals of quality, identity and capability when output is cheap.

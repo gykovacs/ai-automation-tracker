@@ -4,7 +4,7 @@ title: Systems must be kept working
 labels:
 - ch:keep
 ---
-What lasts must first be kept working, and the gaps of an automated process show only over time, after the adjustments people made have stopped. Someone has to make the parts fit and keep them working. The real process differs from the written one, information is lost between layers, a small centre cannot answer every disturbance, and what AI builds must be maintained.
+What lasts must first be kept working, and the gaps of an automated process show only over time, after the adjustments people made have stopped. Someone has to make the parts fit and keep them working. The real process differs from the written one, information is lost between layers, a small centre cannot answer every disturbance, what AI builds must be maintained, and the checks on it go stale as the models beneath it change.
 
 {{entry automating-the-written-process-stops-the-unwritten}}
 
@@ -16,9 +16,11 @@ What lasts must first be kept working, and the gaps of an automated process show
 
 {{entry what-ai-builds-must-be-maintained}}
 
+{{entry checks-go-stale}}
+
 ## Where the chapter stands
 
-The human work shifts to keeping the system in step: doing the unrecorded part of the process, carrying information across layers, answering disturbances no rule foresaw, keeping old systems running while they are replaced, and maintaining what AI builds. Old systems cut both ways: AI already writes most of the code in some migrations of modern code, but in the cases read, people still review the changes, find the funding and decide when to switch over. Most tests are unmet or untested; automatic faithfulness raters meet their test in part, when each claim is checked against a short passage, and the one trial on maintenance found no penalty, but over one session rather than the year its test asks.
+The human work shifts to keeping the system in step: doing the unrecorded part of the process, carrying information across layers, answering disturbances no rule foresaw, keeping old systems running while they are replaced, and maintaining what AI builds. Old systems cut both ways: AI already writes most of the code in some migrations of modern code, but in the cases read, people still review the changes, find the funding and decide when to switch over. Checks go stale too: providers give no contractual guarantee of behaviour across model updates, and cheap revalidation has not been shown. Most tests are unmet or untested; automatic faithfulness raters meet their test in part, when each claim is checked against a short passage, and the one trial on maintenance found no penalty, but over one session rather than the year its test asks.
 
 ## Where the ideas come from
 

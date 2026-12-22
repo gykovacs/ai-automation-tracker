@@ -1,6 +1,9 @@
 # 14. Competition pushes automation too far, too fast
 
-*Part IV. Does it pay?*
+*Part VIII. What happens when everyone does it?*
+
+> Some limits are invisible to any one firm and appear only when many automate at once.
+> This part asks why competition can push automation further and faster than pays for firms as a group, what happens to the human work AI learns from, and what follows when many rely on the same few models and providers.
 
 Each firm decides whether automation pays for itself, and that is where the last limit of this part lies.
 Firms compete, and competition can push automation further and faster than is good for firms as a group: some of its costs fall on others, and a firm that holds back loses ground.
@@ -287,4 +290,4 @@ Red Queen competition, in which gains are competed away, is documented in organi
 
 ---
 
-[← 13. Demand is finite](13-demand-is-finite.md) · [Contents](../README.md#contents) · [15. Systems must be kept working →](15-systems-must-be-kept-working.md)
+[← 13. Demand is finite](13-demand-is-finite.md) · [Contents](../README.md#contents) · [15. Human work is AI's raw material →](15-human-work-is-ai-s-raw.md)

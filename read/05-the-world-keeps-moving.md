@@ -1,65 +1,19 @@
-# 2. The world keeps moving
+# 5. The world keeps moving
 
-*Part I. What is the work for, and what must be known?*
+*Part IV. What can be known?*
 
-Even a purpose that is clear today does not stay put.
-What AI must hit does not stand still.
-Goals shift, data drift, and the models and tools around a system change, and AI itself keeps all of this moving.
+> A model can use only what reaches it.
+> This part asks what never does: a world that moves past the data, decisions for which no data can exist, and knowledge that stays with people, in their heads, their sound or their files.
+
+What a model knows was true of the world it learned from, and that world does not stand still.
+Data drift, places and times differ from those in the training data, and AI itself changes the behaviour it predicts.
 Each change needs someone to notice it and to say what it means.
 
 **Entries**
 
-- [What people want changes, and only they can say so](#what-people-want-changes-and-only-they-can-say-so)
 - [AI moves the target](#ai-moves-the-target)
 - [A model trained elsewhere fails silently on local data†](#a-model-trained-elsewhere-fails-silently-on-local-data)
-- [Checks go stale](#checks-go-stale)
 - [Today’s AI does not learn on the job†](#todays-ai-does-not-learn-on-the-job)
-
-## What people want changes, and only they can say so
-
-*Source of the limit: structural.*
-
-What people want, what markets reward and what rules require keep shifting, so a specification that was right yesterday can be wrong today.
-Predictable change can be built into the specification, and a change in the facts can be tracked by a learning system.
-A change in what people want has to be noticed and reported by them.
-The faster such change comes, the larger the share of work that goes into renewing specifications rather than carrying them out.
-This entry covers change in what people want that comes from outside the AI, not change that the AI’s own use causes.
-
-**Example.** Netflix paid a million dollars in 2009 for a better way to predict how users would rate DVDs, then did not put the winning method into service.
-Its engineers wrote that the extra accuracy did not justify the engineering effort, and that their focus had shifted: by then the firm had moved to streaming, where people pick something to watch now rather than plan a queue for the post ([Amatriain and Basilico, 2012](https://netflixtechblog.com/netflix-recommendations-beyond-the-5-stars-part-1-55838468f429)).
-
-One person’s wants move the same way.
-In HorizonBench, simulated users talk with an assistant over six months, about 4,300 turns, and their preferences change after life events they mention without stating the new preference; how often and how much they change is set from a 13-week study of 160 people.
-The best of 25 frontier models picked the current preference in 52.8% of five-option questions, and every model chose the outdated one more often than evenly spread errors would predict ([Li et al., 2026](https://arxiv.org/abs/2604.17283)).
-
-**Tests: what would show the limit giving way**
-
-- **2.1a** · not met · checked 2026-12 — † On a benchmark in which a user’s preferences change during a long interaction without being announced, an agent detects the change from behaviour alone within as few interactions as an attentive human assistant, and then follows the new preference with at least 90% accuracy. *Evidence:* On a close proxy, with the change implied by a mentioned life event, the best of 25 frontier models chose the current preference in 52.8% of five-option questions, against 90% required ([Li et al., 2026](https://arxiv.org/abs/2604.17283)); open models followed implied changes in 2.2–13.3% of cases, against 93.3% for one annotator ([Reza, 2026](https://arxiv.org/abs/2612.06323)). On looser memory proxies, agents reached at most 28% on multi-hop questions that require forgetting outdated facts ([Hu et al., 2025](https://arxiv.org/abs/2507.05257)), and two assistants lost 37% and 64% across sessions ([Wu et al., 2024](https://arxiv.org/abs/2410.10813)).
-- **2.1b** · untested · checked 2026-12 — In a firm, the human hours spent keeping AI specifications (prompts, rules, evaluation sets) current do not rise with the rate of change in the market or in regulation.
-
-**Research so far.** Models do not track changed preferences on their own.
-In memory benchmarks, updating facts is hard.
-In a pilot on 97 questions, two commercial assistants lost 37% and 64% of their accuracy when information had to be recalled across sessions ([Wu et al., 2024](https://arxiv.org/abs/2410.10813)), and memory agents reached at most 28% on multi-hop questions that require forgetting outdated facts ([Hu et al., 2025](https://arxiv.org/abs/2507.05257)).
-On the training side, methods exist that weight recent preference data more heavily when preferences drift ([Son et al., 2024](https://arxiv.org/abs/2407.18676)).
-They still need the new preference data, so someone has to supply the signal.
-
-Two 2026 benchmarks test the first criterion with simulated users of this kind.
-On HorizonBench, the benchmark of the example, the best model was Claude Opus 4.5, and one added sentence stating the change raised two newer models’ accuracy by 11 to 22 points ([Li et al., 2026](https://arxiv.org/abs/2604.17283)).
-In a smaller study of open models up to 32 billion parameters, stated changes were followed almost always and implied ones in only 2.2–13.3% of cases, while one annotator resolved 93.3% of the 15 items whose premise they accepted ([Reza, 2026](https://arxiv.org/abs/2612.06323)).
-A stated event should be an easier signal than behaviour alone, so on this proxy the first criterion is not met.
-No such test has been run with real users.
-The second criterion, the cost of keeping specifications current, is unmeasured.
-
-<details><summary>References (6)</summary>
-
-- Amatriain and Basilico. Netflix Recommendations: Beyond the 5 stars (Part 1). https://netflixtechblog.com/netflix-recommendations-beyond-the-5-stars-part-1-55838468f429, 2012. https://netflixtechblog.com/netflix-recommendations-beyond-the-5-stars-part-1-55838468f429
-- Shuyue Stella Li et al. HorizonBench: Long-Horizon Personalization with Evolving Preferences. arXiv:2604.17283, 2026. URL https://arxiv.org/abs/2604.17283. https://arxiv.org/abs/2604.17283
-- Zarreen Reza. Why Personalized LLM Agents Fail at Implicit Preference Updates. arXiv:2612.06323, 2026. URL https://arxiv.org/abs/2612.06323. https://arxiv.org/abs/2612.06323
-- Yuanzhe Hu, Yu Wang, and Julian McAuley. Evaluating Memory in LLM Agents via Incremental Multi-Turn Interactions. arXiv:2507.05257, 2025. URL https://arxiv.org/abs/2507.05257. https://arxiv.org/abs/2507.05257
-- Di Wu et al. LongMemEval: Benchmarking Chat Assistants on Long-Term Interactive Memory. arXiv:2410.10813, 2024. URL https://arxiv.org/abs/2410.10813. https://arxiv.org/abs/2410.10813
-- Seongho Son et al. Right Now, Wrong Then: Non-Stationary Direct Preference Optimization under Preference Drift. arXiv:2407.18676, 2024. URL https://arxiv.org/abs/2407.18676. https://arxiv.org/abs/2407.18676
-
-</details>
 
 ## AI moves the target
 
@@ -80,8 +34,8 @@ Lazer and colleagues judge it likely that part of the error came from Google’s
 
 **Tests: what would show the limit giving way**
 
-- **2.2a** · untested · checked 2026-12 — A deployed predictive or pricing system that changes the behaviour it predicts keeps its accuracy and its intended objective over several retraining cycles, without people restating the objective, in a field setting with measured feedback (performative stability reached in practice, not only in theory).
-- **2.2b** · untested · checked 2026-12 — When AI creates options that customers have never seen, it predicts their adoption before launch with error no larger than for familiar options.
+- **5.1a** · untested · checked 2026-12 — A deployed predictive or pricing system that changes the behaviour it predicts keeps its accuracy and its intended objective over several retraining cycles, without people restating the objective, in a field setting with measured feedback (performative stability reached in practice, not only in theory).
+- **5.1b** · untested · checked 2026-12 — When AI creates options that customers have never seen, it predicts their adoption before launch with error no larger than for familiar options.
 
 **Research so far.** Theory and field evidence show the loop. Performative prediction formalises how a deployed model shifts the data on which it is later judged ([Perdomo et al., 2020](https://arxiv.org/abs/2002.06673)).
 Recommender systems optimised over long horizons have an incentive to shift users’ preferences so that they are easier to satisfy, and such shifts can be estimated and penalised only if someone decides which shifts are acceptable ([Carroll et al., 2022](https://arxiv.org/abs/2204.11966)).
@@ -122,9 +76,9 @@ Part of what they had learnt was local: a network could tell which system an X-r
 
 **Tests: what would show the limit giving way**
 
-- **2.3a** · untested · checked 2026-12 — † On distribution-shift benchmarks across sites, such as WILDS (hospitals, cameras, regions) and Wild-Time (years), general models deployed without local tuning lose no more than 2 points between in-distribution and out-of-distribution data, and they flag the cases where they fail.
-- **2.3b** · not met · checked 2026-12 — † In multi-site external validation of a clinical or industrial model, performance at new sites, without local retraining, stays within the confidence interval of the development site for at least two years. *Evidence:* Without local retraining, the Epic Sepsis Model missed two-thirds of sepsis cases at Michigan Medicine while alerting on 18% of stays ([Wong et al., 2021](https://doi.org/10.1001/jamainternmed.2021.2626)), and chest X-ray models did significantly worse at another hospital in 3 of 5 comparisons ([Zech et al., 2018](https://doi.org/10.1371/journal.pmed.1002683)); on the WILDS benchmark, a tumour classifier fell from 93.2% in distribution to 70.3% at an unseen hospital ([Koh et al., 2020](https://arxiv.org/abs/2012.07421)).
-- **2.3c** · not met · checked 2026-12 — † A deployed system keeps its accuracy on questions about events after its training cut-off, with a fall of no more than 2 points a year, without a person retraining or re-specifying it. *Evidence:* On Daily Oracle, true/false accuracy fell from 64.68% to 50.74% over 2020–2024, about 3.5 points a year against the 2 allowed, and GPT-4 lost 18.54% a year on multiple-choice questions after its cut-off; retrieval did not close the gap ([Dai et al., 2024](https://arxiv.org/abs/2411.08324)). Older language models did up to 16% worse on articles written after their training period ([Lazaridou et al., 2021](https://arxiv.org/abs/2102.01951)).
+- **5.2a** · untested · checked 2026-12 — † On distribution-shift benchmarks across sites, such as WILDS (hospitals, cameras, regions) and Wild-Time (years), general models deployed without local tuning lose no more than 2 points between in-distribution and out-of-distribution data, and they flag the cases where they fail.
+- **5.2b** · not met · checked 2026-12 — † In multi-site external validation of a clinical or industrial model, performance at new sites, without local retraining, stays within the confidence interval of the development site for at least two years. *Evidence:* Without local retraining, the Epic Sepsis Model missed two-thirds of sepsis cases at Michigan Medicine while alerting on 18% of stays ([Wong et al., 2021](https://doi.org/10.1001/jamainternmed.2021.2626)), and chest X-ray models did significantly worse at another hospital in 3 of 5 comparisons ([Zech et al., 2018](https://doi.org/10.1371/journal.pmed.1002683)); on the WILDS benchmark, a tumour classifier fell from 93.2% in distribution to 70.3% at an unseen hospital ([Koh et al., 2020](https://arxiv.org/abs/2012.07421)).
+- **5.2c** · not met · checked 2026-12 — † A deployed system keeps its accuracy on questions about events after its training cut-off, with a fall of no more than 2 points a year, without a person retraining or re-specifying it. *Evidence:* On Daily Oracle, true/false accuracy fell from 64.68% to 50.74% over 2020–2024, about 3.5 points a year against the 2 allowed, and GPT-4 lost 18.54% a year on multiple-choice questions after its cut-off; retrieval did not close the gap ([Dai et al., 2024](https://arxiv.org/abs/2411.08324)). Older language models did up to 16% worse on articles written after their training period ([Lazaridou et al., 2021](https://arxiv.org/abs/2102.01951)).
 
 **Research so far.** The gap is documented, and general models that are fed local data narrow it.
 On WILDS, a tumour classifier trained on some hospitals reached 93.2% accuracy in distribution and 70.3% at an unseen hospital, a gap of 22.9 points ([Koh et al., 2020](https://arxiv.org/abs/2012.07421)).
@@ -159,48 +113,6 @@ So the third criterion is not met.
 
 </details>
 
-## Checks go stale
-
-*Source of the limit: structural.*
-
-Providers update and retire models on their own schedule, and a firm’s own data, tools and instructions change too.
-A check holds only for the version and setting it was run on, so each change can break what was checked and working, and the checking has to be repeated.
-Pinning a version only delays this until the version is retired.
-The cost is highest where a firm builds many processes on one model.
-This entry covers revalidation after change, not why some decisions deserve a check at all.
-
-**Example.** Between March and June 2023, the version of GPT-4 served under the same name went from 84% to 51% accuracy on telling prime from composite numbers ([Chen et al., 2023](https://arxiv.org/abs/2307.09009)).
-A firm that had checked it in March was relying on a check that no longer held in June.
-
-In 2026, two vendor model updates were run on fixed credit-analysis prompts for 100 large US companies, 14,400 calls in all, each returning a rating of safe, watch or distress.
-The share of ratings that changed went beyond the noise of repeated runs of one version by 11.2 percentage points for one update and by 38.1 for the other; after the second, the share rated safe rose from 39% to 71%, with no clear gain among the decisions that changed ([Chincholikar and Chawla, 2026](https://doi.org/10.1109/access.2026.3745706)).
-
-**Tests: what would show the limit giving way**
-
-- **2.4a** · not met · checked 2026-12 — Providers give contractual guarantees on behaviour across updates. For example, the share of decisions that change on a customer’s registered test suite stays below the noise floor, or the update is held back, and notice periods are longer than the customer’s time to revalidate. *Evidence:* No provider guarantees behaviour across a version change. Microsoft fixes a version’s weights only until it retires, with at least 60 days’ notice and no extension ([Microsoft, 2026](https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirements)); two vendor updates changed 11.2 and 38.1 points more credit decisions than repeated runs of one version ([Chincholikar and Chawla, 2026](https://doi.org/10.1109/access.2026.3745706)); GPT-4 under one name fell from 84% to 51% on telling primes from composites in three months ([Chen et al., 2023](https://arxiv.org/abs/2307.09009)); and a vendor reports a forced migration roughly every 12 months ([Casey et al., 2026](https://arxiv.org/abs/2604.27082)).
-- **2.4b** · untested · checked 2026-12 — † An automated pre-migration parallel run revalidates a firm’s processes at under a tenth of the cost of the first validation, and audits show it catches the regressions people would have caught. Before the firm moves its whole decision pipeline to the new version, the run shows that the share of decisions that change stays at the within-version noise floor, or flags every material shift, with no person reviewing the changed cases.
-
-**Research so far.** Behaviour shifts with versions, even under the same name.
-The authors of the credit study in the example propose a parallel-run check before cutover ([Chincholikar and Chawla, 2026](https://doi.org/10.1109/access.2026.3745706)).
-That is the second criterion’s tool, but it is not yet validated against human review.
-A vendor whose question-answering system handles 5.3 million chats a month reports a forced migration roughly every 12 months, and calibrates automated scores against a small set of human judgements to choose the replacement; it reports neither the cost against the first validation nor the share of regressions caught ([Casey et al., 2026](https://arxiv.org/abs/2604.27082)).
-Providers commit to part of the first criterion.
-Microsoft’s published policy fixes the weights of a generally available model version and gives it at least 6 or 12 months and 60 days’ notice before retirement, but retirement dates cannot be extended, and a retired version stops serving requests ([Microsoft, 2026](https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirements)).
-That covers a version until it retires, not behaviour across the change, and whether 60 days exceed a firm’s time to revalidate has not been measured.
-
-So the entry stands, and its cost grows with the number of processes built on one model.
-The obvious answer is open weights that a firm runs on its own hardware: it can then keep a version as long as it likes, at the cost of trailing the frontier by a few months, and only its own data, tools and instructions move.
-A partial counter is that the parallel run can itself be largely automated; then the human work moves to deciding which changes are acceptable.
-
-<details><summary>References (4)</summary>
-
-- Lingjiao Chen, Matei Zaharia, and James Zou. How is ChatGPT's behavior changing over time? arXiv:2307.09009, 2023. URL https://arxiv.org/abs/2307.09009. https://arxiv.org/abs/2307.09009
-- Samir Chincholikar and Robin Chawla. Version Migration as a Correlated Shock: Model Updates as an Unmanaged Risk Channel in LLM-Based Financial Systems. IEEE Access, 2026. doi:10.1109/access.2026.3745706. https://doi.org/10.1109/access.2026.3745706
-- Microsoft. Foundry Models lifecycle and support policy. https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirements, 2026. URL https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirements. https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirements
-- Emma Casey et al. When Your LLM Reaches End-of-Life: A Framework for Confident Model Migration in Production Systems. arXiv:2604.27082, 2026. URL https://arxiv.org/abs/2604.27082. https://arxiv.org/abs/2604.27082
-
-</details>
-
 ## Today’s AI does not learn on the job†
 
 *Source of the limit: capability.*
@@ -218,9 +130,9 @@ The best system (Claude Code with Opus 5) cleared 47.67% of levels, even with fe
 
 **Tests: what would show the limit giving way**
 
-- **2.5a** · not met · checked 2026-12 — † On continual-learning benchmarks in stateful professional environments, such as CL-Bench and CLE, agents clear at least 90% of the levels of realistic professional tasks, gain at least as much from experience as a human newcomer to the role does over the same number of episodes, and retain what they learned without forgetting. *Evidence:* On CLE the best system (Claude Code with Opus 5) cleared 47.67% of levels, about half the 90% required, and completed all five levels in only 23.3% of tasks ([Zhao et al., 2026](https://arxiv.org/abs/2610.33956)); on CL-Bench the best system captured only 25.4% of the possible improvement over its stateless baseline ([Asawa et al., 2026](https://arxiv.org/abs/2606.05661)). Neither reports a human-newcomer baseline for the rate part.
-- **2.5b** · untested · checked 2026-12 — † A deployed assistant’s error rate on a firm’s recurring tasks falls over months of use, with no human editing of its instructions or memory, at the rate a new hire’s falls.
-- **2.5c** · not met · checked 2026-12 — † Weight updates during deployment, such as self-editing, add new knowledge without measurable loss of old skills over at least 100 sequential updates. *Evidence:* Over only eight sequential self-edits, performance on earlier passages declined steadily, which the authors read as catastrophic forgetting, far short of 100 updates without loss ([Zweiger et al., 2025](https://arxiv.org/abs/2506.10943)); deep networks also lose plasticity as they keep learning ([Dohare et al., 2024](https://doi.org/10.1038/s41586-024-07711-7)).
+- **5.3a** · not met · checked 2026-12 — † On continual-learning benchmarks in stateful professional environments, such as CL-Bench and CLE, agents clear at least 90% of the levels of realistic professional tasks, gain at least as much from experience as a human newcomer to the role does over the same number of episodes, and retain what they learned without forgetting. *Evidence:* On CLE the best system (Claude Code with Opus 5) cleared 47.67% of levels, about half the 90% required, and completed all five levels in only 23.3% of tasks ([Zhao et al., 2026](https://arxiv.org/abs/2610.33956)); on CL-Bench the best system captured only 25.4% of the possible improvement over its stateless baseline ([Asawa et al., 2026](https://arxiv.org/abs/2606.05661)). Neither reports a human-newcomer baseline for the rate part.
+- **5.3b** · untested · checked 2026-12 — † A deployed assistant’s error rate on a firm’s recurring tasks falls over months of use, with no human editing of its instructions or memory, at the rate a new hire’s falls.
+- **5.3c** · not met · checked 2026-12 — † Weight updates during deployment, such as self-editing, add new knowledge without measurable loss of old skills over at least 100 sequential updates. *Evidence:* Over only eight sequential self-edits, performance on earlier passages declined steadily, which the authors read as catastrophic forgetting, far short of 100 updates without loss ([Zweiger et al., 2025](https://arxiv.org/abs/2506.10943)); deep networks also lose plasticity as they keep learning ([Dohare et al., 2024](https://doi.org/10.1038/s41586-024-07711-7)).
 
 **Research so far.** Learning on the job is now benchmarked directly, and the gap is large.
 On CL-Bench, across six expert-validated domains, the best system (full-context in-context learning with Claude Sonnet 4.6) captured only 25.4% of the possible improvement over its stateless baseline.
@@ -253,8 +165,7 @@ The structural point, that someone must choose which lessons were right, is unto
 ## Where the chapter stands
 
 None of the tests is met, and most have not been run.
-Models lose accuracy as the world moves past their data and do not track changed preferences on their own; performance falls on data from new places and times; a model update can change many decisions without notice; and deployed models still learn little on the job.
-The cost of keeping specifications and checks current has not been measured.
+Models lose accuracy as the world moves past their data; performance falls on data from new places and times; and deployed models still learn little on the job.
 The target also moves because of AI itself, which no benchmark tests end to end.
 
 ## Where the ideas come from
@@ -300,4 +211,4 @@ The lack of learning on the job is a recurring theme of recent assessments of ge
 
 ---
 
-[← 1. Purpose comes from people](01-purpose-comes-from-people.md) · [Contents](../README.md#contents) · [3. Decisions no data can settle →](03-decisions-no-data-can-settle.md)
+[← 4. People prefer people](04-people-prefer-people.md) · [Contents](../README.md#contents) · [6. Decisions no data can settle →](06-decisions-no-data-can-settle.md)

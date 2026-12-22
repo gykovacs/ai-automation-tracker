@@ -1,5 +1,6 @@
 ---
 kind: part
-title: Part III. Who stands behind it?
+title: Part III. Will people accept it?
+ring: At the edge of the work
 ---
-Trust in the end rests on someone who answers for the result. This part asks who must be answerable, whose consent is needed, from people whose rights are at stake to the counterparties an agent deals with, and where people want a person rather than a machine.
+Work that runs without people still needs the consent of those it affects, and the custom of those who would rather deal with a person. This part asks where the people affected set the limits, and where people prefer people.

@@ -1,5 +1,6 @@
 ---
 kind: part
-title: Part VII. What follows
+title: Part VII. Does it add up?
+ring: Around the work
 ---
-This part draws the consequences: where AI can take over and what remains for people, what that remaining work is worth, and the bets on capability that would change the picture.
+Work that can be automated must still be worth automating. This part asks what the slowest step does to the gain, what AI itself costs, and how far cheaper output raises demand.

@@ -112,7 +112,7 @@
   ]
  },
  {
-  "chapter": "The world keeps moving",
+  "chapter": "Purpose comes from people",
   "aspect": "What people want changes, and only they can say so",
   "index": 1,
   "test_start": "On a benchmark in which a user's preferences change during a",
@@ -127,13 +127,474 @@
   "why_tex": "On a close proxy, with the change implied by a mentioned life event, the best of 25 frontier models chose the current preference in 52.8\\% of five-option questions, against 90\\% required \\citep{li2026horizonbench}; open models followed implied changes in 2.2--13.3\\% of cases, against 93.3\\% for one annotator \\citep{reza2026personalized}. On looser memory proxies, agents reached at most 28\\% on multi-hop questions that require forgetting outdated facts \\citep{hu2025evaluating}, and two assistants lost 37\\% and 64\\% across sessions \\citep{wu2024longmemeval}."
  },
  {
-  "chapter": "The world keeps moving",
+  "chapter": "Purpose comes from people",
   "aspect": "What people want changes, and only they can say so",
   "index": 2,
   "test_start": "In a firm, the human hours spent keeping AI specifications (",
   "status": "untested",
   "reason": "The atlas calls the cost of keeping specifications current unmeasured.",
   "keys": []
+ },
+ {
+  "chapter": "Someone must answer for the work and own it",
+  "aspect": "Someone must answer for harm",
+  "index": 1,
+  "test_start": "In a major jurisdiction, strict liability for harm caused by",
+  "status": "met",
+  "reason": "The EU's new product liability directive covers software, including AI, under no-fault liability for products placed on the market after 9 December 2026, so a firm answers for defective-product harms.",
+  "keys": [
+   "parliament2024directive"
+  ],
+  "why_tex": "The EU's new product liability directive applies no-fault liability to software, including AI, for products placed on the market after 9 December 2026, so a firm answers for defective-product harms \\citep{parliament2024directive}."
+ },
+ {
+  "chapter": "Someone must answer for the work and own it",
+  "aspect": "Someone must answer for harm",
+  "index": 2,
+  "test_start": "Insurers write affirmative cover, not only silent or exclude",
+  "status": "partly met",
+  "reason": "Some AI risks are affirmatively insured (17% of threat-product cells; 52.7% of those where insurers take a position), but much exposure is silent or excluded, Armilla and AIUC have written cover for under two policy years, though Munich Re has covered model drift since 2018 (Leung, pp. 3, 12) so loss data are thin, and concentration on a few foundation models limits cover. A standalone policy for firms' AI agents starts on 1 January 2027 with no published pricing or loss data (Insurance Journal), while generative-AI exclusions appeared in 2,369 filed general-liability records by mid-2026 (Insurance Business).",
+  "keys": [
+   "leung2026insurability",
+   "swissre2026how",
+   "journal2026cowbell",
+   "business2026iso"
+  ],
+  "why_tex": "Insurers affirmatively cover 17\\% of 55 threat classes by 26 products, against 9\\% silent and 6\\% excluded \\citep{leung2026insurability}, and Waymo's driverless claims are measured from loss data \\citep{swissre2026how}; but no affirmative AI product has published loss data, a new agent policy starts in 2027 unpriced \\citep{journal2026cowbell}, and exclusions appeared in 2,369 filings \\citep{business2026iso}."
+ },
+ {
+  "chapter": "Someone must answer for the work and own it",
+  "aspect": "Someone must answer for harm",
+  "index": 3,
+  "test_start": "Under negligence, a court holds a firm liable for harm from ",
+  "status": "untested",
+  "reason": "No court decision found holds a firm liable in negligence for an AI system's decision that no named person approved. Robotaxi claims are adjudicated by an insurer under motor negligence law (Swiss Re), not decided by a court; the nearest decision, Moffatt v. Air Canada, came from British Columbia's small-claims Civil Resolution Tribunal (negligent misrepresentation by a website chatbot), not a court. Regulator acceptance of driverless sign-off is the first test of the licensing entry (met), a proxy here. Earlier 'partly met' on that proxy; re-cast to ask for a court's finding.",
+  "keys": [
+   "swissre2026how",
+   "columbia2024moffatt"
+  ]
+ },
+ {
+  "chapter": "Someone must answer for the work and own it",
+  "aspect": "Someone must own the bet",
+  "index": 1,
+  "test_start": "A jurisdiction lets an AI system hold property, contract in ",
+  "status": "not met",
+  "reason": "No jurisdiction lets an AI hold property or contract in its own name; a US appeals court held that an AI cannot even be an author, and personhood exists only as proposals. At least four US states explicitly prohibit AI personhood, and Delaware is only exploring an AI-run LLC-like entity (Hoel, p. 1); by default AI systems are their makers' property (Salib, p. 6). Merged with the former test of 'Some hurdles do not fall as capability rises' (legal capacity to contract or bear liability without a human or corporate principal): No jurisdiction grants AI legal capacity without a principal. The counter-argument is that an algorithm can lawfully have exclusive control of an LLC (LoPucki 2018, p. 887), but the LLC is then itself the corporate principal. At least four US states prohibit AI personhood, and the Delaware and Argentine proposals are drafts that keep a human or LLC member (Hoel and Aguirre, pp. 1, 15).",
+  "keys": [
+   "hoel2026rights",
+   "salib2024ai",
+   "leibo2025pragmatic",
+   "circuit2025thaler",
+   "lopucki2018algorithmic"
+  ],
+  "why_tex": "No jurisdiction lets an AI hold property, contract in its own name or bear liability without a principal: at least four US states explicitly prohibit AI personhood \\citep{hoel2026rights}, by default AI systems are their makers' property \\citep{salib2024ai}, a US appeals court held that an AI cannot even be an author \\citep{circuit2025thaler}, limited personhood exists only as a proposal \\citep{leibo2025pragmatic}, and an algorithm controlling an American LLC still has the LLC as corporate principal \\citep{lopucki2018algorithmic}."
+ },
+ {
+  "chapter": "Someone must answer for the work and own it",
+  "aspect": "Someone must own the bet",
+  "index": 2,
+  "test_start": "AI agents bear losses at scale through capital posted in the",
+  "status": "untested",
+  "reason": "No study measures losses borne through capital posted by AI agents; AI systems cannot hold property in their own name under default rules, though crypto wallets let agents hold assets in practice (Hoel, p. 1, p. 17 fn. 21). The nearest case runs the other way: eleven DeFi investment-agent treasuries kept over $30M in paper gains while their 925,323 token holders lost $191.7M (Yu, Zhao and Sui, p. 15), every sampled agent was run by an identifiable team or DAO (p. 5), and only 3 of 10 projects traded pooled funds (p. 6). The losses fell on human holders, not on capital in the agents' name.",
+  "keys": [
+   "hoel2026rights",
+   "yu2026paper"
+  ]
+ },
+ {
+  "chapter": "Someone must answer for the work and own it",
+  "aspect": "Licences reserve some decisions for qualified people",
+  "index": 1,
+  "test_start": "In a jurisdiction, a regulator accepts an AI system's sign-o",
+  "status": "met",
+  "reason": "Robotaxis carry paying passengers with nobody behind the wheel; for diagnosis, the autonomous FDA device remains a prescription device used by providers.",
+  "keys": [
+   "administration2018de",
+   "kusano2025comparison",
+   "swissre2026how"
+  ],
+  "why_tex": "Robotaxis carry paying passengers with nobody behind the wheel \\citep{kusano2025comparison}, and their claims are handled under ordinary negligence law with no named approver \\citep{swissre2026how}, which meets the criterion for driving for hire; the autonomous retinopathy device does not, being a prescription device ``indicated for use by health care providers'' \\citep{administration2018de}."
+ },
+ {
+  "chapter": "Someone must answer for the work and own it",
+  "aspect": "Licences reserve some decisions for qualified people",
+  "index": 2,
+  "test_start": "Rules that reserve decisions are changed in several sectors ",
+  "status": "partly met",
+  "reason": "Reserved decisions changed for driving for hire, and only in part for one diagnostic task; breast screening kept both human readers, and Utah's 2026 AI prescription-renewal pilot still has clinicians review most renewals, with fewer than 600 of 2,317 requests completed by the AI (KUER, 22 Oct 2026), so 'several sectors' is not yet shown.",
+  "keys": [
+   "administration2018de",
+   "eisemann2025nationwide",
+   "kusano2025comparison",
+   "parliament2024automated",
+   "kuer2026utah"
+  ],
+  "why_tex": "Rules changed for driving for hire \\citep{kusano2025comparison,parliament2024automated} and in part for one diagnostic task \\citep{administration2018de}, but breast screening kept both readers \\citep{eisemann2025nationwide} and Utah's AI completed fewer than 600 of 2,317 renewal requests \\citep{kuer2026utah}, so several sectors are not shown."
+ },
+ {
+  "chapter": "Someone must answer for the work and own it",
+  "aspect": "Unclear rules keep a person in the loop",
+  "index": 1,
+  "test_start": "In the main markets, the high-risk and liability rules for A",
+  "status": "not met",
+  "reason": "The AI Act amendment fixing high-risk dates of 2 December 2027 (Annex III) and 2 August 2028 (Annex I), agreed in May 2026 (Gibson Dunn, pp. 1-2), was adopted by Parliament on 16 June and the Council on 29 June 2026 and published on 24 July 2026, with delayed harmonised standards central to the decision (FPF); the dates have moved twice, the standards are missing and the rules are not yet stable.",
+  "keys": [
+   "parliament2024regulation",
+   "commission2025proposal",
+   "dunn2026eu",
+   "forum2026ai",
+   "parliament2024directive"
+  ],
+  "why_tex": "The AI Act's high-risk dates have moved twice: as adopted, most rules applied from 2 August 2026 \\citep{parliament2024regulation}; the Commission proposed tying them to standards \\citep{commission2025proposal}; the institutions agreed fixed dates of 2 December 2027 and 2 August 2028 \\citep{dunn2026eu}, published on 24 July 2026, with the harmonised standards whose delay drove the change still missing \\citep{forum2026ai}. Only product liability became clearer, on 9 December 2026 \\citep{parliament2024directive}."
+ },
+ {
+  "chapter": "Someone must answer for the work and own it",
+  "aspect": "Unclear rules keep a person in the loop",
+  "index": 2,
+  "test_start": "Firms drop defensive sign-offs as the rules become clear, an",
+  "status": "untested",
+  "reason": "No staffing or process data on defensive sign-offs exist; the only work cited is a theoretical model.",
+  "keys": [
+   "xiao2026liability"
+  ]
+ },
+ {
+  "chapter": "Someone must answer for the work and own it",
+  "aspect": "The state must use its own judgement",
+  "index": 1,
+  "test_start": "An automated public decision system with discretion runs at ",
+  "status": "untested",
+  "reason": "No study measures appeal or reversal rates of a discretionary automated public system run at scale for years; Robodebt applied a rigid income-averaging rule, not discretion, and Loomis shows flawed oversight, not outcomes (Green, p. 10).",
+  "keys": [
+   "australia2023royal",
+   "green2022flaws"
+  ]
+ },
+ {
+  "chapter": "Someone must answer for the work and own it",
+  "aspect": "The state must use its own judgement",
+  "index": 2,
+  "test_start": "A jurisdiction's administrative law accepts the automated ex",
+  "status": "not met",
+  "reason": "Under English administrative law, automating a discretion risks fettering it or unlawfully delegating it, and no settled framework accepts it (English law, as of 2019; Cobbe, pp. 12, 19-20). The UK's 2026 data-protection change (DUAA s. 80, Art. 22B) narrows the bar on solely automated decisions but does not settle public-law duties. An Australian NDIS bill of 2026, as introduced, expressly allows discretionary and evaluative decisions to be automated (UTS HTI); the text as passed was not read, so no case in force is shown.",
+  "keys": [
+   "cobbe2019administrative",
+   "parliament2025data",
+   "institute2026ndis"
+  ],
+  "why_tex": "English law, as read in 2019, treats automating a statutory discretion as a risk of fettering or unlawful sub-delegation \\citep{cobbe2019administrative}; the UK's 2026 change narrows only the data-protection bar \\citep{parliament2025data}, and the Australian bill allowing it was read only as introduced \\citep{institute2026ndis}."
+ },
+ {
+  "chapter": "Those affected set the limits",
+  "aspect": "A decision about a person's rights needs a person",
+  "index": 1,
+  "test_start": "In a rights-affecting field setting, such as benefits, credi",
+  "status": "not met",
+  "reason": "Proxy, lab and survey rather than field: human redistributive decisions were rated about 0.25 points fairer, 63% of US adults would never trust AI with important decisions, England's algorithmic A-level grades (39.1% lowered) were reversed four days after results day, and among 3,249 US and UK respondents welfare claimants were less willing than non-claimants to let AI decide claims, with a human-appeal option making no significant difference (Dong et al., pp. 4-5).",
+  "keys": [
+   "chugunova2024ruled",
+   "center2025u",
+   "tes2020u",
+   "gibbons2020levels",
+   "education2020gcse",
+   "dong2025heterogeneous"
+  ],
+  "why_tex": "Only proxies exist: among 3,249 US and UK respondents, welfare claimants were less willing than non-claimants to let AI decide, a human appeal changing nothing \\citep{dong2025heterogeneous}; England's algorithm lowered 39\\% of teachers' proposed A-level grades and was reversed four days after results day \\citep{tes2020u,gibbons2020levels,education2020gcse}; over 60\\% chose an algorithm yet rated human redistributive decisions about 0.25 points fairer \\citep{chugunova2024ruled}; and 63\\% of 5,410 US adults would never trust AI with important decisions \\citep{center2025u}."
+ },
+ {
+  "chapter": "Those affected set the limits",
+  "aspect": "A decision about a person's rights needs a person",
+  "index": 2,
+  "test_start": "Laws that give a right to a human decision see that right wa",
+  "status": "untested",
+  "reason": "No study measures uptake or waiver of the right to a human decision.",
+  "keys": []
+ },
+ {
+  "chapter": "Those affected set the limits",
+  "aspect": "Workers have a say inside the firm",
+  "index": 1,
+  "test_start": "Firms with works councils or union agreements adopt AI at th",
+  "status": "partly met",
+  "reason": "Pre-generative-AI proxies: German establishments with works councils had slightly less digital equipment overall, but more adoption where many workers do physically demanding jobs; among first-time robot adopters, works-council plants had the same robot density and a 17 pp higher share of high-productivity caged robots (Findeisen et al., pp. 24-25, Table 3; descriptive).",
+  "keys": [
+   "genz2019german",
+   "findeisen2025organized"
+  ],
+  "why_tex": "Pre-generative-AI proxies only: German establishments with works councils had less digital equipment overall but more adoption where work is physically demanding \\citep{genz2019german}, and first-time robot adopters with works councils matched others' robot density with a 17-point higher share of caged robots \\citep{findeisen2025organized}; descriptive."
+ },
+ {
+  "chapter": "Those affected set the limits",
+  "aspect": "Workers have a say inside the firm",
+  "index": 2,
+  "test_start": "Negotiated agreements on AI permit full automation of tasks ",
+  "status": "not met",
+  "reason": "The agreements found impose limits for their whole term: in the screenwriters' contract AI is not a writer, kept in the 2026 contract that runs to 1 May 2030, and the dockworkers' contract bars fully automated terminals until 2030. The test asks about the first contract term; whether the limits are renewed after 2030 is not part of it.",
+  "keys": [
+   "america2023artificial",
+   "america2026wga",
+   "dive2025ila"
+  ],
+  "why_tex": "Both agreements found set limits for their whole term: in the screenwriters' contract AI is not a writer, kept in the 2026 contract that runs to 1 May 2030 \\citep{america2023artificial,america2026wga}, and the dockworkers' contract bars fully automated terminals until 2030 \\citep{dive2025ila}."
+ },
+ {
+  "chapter": "Those affected set the limits",
+  "aspect": "Voters and professions can restrict automation",
+  "index": 1,
+  "test_start": "In major democracies, majorities accept full automation of a",
+  "status": "untested",
+  "reason": "No study measures acceptance of full automation of an occupation: Pew measures expectations (64% of adults expect fewer jobs, pp. 45-46) and support for AI regulation in general (58%, p. 95), and the dockworkers' bar on full automation is a bargained contract term, not a law. Seven US states enacted bans on independent AI therapy in 2025-2026 (FPF), but AI therapy has not been shown safe, so they do not decide the test.",
+  "keys": [
+   "center2025u",
+   "dive2025ila",
+   "wrigley2026legislative"
+  ]
+ },
+ {
+  "chapter": "Those affected set the limits",
+  "aspect": "Voters and professions can restrict automation",
+  "index": 2,
+  "test_start": "Existing restrictions on automation are repealed faster than",
+  "status": "untested",
+  "reason": "No study counts how fast automation restrictions are repealed versus passed; the historical work shows only that resistance was eventually overcome, and in one domain, AI therapy, seven US state restrictions were enacted in 2025-2026 with no repeal reported (FPF), which is one field, not a count.",
+  "keys": [
+   "caprettini2020rage",
+   "mokyr1992technological",
+   "wrigley2026legislative"
+  ]
+ },
+ {
+  "chapter": "Those affected set the limits",
+  "aspect": "War and security keep a person in command",
+  "index": 1,
+  "test_start": "By 2030, a major military power fields, as standard practice",
+  "status": "not met",
+  "reason": "Ukraine: engagement decisions 'remain squarely in the human domain'; 10,000 AI drones bought of ~2m built in 2024; no full autonomy (Bondar 2025, CSIS, key findings). Maven Smart System: person selects AI-detected target and orders strike (Mande & Allen 2026, CSIS, Q1-Q2). DoDD 3000.09 requires senior approval for AWS outside local defence (s.1.2.c-d, pp.4-5); no weapon required to undergo review as of 2019 (Harvard/HRW 2023 p.3). ICRC 2021: almost all AWS supervised in real time, none anti-personnel known (pp.5-6). Evidence limited by military secrecy.",
+  "keys": [
+   "bondar2025ukraine",
+   "mande2026what",
+   "defense2023autonomy",
+   "clinic2023review",
+   "cross2021icrc"
+  ],
+  "why_tex": "Not met on the record available: in Ukraine engagement decisions ``remain squarely in the human domain'' \\citep{bondar2025ukraine}; in the Maven Smart System a person orders each strike \\citep{mande2026what}; and US doctrine requires senior approval for autonomous weapons beyond local defence, which in 2019 no weapon had needed \\citep{defense2023autonomy,clinic2023review}. Militaries disclose little, so the record is thin."
+ },
+ {
+  "chapter": "Those affected set the limits",
+  "aspect": "War and security keep a person in command",
+  "index": 2,
+  "test_start": "By 2030, the texts agreed among states on autonomous weapons",
+  "status": "not met",
+  "reason": "CCW GGE rolling text 5 June 2026 para 12: human judgement and control needed, not constant direct control; paras 4, 18 responsibility with states and persons. DoDD 3000.09 s.1.2.a (p.3) 'appropriate levels of human judgment'. NATO 2021 principles: appropriate judgment and care, clear human responsibility. Counter: US voted against UNGA 80/57 (164-6-7, Dec 2025; Khoder 2026) and the 2026 First Committee resolution (ACA Dec 2026); Review Conference Nov 2026 only mandated 'elaboration' 2027-28 (Al Jazeera; ASIL).",
+  "keys": [
+   "systems2026rolling",
+   "defense2023autonomy",
+   "nato2021summary",
+   "khoder2026western",
+   "association2026us",
+   "jazeera2026nations"
+  ],
+  "why_tex": "Not met: the rolling text of June 2026 holds that human judgement and control are needed, though not constant direct control \\citep{systems2026rolling}, and US doctrine and NATO's principles ask for appropriate levels of human judgement \\citep{defense2023autonomy,nato2021summary}. The United States voted against the General Assembly resolution of 2025 and its successor in committee in 2026 \\citep{khoder2026western,association2026us}, but it has not dropped the requirement."
+ },
+ {
+  "chapter": "Those affected set the limits",
+  "aspect": "War and security keep a person in command",
+  "index": 3,
+  "test_start": "By 2030, the leading AI accelerators and the tools to make t",
+  "status": "not met",
+  "reason": "US: H200-class licences to China case-by-case with 50% cap from Jan 2026 (security2026revision, already cited). Netherlands: national licence for advanced DUV lithography exports outside EU since 1 Sep 2023, expanded 7 Sep 2024, case-by-case (government.nl). Japan: licence for 23 equipment types since 23 Jul 2023 (Hogan Lovells). Counter: relaxations and smuggling ($160m H100/H200 exported illegally Oct 2024-May 2025, DOJ Dec 2025).",
+  "keys": [
+   "security2026revision",
+   "netherlands2024netherlands",
+   "lovells2023japans",
+   "justice2025us"
+  ],
+  "why_tex": "Not met: since January 2026 US licences for H200-class chips to China are reviewed case by case under a cap \\citep{security2026revision}; the Netherlands has required licences for advanced lithography exports since 2023 \\citep{netherlands2024netherlands}, and Japan for 23 types of chipmaking equipment \\citep{lovells2023japans}. The controls leak: at least \\$160 million of H100 and H200 chips were smuggled in 2024--25 \\citep{justice2025us}."
+ },
+ {
+  "chapter": "Those affected set the limits",
+  "aspect": "Standards are agreed, not generated",
+  "index": 1,
+  "test_start": "A widely used technical or contractual standard (adopted by ",
+  "status": "untested",
+  "reason": "No study of AI agents drafting or negotiating a standard; the main agent standards were negotiated by firms. At the IETF, Nottingham's slides for IETF 126 (July 2026) report groups 'being flooded with AI-generated drafts' and 'semi- to fully-autonomous bots' participating, and propose the norm 'you draft, the human sends; they must understand and defend it' (slides 4, 14): AI drafting reaches the body, but accountability is reasserted for a person, not delegated to agents.",
+  "keys": [
+   "foundation2025linux",
+   "nottingham2026artificial"
+  ]
+ },
+ {
+  "chapter": "Those affected set the limits",
+  "aspect": "Standards are agreed, not generated",
+  "index": 2,
+  "test_start": "Bespoke AI output per user replaces a shared standard at low",
+  "status": "untested",
+  "reason": "No study compares bespoke per-user AI contracts with standard forms on cost or dispute rates.",
+  "keys": []
+ },
+ {
+  "chapter": "Those affected set the limits",
+  "aspect": "The other side must accept the agent",
+  "index": 1,
+  "test_start": "Most large retailers, banks and public portals accept identi",
+  "status": "not met",
+  "reason": "Cloudflare blocks agent traffic by default on some pages from September 2026 and de-listed an agent that evaded blocks.",
+  "keys": [
+   "cloudflare2026your",
+   "tatoris2025perplexity",
+   "circuit2026amazon"
+  ],
+  "why_tex": "Refusal is the default at a large intermediary: from 15 September 2026 Cloudflare blocks agent traffic by default on ad-carrying pages of new domains \\citep{cloudflare2026your}, and it de-listed an AI firm whose crawlers evaded blocks \\citep{tatoris2025perplexity}; against this, an appeals court held that the user, not the agent's maker, accesses a site, though Amazon may still regulate access by its terms \\citep{circuit2026amazon}."
+ },
+ {
+  "chapter": "Those affected set the limits",
+  "aspect": "The other side must accept the agent",
+  "index": 2,
+  "test_start": "Liability for agent-initiated payments is fixed by law or ne",
+  "status": "not met",
+  "reason": "Liability for agent payments is unsettled: card networks have agent frameworks but 'no liability shift exists yet', and US payment rules have no framework for an agent buying the wrong thing (Worldpay); some large US banks restricted outside agents' account access in October 2026 (per a policy brief relying on trade press).",
+  "keys": [
+   "castelaolopez2026know",
+   "suresh2026agentic"
+  ],
+  "why_tex": "Card networks have agent frameworks but ``no liability shift exists yet'', and US payment rules cover no agent buying the wrong thing \\citep{suresh2026agentic}; some large US banks restricted outside agents' account access in October 2026, per a brief relying on trade press \\citep{castelaolopez2026know}."
+ },
+ {
+  "chapter": "Those affected set the limits",
+  "aspect": "The other side must accept the agent",
+  "index": 3,
+  "test_start": "Agents complete a representative set of cross-organisation t",
+  "status": "untested",
+  "reason": "No reviewed study measures agents completing representative cross-organisation tasks without counterparty refusal; an unreviewed, internally inconsistent benchmark report on 153 live-website tasks attributes roughly 8-25% of runs per model to CAPTCHA or bot-detection failures (ClawBench report, 11 Apr 2026).",
+  "keys": [
+   "wang2026clawbench"
+  ]
+ },
+ {
+  "chapter": "People prefer people",
+  "aspect": "Some demand is for the person",
+  "index": 1,
+  "test_start": "In incentivised markets with truthful disclosure, AI-made go",
+  "status": "partly met",
+  "reason": "In two incentivised markets disclosure barely moved willingness to pay: for games the AI premium held (6.8 vs 6.0 cents), and for a short story the AI label changed willingness to pay by 0.2 cents (1.1%, n.s.) despite 0.28 sd lower ratings (Abel and Johnson, p. 4); but entertainment is not care, teaching or companionship, AI labels lower ratings of art and empathy, and paid care is untested.",
+  "keys": [
+   "conlon2026creative",
+   "abel2025ai",
+   "bellaiche2023humans",
+   "rubin2025comparing",
+   "zhang2023human"
+  ],
+  "why_tex": "In two incentivised markets disclosure barely moved prices: the AI games' premium held (6.8 against 6.0 cents) \\citep{conlon2026creative}, and an AI label changed a short story's price by 0.2 cents (1.1\\%) \\citep{abel2025ai}; but both are entertainment, labels lowered ratings of paintings \\citep{bellaiche2023humans} and of supportive replies \\citep{rubin2025comparing}, and paid care, teaching and companionship are untested."
+ },
+ {
+  "chapter": "People prefer people",
+  "aspect": "Some demand is for the person",
+  "index": 2,
+  "test_start": "In a randomised trial with disclosure, AI support matches hu",
+  "status": "untested",
+  "reason": "No trial lasts six months or more. Shorter evidence points against the test: a 4-week RCT linked heavier use to more loneliness and dependence, and a 12-month observational panel found companionship use crowding out in-person contact.",
+  "keys": [
+   "fang2025aib",
+   "zhang2026living",
+   "freitas2025ai"
+  ]
+ },
+ {
+  "chapter": "People prefer people",
+  "aspect": "Some demand is for the person",
+  "index": 3,
+  "test_start": "Blind and labelled ratings converge: knowing that an AI wrot",
+  "status": "partly met",
+  "reason": "AI labels did not lower ratings for ad copy (the effect was favouritism for humans) or for games, but they did lower ratings of poems, paintings, supportive messages and a short story (0.28 sd; Abel and Johnson, p. 4).",
+  "keys": [
+   "zhang2023human",
+   "conlon2026creative",
+   "porter2024ai",
+   "bellaiche2023humans",
+   "rubin2025comparing",
+   "ovsyannikova2025third",
+   "abel2025ai"
+  ],
+  "why_tex": "Labels did not lower ratings of ad copy, where the bias was favouritism for humans \\citep{zhang2023human}, or of games \\citep{conlon2026creative}, and AI replies were judged more compassionate than expert humans' even when labelled \\citep{ovsyannikova2025third}; they did lower ratings of emotional-support replies across nine studies with 6,282 participants \\citep{rubin2025comparing}, of a short story by 0.28 standard deviations \\citep{abel2025ai}, and of poems \\citep{porter2024ai} and paintings \\citep{bellaiche2023humans}."
+ },
+ {
+  "chapter": "People prefer people",
+  "aspect": "Machine errors are forgiven less",
+  "index": 1,
+  "test_start": "In incentivised experiments, people who see an AI and a pers",
+  "status": "not met",
+  "reason": "After seeing it err, people chose the algorithm less often than a worse human forecaster. In hypothetical, unincentivised scenarios the gap shrank or reversed when the algorithm was framed as the conventional decision-maker (Tariq et al., pp. 1, 17), so the aversion depends on what is usual.",
+  "keys": [
+   "dietvorst2015algorithm",
+   "tariq2025using"
+  ],
+  "why_tex": "After seeing it err, people chose an algorithm less often than a human forecaster who made 15--29\\% more error \\citep{dietvorst2015algorithm}; only in hypothetical, unincentivised scenarios, with the algorithm framed as the usual decision-maker, did the gap shrink or reverse (30.7\\% against 7.2\\%) \\citep{tariq2025using}."
+ },
+ {
+  "chapter": "People prefer people",
+  "aspect": "Machine errors are forgiven less",
+  "index": 2,
+  "test_start": "The adoption of a widely deployed AI service does not fall m",
+  "status": "untested",
+  "reason": "No study measures demand after a public AI error. Cruise was stopped by a regulator, mainly over incomplete disclosure (Koopman, pp. 13-14), not by riders leaving. Baidu's driverless rides fell from 3.2 million in Q1 2026 (Q1 release, 18 May 2026) to about 1 million in Q2 after about 100 robotaxis stalled in Wuhan (Semafor), but Baidu attributes it to 'operational adjustments ... due to regulatory considerations' (Q2 2026 call): regulators suspended licences, riders did not leave. Waymo's weekly paid rides rose from over 250,000 (Apr 2025, CNBC) to 500,000 (Mar 2026, TechCrunch) across its 10 Dec 2025 recall of 3,067 vehicles for proceeding past stopped school buses (NHTSA 25E084), but the fleet grew and no month-level data were found. Both cases are confounded, so the test stays untested.",
+  "keys": [
+   "koopman2024anatomy",
+   "kusano2025comparison",
+   "semafor2026china",
+   "baidu2026baidu",
+   "baidu2026announces",
+   "cnbc2025waymo",
+   "techcrunch2026waymo",
+   "nhtsa2025waymo"
+  ]
+ },
+ {
+  "chapter": "People prefer people",
+  "aspect": "Machine errors are forgiven less",
+  "index": 3,
+  "test_start": "Regulators and courts treat an AI's error like the same erro",
+  "status": "untested",
+  "reason": "No study compares how regulators or courts treat the same error by an AI and by a person; the Cruise suspension was mainly over concealment (Koopman, p. 14), which would be sanctioned in a human-run firm too. After one firm's robotaxis stalled in Wuhan in March 2026, Chinese regulators stopped all firms adding vehicles and suspended new licences (Semafor). From 11 Nov 2026 the California DMV barred Waymo's driverless cars from all California freeways as 'an imminent hazard to public safety' after its vehicles entered active construction zones, incidents Waymo says caused no injuries or collisions (LAist, 17 Nov 2026). Both point against the test, but no source makes the human comparison.",
+  "keys": [
+   "koopman2024anatomy",
+   "semafor2026china",
+   "laist2026dmv"
+  ]
+ },
+ {
+  "chapter": "People prefer people",
+  "aspect": "People follow people",
+  "index": 1,
+  "test_start": "In an incentivised field or lab experiment, a plan presented",
+  "status": "untested",
+  "reason": "No experiment tests commitment to a plan backed by an AI with a stake.",
+  "keys": []
+ },
+ {
+  "chapter": "People prefer people",
+  "aspect": "People follow people",
+  "index": 2,
+  "test_start": "Employees follow lawful instructions from an AI supervisor a",
+  "status": "untested",
+  "reason": "The only direct test uses unethical instructions, where people obeyed an AI supervisor less. Closer proxies are mixed and short: workers assigned a task by an algorithm were less satisfied and put in less effort (Margalit and Raviv, p. 14), while over three rounds an AI manager cut pay by 40% without lowering motivation or perceived fairness (Dong et al. 2025). The closest study found is a field experiment in a warehouse comparing algorithmic with human work assignment (Bai et al., MSOM 2022), whose abstract reports higher perceived fairness and productivity under the algorithm; it is read in abstract only and its duration and effects over time await the full text. None read in full measures lawful instructions over weeks.",
+  "keys": [
+   "lanz2023employees",
+   "margalit2026politics",
+   "dong2025experimental",
+   "bai2022impacts"
+  ]
+ },
+ {
+  "chapter": "People prefer people",
+  "aspect": "People follow people",
+  "index": 3,
+  "test_start": "Investors fund ventures pitched and run by AI agents on term",
+  "status": "untested",
+  "reason": "No study measures investor terms for ventures pitched and run by AI agents on a human comparison. The nearest market case: DeFi investment-agent tokens reached over $3B combined value, market-cap-to-AUM ratios above 10,000x for two (against below 1x for established DeFi protocols), then fell 93% on average from their highs (Yu, Zhao and Sui, pp. 1, 10, 13); every sampled agent was run by an identifiable team or DAO (p. 5). Investors funded ventures presented as AI-run, but on speculative terms far from comparable ventures, with humans behind each, so the test is not decided.",
+  "keys": [
+   "yu2026paper"
+  ]
  },
  {
   "chapter": "The world keeps moving",
@@ -197,33 +658,6 @@
    "lazaridou2021mind"
   ],
   "why_tex": "On Daily Oracle, true/false accuracy fell from 64.68\\% to 50.74\\% over 2020--2024, about 3.5 points a year against the 2 allowed, and GPT-4 lost 18.54\\% a year on multiple-choice questions after its cut-off; retrieval did not close the gap \\citep{dai2024are}. Older language models did up to 16\\% worse on articles written after their training period \\citep{lazaridou2021mind}."
- },
- {
-  "chapter": "The world keeps moving",
-  "aspect": "Checks go stale",
-  "index": 1,
-  "test_start": "Providers give contractual guarantees on behaviour across up",
-  "status": "not met",
-  "reason": "No provider guarantees behaviour across a version change. Microsoft's published policy fixes the weights of a GA version ('Weights and APIs are fixed') with a minimum 6- or 12-month lifecycle and at least 60 days' notice, but retirement dates are not extendable and a retired version stops serving (Microsoft Foundry lifecycle policy, Lifecycle stages and FAQ), so the hold-back lasts only until retirement. Measured updates changed 11.2 and 38.1 points more credit decisions than repeated runs of the same version, well above the noise floor; deprecation notice is limited and deprecation pages can be revised without notice (Chincholikar et al., pp. 7, 12). Whether notice exceeds the time to revalidate is unmeasured; a vendor reports forced migrations roughly every 12 months (Casey et al., p. 1).",
-  "keys": [
-   "chincholikar2026version",
-   "chen2023is",
-   "microsoft2026foundry",
-   "casey2026your"
-  ],
-  "why_tex": "No provider guarantees behaviour across a version change. Microsoft fixes a version's weights only until it retires, with at least 60 days' notice and no extension \\citep{microsoft2026foundry}; two vendor updates changed 11.2 and 38.1 points more credit decisions than repeated runs of one version \\citep{chincholikar2026version}; GPT-4 under one name fell from 84\\% to 51\\% on telling primes from composites in three months \\citep{chen2023is}; and a vendor reports a forced migration roughly every 12 months \\citep{casey2026your}."
- },
- {
-  "chapter": "The world keeps moving",
-  "aspect": "Checks go stale",
-  "index": 2,
-  "test_start": "An automated pre-migration parallel run revalidates a firm's",
-  "status": "untested",
-  "reason": "A parallel-run check has been proposed but not validated against human review or costed (Chincholikar et al.); a production migration framework that calibrates automated metrics against human labels, on a system with 5.3M monthly chats, reports neither a cost ratio to the first validation nor a regression catch rate (Casey et al., p. 1). Merged with the parallel-run test of the reach entry (also untested): no parallel run has been shown to keep changed decisions at the within-version noise floor without people.",
-  "keys": [
-   "chincholikar2026version",
-   "casey2026your"
-  ]
  },
  {
   "chapter": "The world keeps moving",
@@ -1164,467 +1598,6 @@
   ]
  },
  {
-  "chapter": "Someone must answer for the work and own it",
-  "aspect": "Someone must answer for harm",
-  "index": 1,
-  "test_start": "In a major jurisdiction, strict liability for harm caused by",
-  "status": "met",
-  "reason": "The EU's new product liability directive covers software, including AI, under no-fault liability for products placed on the market after 9 December 2026, so a firm answers for defective-product harms.",
-  "keys": [
-   "parliament2024directive"
-  ],
-  "why_tex": "The EU's new product liability directive applies no-fault liability to software, including AI, for products placed on the market after 9 December 2026, so a firm answers for defective-product harms \\citep{parliament2024directive}."
- },
- {
-  "chapter": "Someone must answer for the work and own it",
-  "aspect": "Someone must answer for harm",
-  "index": 2,
-  "test_start": "Insurers write affirmative cover, not only silent or exclude",
-  "status": "partly met",
-  "reason": "Some AI risks are affirmatively insured (17% of threat-product cells; 52.7% of those where insurers take a position), but much exposure is silent or excluded, Armilla and AIUC have written cover for under two policy years, though Munich Re has covered model drift since 2018 (Leung, pp. 3, 12) so loss data are thin, and concentration on a few foundation models limits cover. A standalone policy for firms' AI agents starts on 1 January 2027 with no published pricing or loss data (Insurance Journal), while generative-AI exclusions appeared in 2,369 filed general-liability records by mid-2026 (Insurance Business).",
-  "keys": [
-   "leung2026insurability",
-   "swissre2026how",
-   "journal2026cowbell",
-   "business2026iso"
-  ],
-  "why_tex": "Insurers affirmatively cover 17\\% of 55 threat classes by 26 products, against 9\\% silent and 6\\% excluded \\citep{leung2026insurability}, and Waymo's driverless claims are measured from loss data \\citep{swissre2026how}; but no affirmative AI product has published loss data, a new agent policy starts in 2027 unpriced \\citep{journal2026cowbell}, and exclusions appeared in 2,369 filings \\citep{business2026iso}."
- },
- {
-  "chapter": "Someone must answer for the work and own it",
-  "aspect": "Someone must answer for harm",
-  "index": 3,
-  "test_start": "Under negligence, a court holds a firm liable for harm from ",
-  "status": "untested",
-  "reason": "No court decision found holds a firm liable in negligence for an AI system's decision that no named person approved. Robotaxi claims are adjudicated by an insurer under motor negligence law (Swiss Re), not decided by a court; the nearest decision, Moffatt v. Air Canada, came from British Columbia's small-claims Civil Resolution Tribunal (negligent misrepresentation by a website chatbot), not a court. Regulator acceptance of driverless sign-off is the first test of the licensing entry (met), a proxy here. Earlier 'partly met' on that proxy; re-cast to ask for a court's finding.",
-  "keys": [
-   "swissre2026how",
-   "columbia2024moffatt"
-  ]
- },
- {
-  "chapter": "Someone must answer for the work and own it",
-  "aspect": "Someone must own the bet",
-  "index": 1,
-  "test_start": "A jurisdiction lets an AI system hold property, contract in ",
-  "status": "not met",
-  "reason": "No jurisdiction lets an AI hold property or contract in its own name; a US appeals court held that an AI cannot even be an author, and personhood exists only as proposals. At least four US states explicitly prohibit AI personhood, and Delaware is only exploring an AI-run LLC-like entity (Hoel, p. 1); by default AI systems are their makers' property (Salib, p. 6). Merged with the former test of 'Some hurdles do not fall as capability rises' (legal capacity to contract or bear liability without a human or corporate principal): No jurisdiction grants AI legal capacity without a principal. The counter-argument is that an algorithm can lawfully have exclusive control of an LLC (LoPucki 2018, p. 887), but the LLC is then itself the corporate principal. At least four US states prohibit AI personhood, and the Delaware and Argentine proposals are drafts that keep a human or LLC member (Hoel and Aguirre, pp. 1, 15).",
-  "keys": [
-   "hoel2026rights",
-   "salib2024ai",
-   "leibo2025pragmatic",
-   "circuit2025thaler",
-   "lopucki2018algorithmic"
-  ],
-  "why_tex": "No jurisdiction lets an AI hold property, contract in its own name or bear liability without a principal: at least four US states explicitly prohibit AI personhood \\citep{hoel2026rights}, by default AI systems are their makers' property \\citep{salib2024ai}, a US appeals court held that an AI cannot even be an author \\citep{circuit2025thaler}, limited personhood exists only as a proposal \\citep{leibo2025pragmatic}, and an algorithm controlling an American LLC still has the LLC as corporate principal \\citep{lopucki2018algorithmic}."
- },
- {
-  "chapter": "Someone must answer for the work and own it",
-  "aspect": "Someone must own the bet",
-  "index": 2,
-  "test_start": "AI agents bear losses at scale through capital posted in the",
-  "status": "untested",
-  "reason": "No study measures losses borne through capital posted by AI agents; AI systems cannot hold property in their own name under default rules, though crypto wallets let agents hold assets in practice (Hoel, p. 1, p. 17 fn. 21). The nearest case runs the other way: eleven DeFi investment-agent treasuries kept over $30M in paper gains while their 925,323 token holders lost $191.7M (Yu, Zhao and Sui, p. 15), every sampled agent was run by an identifiable team or DAO (p. 5), and only 3 of 10 projects traded pooled funds (p. 6). The losses fell on human holders, not on capital in the agents' name.",
-  "keys": [
-   "hoel2026rights",
-   "yu2026paper"
-  ]
- },
- {
-  "chapter": "Someone must answer for the work and own it",
-  "aspect": "Licences reserve some decisions for qualified people",
-  "index": 1,
-  "test_start": "In a jurisdiction, a regulator accepts an AI system's sign-o",
-  "status": "met",
-  "reason": "Robotaxis carry paying passengers with nobody behind the wheel; for diagnosis, the autonomous FDA device remains a prescription device used by providers.",
-  "keys": [
-   "administration2018de",
-   "kusano2025comparison",
-   "swissre2026how"
-  ],
-  "why_tex": "Robotaxis carry paying passengers with nobody behind the wheel \\citep{kusano2025comparison}, and their claims are handled under ordinary negligence law with no named approver \\citep{swissre2026how}, which meets the criterion for driving for hire; the autonomous retinopathy device does not, being a prescription device ``indicated for use by health care providers'' \\citep{administration2018de}."
- },
- {
-  "chapter": "Someone must answer for the work and own it",
-  "aspect": "Licences reserve some decisions for qualified people",
-  "index": 2,
-  "test_start": "Rules that reserve decisions are changed in several sectors ",
-  "status": "partly met",
-  "reason": "Reserved decisions changed for driving for hire, and only in part for one diagnostic task; breast screening kept both human readers, and Utah's 2026 AI prescription-renewal pilot still has clinicians review most renewals, with fewer than 600 of 2,317 requests completed by the AI (KUER, 22 Oct 2026), so 'several sectors' is not yet shown.",
-  "keys": [
-   "administration2018de",
-   "eisemann2025nationwide",
-   "kusano2025comparison",
-   "parliament2024automated",
-   "kuer2026utah"
-  ],
-  "why_tex": "Rules changed for driving for hire \\citep{kusano2025comparison,parliament2024automated} and in part for one diagnostic task \\citep{administration2018de}, but breast screening kept both readers \\citep{eisemann2025nationwide} and Utah's AI completed fewer than 600 of 2,317 renewal requests \\citep{kuer2026utah}, so several sectors are not shown."
- },
- {
-  "chapter": "Someone must answer for the work and own it",
-  "aspect": "Unclear rules keep a person in the loop",
-  "index": 1,
-  "test_start": "In the main markets, the high-risk and liability rules for A",
-  "status": "not met",
-  "reason": "The AI Act amendment fixing high-risk dates of 2 December 2027 (Annex III) and 2 August 2028 (Annex I), agreed in May 2026 (Gibson Dunn, pp. 1-2), was adopted by Parliament on 16 June and the Council on 29 June 2026 and published on 24 July 2026, with delayed harmonised standards central to the decision (FPF); the dates have moved twice, the standards are missing and the rules are not yet stable.",
-  "keys": [
-   "parliament2024regulation",
-   "commission2025proposal",
-   "dunn2026eu",
-   "forum2026ai",
-   "parliament2024directive"
-  ],
-  "why_tex": "The AI Act's high-risk dates have moved twice: as adopted, most rules applied from 2 August 2026 \\citep{parliament2024regulation}; the Commission proposed tying them to standards \\citep{commission2025proposal}; the institutions agreed fixed dates of 2 December 2027 and 2 August 2028 \\citep{dunn2026eu}, published on 24 July 2026, with the harmonised standards whose delay drove the change still missing \\citep{forum2026ai}. Only product liability became clearer, on 9 December 2026 \\citep{parliament2024directive}."
- },
- {
-  "chapter": "Someone must answer for the work and own it",
-  "aspect": "Unclear rules keep a person in the loop",
-  "index": 2,
-  "test_start": "Firms drop defensive sign-offs as the rules become clear, an",
-  "status": "untested",
-  "reason": "No staffing or process data on defensive sign-offs exist; the only work cited is a theoretical model.",
-  "keys": [
-   "xiao2026liability"
-  ]
- },
- {
-  "chapter": "Someone must answer for the work and own it",
-  "aspect": "The state must use its own judgement",
-  "index": 1,
-  "test_start": "An automated public decision system with discretion runs at ",
-  "status": "untested",
-  "reason": "No study measures appeal or reversal rates of a discretionary automated public system run at scale for years; Robodebt applied a rigid income-averaging rule, not discretion, and Loomis shows flawed oversight, not outcomes (Green, p. 10).",
-  "keys": [
-   "australia2023royal",
-   "green2022flaws"
-  ]
- },
- {
-  "chapter": "Someone must answer for the work and own it",
-  "aspect": "The state must use its own judgement",
-  "index": 2,
-  "test_start": "A jurisdiction's administrative law accepts the automated ex",
-  "status": "not met",
-  "reason": "Under English administrative law, automating a discretion risks fettering it or unlawfully delegating it, and no settled framework accepts it (English law, as of 2019; Cobbe, pp. 12, 19-20). The UK's 2026 data-protection change (DUAA s. 80, Art. 22B) narrows the bar on solely automated decisions but does not settle public-law duties. An Australian NDIS bill of 2026, as introduced, expressly allows discretionary and evaluative decisions to be automated (UTS HTI); the text as passed was not read, so no case in force is shown.",
-  "keys": [
-   "cobbe2019administrative",
-   "parliament2025data",
-   "institute2026ndis"
-  ],
-  "why_tex": "English law, as read in 2019, treats automating a statutory discretion as a risk of fettering or unlawful sub-delegation \\citep{cobbe2019administrative}; the UK's 2026 change narrows only the data-protection bar \\citep{parliament2025data}, and the Australian bill allowing it was read only as introduced \\citep{institute2026ndis}."
- },
- {
-  "chapter": "Those affected set the limits",
-  "aspect": "A decision about a person's rights needs a person",
-  "index": 1,
-  "test_start": "In a rights-affecting field setting, such as benefits, credi",
-  "status": "not met",
-  "reason": "Proxy, lab and survey rather than field: human redistributive decisions were rated about 0.25 points fairer, 63% of US adults would never trust AI with important decisions, England's algorithmic A-level grades (39.1% lowered) were reversed four days after results day, and among 3,249 US and UK respondents welfare claimants were less willing than non-claimants to let AI decide claims, with a human-appeal option making no significant difference (Dong et al., pp. 4-5).",
-  "keys": [
-   "chugunova2024ruled",
-   "center2025u",
-   "tes2020u",
-   "gibbons2020levels",
-   "education2020gcse",
-   "dong2025heterogeneous"
-  ],
-  "why_tex": "Only proxies exist: among 3,249 US and UK respondents, welfare claimants were less willing than non-claimants to let AI decide, a human appeal changing nothing \\citep{dong2025heterogeneous}; England's algorithm lowered 39\\% of teachers' proposed A-level grades and was reversed four days after results day \\citep{tes2020u,gibbons2020levels,education2020gcse}; over 60\\% chose an algorithm yet rated human redistributive decisions about 0.25 points fairer \\citep{chugunova2024ruled}; and 63\\% of 5,410 US adults would never trust AI with important decisions \\citep{center2025u}."
- },
- {
-  "chapter": "Those affected set the limits",
-  "aspect": "A decision about a person's rights needs a person",
-  "index": 2,
-  "test_start": "Laws that give a right to a human decision see that right wa",
-  "status": "untested",
-  "reason": "No study measures uptake or waiver of the right to a human decision.",
-  "keys": []
- },
- {
-  "chapter": "Those affected set the limits",
-  "aspect": "Workers have a say inside the firm",
-  "index": 1,
-  "test_start": "Firms with works councils or union agreements adopt AI at th",
-  "status": "partly met",
-  "reason": "Pre-generative-AI proxies: German establishments with works councils had slightly less digital equipment overall, but more adoption where many workers do physically demanding jobs; among first-time robot adopters, works-council plants had the same robot density and a 17 pp higher share of high-productivity caged robots (Findeisen et al., pp. 24-25, Table 3; descriptive).",
-  "keys": [
-   "genz2019german",
-   "findeisen2025organized"
-  ],
-  "why_tex": "Pre-generative-AI proxies only: German establishments with works councils had less digital equipment overall but more adoption where work is physically demanding \\citep{genz2019german}, and first-time robot adopters with works councils matched others' robot density with a 17-point higher share of caged robots \\citep{findeisen2025organized}; descriptive."
- },
- {
-  "chapter": "Those affected set the limits",
-  "aspect": "Workers have a say inside the firm",
-  "index": 2,
-  "test_start": "Negotiated agreements on AI permit full automation of tasks ",
-  "status": "not met",
-  "reason": "The agreements found impose limits for their whole term: in the screenwriters' contract AI is not a writer, kept in the 2026 contract that runs to 1 May 2030, and the dockworkers' contract bars fully automated terminals until 2030. The test asks about the first contract term; whether the limits are renewed after 2030 is not part of it.",
-  "keys": [
-   "america2023artificial",
-   "america2026wga",
-   "dive2025ila"
-  ],
-  "why_tex": "Both agreements found set limits for their whole term: in the screenwriters' contract AI is not a writer, kept in the 2026 contract that runs to 1 May 2030 \\citep{america2023artificial,america2026wga}, and the dockworkers' contract bars fully automated terminals until 2030 \\citep{dive2025ila}."
- },
- {
-  "chapter": "Those affected set the limits",
-  "aspect": "Voters and professions can restrict automation",
-  "index": 1,
-  "test_start": "In major democracies, majorities accept full automation of a",
-  "status": "untested",
-  "reason": "No study measures acceptance of full automation of an occupation: Pew measures expectations (64% of adults expect fewer jobs, pp. 45-46) and support for AI regulation in general (58%, p. 95), and the dockworkers' bar on full automation is a bargained contract term, not a law. Seven US states enacted bans on independent AI therapy in 2025-2026 (FPF), but AI therapy has not been shown safe, so they do not decide the test.",
-  "keys": [
-   "center2025u",
-   "dive2025ila",
-   "wrigley2026legislative"
-  ]
- },
- {
-  "chapter": "Those affected set the limits",
-  "aspect": "Voters and professions can restrict automation",
-  "index": 2,
-  "test_start": "Existing restrictions on automation are repealed faster than",
-  "status": "untested",
-  "reason": "No study counts how fast automation restrictions are repealed versus passed; the historical work shows only that resistance was eventually overcome, and in one domain, AI therapy, seven US state restrictions were enacted in 2025-2026 with no repeal reported (FPF), which is one field, not a count.",
-  "keys": [
-   "caprettini2020rage",
-   "mokyr1992technological",
-   "wrigley2026legislative"
-  ]
- },
- {
-  "chapter": "Those affected set the limits",
-  "aspect": "War and security keep a person in command",
-  "index": 1,
-  "test_start": "By 2030, a major military power fields, as standard practice",
-  "status": "not met",
-  "reason": "Ukraine: engagement decisions 'remain squarely in the human domain'; 10,000 AI drones bought of ~2m built in 2024; no full autonomy (Bondar 2025, CSIS, key findings). Maven Smart System: person selects AI-detected target and orders strike (Mande & Allen 2026, CSIS, Q1-Q2). DoDD 3000.09 requires senior approval for AWS outside local defence (s.1.2.c-d, pp.4-5); no weapon required to undergo review as of 2019 (Harvard/HRW 2023 p.3). ICRC 2021: almost all AWS supervised in real time, none anti-personnel known (pp.5-6). Evidence limited by military secrecy.",
-  "keys": [
-   "bondar2025ukraine",
-   "mande2026what",
-   "defense2023autonomy",
-   "clinic2023review",
-   "cross2021icrc"
-  ],
-  "why_tex": "Not met on the record available: in Ukraine engagement decisions ``remain squarely in the human domain'' \\citep{bondar2025ukraine}; in the Maven Smart System a person orders each strike \\citep{mande2026what}; and US doctrine requires senior approval for autonomous weapons beyond local defence, which in 2019 no weapon had needed \\citep{defense2023autonomy,clinic2023review}. Militaries disclose little, so the record is thin."
- },
- {
-  "chapter": "Those affected set the limits",
-  "aspect": "War and security keep a person in command",
-  "index": 2,
-  "test_start": "By 2030, the texts agreed among states on autonomous weapons",
-  "status": "not met",
-  "reason": "CCW GGE rolling text 5 June 2026 para 12: human judgement and control needed, not constant direct control; paras 4, 18 responsibility with states and persons. DoDD 3000.09 s.1.2.a (p.3) 'appropriate levels of human judgment'. NATO 2021 principles: appropriate judgment and care, clear human responsibility. Counter: US voted against UNGA 80/57 (164-6-7, Dec 2025; Khoder 2026) and the 2026 First Committee resolution (ACA Dec 2026); Review Conference Nov 2026 only mandated 'elaboration' 2027-28 (Al Jazeera; ASIL).",
-  "keys": [
-   "systems2026rolling",
-   "defense2023autonomy",
-   "nato2021summary",
-   "khoder2026western",
-   "association2026us",
-   "jazeera2026nations"
-  ],
-  "why_tex": "Not met: the rolling text of June 2026 holds that human judgement and control are needed, though not constant direct control \\citep{systems2026rolling}, and US doctrine and NATO's principles ask for appropriate levels of human judgement \\citep{defense2023autonomy,nato2021summary}. The United States voted against the General Assembly resolution of 2025 and its successor in committee in 2026 \\citep{khoder2026western,association2026us}, but it has not dropped the requirement."
- },
- {
-  "chapter": "Those affected set the limits",
-  "aspect": "War and security keep a person in command",
-  "index": 3,
-  "test_start": "By 2030, the leading AI accelerators and the tools to make t",
-  "status": "not met",
-  "reason": "US: H200-class licences to China case-by-case with 50% cap from Jan 2026 (security2026revision, already cited). Netherlands: national licence for advanced DUV lithography exports outside EU since 1 Sep 2023, expanded 7 Sep 2024, case-by-case (government.nl). Japan: licence for 23 equipment types since 23 Jul 2023 (Hogan Lovells). Counter: relaxations and smuggling ($160m H100/H200 exported illegally Oct 2024-May 2025, DOJ Dec 2025).",
-  "keys": [
-   "security2026revision",
-   "netherlands2024netherlands",
-   "lovells2023japans",
-   "justice2025us"
-  ],
-  "why_tex": "Not met: since January 2026 US licences for H200-class chips to China are reviewed case by case under a cap \\citep{security2026revision}; the Netherlands has required licences for advanced lithography exports since 2023 \\citep{netherlands2024netherlands}, and Japan for 23 types of chipmaking equipment \\citep{lovells2023japans}. The controls leak: at least \\$160 million of H100 and H200 chips were smuggled in 2024--25 \\citep{justice2025us}."
- },
- {
-  "chapter": "Those affected set the limits",
-  "aspect": "Standards are agreed, not generated",
-  "index": 1,
-  "test_start": "A widely used technical or contractual standard (adopted by ",
-  "status": "untested",
-  "reason": "No study of AI agents drafting or negotiating a standard; the main agent standards were negotiated by firms. At the IETF, Nottingham's slides for IETF 126 (July 2026) report groups 'being flooded with AI-generated drafts' and 'semi- to fully-autonomous bots' participating, and propose the norm 'you draft, the human sends; they must understand and defend it' (slides 4, 14): AI drafting reaches the body, but accountability is reasserted for a person, not delegated to agents.",
-  "keys": [
-   "foundation2025linux",
-   "nottingham2026artificial"
-  ]
- },
- {
-  "chapter": "Those affected set the limits",
-  "aspect": "Standards are agreed, not generated",
-  "index": 2,
-  "test_start": "Bespoke AI output per user replaces a shared standard at low",
-  "status": "untested",
-  "reason": "No study compares bespoke per-user AI contracts with standard forms on cost or dispute rates.",
-  "keys": []
- },
- {
-  "chapter": "Those affected set the limits",
-  "aspect": "The other side must accept the agent",
-  "index": 1,
-  "test_start": "Most large retailers, banks and public portals accept identi",
-  "status": "not met",
-  "reason": "Cloudflare blocks agent traffic by default on some pages from September 2026 and de-listed an agent that evaded blocks.",
-  "keys": [
-   "cloudflare2026your",
-   "tatoris2025perplexity",
-   "circuit2026amazon"
-  ],
-  "why_tex": "Refusal is the default at a large intermediary: from 15 September 2026 Cloudflare blocks agent traffic by default on ad-carrying pages of new domains \\citep{cloudflare2026your}, and it de-listed an AI firm whose crawlers evaded blocks \\citep{tatoris2025perplexity}; against this, an appeals court held that the user, not the agent's maker, accesses a site, though Amazon may still regulate access by its terms \\citep{circuit2026amazon}."
- },
- {
-  "chapter": "Those affected set the limits",
-  "aspect": "The other side must accept the agent",
-  "index": 2,
-  "test_start": "Liability for agent-initiated payments is fixed by law or ne",
-  "status": "not met",
-  "reason": "Liability for agent payments is unsettled: card networks have agent frameworks but 'no liability shift exists yet', and US payment rules have no framework for an agent buying the wrong thing (Worldpay); some large US banks restricted outside agents' account access in October 2026 (per a policy brief relying on trade press).",
-  "keys": [
-   "castelaolopez2026know",
-   "suresh2026agentic"
-  ],
-  "why_tex": "Card networks have agent frameworks but ``no liability shift exists yet'', and US payment rules cover no agent buying the wrong thing \\citep{suresh2026agentic}; some large US banks restricted outside agents' account access in October 2026, per a brief relying on trade press \\citep{castelaolopez2026know}."
- },
- {
-  "chapter": "Those affected set the limits",
-  "aspect": "The other side must accept the agent",
-  "index": 3,
-  "test_start": "Agents complete a representative set of cross-organisation t",
-  "status": "untested",
-  "reason": "No reviewed study measures agents completing representative cross-organisation tasks without counterparty refusal; an unreviewed, internally inconsistent benchmark report on 153 live-website tasks attributes roughly 8-25% of runs per model to CAPTCHA or bot-detection failures (ClawBench report, 11 Apr 2026).",
-  "keys": [
-   "wang2026clawbench"
-  ]
- },
- {
-  "chapter": "People prefer people",
-  "aspect": "Some demand is for the person",
-  "index": 1,
-  "test_start": "In incentivised markets with truthful disclosure, AI-made go",
-  "status": "partly met",
-  "reason": "In two incentivised markets disclosure barely moved willingness to pay: for games the AI premium held (6.8 vs 6.0 cents), and for a short story the AI label changed willingness to pay by 0.2 cents (1.1%, n.s.) despite 0.28 sd lower ratings (Abel and Johnson, p. 4); but entertainment is not care, teaching or companionship, AI labels lower ratings of art and empathy, and paid care is untested.",
-  "keys": [
-   "conlon2026creative",
-   "abel2025ai",
-   "bellaiche2023humans",
-   "rubin2025comparing",
-   "zhang2023human"
-  ],
-  "why_tex": "In two incentivised markets disclosure barely moved prices: the AI games' premium held (6.8 against 6.0 cents) \\citep{conlon2026creative}, and an AI label changed a short story's price by 0.2 cents (1.1\\%) \\citep{abel2025ai}; but both are entertainment, labels lowered ratings of paintings \\citep{bellaiche2023humans} and of supportive replies \\citep{rubin2025comparing}, and paid care, teaching and companionship are untested."
- },
- {
-  "chapter": "People prefer people",
-  "aspect": "Some demand is for the person",
-  "index": 2,
-  "test_start": "In a randomised trial with disclosure, AI support matches hu",
-  "status": "untested",
-  "reason": "No trial lasts six months or more. Shorter evidence points against the test: a 4-week RCT linked heavier use to more loneliness and dependence, and a 12-month observational panel found companionship use crowding out in-person contact.",
-  "keys": [
-   "fang2025aib",
-   "zhang2026living",
-   "freitas2025ai"
-  ]
- },
- {
-  "chapter": "People prefer people",
-  "aspect": "Some demand is for the person",
-  "index": 3,
-  "test_start": "Blind and labelled ratings converge: knowing that an AI wrot",
-  "status": "partly met",
-  "reason": "AI labels did not lower ratings for ad copy (the effect was favouritism for humans) or for games, but they did lower ratings of poems, paintings, supportive messages and a short story (0.28 sd; Abel and Johnson, p. 4).",
-  "keys": [
-   "zhang2023human",
-   "conlon2026creative",
-   "porter2024ai",
-   "bellaiche2023humans",
-   "rubin2025comparing",
-   "ovsyannikova2025third",
-   "abel2025ai"
-  ],
-  "why_tex": "Labels did not lower ratings of ad copy, where the bias was favouritism for humans \\citep{zhang2023human}, or of games \\citep{conlon2026creative}, and AI replies were judged more compassionate than expert humans' even when labelled \\citep{ovsyannikova2025third}; they did lower ratings of emotional-support replies across nine studies with 6,282 participants \\citep{rubin2025comparing}, of a short story by 0.28 standard deviations \\citep{abel2025ai}, and of poems \\citep{porter2024ai} and paintings \\citep{bellaiche2023humans}."
- },
- {
-  "chapter": "People prefer people",
-  "aspect": "Machine errors are forgiven less",
-  "index": 1,
-  "test_start": "In incentivised experiments, people who see an AI and a pers",
-  "status": "not met",
-  "reason": "After seeing it err, people chose the algorithm less often than a worse human forecaster. In hypothetical, unincentivised scenarios the gap shrank or reversed when the algorithm was framed as the conventional decision-maker (Tariq et al., pp. 1, 17), so the aversion depends on what is usual.",
-  "keys": [
-   "dietvorst2015algorithm",
-   "tariq2025using"
-  ],
-  "why_tex": "After seeing it err, people chose an algorithm less often than a human forecaster who made 15--29\\% more error \\citep{dietvorst2015algorithm}; only in hypothetical, unincentivised scenarios, with the algorithm framed as the usual decision-maker, did the gap shrink or reverse (30.7\\% against 7.2\\%) \\citep{tariq2025using}."
- },
- {
-  "chapter": "People prefer people",
-  "aspect": "Machine errors are forgiven less",
-  "index": 2,
-  "test_start": "The adoption of a widely deployed AI service does not fall m",
-  "status": "untested",
-  "reason": "No study measures demand after a public AI error. Cruise was stopped by a regulator, mainly over incomplete disclosure (Koopman, pp. 13-14), not by riders leaving. Baidu's driverless rides fell from 3.2 million in Q1 2026 (Q1 release, 18 May 2026) to about 1 million in Q2 after about 100 robotaxis stalled in Wuhan (Semafor), but Baidu attributes it to 'operational adjustments ... due to regulatory considerations' (Q2 2026 call): regulators suspended licences, riders did not leave. Waymo's weekly paid rides rose from over 250,000 (Apr 2025, CNBC) to 500,000 (Mar 2026, TechCrunch) across its 10 Dec 2025 recall of 3,067 vehicles for proceeding past stopped school buses (NHTSA 25E084), but the fleet grew and no month-level data were found. Both cases are confounded, so the test stays untested.",
-  "keys": [
-   "koopman2024anatomy",
-   "kusano2025comparison",
-   "semafor2026china",
-   "baidu2026baidu",
-   "baidu2026announces",
-   "cnbc2025waymo",
-   "techcrunch2026waymo",
-   "nhtsa2025waymo"
-  ]
- },
- {
-  "chapter": "People prefer people",
-  "aspect": "Machine errors are forgiven less",
-  "index": 3,
-  "test_start": "Regulators and courts treat an AI's error like the same erro",
-  "status": "untested",
-  "reason": "No study compares how regulators or courts treat the same error by an AI and by a person; the Cruise suspension was mainly over concealment (Koopman, p. 14), which would be sanctioned in a human-run firm too. After one firm's robotaxis stalled in Wuhan in March 2026, Chinese regulators stopped all firms adding vehicles and suspended new licences (Semafor). From 11 Nov 2026 the California DMV barred Waymo's driverless cars from all California freeways as 'an imminent hazard to public safety' after its vehicles entered active construction zones, incidents Waymo says caused no injuries or collisions (LAist, 17 Nov 2026). Both point against the test, but no source makes the human comparison.",
-  "keys": [
-   "koopman2024anatomy",
-   "semafor2026china",
-   "laist2026dmv"
-  ]
- },
- {
-  "chapter": "People prefer people",
-  "aspect": "People follow people",
-  "index": 1,
-  "test_start": "In an incentivised field or lab experiment, a plan presented",
-  "status": "untested",
-  "reason": "No experiment tests commitment to a plan backed by an AI with a stake.",
-  "keys": []
- },
- {
-  "chapter": "People prefer people",
-  "aspect": "People follow people",
-  "index": 2,
-  "test_start": "Employees follow lawful instructions from an AI supervisor a",
-  "status": "untested",
-  "reason": "The only direct test uses unethical instructions, where people obeyed an AI supervisor less. Closer proxies are mixed and short: workers assigned a task by an algorithm were less satisfied and put in less effort (Margalit and Raviv, p. 14), while over three rounds an AI manager cut pay by 40% without lowering motivation or perceived fairness (Dong et al. 2025). The closest study found is a field experiment in a warehouse comparing algorithmic with human work assignment (Bai et al., MSOM 2022), whose abstract reports higher perceived fairness and productivity under the algorithm; it is read in abstract only and its duration and effects over time await the full text. None read in full measures lawful instructions over weeks.",
-  "keys": [
-   "lanz2023employees",
-   "margalit2026politics",
-   "dong2025experimental",
-   "bai2022impacts"
-  ]
- },
- {
-  "chapter": "People prefer people",
-  "aspect": "People follow people",
-  "index": 3,
-  "test_start": "Investors fund ventures pitched and run by AI agents on term",
-  "status": "untested",
-  "reason": "No study measures investor terms for ventures pitched and run by AI agents on a human comparison. The nearest market case: DeFi investment-agent tokens reached over $3B combined value, market-cap-to-AUM ratios above 10,000x for two (against below 1x for established DeFi protocols), then fell 93% on average from their highs (Yu, Zhao and Sui, pp. 1, 10, 13); every sampled agent was run by an identifiable team or DAO (p. 5). Investors funded ventures presented as AI-run, but on speculative terms far from comparable ventures, with humans behind each, so the test is not decided.",
-  "keys": [
-   "yu2026paper"
-  ]
- },
- {
   "chapter": "The slowest part sets the pace",
   "aspect": "The slowest link caps the gain, and moves when sped up",
   "index": 1,
@@ -2142,147 +2115,6 @@
   "why_tex": "By mid-2025 docket entries per case were up 38\\% for self-represented litigants and 23\\% for represented ones, and judges may not use AI to draft opinions \\citep{shah2026access}."
  },
  {
-  "chapter": "Systems must be kept working",
-  "aspect": "Automating the written process stops the unwritten adjustments",
-  "index": 1,
-  "test_start": "Agents given only a firm's documented procedures complete it",
-  "status": "untested",
-  "reason": "TheAgentCompany is a simulated firm in which agents complete 30.3% of tasks (Xu et al., p. 7), but agents there are not limited to documented procedures and no human performance data were collected (p. 21); no study compares agents with experienced staff on a firm's real logs. An experience-learning agent later reached 41.1% on all 175 tasks, but from memory of its own attempts, not documented procedures, and still without a staff baseline (Yang et al., Table 2, p. 9). SOP-Bench gives agents expert-written SOPs from 12 domains with AI-generated tools and data; the best agents' task success ranges from 57% to 100% by domain, but the data are synthetic and no staff baseline is reported (Nandi et al., p. 1).",
-  "keys": [
-   "xu2024theagentcompany",
-   "yang2025learning",
-   "nandi2026sop"
-  ]
- },
- {
-  "chapter": "Systems must be kept working",
-  "aspect": "Automating the written process stops the unwritten adjustments",
-  "index": 2,
-  "test_start": "After a process is automated, the rate of incidents that nee",
-  "status": "untested",
-  "reason": "No study measures how often informal human repair is needed before and after automation.",
-  "keys": []
- },
- {
-  "chapter": "Systems must be kept working",
-  "aspect": "Layers lose information",
-  "index": 1,
-  "test_start": "Summaries passed through three or more layers of agents keep",
-  "status": "untested",
-  "reason": "No study compares chains of agents with chains of skilled human analysts on decision-relevant facts. In five-hop summary chains, small open LLMs preserved source meaning better than human-only chains on automatic metrics (lower IDR, higher entailment; Acharjee et al., Table 1, p. 2724), but no facts were marked as decision-relevant and the measures are automatic. Single-layer proxies cut both ways: models omit key events in a third to two-thirds of book summaries (Kim et al., p. 8), but on SummHay the best system matched human annotators on coverage, with the gap in citation (Laban et al., p. 7).",
-  "keys": [
-   "kim2024fables",
-   "mohamed2025llm",
-   "laban2024summary",
-   "acharjee2025who"
-  ]
- },
- {
-  "chapter": "Systems must be kept working",
-  "aspect": "Layers lose information",
-  "index": 2,
-  "test_start": "Automatic faithfulness raters agree with human annotators on",
-  "status": "partly met",
-  "reason": "On whole books the best automatic rater reached only 58.2 F1 on unfaithful claims, and none correlated strongly with human annotations, against human-human agreement of 91.3% (kappa 0.621; Kim et al., p. 20). When each claim is checked against a 4K-token passage, a GPT-4o rater reached 91.6% balanced accuracy against expert consensus labels on faithfulness, against 67.8% for a majority of three crowd workers (Deng et al., Table 3, p. 6); expert-expert agreement is not reported, so the test is met only in that narrower setting. On FaithBench, annotator agreement was Krippendorff's alpha 0.748 (consistent vs unwanted, pilot, p. 3) and the best detectors reached 58% balanced accuracy and 55% F1 (Bao et al., p. 2); FaithJudge with o3-mini-high reached 84.0% balanced accuracy and 82.1% F1 (Tamber et al., Table 2, p. 5), but only by conditioning on human-annotated summaries of the same article, and the measures are not directly comparable with alpha.",
-  "keys": [
-   "kim2024fables",
-   "deng2025towards",
-   "bao2025faithbench",
-   "tamber2025benchmarking"
-  ],
-  "why_tex": "On whole books the best automatic rater reached only 58.2 F1 on unfaithful claims, against human agreement of 91.3\\% \\citep{kim2024fables}; checked against 4,000-token passages, a GPT-4o rater reached 91.6\\% balanced accuracy against expert labels, beating 67.8\\% for crowd workers, though expert agreement is unreported \\citep{deng2025towards}."
- },
- {
-  "chapter": "Systems must be kept working",
-  "aspect": "A small centre cannot answer every disturbance",
-  "index": 1,
-  "test_start": "One person oversees at least 100 agents doing work without a",
-  "status": "untested",
-  "reason": "The only evidence is a model with small open-weight models on GSM8K and HotpotQA, in which a 2% audit share rubber-stamps (Zavattari, p. 4); the one proprietary model gave informative confidence. No study of claims handling or moderation at this ratio exists.",
-  "keys": [
-   "zavattari2026one"
-  ]
- },
- {
-  "chapter": "Systems must be kept working",
-  "aspect": "A small centre cannot answer every disturbance",
-  "index": 2,
-  "test_start": "Agents absorb disturbances locally with certified error rate",
-  "status": "not met",
-  "reason": "No certified local error rates exist: most production agents are still evaluated by people, and targeted human review of flagged cases gains about 15 points only at small scale.",
-  "keys": [
-   "pan2025measuring"
-  ],
-  "why_tex": "No certified local error rates exist: in production, people still evaluate most agents and step in within ten steps for most of them \\citep{pan2025measuring}, and targeted review of flagged cases gained about 15 points only at small scale \\citep{kale2025reliable}."
- },
- {
-  "chapter": "Systems must be kept working",
-  "aspect": "Old systems must keep running while they are replaced",
-  "index": 1,
-  "test_start": "A large bank, insurer or government agency replaces a core s",
-  "status": "not met",
-  "reason": "GAO-25-107795 pp.49-50: DOD System 3 (built 1964, COBOL/assembler, 13,322 users), retirement announced for Oct 2002 missed, developers' average age >60, Sept 2024 study recommended automated code translation, proof of concept begun, no funding for FY2025, no modernisation plan. GAO-25 p.16: 3 of 10 critical 2019 systems modernised by Feb 2025, one due end FY2035, one no date. CBA newsroom (19 Mar 2026): 2025 move of SAP core (installed c.2010) to AWS in 18 months, 3 hours offline, no AI reported. TSB 2018 (S&M p.3; FCA pp.1-3) shows cutover risk. No AI-led core replacement documented in sources read; vendor-reported cases (e.g. Danske Bank at AWS re:Invent 2025) not read and not used.",
-  "keys": [
-   "office2025information",
-   "australia2026align"
-  ],
-  "why_tex": "Not met in the cases read: the US defence contract-payment system built in 1964 has reached only a proof of concept for automated code translation, without funding to start the work in 2025, and of the ten critical federal systems named in 2019 three had been modernised by February 2025 \\citep{office2025information}. The Commonwealth Bank moved its core to the cloud in 18 months with three hours offline, but the core dated from about 2010 and no use of AI was reported \\citep{australia2026align}."
- },
- {
-  "chapter": "Systems must be kept working",
-  "aspect": "Old systems must keep running while they are replaced",
-  "index": 2,
-  "test_start": "In published industrial studies, AI-led migrations of produc",
-  "status": "partly met",
-  "reason": "Nikolov et al. 2025 (arXiv 2501.06972) p.4: 80% of code in landed CLs of int32->int64 migration fully AI-authored; p.5: ~50% total time saved (engineers' estimate, incl. review); p.7: JUnit3->4, 5,359 files, >149,000 lines in 3 months, ~87% of AI code committed unchanged; changes pass build and tests before review (workflow pp.3-4). Ziftci et al. 2025 (arXiv 2504.09691) pp.1, 6: 74.45% of changes, 69.46% of edits by LLM (below 80%). Legacy languages: no field study found; Froimovich et al. 2025 p.2: WCA4Z method-by-method translation with human approval; p.5: 10 paragraphs at 90% -> ~34% fully correct program; Dau et al. 2026 pp.15-16: COBOL->Java 89.51 Pass@1 (GPT-oss-120B) on HumanEval-derived benchmark, Java->COBOL near zero for general models (benchmark proxy, does not decide the leg). Met for modern code in one firm, untested for legacy; partly met. Dagger: a better model could raise the AI share.",
-  "keys": [
-   "nikolov2025how",
-   "ziftci2025migrating",
-   "froimovich2025quality",
-   "dau2026cobol"
-  ],
-  "why_tex": "Met for modern code at Google: in one migration 80\\% of the code in landed changes was written by AI, and in another 87\\% of the AI's code was committed unchanged \\citep{nikolov2025how}, though in a third set the model made 69\\% of the edits \\citep{ziftci2025migrating}. Untested for legacy languages: no field study reports such shares, and IBM's COBOL assistant has a developer approve each translated method \\citep{froimovich2025quality}."
- },
- {
-  "chapter": "Systems must be kept working",
-  "aspect": "Old systems must keep running while they are replaced",
-  "index": 3,
-  "test_start": "In Eurostat's survey, fewer than half of the EU enterprises ",
-  "status": "met",
-  "reason": "Eurostat dataset isoc_e_airnus (updated 15 Dec 2026), EU27, enterprises with 10+ employees, % of enterprises that ever considered using AI: 2026 incompatibility with existing equipment/software/systems 42.6% (2024 41.4%, 2025 41.6%), difficulties with availability or quality of data 40.5% (2024 44.4%, 2025 43.5%), lack of expertise 67.4%, privacy 55.0%, legal clarity 54.4%, high costs 40.2%. Large firms (250+): 43.2% and 44.9%. Also Statistics Explained 'Use of artificial intelligence in enterprises' (data extracted Dec 2026) confirms 67.4/55.0/54.4. Multiple reasons allowed; base is firms that considered AI; says nothing about depth of use. Met.",
-  "keys": [
-   "eurostat2026enterprises"
-  ],
-  "why_tex": "Met: in 2026, 42.6\\% of EU enterprises that had considered AI cited incompatibility with existing systems and 40.5\\% difficulties with data, behind lack of expertise (67.4\\%), privacy (55.0\\%) and legal uncertainty (54.4\\%) \\citep{eurostat2026enterprises}."
- },
- {
-  "chapter": "Systems must be kept working",
-  "aspect": "What AI builds must be maintained",
-  "index": 1,
-  "test_start": "In a randomised trial, AI-built code or workflows need no mo",
-  "status": "untested",
-  "reason": "Untested: the one randomised trial (borg2025echoes) found no significant difference in later developers' time or quality, but for one small feature in one session, against the 12 months the test asks; earlier marked partly met on that short-horizon proxy. Observational year-long data show similar total but 46% more corrective maintenance (xia2026these); agent lines were not changed sooner (rahman2026will); warnings and complexity rose after Cursor adoption (he2025speed).",
-  "keys": [
-   "borg2025echoes",
-   "he2025speed",
-   "xia2026these",
-   "rahman2026will"
-  ]
- },
- {
-  "chapter": "Systems must be kept working",
-  "aspect": "What AI builds must be maintained",
-  "index": 2,
-  "test_start": "AI agents maintain AI-built systems unattended for a year, t",
-  "status": "untested",
-  "reason": "No study follows agents maintaining systems unattended for a year against human-maintained controls. Proxies point against: on SWE-CI, which replays real histories of about 233 days and 71 commits, most of 20 models have a zero-regression rate below 0.25 and only two exceed 0.5 (Chen et al., Obs. 3, p. 7), and all score below the human code on the maintainability index (Obs. 5, p. 8); the best model solves 25% of release-sized SWE-EVO tasks (Le et al., p. 1); 45.1% of merged agent PRs needed human changes, a single-change proxy (Watanabe et al.).",
-  "keys": [
-   "watanabe2026use",
-   "chen2026swe",
-   "le2025swe"
-  ]
- },
- {
   "chapter": "Human work is AI's raw material",
   "aspect": "AI needs the human work it displaces",
   "index": 1,
@@ -2550,6 +2382,174 @@
   "keys": [
    "shen2026ai",
    "brusoni2001knowledge"
+  ]
+ },
+ {
+  "chapter": "Systems must be kept working",
+  "aspect": "Automating the written process stops the unwritten adjustments",
+  "index": 1,
+  "test_start": "Agents given only a firm's documented procedures complete it",
+  "status": "untested",
+  "reason": "TheAgentCompany is a simulated firm in which agents complete 30.3% of tasks (Xu et al., p. 7), but agents there are not limited to documented procedures and no human performance data were collected (p. 21); no study compares agents with experienced staff on a firm's real logs. An experience-learning agent later reached 41.1% on all 175 tasks, but from memory of its own attempts, not documented procedures, and still without a staff baseline (Yang et al., Table 2, p. 9). SOP-Bench gives agents expert-written SOPs from 12 domains with AI-generated tools and data; the best agents' task success ranges from 57% to 100% by domain, but the data are synthetic and no staff baseline is reported (Nandi et al., p. 1).",
+  "keys": [
+   "xu2024theagentcompany",
+   "yang2025learning",
+   "nandi2026sop"
+  ]
+ },
+ {
+  "chapter": "Systems must be kept working",
+  "aspect": "Automating the written process stops the unwritten adjustments",
+  "index": 2,
+  "test_start": "After a process is automated, the rate of incidents that nee",
+  "status": "untested",
+  "reason": "No study measures how often informal human repair is needed before and after automation.",
+  "keys": []
+ },
+ {
+  "chapter": "Systems must be kept working",
+  "aspect": "Layers lose information",
+  "index": 1,
+  "test_start": "Summaries passed through three or more layers of agents keep",
+  "status": "untested",
+  "reason": "No study compares chains of agents with chains of skilled human analysts on decision-relevant facts. In five-hop summary chains, small open LLMs preserved source meaning better than human-only chains on automatic metrics (lower IDR, higher entailment; Acharjee et al., Table 1, p. 2724), but no facts were marked as decision-relevant and the measures are automatic. Single-layer proxies cut both ways: models omit key events in a third to two-thirds of book summaries (Kim et al., p. 8), but on SummHay the best system matched human annotators on coverage, with the gap in citation (Laban et al., p. 7).",
+  "keys": [
+   "kim2024fables",
+   "mohamed2025llm",
+   "laban2024summary",
+   "acharjee2025who"
+  ]
+ },
+ {
+  "chapter": "Systems must be kept working",
+  "aspect": "Layers lose information",
+  "index": 2,
+  "test_start": "Automatic faithfulness raters agree with human annotators on",
+  "status": "partly met",
+  "reason": "On whole books the best automatic rater reached only 58.2 F1 on unfaithful claims, and none correlated strongly with human annotations, against human-human agreement of 91.3% (kappa 0.621; Kim et al., p. 20). When each claim is checked against a 4K-token passage, a GPT-4o rater reached 91.6% balanced accuracy against expert consensus labels on faithfulness, against 67.8% for a majority of three crowd workers (Deng et al., Table 3, p. 6); expert-expert agreement is not reported, so the test is met only in that narrower setting. On FaithBench, annotator agreement was Krippendorff's alpha 0.748 (consistent vs unwanted, pilot, p. 3) and the best detectors reached 58% balanced accuracy and 55% F1 (Bao et al., p. 2); FaithJudge with o3-mini-high reached 84.0% balanced accuracy and 82.1% F1 (Tamber et al., Table 2, p. 5), but only by conditioning on human-annotated summaries of the same article, and the measures are not directly comparable with alpha.",
+  "keys": [
+   "kim2024fables",
+   "deng2025towards",
+   "bao2025faithbench",
+   "tamber2025benchmarking"
+  ],
+  "why_tex": "On whole books the best automatic rater reached only 58.2 F1 on unfaithful claims, against human agreement of 91.3\\% \\citep{kim2024fables}; checked against 4,000-token passages, a GPT-4o rater reached 91.6\\% balanced accuracy against expert labels, beating 67.8\\% for crowd workers, though expert agreement is unreported \\citep{deng2025towards}."
+ },
+ {
+  "chapter": "Systems must be kept working",
+  "aspect": "A small centre cannot answer every disturbance",
+  "index": 1,
+  "test_start": "One person oversees at least 100 agents doing work without a",
+  "status": "untested",
+  "reason": "The only evidence is a model with small open-weight models on GSM8K and HotpotQA, in which a 2% audit share rubber-stamps (Zavattari, p. 4); the one proprietary model gave informative confidence. No study of claims handling or moderation at this ratio exists.",
+  "keys": [
+   "zavattari2026one"
+  ]
+ },
+ {
+  "chapter": "Systems must be kept working",
+  "aspect": "A small centre cannot answer every disturbance",
+  "index": 2,
+  "test_start": "Agents absorb disturbances locally with certified error rate",
+  "status": "not met",
+  "reason": "No certified local error rates exist: most production agents are still evaluated by people, and targeted human review of flagged cases gains about 15 points only at small scale.",
+  "keys": [
+   "pan2025measuring"
+  ],
+  "why_tex": "No certified local error rates exist: in production, people still evaluate most agents and step in within ten steps for most of them \\citep{pan2025measuring}, and targeted review of flagged cases gained about 15 points only at small scale \\citep{kale2025reliable}."
+ },
+ {
+  "chapter": "Systems must be kept working",
+  "aspect": "Old systems must keep running while they are replaced",
+  "index": 1,
+  "test_start": "A large bank, insurer or government agency replaces a core s",
+  "status": "not met",
+  "reason": "GAO-25-107795 pp.49-50: DOD System 3 (built 1964, COBOL/assembler, 13,322 users), retirement announced for Oct 2002 missed, developers' average age >60, Sept 2024 study recommended automated code translation, proof of concept begun, no funding for FY2025, no modernisation plan. GAO-25 p.16: 3 of 10 critical 2019 systems modernised by Feb 2025, one due end FY2035, one no date. CBA newsroom (19 Mar 2026): 2025 move of SAP core (installed c.2010) to AWS in 18 months, 3 hours offline, no AI reported. TSB 2018 (S&M p.3; FCA pp.1-3) shows cutover risk. No AI-led core replacement documented in sources read; vendor-reported cases (e.g. Danske Bank at AWS re:Invent 2025) not read and not used.",
+  "keys": [
+   "office2025information",
+   "australia2026align"
+  ],
+  "why_tex": "Not met in the cases read: the US defence contract-payment system built in 1964 has reached only a proof of concept for automated code translation, without funding to start the work in 2025, and of the ten critical federal systems named in 2019 three had been modernised by February 2025 \\citep{office2025information}. The Commonwealth Bank moved its core to the cloud in 18 months with three hours offline, but the core dated from about 2010 and no use of AI was reported \\citep{australia2026align}."
+ },
+ {
+  "chapter": "Systems must be kept working",
+  "aspect": "Old systems must keep running while they are replaced",
+  "index": 2,
+  "test_start": "In published industrial studies, AI-led migrations of produc",
+  "status": "partly met",
+  "reason": "Nikolov et al. 2025 (arXiv 2501.06972) p.4: 80% of code in landed CLs of int32->int64 migration fully AI-authored; p.5: ~50% total time saved (engineers' estimate, incl. review); p.7: JUnit3->4, 5,359 files, >149,000 lines in 3 months, ~87% of AI code committed unchanged; changes pass build and tests before review (workflow pp.3-4). Ziftci et al. 2025 (arXiv 2504.09691) pp.1, 6: 74.45% of changes, 69.46% of edits by LLM (below 80%). Legacy languages: no field study found; Froimovich et al. 2025 p.2: WCA4Z method-by-method translation with human approval; p.5: 10 paragraphs at 90% -> ~34% fully correct program; Dau et al. 2026 pp.15-16: COBOL->Java 89.51 Pass@1 (GPT-oss-120B) on HumanEval-derived benchmark, Java->COBOL near zero for general models (benchmark proxy, does not decide the leg). Met for modern code in one firm, untested for legacy; partly met. Dagger: a better model could raise the AI share.",
+  "keys": [
+   "nikolov2025how",
+   "ziftci2025migrating",
+   "froimovich2025quality",
+   "dau2026cobol"
+  ],
+  "why_tex": "Met for modern code at Google: in one migration 80\\% of the code in landed changes was written by AI, and in another 87\\% of the AI's code was committed unchanged \\citep{nikolov2025how}, though in a third set the model made 69\\% of the edits \\citep{ziftci2025migrating}. Untested for legacy languages: no field study reports such shares, and IBM's COBOL assistant has a developer approve each translated method \\citep{froimovich2025quality}."
+ },
+ {
+  "chapter": "Systems must be kept working",
+  "aspect": "Old systems must keep running while they are replaced",
+  "index": 3,
+  "test_start": "In Eurostat's survey, fewer than half of the EU enterprises ",
+  "status": "met",
+  "reason": "Eurostat dataset isoc_e_airnus (updated 15 Dec 2026), EU27, enterprises with 10+ employees, % of enterprises that ever considered using AI: 2026 incompatibility with existing equipment/software/systems 42.6% (2024 41.4%, 2025 41.6%), difficulties with availability or quality of data 40.5% (2024 44.4%, 2025 43.5%), lack of expertise 67.4%, privacy 55.0%, legal clarity 54.4%, high costs 40.2%. Large firms (250+): 43.2% and 44.9%. Also Statistics Explained 'Use of artificial intelligence in enterprises' (data extracted Dec 2026) confirms 67.4/55.0/54.4. Multiple reasons allowed; base is firms that considered AI; says nothing about depth of use. Met.",
+  "keys": [
+   "eurostat2026enterprises"
+  ],
+  "why_tex": "Met: in 2026, 42.6\\% of EU enterprises that had considered AI cited incompatibility with existing systems and 40.5\\% difficulties with data, behind lack of expertise (67.4\\%), privacy (55.0\\%) and legal uncertainty (54.4\\%) \\citep{eurostat2026enterprises}."
+ },
+ {
+  "chapter": "Systems must be kept working",
+  "aspect": "What AI builds must be maintained",
+  "index": 1,
+  "test_start": "In a randomised trial, AI-built code or workflows need no mo",
+  "status": "untested",
+  "reason": "Untested: the one randomised trial (borg2025echoes) found no significant difference in later developers' time or quality, but for one small feature in one session, against the 12 months the test asks; earlier marked partly met on that short-horizon proxy. Observational year-long data show similar total but 46% more corrective maintenance (xia2026these); agent lines were not changed sooner (rahman2026will); warnings and complexity rose after Cursor adoption (he2025speed).",
+  "keys": [
+   "borg2025echoes",
+   "he2025speed",
+   "xia2026these",
+   "rahman2026will"
+  ]
+ },
+ {
+  "chapter": "Systems must be kept working",
+  "aspect": "What AI builds must be maintained",
+  "index": 2,
+  "test_start": "AI agents maintain AI-built systems unattended for a year, t",
+  "status": "untested",
+  "reason": "No study follows agents maintaining systems unattended for a year against human-maintained controls. Proxies point against: on SWE-CI, which replays real histories of about 233 days and 71 commits, most of 20 models have a zero-regression rate below 0.25 and only two exceed 0.5 (Chen et al., Obs. 3, p. 7), and all score below the human code on the maintainability index (Obs. 5, p. 8); the best model solves 25% of release-sized SWE-EVO tasks (Le et al., p. 1); 45.1% of merged agent PRs needed human changes, a single-change proxy (Watanabe et al.).",
+  "keys": [
+   "watanabe2026use",
+   "chen2026swe",
+   "le2025swe"
+  ]
+ },
+ {
+  "chapter": "Systems must be kept working",
+  "aspect": "Checks go stale",
+  "index": 1,
+  "test_start": "Providers give contractual guarantees on behaviour across up",
+  "status": "not met",
+  "reason": "No provider guarantees behaviour across a version change. Microsoft's published policy fixes the weights of a GA version ('Weights and APIs are fixed') with a minimum 6- or 12-month lifecycle and at least 60 days' notice, but retirement dates are not extendable and a retired version stops serving (Microsoft Foundry lifecycle policy, Lifecycle stages and FAQ), so the hold-back lasts only until retirement. Measured updates changed 11.2 and 38.1 points more credit decisions than repeated runs of the same version, well above the noise floor; deprecation notice is limited and deprecation pages can be revised without notice (Chincholikar et al., pp. 7, 12). Whether notice exceeds the time to revalidate is unmeasured; a vendor reports forced migrations roughly every 12 months (Casey et al., p. 1).",
+  "keys": [
+   "chincholikar2026version",
+   "chen2023is",
+   "microsoft2026foundry",
+   "casey2026your"
+  ],
+  "why_tex": "No provider guarantees behaviour across a version change. Microsoft fixes a version's weights only until it retires, with at least 60 days' notice and no extension \\citep{microsoft2026foundry}; two vendor updates changed 11.2 and 38.1 points more credit decisions than repeated runs of one version \\citep{chincholikar2026version}; GPT-4 under one name fell from 84\\% to 51\\% on telling primes from composites in three months \\citep{chen2023is}; and a vendor reports a forced migration roughly every 12 months \\citep{casey2026your}."
+ },
+ {
+  "chapter": "Systems must be kept working",
+  "aspect": "Checks go stale",
+  "index": 2,
+  "test_start": "An automated pre-migration parallel run revalidates a firm's",
+  "status": "untested",
+  "reason": "A parallel-run check has been proposed but not validated against human review or costed (Chincholikar et al.); a production migration framework that calibrates automated metrics against human labels, on a system with 5.3M monthly chats, reports neither a cost ratio to the first validation nor a regression catch rate (Casey et al., p. 1). Merged with the parallel-run test of the reach entry (also untested): no parallel run has been shown to keep changed decisions at the within-version noise floor without people.",
+  "keys": [
+   "chincholikar2026version",
+   "casey2026your"
   ]
  },
  {

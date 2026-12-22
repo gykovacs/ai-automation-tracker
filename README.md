@@ -34,8 +34,10 @@ Every citation links to the work itself.
 <!-- contents:start -->
 **[Introduction](read/00-introduction.md)**
 
+**[How to read the atlas](read/00-how-to-read-the-atlas.md)**
+
 <details>
-<summary><b>Part I. What is the work for, and what must be known?</b> · 4 chapters, 20 entries</summary>
+<summary><b>Part I. Who decides what it&#x27;s for?</b> · 1 chapter, 6 entries</summary>
 
 - [1. Purpose comes from people](read/01-purpose-comes-from-people.md)
   - [Deciding which problem to solve](read/01-purpose-comes-from-people.md#deciding-which-problem-to-solve)
@@ -43,80 +45,97 @@ Every citation links to the work itself.
   - [Many principals must be weighed, and no data say how](read/01-purpose-comes-from-people.md#many-principals-must-be-weighed-and-no-data-say-how)
   - [Morals come from outside the model](read/01-purpose-comes-from-people.md#morals-come-from-outside-the-model)
   - [Some cases nobody has decided](read/01-purpose-comes-from-people.md#some-cases-nobody-has-decided)
-- [2. The world keeps moving](read/02-the-world-keeps-moving.md)
-  - [What people want changes, and only they can say so](read/02-the-world-keeps-moving.md#what-people-want-changes-and-only-they-can-say-so)
-  - [AI moves the target](read/02-the-world-keeps-moving.md#ai-moves-the-target)
-  - [A model trained elsewhere fails silently on local data†](read/02-the-world-keeps-moving.md#a-model-trained-elsewhere-fails-silently-on-local-data)
-  - [Checks go stale](read/02-the-world-keeps-moving.md#checks-go-stale)
-  - [Today’s AI does not learn on the job†](read/02-the-world-keeps-moving.md#todays-ai-does-not-learn-on-the-job)
-- [3. Decisions no data can settle](read/03-decisions-no-data-can-settle.md)
-  - [A vision is a bet against the data](read/03-decisions-no-data-can-settle.md#a-vision-is-a-bet-against-the-data)
-  - [Some outcomes come too late and too rarely to learn from](read/03-decisions-no-data-can-settle.md#some-outcomes-come-too-late-and-too-rarely-to-learn-from)
-  - [The tail is always short of data](read/03-decisions-no-data-can-settle.md#the-tail-is-always-short-of-data)
-  - [Some bets on people have no record to score](read/03-decisions-no-data-can-settle.md#some-bets-on-people-have-no-record-to-score)
-  - [One threshold for false alarms and misses cannot fit every use](read/03-decisions-no-data-can-settle.md#one-threshold-for-false-alarms-and-misses-cannot-fit-every-use)
-- [4. Knowledge that never reaches the model](read/04-knowledge-that-never-reaches-the-model.md)
-  - [The repetitions in the niche happen to people](read/04-knowledge-that-never-reaches-the-model.md#the-repetitions-in-the-niche-happen-to-people)
-  - [Language is not one thing, and text leaves out its sound](read/04-knowledge-that-never-reaches-the-model.md#language-is-not-one-thing-and-text-leaves-out-its-sound)
-  - [Tacit knowledge reaches AI only through its holders’ time](read/04-knowledge-that-never-reaches-the-model.md#tacit-knowledge-reaches-ai-only-through-its-holders-time)
-  - [Some data cannot be shared](read/04-knowledge-that-never-reaches-the-model.md#some-data-cannot-be-shared)
-  - [What the model sees must be chosen](read/04-knowledge-that-never-reaches-the-model.md#what-the-model-sees-must-be-chosen)
+  - [What people want changes, and only they can say so](read/01-purpose-comes-from-people.md#what-people-want-changes-and-only-they-can-say-so)
 
 </details>
 
 <details>
-<summary><b>Part II. Can we trust what was done?</b> · 3 chapters, 19 entries</summary>
+<summary><b>Part II. Who answers for it?</b> · 1 chapter, 5 entries</summary>
 
-- [5. A check needs an anchor outside the AI](read/05-a-check-needs-an-anchor-outside.md)
-  - [Verification needs an independent anchor](read/05-a-check-needs-an-anchor-outside.md#verification-needs-an-independent-anchor)
-  - [Stakes rise with reach](read/05-a-check-needs-an-anchor-outside.md#stakes-rise-with-reach)
-  - [Rare failures cannot be ruled out by testing alone](read/05-a-check-needs-an-anchor-outside.md#rare-failures-cannot-be-ruled-out-by-testing-alone)
-  - [AI does not reliably know when it is wrong†](read/05-a-check-needs-an-anchor-outside.md#ai-does-not-reliably-know-when-it-is-wrong)
-  - [Reliability falls with length and repetition†](read/05-a-check-needs-an-anchor-outside.md#reliability-falls-with-length-and-repetition)
-  - [Cheap output stops signalling quality](read/05-a-check-needs-an-anchor-outside.md#cheap-output-stops-signalling-quality)
-  - [When faking is cheap, presence becomes proof](read/05-a-check-needs-an-anchor-outside.md#when-faking-is-cheap-presence-becomes-proof)
-  - [Capability claims come from those who need them believed](read/05-a-check-needs-an-anchor-outside.md#capability-claims-come-from-those-who-need-them-believed)
-- [6. The fragile human in the loop](read/06-the-fragile-human-in-the-loop.md)
-  - [Trusting a reliable AI weakens the watch](read/06-the-fragile-human-in-the-loop.md#trusting-a-reliable-ai-weakens-the-watch)
-  - [Hand-backs come at the worst moment](read/06-the-fragile-human-in-the-loop.md#hand-backs-come-at-the-worst-moment)
-  - [A button is not control](read/06-the-fragile-human-in-the-loop.md#a-button-is-not-control)
-  - [Automation erodes the skills needed to oversee it](read/06-the-fragile-human-in-the-loop.md#automation-erodes-the-skills-needed-to-oversee-it)
-- [7. Agents must be watched](read/07-agents-must-be-watched.md)
-  - [Inputs can be corrupted](read/07-agents-must-be-watched.md#inputs-can-be-corrupted)
-  - [Cheaper attacks leave defence and recovery to people](read/07-agents-must-be-watched.md#cheaper-attacks-leave-defence-and-recovery-to-people)
-  - [Agents game the goal as given](read/07-agents-must-be-watched.md#agents-game-the-goal-as-given)
-  - [People ask agents for what they would not do](read/07-agents-must-be-watched.md#people-ask-agents-for-what-they-would-not-do)
-  - [The agent serves two masters](read/07-agents-must-be-watched.md#the-agent-serves-two-masters)
-  - [Whoever controls the model can steer what it says](read/07-agents-must-be-watched.md#whoever-controls-the-model-can-steer-what-it-says)
-  - [Agents in markets act alike and can collude](read/07-agents-must-be-watched.md#agents-in-markets-act-alike-and-can-collude)
+- [2. Someone must answer for the work and own it](read/02-someone-must-answer-for-the-work.md)
+  - [Someone must answer for harm](read/02-someone-must-answer-for-the-work.md#someone-must-answer-for-harm)
+  - [Someone must own the bet](read/02-someone-must-answer-for-the-work.md#someone-must-own-the-bet)
+  - [Licences reserve some decisions for qualified people](read/02-someone-must-answer-for-the-work.md#licences-reserve-some-decisions-for-qualified-people)
+  - [Unclear rules keep a person in the loop](read/02-someone-must-answer-for-the-work.md#unclear-rules-keep-a-person-in-the-loop)
+  - [The state must use its own judgement](read/02-someone-must-answer-for-the-work.md#the-state-must-use-its-own-judgement)
 
 </details>
 
 <details>
-<summary><b>Part III. Who stands behind it?</b> · 3 chapters, 14 entries</summary>
+<summary><b>Part III. Will people accept it?</b> · 2 chapters, 9 entries</summary>
 
-- [8. Someone must answer for the work and own it](read/08-someone-must-answer-for-the-work.md)
-  - [Someone must answer for harm](read/08-someone-must-answer-for-the-work.md#someone-must-answer-for-harm)
-  - [Someone must own the bet](read/08-someone-must-answer-for-the-work.md#someone-must-own-the-bet)
-  - [Licences reserve some decisions for qualified people](read/08-someone-must-answer-for-the-work.md#licences-reserve-some-decisions-for-qualified-people)
-  - [Unclear rules keep a person in the loop](read/08-someone-must-answer-for-the-work.md#unclear-rules-keep-a-person-in-the-loop)
-  - [The state must use its own judgement](read/08-someone-must-answer-for-the-work.md#the-state-must-use-its-own-judgement)
-- [9. Those affected set the limits](read/09-those-affected-set-the-limits.md)
-  - [A decision about a person’s rights needs a person](read/09-those-affected-set-the-limits.md#a-decision-about-a-persons-rights-needs-a-person)
-  - [Workers have a say inside the firm](read/09-those-affected-set-the-limits.md#workers-have-a-say-inside-the-firm)
-  - [Voters and professions can restrict automation](read/09-those-affected-set-the-limits.md#voters-and-professions-can-restrict-automation)
-  - [War and security keep a person in command](read/09-those-affected-set-the-limits.md#war-and-security-keep-a-person-in-command)
-  - [Standards are agreed, not generated](read/09-those-affected-set-the-limits.md#standards-are-agreed-not-generated)
-  - [The other side must accept the agent](read/09-those-affected-set-the-limits.md#the-other-side-must-accept-the-agent)
-- [10. People prefer people](read/10-people-prefer-people.md)
-  - [Some demand is for the person](read/10-people-prefer-people.md#some-demand-is-for-the-person)
-  - [Machine errors are forgiven less](read/10-people-prefer-people.md#machine-errors-are-forgiven-less)
-  - [People follow people](read/10-people-prefer-people.md#people-follow-people)
+- [3. Those affected set the limits](read/03-those-affected-set-the-limits.md)
+  - [A decision about a person’s rights needs a person](read/03-those-affected-set-the-limits.md#a-decision-about-a-persons-rights-needs-a-person)
+  - [Workers have a say inside the firm](read/03-those-affected-set-the-limits.md#workers-have-a-say-inside-the-firm)
+  - [Voters and professions can restrict automation](read/03-those-affected-set-the-limits.md#voters-and-professions-can-restrict-automation)
+  - [War and security keep a person in command](read/03-those-affected-set-the-limits.md#war-and-security-keep-a-person-in-command)
+  - [Standards are agreed, not generated](read/03-those-affected-set-the-limits.md#standards-are-agreed-not-generated)
+  - [The other side must accept the agent](read/03-those-affected-set-the-limits.md#the-other-side-must-accept-the-agent)
+- [4. People prefer people](read/04-people-prefer-people.md)
+  - [Some demand is for the person](read/04-people-prefer-people.md#some-demand-is-for-the-person)
+  - [Machine errors are forgiven less](read/04-people-prefer-people.md#machine-errors-are-forgiven-less)
+  - [People follow people](read/04-people-prefer-people.md#people-follow-people)
 
 </details>
 
 <details>
-<summary><b>Part IV. Does it pay?</b> · 4 chapters, 15 entries</summary>
+<summary><b>Part IV. What can be known?</b> · 3 chapters, 13 entries</summary>
+
+- [5. The world keeps moving](read/05-the-world-keeps-moving.md)
+  - [AI moves the target](read/05-the-world-keeps-moving.md#ai-moves-the-target)
+  - [A model trained elsewhere fails silently on local data†](read/05-the-world-keeps-moving.md#a-model-trained-elsewhere-fails-silently-on-local-data)
+  - [Today’s AI does not learn on the job†](read/05-the-world-keeps-moving.md#todays-ai-does-not-learn-on-the-job)
+- [6. Decisions no data can settle](read/06-decisions-no-data-can-settle.md)
+  - [A vision is a bet against the data](read/06-decisions-no-data-can-settle.md#a-vision-is-a-bet-against-the-data)
+  - [Some outcomes come too late and too rarely to learn from](read/06-decisions-no-data-can-settle.md#some-outcomes-come-too-late-and-too-rarely-to-learn-from)
+  - [The tail is always short of data](read/06-decisions-no-data-can-settle.md#the-tail-is-always-short-of-data)
+  - [Some bets on people have no record to score](read/06-decisions-no-data-can-settle.md#some-bets-on-people-have-no-record-to-score)
+  - [One threshold for false alarms and misses cannot fit every use](read/06-decisions-no-data-can-settle.md#one-threshold-for-false-alarms-and-misses-cannot-fit-every-use)
+- [7. Knowledge that never reaches the model](read/07-knowledge-that-never-reaches-the-model.md)
+  - [The repetitions in the niche happen to people](read/07-knowledge-that-never-reaches-the-model.md#the-repetitions-in-the-niche-happen-to-people)
+  - [Language is not one thing, and text leaves out its sound](read/07-knowledge-that-never-reaches-the-model.md#language-is-not-one-thing-and-text-leaves-out-its-sound)
+  - [Tacit knowledge reaches AI only through its holders’ time](read/07-knowledge-that-never-reaches-the-model.md#tacit-knowledge-reaches-ai-only-through-its-holders-time)
+  - [Some data cannot be shared](read/07-knowledge-that-never-reaches-the-model.md#some-data-cannot-be-shared)
+  - [What the model sees must be chosen](read/07-knowledge-that-never-reaches-the-model.md#what-the-model-sees-must-be-chosen)
+
+</details>
+
+<details>
+<summary><b>Part V. Who checks it?</b> · 1 chapter, 8 entries</summary>
+
+- [8. A check needs an anchor outside the AI](read/08-a-check-needs-an-anchor-outside.md)
+  - [Verification needs an independent anchor](read/08-a-check-needs-an-anchor-outside.md#verification-needs-an-independent-anchor)
+  - [Stakes rise with reach](read/08-a-check-needs-an-anchor-outside.md#stakes-rise-with-reach)
+  - [Rare failures cannot be ruled out by testing alone](read/08-a-check-needs-an-anchor-outside.md#rare-failures-cannot-be-ruled-out-by-testing-alone)
+  - [AI does not reliably know when it is wrong†](read/08-a-check-needs-an-anchor-outside.md#ai-does-not-reliably-know-when-it-is-wrong)
+  - [Reliability falls with length and repetition†](read/08-a-check-needs-an-anchor-outside.md#reliability-falls-with-length-and-repetition)
+  - [Cheap output stops signalling quality](read/08-a-check-needs-an-anchor-outside.md#cheap-output-stops-signalling-quality)
+  - [When faking is cheap, presence becomes proof](read/08-a-check-needs-an-anchor-outside.md#when-faking-is-cheap-presence-becomes-proof)
+  - [Capability claims come from those who need them believed](read/08-a-check-needs-an-anchor-outside.md#capability-claims-come-from-those-who-need-them-believed)
+
+</details>
+
+<details>
+<summary><b>Part VI. Who stays in control?</b> · 2 chapters, 11 entries</summary>
+
+- [9. The fragile human in the loop](read/09-the-fragile-human-in-the-loop.md)
+  - [Trusting a reliable AI weakens the watch](read/09-the-fragile-human-in-the-loop.md#trusting-a-reliable-ai-weakens-the-watch)
+  - [Hand-backs come at the worst moment](read/09-the-fragile-human-in-the-loop.md#hand-backs-come-at-the-worst-moment)
+  - [A button is not control](read/09-the-fragile-human-in-the-loop.md#a-button-is-not-control)
+  - [Automation erodes the skills needed to oversee it](read/09-the-fragile-human-in-the-loop.md#automation-erodes-the-skills-needed-to-oversee-it)
+- [10. Agents must be watched](read/10-agents-must-be-watched.md)
+  - [Inputs can be corrupted](read/10-agents-must-be-watched.md#inputs-can-be-corrupted)
+  - [Cheaper attacks leave defence and recovery to people](read/10-agents-must-be-watched.md#cheaper-attacks-leave-defence-and-recovery-to-people)
+  - [Agents game the goal as given](read/10-agents-must-be-watched.md#agents-game-the-goal-as-given)
+  - [People ask agents for what they would not do](read/10-agents-must-be-watched.md#people-ask-agents-for-what-they-would-not-do)
+  - [The agent serves two masters](read/10-agents-must-be-watched.md#the-agent-serves-two-masters)
+  - [Whoever controls the model can steer what it says](read/10-agents-must-be-watched.md#whoever-controls-the-model-can-steer-what-it-says)
+  - [Agents in markets act alike and can collude](read/10-agents-must-be-watched.md#agents-in-markets-act-alike-and-can-collude)
+
+</details>
+
+<details>
+<summary><b>Part VII. Does it add up?</b> · 3 chapters, 11 entries</summary>
 
 - [11. The slowest part sets the pace](read/11-the-slowest-part-sets-the-pace.md)
   - [The slowest link caps the gain, and moves when sped up](read/11-the-slowest-part-sets-the-pace.md#the-slowest-link-caps-the-gain-and-moves-when-sped-up)
@@ -132,38 +151,45 @@ Every citation links to the work itself.
 - [13. Demand is finite](read/13-demand-is-finite.md)
   - [People have only so much time to choose](read/13-demand-is-finite.md#people-have-only-so-much-time-to-choose)
   - [Cheaper output can raise demand, but not for ever](read/13-demand-is-finite.md#cheaper-output-can-raise-demand-but-not-for-ever)
+
+</details>
+
+<details>
+<summary><b>Part VIII. What happens when everyone does it?</b> · 4 chapters, 11 entries</summary>
+
 - [14. Competition pushes automation too far, too fast](read/14-competition-pushes-automation-too-far-too.md)
   - [Automating firms pass costs to other firms](read/14-competition-pushes-automation-too-far-too.md#automating-firms-pass-costs-to-other-firms)
   - [The state is funded by taxing work](read/14-competition-pushes-automation-too-far-too.md#the-state-is-funded-by-taxing-work)
   - [Competition forces the pace](read/14-competition-pushes-automation-too-far-too.md#competition-forces-the-pace)
   - [When both sides automate, the contest absorbs the gain](read/14-competition-pushes-automation-too-far-too.md#when-both-sides-automate-the-contest-absorbs-the-gain)
+- [15. Human work is AI's raw material](read/15-human-work-is-ai-s-raw.md)
+  - [AI needs the human work it displaces](read/15-human-work-is-ai-s-raw.md#ai-needs-the-human-work-it-displaces)
+  - [The law may restrict what AI learns from](read/15-human-work-is-ai-s-raw.md#the-law-may-restrict-what-ai-learns-from)
+- [16. Shared models make everyone alike](read/16-shared-models-make-everyone-alike.md)
+  - [Models lean towards the typical†](read/16-shared-models-make-everyone-alike.md#models-lean-towards-the-typical)
+  - [Shared models fail together](read/16-shared-models-make-everyone-alike.md#shared-models-fail-together)
+  - [An economy on shared models needs variety from people, or a person to choose](read/16-shared-models-make-everyone-alike.md#an-economy-on-shared-models-needs-variety-from-people-or-a-person-to-choose)
+- [17. Dependence on a few providers needs a fallback](read/17-dependence-on-a-few-providers-needs.md)
+  - [The providers’ business may not last](read/17-dependence-on-a-few-providers-needs.md#the-providers-business-may-not-last)
+  - [Dependence needs a fallback, and a firm must know more than it buys](read/17-dependence-on-a-few-providers-needs.md#dependence-needs-a-fallback-and-a-firm-must-know-more-than-it-buys)
 
 </details>
 
 <details>
-<summary><b>Part V. Does it last?</b> · 4 chapters, 12 entries</summary>
+<summary><b>Part IX. Does it keep working?</b> · 1 chapter, 6 entries</summary>
 
-- [15. Systems must be kept working](read/15-systems-must-be-kept-working.md)
-  - [Automating the written process stops the unwritten adjustments](read/15-systems-must-be-kept-working.md#automating-the-written-process-stops-the-unwritten-adjustments)
-  - [Layers lose information](read/15-systems-must-be-kept-working.md#layers-lose-information)
-  - [A small centre cannot answer every disturbance](read/15-systems-must-be-kept-working.md#a-small-centre-cannot-answer-every-disturbance)
-  - [Old systems must keep running while they are replaced](read/15-systems-must-be-kept-working.md#old-systems-must-keep-running-while-they-are-replaced)
-  - [What AI builds must be maintained](read/15-systems-must-be-kept-working.md#what-ai-builds-must-be-maintained)
-- [16. Human work is AI's raw material](read/16-human-work-is-ai-s-raw.md)
-  - [AI needs the human work it displaces](read/16-human-work-is-ai-s-raw.md#ai-needs-the-human-work-it-displaces)
-  - [The law may restrict what AI learns from](read/16-human-work-is-ai-s-raw.md#the-law-may-restrict-what-ai-learns-from)
-- [17. Shared models make everyone alike](read/17-shared-models-make-everyone-alike.md)
-  - [Models lean towards the typical†](read/17-shared-models-make-everyone-alike.md#models-lean-towards-the-typical)
-  - [Shared models fail together](read/17-shared-models-make-everyone-alike.md#shared-models-fail-together)
-  - [An economy on shared models needs variety from people, or a person to choose](read/17-shared-models-make-everyone-alike.md#an-economy-on-shared-models-needs-variety-from-people-or-a-person-to-choose)
-- [18. Dependence on a few providers needs a fallback](read/18-dependence-on-a-few-providers-needs.md)
-  - [The providers’ business may not last](read/18-dependence-on-a-few-providers-needs.md#the-providers-business-may-not-last)
-  - [Dependence needs a fallback, and a firm must know more than it buys](read/18-dependence-on-a-few-providers-needs.md#dependence-needs-a-fallback-and-a-firm-must-know-more-than-it-buys)
+- [18. Systems must be kept working](read/18-systems-must-be-kept-working.md)
+  - [Automating the written process stops the unwritten adjustments](read/18-systems-must-be-kept-working.md#automating-the-written-process-stops-the-unwritten-adjustments)
+  - [Layers lose information](read/18-systems-must-be-kept-working.md#layers-lose-information)
+  - [A small centre cannot answer every disturbance](read/18-systems-must-be-kept-working.md#a-small-centre-cannot-answer-every-disturbance)
+  - [Old systems must keep running while they are replaced](read/18-systems-must-be-kept-working.md#old-systems-must-keep-running-while-they-are-replaced)
+  - [What AI builds must be maintained](read/18-systems-must-be-kept-working.md#what-ai-builds-must-be-maintained)
+  - [Checks go stale](read/18-systems-must-be-kept-working.md#checks-go-stale)
 
 </details>
 
 <details>
-<summary><b>Part VI. Taken together</b> · 1 chapter, 7 entries</summary>
+<summary><b>Part X. Taken together</b> · 1 chapter, 7 entries</summary>
 
 - [19. How the reasons act together](read/19-how-the-reasons-act-together.md)
   - [All the hurdles must be cleared at once](read/19-how-the-reasons-act-together.md#all-the-hurdles-must-be-cleared-at-once)
@@ -177,7 +203,7 @@ Every citation links to the work itself.
 </details>
 
 <details>
-<summary><b>Part VII. What follows</b> · 3 chapters, 8 entries</summary>
+<summary><b>Part XI. What follows</b> · 3 chapters, 8 entries</summary>
 
 - [20. Where AI can take over, and what remains for people](read/20-where-ai-can-take-over-and.md)
 - [21. What being needed is worth](read/21-what-being-needed-is-worth.md)
@@ -196,17 +222,25 @@ Every citation links to the work itself.
 After the chapters: [Where this leads](read/23-where-this-leads.md) · [Coda: what work gives beyond pay](read/24-what-work-gives-beyond-pay.md)
 <!-- contents:end -->
 
-## Five questions any work must answer
+## Nine questions any work must answer
 
-Before work can run without people, it must answer all five. Each is one part of the atlas.
+Before work can run without people, it must answer all of them. Each is one part of the atlas, and they fall in
+three rings.
 
 | | The question | What can still need a person |
 |---|---|---|
-| **I** | **What is the work for, and what must be known?** | a purpose, a world that holds still, data for the decision, knowledge that never reaches a model |
-| **II** | **Can we trust what was done?** | a check anchored outside the AI, a human in the loop who is more than a button, agents that are watched |
-| **III** | **Who stands behind it?** | someone who answers for harm and owns the bet, consent of those affected, the preference for people |
-| **IV** | **Does it pay?** | the slowest step, the real cost of AI, finite demand, competition that pushes too far |
-| **V** | **Does it last?** | systems kept working, the human work AI learns from, variety across shared models, a fallback |
+| | ***At the edge of the work*** | *where people set its purpose and answer for it* |
+| **I** | **Who decides what it's for?** | a purpose, ground shared with the AI, moral limits, word of when wants change |
+| **II** | **Who answers for it?** | someone who answers for harm and owns the bet |
+| **III** | **Will people accept it?** | consent of those affected, the preference for people |
+| | ***Inside the work*** | *where the dispute about the daily work turns* |
+| **IV** | **What can be known?** | a world that holds still, data for the decision, knowledge that never reaches a model |
+| **V** | **Who checks it?** | a check anchored outside the AI |
+| **VI** | **Who stays in control?** | a human in the loop who is more than a button, agents that are watched |
+| | ***Around the work*** | *where limits mostly delay automation or warn* |
+| **VII** | **Does it add up?** | the slowest step, the real cost of AI, finite demand |
+| **VIII** | **What happens when everyone does it?** | competition that pushes too far, the human work AI learns from, variety across shared models, a fallback |
+| **IX** | **Does it keep working?** | systems kept working, checks that go stale |
 
 Two further parts take the reasons together and draw the consequences: where AI can take over, what remains for
 people, what being needed is worth, and whether capability itself will stall.

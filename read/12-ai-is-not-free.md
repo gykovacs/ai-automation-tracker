@@ -1,6 +1,6 @@
 # 12. AI is not free
 
-*Part IV. Does it pay?*
+*Part VII. Does it add up?*
 
 Even where the process runs fast, AI must cost less than the person it replaces.
 AI costs money, energy and reorganisation, and on some work it costs more than a person.

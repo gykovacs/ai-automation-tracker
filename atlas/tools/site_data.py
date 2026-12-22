@@ -27,7 +27,7 @@ OUT = os.path.join('..', 'site', 'atlas.json')
 PDF_DIR = os.path.join('..', 'site', 'pdf')
 # The downloadable PDF: (source PDF in atlas/, name served on the site, label, one line on what it holds).
 DOWNLOADS = [
-    ('atlas.pdf', 'someone-has-to-check.pdf', 'The atlas', 'All the entries along the five questions any work must answer, each limit with its example, tests and the research so far.'),
+    ('atlas.pdf', 'someone-has-to-check.pdf', 'The atlas', 'All the entries along the nine questions any work must answer, each limit with its example, tests and the research so far.'),
 ]
 WEIGHTS = ['Load-bearing', 'Real but bounded', 'Delaying or warning']
 APART = 'Counted apart'
@@ -475,7 +475,8 @@ def build_doc(with_pdfs=True):
             for lab in re.findall(r'\\label\{([^}]*)\}', l):
                 labels[lab] = last
 
-    skip = re.compile(r'^\\(clearpage|setcounter|tableofcontents|refsontrue|addcontentsline|label)\b')
+    skip = re.compile(r'^\\(clearpage|setcounter|tableofcontents|refsontrue|addcontentsline|label|partring)\b')
+    ring = ''
     tex = '\n'.join(lines)
     doc = {'site': SITE_NAME, 'repo': REPO_URL, 'title': 'Someone Has to Check', 'subtitle': 'An Atlas of the Limits of Full Automation by AI',
            'date': '20 December 2026', 'abstract': [], 'chapters': [], 'parts': []}
@@ -515,6 +516,8 @@ def build_doc(with_pdfs=True):
 
     for li, l in enumerate(body):
         if skip.match(l.strip()):
+            if l.strip().startswith('\\partring{'):
+                ring = l.strip()[len('\\partring{'):-1]
             if cur is not None and sub is None and l.strip().startswith('\\label{'):
                 cur.setdefault('labels', []).extend(re.findall(r'\\label\{([^}]*)\}', l))
             continue
@@ -530,11 +533,11 @@ def build_doc(with_pdfs=True):
             if starred and title.startswith('Part '):
                 part = title
                 pm = re.match(r'Part ([IVX]+)\. (.*)', title)
-                doc['parts'].append({'id': pm.group(1), 'title': pm.group(2)})
+                doc['parts'].append({'id': pm.group(1), 'title': pm.group(2), 'ring': ring})
                 cur = None
                 continue
             if starred:
-                slug = ('introduction' if title == 'Introduction' else 'conclusion' if title in ('Conclusion', 'Where this leads')
+                slug = ('introduction' if title == 'Introduction' else 'reading' if title == 'How to read the atlas' else 'conclusion' if title in ('Conclusion', 'Where this leads')
                         else 'coda' if title.startswith('Coda') else 'note')
                 cur = {'n': None, 'slug': slug, 'title': re.sub(r"^(Coda|Author's note): ", '', title), 'part': '',
                        'kind': slug, 'aspects': []}

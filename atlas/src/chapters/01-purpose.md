@@ -4,7 +4,7 @@ title: Purpose comes from people
 labels:
 - ch:purpose
 ---
-Every piece of work serves someone's purpose. The purpose, the weights between conflicting goals and the moral limits come from the people the work is for, and much of it is never written down.
+Every piece of work serves someone's purpose. The purpose, the weights between conflicting goals and the moral limits come from the people the work is for, and much of it is never written down. Nor does it stay put: what people want changes, and only they can say when it has.
 
 {{entry deciding-which-problem-to-solve}}
 
@@ -16,9 +16,11 @@ Every piece of work serves someone's purpose. The purpose, the weights between c
 
 {{entry some-cases-nobody-has-decided}}
 
+{{entry what-people-want-changes-and-only-they-can-say-so}}
+
 ## Where the chapter stands
 
-None of the tests is met, and all but one have not been run. Agents recover much of the missing detail when they can ask, but they rarely ask unprompted. Whether AI chooses problems that prove valuable is tested with the bets on untried options (Chapter [[ch:nodata]]). The measured gaps concern asking, eliciting and following preferences, which better models may close. The gaps that concern acceptance, standing and conflicting principals, which capability does not supply by itself, have not been measured.
+None of the tests is met, and most have not been run. Agents recover much of the missing detail when they can ask, but they rarely ask unprompted. Whether AI chooses problems that prove valuable is tested with the bets on untried options (Chapter [[ch:nodata]]). Nor do they detect from behaviour alone a preference that changes during a long interaction, and the cost of keeping specifications current as wants change has not been measured. The measured gaps concern asking, eliciting and following preferences, which better models may close. The gaps that concern acceptance, standing and conflicting principals, which capability does not supply by itself, have not been measured.
 
 ## Where the ideas come from
 

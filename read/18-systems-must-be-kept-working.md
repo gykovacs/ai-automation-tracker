@@ -1,14 +1,13 @@
-# 15. Systems must be kept working
+# 18. Systems must be kept working
 
-*Part V. Does it last?*
+*Part IX. Does it keep working?*
 
-> What pays today must still work tomorrow.
-> This part asks what it takes to keep automated systems working, what becomes of the human work that AI learns from, why shared models fail together, and what dependence on a few providers risks.
-> Its reasons say less that automation cannot happen than that what is automated may not last.
+> What is automated must be kept working, and its gaps show only over time.
+> This part asks who keeps the parts fitting, the information flowing and the checks current once the people who adjusted the process are gone.
 
 What lasts must first be kept working, and the gaps of an automated process show only over time, after the adjustments people made have stopped.
 Someone has to make the parts fit and keep them working.
-The real process differs from the written one, information is lost between layers, a small centre cannot answer every disturbance, and what AI builds must be maintained.
+The real process differs from the written one, information is lost between layers, a small centre cannot answer every disturbance, what AI builds must be maintained, and the checks on it go stale as the models beneath it change.
 
 **Entries**
 
@@ -17,6 +16,7 @@ The real process differs from the written one, information is lost between layer
 - [A small centre cannot answer every disturbance](#a-small-centre-cannot-answer-every-disturbance)
 - [Old systems must keep running while they are replaced](#old-systems-must-keep-running-while-they-are-replaced)
 - [What AI builds must be maintained](#what-ai-builds-must-be-maintained)
+- [Checks go stale](#checks-go-stale)
 
 ## Automating the written process stops the unwritten adjustments
 
@@ -36,8 +36,8 @@ Yet what they pass on about their bosses smooths communication between those bos
 
 **Tests: what would show the limit giving way**
 
-- **15.1a** · untested · checked 2026-12 — † Agents given only a firm’s documented procedures complete its real workflow, including exceptions and coordination with colleagues, at the rate of experienced staff, measured on the firm’s own logs.
-- **15.1b** · untested · checked 2026-12 — After a process is automated, the rate of incidents that need informal human repair is no higher than before.
+- **18.1a** · untested · checked 2026-12 — † Agents given only a firm’s documented procedures complete its real workflow, including exceptions and coordination with colleagues, at the rate of experienced staff, measured on the firm’s own logs.
+- **18.1b** · untested · checked 2026-12 — After a process is automated, the rate of incidents that need informal human repair is no higher than before.
 
 **Research so far.** Direct evidence is thin.
 In a simulated company with simulated colleagues, the best agent completed 30% of tasks ([Xu et al., 2024](https://arxiv.org/abs/2412.14161)).
@@ -82,8 +82,8 @@ By the tenth round a bus had been fined \$50,000 after a rock came loose from it
 
 **Tests: what would show the limit giving way**
 
-- **15.2a** · untested · checked 2026-12 — † Summaries passed through three or more layers of agents keep as many of the facts that independent raters, before seeing the decision, mark as relevant to it as the same number of layers of skilled human analysts keep, given the same inputs and time.
-- **15.2b** · partly met · checked 2026-12 — † Automatic faithfulness raters agree with human annotators on unfaithful claims as well as two humans agree with each other, so the loss can be monitored without people. *Evidence:* On whole books the best automatic rater reached only 58.2 F1 on unfaithful claims, against human agreement of 91.3% ([Kim et al., 2024](https://arxiv.org/abs/2404.01261)); checked against 4,000-token passages, a GPT-4o rater reached 91.6% balanced accuracy against expert labels, beating 67.8% for crowd workers, though expert agreement is unreported ([Deng et al., 2025](https://arxiv.org/abs/2508.19578)).
+- **18.2a** · untested · checked 2026-12 — † Summaries passed through three or more layers of agents keep as many of the facts that independent raters, before seeing the decision, mark as relevant to it as the same number of layers of skilled human analysts keep, given the same inputs and time.
+- **18.2b** · partly met · checked 2026-12 — † Automatic faithfulness raters agree with human annotators on unfaithful claims as well as two humans agree with each other, so the loss can be monitored without people. *Evidence:* On whole books the best automatic rater reached only 58.2 F1 on unfaithful claims, against human agreement of 91.3% ([Kim et al., 2024](https://arxiv.org/abs/2404.01261)); checked against 4,000-token passages, a GPT-4o rater reached 91.6% balanced accuracy against expert labels, beating 67.8% for crowd workers, though expert agreement is unreported ([Deng et al., 2025](https://arxiv.org/abs/2508.19578)).
 
 **Research so far.** In book-length summaries, 90% of the best model’s claims were faithful and 70% to 78% of others’.
 Key events were often left out by all models (in a third to two-thirds of summaries), and no automatic rater correlated strongly with human judgements of faithfulness ([Kim et al., 2024](https://arxiv.org/abs/2404.01261)).
@@ -138,8 +138,8 @@ When the load was very high, operators stopped attending to every robot: they pl
 
 **Tests: what would show the limit giving way**
 
-- **15.3a** · untested · checked 2026-12 — † One person oversees at least 100 agents doing work without automatic checks, in a setting where errors are later audited by people, such as claims handling or content moderation. The share of errors that escape is no higher than under one overseer per ten agents, because the agents’ own flags reliably pick out the hard cases.
-- **15.3b** · not met · checked 2026-12 — † Agents absorb disturbances locally with certified error rates, so that what reaches people is a small, well-chosen remainder. *Evidence:* No certified local error rates exist: in production, people still evaluate most agents and step in within ten steps for most of them ([Pan et al., 2025](https://arxiv.org/abs/2512.04123)), and targeted review of flagged cases gained about 15 points only at small scale ([Kale et al., 2025](https://arxiv.org/abs/2508.19461)).
+- **18.3a** · untested · checked 2026-12 — † One person oversees at least 100 agents doing work without automatic checks, in a setting where errors are later audited by people, such as claims handling or content moderation. The share of errors that escape is no higher than under one overseer per ten agents, because the agents’ own flags reliably pick out the hard cases.
+- **18.3b** · not met · checked 2026-12 — † Agents absorb disturbances locally with certified error rates, so that what reaches people is a small, well-chosen remainder. *Evidence:* No certified local error rates exist: in production, people still evaluate most agents and step in within ten steps for most of them ([Pan et al., 2025](https://arxiv.org/abs/2512.04123)), and targeted review of flagged cases gained about 15 points only at small scale ([Kale et al., 2025](https://arxiv.org/abs/2508.19461)).
 
 **Research so far.** In a model of audited agents, past a threshold of miscalibration, auditing the outputs the agents are least sure of is worse than auditing at random, and in that model, with an audit share of 2%, oversight was rubber-stamping almost whatever the calibration.
 Errors were correlated even across model families, because hard cases are hard for all ([Zavattari et al., 2026](https://arxiv.org/abs/2607.28317)).
@@ -186,9 +186,9 @@ It received 225,492 complaints, paid £32.7 million in redress and was fined £2
 
 **Tests: what would show the limit giving way**
 
-- **15.4a** · not met · checked 2026-12 — A large bank, insurer or government agency replaces a core system at least 20 years old by 2030 through a migration in which AI writes most of the new code, taking under two years from start to full cutover and causing no outage that a regulator or auditor reports as major. *Evidence:* Not met in the cases read: the US defence contract-payment system built in 1964 has reached only a proof of concept for automated code translation, without funding to start the work in 2025, and of the ten critical federal systems named in 2019 three had been modernised by February 2025 ([U.S. Government Accountability Office, 2025](https://www.gao.gov/products/gao-25-107795)). The Commonwealth Bank moved its core to the cloud in 18 months with three hours offline, but the core dated from about 2010 and no use of AI was reported ([of Australia, 2026](https://www.commbank.com.au/articles/newsroom/2026/03/commonwealth-bank-core-banking-cloud-migration-case-study.html)).
-- **15.4b** · partly met · checked 2026-12 — † In published industrial studies, AI-led migrations of production code pass the existing tests and land with at least 80% of the changed code written by the AI, both in modern languages and in legacy ones such as COBOL, PL/I or assembler. *Evidence:* Met for modern code at Google: in one migration 80% of the code in landed changes was written by AI, and in another 87% of the AI’s code was committed unchanged ([Nikolov et al., 2025](https://arxiv.org/abs/2501.06972)), though in a third set the model made 69% of the edits ([Ziftci et al., 2025](https://arxiv.org/abs/2504.09691)). Untested for legacy languages: no field study reports such shares, and IBM’s COBOL assistant has a developer approve each translated method ([Froimovich et al., 2025](https://arxiv.org/abs/2507.23356)).
-- **15.4c** · met · checked 2026-12 — In Eurostat’s survey, fewer than half of the EU enterprises that have considered AI cite incompatibility with existing equipment, software or systems as a reason for not using it, fewer than half cite difficulties with data, and neither is the reason cited most often. *Evidence:* Met: in 2026, 42.6% of EU enterprises that had considered AI cited incompatibility with existing systems and 40.5% difficulties with data, behind lack of expertise (67.4%), privacy (55.0%) and legal uncertainty (54.4%) ([Eurostat, 2026](https://ec.europa.eu/eurostat/databrowser/view/isoc_e_airnus/default/table)).
+- **18.4a** · not met · checked 2026-12 — A large bank, insurer or government agency replaces a core system at least 20 years old by 2030 through a migration in which AI writes most of the new code, taking under two years from start to full cutover and causing no outage that a regulator or auditor reports as major. *Evidence:* Not met in the cases read: the US defence contract-payment system built in 1964 has reached only a proof of concept for automated code translation, without funding to start the work in 2025, and of the ten critical federal systems named in 2019 three had been modernised by February 2025 ([U.S. Government Accountability Office, 2025](https://www.gao.gov/products/gao-25-107795)). The Commonwealth Bank moved its core to the cloud in 18 months with three hours offline, but the core dated from about 2010 and no use of AI was reported ([of Australia, 2026](https://www.commbank.com.au/articles/newsroom/2026/03/commonwealth-bank-core-banking-cloud-migration-case-study.html)).
+- **18.4b** · partly met · checked 2026-12 — † In published industrial studies, AI-led migrations of production code pass the existing tests and land with at least 80% of the changed code written by the AI, both in modern languages and in legacy ones such as COBOL, PL/I or assembler. *Evidence:* Met for modern code at Google: in one migration 80% of the code in landed changes was written by AI, and in another 87% of the AI’s code was committed unchanged ([Nikolov et al., 2025](https://arxiv.org/abs/2501.06972)), though in a third set the model made 69% of the edits ([Ziftci et al., 2025](https://arxiv.org/abs/2504.09691)). Untested for legacy languages: no field study reports such shares, and IBM’s COBOL assistant has a developer approve each translated method ([Froimovich et al., 2025](https://arxiv.org/abs/2507.23356)).
+- **18.4c** · met · checked 2026-12 — In Eurostat’s survey, fewer than half of the EU enterprises that have considered AI cite incompatibility with existing equipment, software or systems as a reason for not using it, fewer than half cite difficulties with data, and neither is the reason cited most often. *Evidence:* Met: in 2026, 42.6% of EU enterprises that had considered AI cited incompatibility with existing systems and 40.5% difficulties with data, behind lack of expertise (67.4%), privacy (55.0%) and legal uncertainty (54.4%) ([Eurostat, 2026](https://ec.europa.eu/eurostat/databrowser/view/isoc_e_airnus/default/table)).
 
 **Research so far.** The stock of old systems is large.
 The US federal government spends more than \$100 billion a year on IT, about 80% of it on operating and maintaining existing systems.
@@ -252,8 +252,8 @@ In 182 open-source repositories followed from May 2025 to May 2026, code written
 
 **Tests: what would show the limit giving way**
 
-- **15.5a** · untested · checked 2026-12 — † In a randomised trial, AI-built code or workflows need no more human maintenance hours per year than human-built equivalents. This is measured by later developers’ time and defect rates over at least 12 months.
-- **15.5b** · untested · checked 2026-12 — † AI agents maintain AI-built systems unattended for a year, through dependency updates and requirement changes, with incident rates no higher than human-maintained controls.
+- **18.5a** · untested · checked 2026-12 — † In a randomised trial, AI-built code or workflows need no more human maintenance hours per year than human-built equivalents. This is measured by later developers’ time and defect rates over at least 12 months.
+- **18.5b** · untested · checked 2026-12 — † AI agents maintain AI-built systems unattended for a year, through dependency updates and requirement changes, with incident rates no higher than human-maintained controls.
 
 **Research so far.** Measured in commits, the speed gain in the example was 55% in the first month and 15% in the second ([He et al., 2025](https://arxiv.org/abs/2511.04427)).
 
@@ -281,10 +281,53 @@ The strongest counter is Borg et al.; the strongest support is the persistence o
 
 </details>
 
+## Checks go stale
+
+*Source of the limit: structural.*
+
+Providers update and retire models on their own schedule, and a firm’s own data, tools and instructions change too.
+A check holds only for the version and setting it was run on, so each change can break what was checked and working, and the checking has to be repeated.
+Pinning a version only delays this until the version is retired.
+The cost is highest where a firm builds many processes on one model.
+This entry covers revalidation after change, not why some decisions deserve a check at all.
+
+**Example.** Between March and June 2023, the version of GPT-4 served under the same name went from 84% to 51% accuracy on telling prime from composite numbers ([Chen et al., 2023](https://arxiv.org/abs/2307.09009)).
+A firm that had checked it in March was relying on a check that no longer held in June.
+
+In 2026, two vendor model updates were run on fixed credit-analysis prompts for 100 large US companies, 14,400 calls in all, each returning a rating of safe, watch or distress.
+The share of ratings that changed went beyond the noise of repeated runs of one version by 11.2 percentage points for one update and by 38.1 for the other; after the second, the share rated safe rose from 39% to 71%, with no clear gain among the decisions that changed ([Chincholikar and Chawla, 2026](https://doi.org/10.1109/access.2026.3745706)).
+
+**Tests: what would show the limit giving way**
+
+- **18.6a** · not met · checked 2026-12 — Providers give contractual guarantees on behaviour across updates. For example, the share of decisions that change on a customer’s registered test suite stays below the noise floor, or the update is held back, and notice periods are longer than the customer’s time to revalidate. *Evidence:* No provider guarantees behaviour across a version change. Microsoft fixes a version’s weights only until it retires, with at least 60 days’ notice and no extension ([Microsoft, 2026](https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirements)); two vendor updates changed 11.2 and 38.1 points more credit decisions than repeated runs of one version ([Chincholikar and Chawla, 2026](https://doi.org/10.1109/access.2026.3745706)); GPT-4 under one name fell from 84% to 51% on telling primes from composites in three months ([Chen et al., 2023](https://arxiv.org/abs/2307.09009)); and a vendor reports a forced migration roughly every 12 months ([Casey et al., 2026](https://arxiv.org/abs/2604.27082)).
+- **18.6b** · untested · checked 2026-12 — † An automated pre-migration parallel run revalidates a firm’s processes at under a tenth of the cost of the first validation, and audits show it catches the regressions people would have caught. Before the firm moves its whole decision pipeline to the new version, the run shows that the share of decisions that change stays at the within-version noise floor, or flags every material shift, with no person reviewing the changed cases.
+
+**Research so far.** Behaviour shifts with versions, even under the same name.
+The authors of the credit study in the example propose a parallel-run check before cutover ([Chincholikar and Chawla, 2026](https://doi.org/10.1109/access.2026.3745706)).
+That is the second criterion’s tool, but it is not yet validated against human review.
+A vendor whose question-answering system handles 5.3 million chats a month reports a forced migration roughly every 12 months, and calibrates automated scores against a small set of human judgements to choose the replacement; it reports neither the cost against the first validation nor the share of regressions caught ([Casey et al., 2026](https://arxiv.org/abs/2604.27082)).
+Providers commit to part of the first criterion.
+Microsoft’s published policy fixes the weights of a generally available model version and gives it at least 6 or 12 months and 60 days’ notice before retirement, but retirement dates cannot be extended, and a retired version stops serving requests ([Microsoft, 2026](https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirements)).
+That covers a version until it retires, not behaviour across the change, and whether 60 days exceed a firm’s time to revalidate has not been measured.
+
+So the entry stands, and its cost grows with the number of processes built on one model.
+The obvious answer is open weights that a firm runs on its own hardware: it can then keep a version as long as it likes, at the cost of trailing the frontier by a few months, and only its own data, tools and instructions move.
+A partial counter is that the parallel run can itself be largely automated; then the human work moves to deciding which changes are acceptable.
+
+<details><summary>References (4)</summary>
+
+- Lingjiao Chen, Matei Zaharia, and James Zou. How is ChatGPT's behavior changing over time? arXiv:2307.09009, 2023. URL https://arxiv.org/abs/2307.09009. https://arxiv.org/abs/2307.09009
+- Samir Chincholikar and Robin Chawla. Version Migration as a Correlated Shock: Model Updates as an Unmanaged Risk Channel in LLM-Based Financial Systems. IEEE Access, 2026. doi:10.1109/access.2026.3745706. https://doi.org/10.1109/access.2026.3745706
+- Microsoft. Foundry Models lifecycle and support policy. https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirements, 2026. URL https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirements. https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirements
+- Emma Casey et al. When Your LLM Reaches End-of-Life: A Framework for Confident Model Migration in Production Systems. arXiv:2604.27082, 2026. URL https://arxiv.org/abs/2604.27082. https://arxiv.org/abs/2604.27082
+
+</details>
+
 ## Where the chapter stands
 
 The human work shifts to keeping the system in step: doing the unrecorded part of the process, carrying information across layers, answering disturbances no rule foresaw, keeping old systems running while they are replaced, and maintaining what AI builds.
 Old systems cut both ways: AI already writes most of the code in some migrations of modern code, but in the cases read, people still review the changes, find the funding and decide when to switch over.
+Checks go stale too: providers give no contractual guarantee of behaviour across model updates, and cheap revalidation has not been shown.
 Most tests are unmet or untested; automatic faithfulness raters meet their test in part, when each claim is checked against a short passage, and the one trial on maintenance found no penalty, but over one session rather than the year its test asks.
 
 ## Where the ideas come from
@@ -324,4 +367,4 @@ Systems built on learned models accumulate hidden technical debt ([Sculley et al
 
 ---
 
-[← 14. Competition pushes automation too far, too fast](14-competition-pushes-automation-too-far-too.md) · [Contents](../README.md#contents) · [16. Human work is AI's raw material →](16-human-work-is-ai-s-raw.md)
+[← 17. Dependence on a few providers needs a fallback](17-dependence-on-a-few-providers-needs.md) · [Contents](../README.md#contents) · [19. How the reasons act together →](19-how-the-reasons-act-together.md)

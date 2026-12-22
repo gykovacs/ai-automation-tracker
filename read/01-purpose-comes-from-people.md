@@ -1,12 +1,13 @@
 # 1. Purpose comes from people
 
-*Part I. What is the work for, and what must be known?*
+*Part I. Who decides what it's for?*
 
-> Before any task can be done, someone must say what it is for.
-> This part asks what the work needs that capability alone does not supply: a purpose, a world that holds still long enough, data for the decision, and the knowledge that never reaches a model.
+> Every piece of work serves someone’s purpose, and the purpose is set, weighed and changed by people.
+> This part asks what the work needs from them before any task can start: a problem worth solving, ground shared with the AI, weights between those it serves, moral limits, and word of when any of these change.
 
 Every piece of work serves someone’s purpose.
 The purpose, the weights between conflicting goals and the moral limits come from the people the work is for, and much of it is never written down.
+Nor does it stay put: what people want changes, and only they can say when it has.
 
 **Entries**
 
@@ -15,6 +16,7 @@ The purpose, the weights between conflicting goals and the moral limits come fro
 - [Many principals must be weighed, and no data say how](#many-principals-must-be-weighed-and-no-data-say-how)
 - [Morals come from outside the model](#morals-come-from-outside-the-model)
 - [Some cases nobody has decided](#some-cases-nobody-has-decided)
+- [What people want changes, and only they can say so](#what-people-want-changes-and-only-they-can-say-so)
 
 ## Deciding which problem to solve
 
@@ -269,11 +271,58 @@ No study yet tracks escalations per case against volume over time.
 
 </details>
 
+## What people want changes, and only they can say so
+
+*Source of the limit: structural.*
+
+What people want, what markets reward and what rules require keep shifting, so a specification that was right yesterday can be wrong today.
+Predictable change can be built into the specification, and a change in the facts can be tracked by a learning system.
+A change in what people want has to be noticed and reported by them.
+The faster such change comes, the larger the share of work that goes into renewing specifications rather than carrying them out.
+This entry covers change in what people want that comes from outside the AI, not change that the AI’s own use causes.
+
+**Example.** Netflix paid a million dollars in 2009 for a better way to predict how users would rate DVDs, then did not put the winning method into service.
+Its engineers wrote that the extra accuracy did not justify the engineering effort, and that their focus had shifted: by then the firm had moved to streaming, where people pick something to watch now rather than plan a queue for the post ([Amatriain and Basilico, 2012](https://netflixtechblog.com/netflix-recommendations-beyond-the-5-stars-part-1-55838468f429)).
+
+One person’s wants move the same way.
+In HorizonBench, simulated users talk with an assistant over six months, about 4,300 turns, and their preferences change after life events they mention without stating the new preference; how often and how much they change is set from a 13-week study of 160 people.
+The best of 25 frontier models picked the current preference in 52.8% of five-option questions, and every model chose the outdated one more often than evenly spread errors would predict ([Li et al., 2026](https://arxiv.org/abs/2604.17283)).
+
+**Tests: what would show the limit giving way**
+
+- **1.6a** · not met · checked 2026-12 — † On a benchmark in which a user’s preferences change during a long interaction without being announced, an agent detects the change from behaviour alone within as few interactions as an attentive human assistant, and then follows the new preference with at least 90% accuracy. *Evidence:* On a close proxy, with the change implied by a mentioned life event, the best of 25 frontier models chose the current preference in 52.8% of five-option questions, against 90% required ([Li et al., 2026](https://arxiv.org/abs/2604.17283)); open models followed implied changes in 2.2–13.3% of cases, against 93.3% for one annotator ([Reza, 2026](https://arxiv.org/abs/2612.06323)). On looser memory proxies, agents reached at most 28% on multi-hop questions that require forgetting outdated facts ([Hu et al., 2025](https://arxiv.org/abs/2507.05257)), and two assistants lost 37% and 64% across sessions ([Wu et al., 2024](https://arxiv.org/abs/2410.10813)).
+- **1.6b** · untested · checked 2026-12 — In a firm, the human hours spent keeping AI specifications (prompts, rules, evaluation sets) current do not rise with the rate of change in the market or in regulation.
+
+**Research so far.** Models do not track changed preferences on their own.
+In memory benchmarks, updating facts is hard.
+In a pilot on 97 questions, two commercial assistants lost 37% and 64% of their accuracy when information had to be recalled across sessions ([Wu et al., 2024](https://arxiv.org/abs/2410.10813)), and memory agents reached at most 28% on multi-hop questions that require forgetting outdated facts ([Hu et al., 2025](https://arxiv.org/abs/2507.05257)).
+On the training side, methods exist that weight recent preference data more heavily when preferences drift ([Son et al., 2024](https://arxiv.org/abs/2407.18676)).
+They still need the new preference data, so someone has to supply the signal.
+
+Two 2026 benchmarks test the first criterion with simulated users of this kind.
+On HorizonBench, the benchmark of the example, the best model was Claude Opus 4.5, and one added sentence stating the change raised two newer models’ accuracy by 11 to 22 points ([Li et al., 2026](https://arxiv.org/abs/2604.17283)).
+In a smaller study of open models up to 32 billion parameters, stated changes were followed almost always and implied ones in only 2.2–13.3% of cases, while one annotator resolved 93.3% of the 15 items whose premise they accepted ([Reza, 2026](https://arxiv.org/abs/2612.06323)).
+A stated event should be an easier signal than behaviour alone, so on this proxy the first criterion is not met.
+No such test has been run with real users.
+The second criterion, the cost of keeping specifications current, is unmeasured.
+
+<details><summary>References (6)</summary>
+
+- Amatriain and Basilico. Netflix Recommendations: Beyond the 5 stars (Part 1). https://netflixtechblog.com/netflix-recommendations-beyond-the-5-stars-part-1-55838468f429, 2012. https://netflixtechblog.com/netflix-recommendations-beyond-the-5-stars-part-1-55838468f429
+- Shuyue Stella Li et al. HorizonBench: Long-Horizon Personalization with Evolving Preferences. arXiv:2604.17283, 2026. URL https://arxiv.org/abs/2604.17283. https://arxiv.org/abs/2604.17283
+- Zarreen Reza. Why Personalized LLM Agents Fail at Implicit Preference Updates. arXiv:2612.06323, 2026. URL https://arxiv.org/abs/2612.06323. https://arxiv.org/abs/2612.06323
+- Yuanzhe Hu, Yu Wang, and Julian McAuley. Evaluating Memory in LLM Agents via Incremental Multi-Turn Interactions. arXiv:2507.05257, 2025. URL https://arxiv.org/abs/2507.05257. https://arxiv.org/abs/2507.05257
+- Di Wu et al. LongMemEval: Benchmarking Chat Assistants on Long-Term Interactive Memory. arXiv:2410.10813, 2024. URL https://arxiv.org/abs/2410.10813. https://arxiv.org/abs/2410.10813
+- Seongho Son et al. Right Now, Wrong Then: Non-Stationary Direct Preference Optimization under Preference Drift. arXiv:2407.18676, 2024. URL https://arxiv.org/abs/2407.18676. https://arxiv.org/abs/2407.18676
+
+</details>
+
 ## Where the chapter stands
 
-None of the tests is met, and all but one have not been run.
+None of the tests is met, and most have not been run.
 Agents recover much of the missing detail when they can ask, but they rarely ask unprompted.
-Whether AI chooses problems that prove valuable is tested with the bets on untried options (Chapter [3](03-decisions-no-data-can-settle.md)).
+Whether AI chooses problems that prove valuable is tested with the bets on untried options (Chapter [6](06-decisions-no-data-can-settle.md)).
+Nor do they detect from behaviour alone a preference that changes during a long interaction, and the cost of keeping specifications current as wants change has not been measured.
 The measured gaps concern asking, eliciting and following preferences, which better models may close.
 The gaps that concern acceptance, standing and conflicting principals, which capability does not supply by itself, have not been measured.
 
@@ -325,4 +374,4 @@ Whether clarifying questions per action fall with volume as rules accumulate has
 
 ---
 
-[← Introduction](00-introduction.md) · [Contents](../README.md#contents) · [2. The world keeps moving →](02-the-world-keeps-moving.md)
+[← How to read the atlas](00-how-to-read-the-atlas.md) · [Contents](../README.md#contents) · [2. Someone must answer for the work and own it →](02-someone-must-answer-for-the-work.md)

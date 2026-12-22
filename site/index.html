@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>AI Automation Tracker</title>
 <meta name="description" content="Someone Has to Check: why full automation by AI could fall short. An atlas and an evidence tracker: the reasons, the tests that would show each limit giving way, and the research so far.">
-<meta name="claude:search" content="An evidence tracker for an atlas of why full automation by AI could fall short. The centrepiece is a map: the five questions any work must answer are islands, chapters are clusters of hexagons, each hexagon an entry striped by the status of its tests, recoloured by status, source of the limit or weight, regrouped and filtered. Readers can list and filter the entries and all tests, download the atlas as a PDF, and read each entry with its example, tests and the research so far, with author-year citations that open their reference. Neutral white and grey surfaces, serif headings, light and dark mode.">
+<meta name="claude:search" content="An evidence tracker for an atlas of why full automation by AI could fall short. The centrepiece is a map: the nine questions any work must answer, in three rings, are islands, chapters are clusters of hexagons, each hexagon an entry striped by the status of its tests, recoloured by status, source of the limit or weight, regrouped and filtered. Readers can list and filter the entries and all tests, download the atlas as a PDF, and read each entry with its example, tests and the research so far, with author-year citations that open their reference. Neutral white and grey surfaces, serif headings, light and dark mode.">
 <style>
 :root{color-scheme:light dark;
 --paper:light-dark(#ffffff,#0f141d);--paper2:light-dark(#f3f4f6,#151c28);--card:light-dark(#ffffff,#1a2230);
@@ -84,7 +84,7 @@ a.fix{font-size:14px;color:var(--soft);margin-top:10px;display:inline-block}
 .sec h2{font-size:clamp(28px,3.4vw,40px);margin-bottom:10px}
 .sec .intro{color:var(--soft);max-width:62ch;margin:0 0 26px;font-size:17px}
 .kick{font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);font-weight:600;margin-bottom:10px}
-.qs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}
+.qs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}.rg{display:flex;flex-direction:column;gap:12px}.rgh{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px solid var(--line);padding-bottom:8px}.rgh h3{font:italic 400 20px/1.2 var(--serif)}.rgh span{font-size:13px;color:var(--soft)}.rg .q{flex:1}
 .q{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 18px 16px;text-decoration:none;color:var(--ink);display:flex;flex-direction:column;gap:10px;transition:transform .15s,box-shadow .15s}
 .q:hover{transform:translateY(-2px);box-shadow:0 10px 30px -12px rgba(20,30,50,.3)}
 .q .n{font:600 34px/1 var(--serif);color:var(--accent)}
@@ -273,7 +273,7 @@ footer{border-top:1px solid var(--line);padding-block:30px;font-size:14px;color:
 footer .wrap{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-between}
 #pop{position:fixed;z-index:30;max-width:min(460px,calc(100vw - 24px));background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:12px;box-shadow:0 18px 44px -14px rgba(10,20,40,.45);padding:14px 16px;font-size:14px;display:none}
 #pop button{float:right;border:0;background:none;color:var(--soft);font-size:22px;min-width:40px;min-height:40px;margin:-10px -10px 0 0;cursor:pointer}
-@media (max-width:1000px){.qs{grid-template-columns:repeat(2,minmax(0,1fr))}.qs .q:last-child{grid-column:1/-1}.dls{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:1000px){.qs{grid-template-columns:minmax(0,1fr)}.dls{grid-template-columns:minmax(0,1fr)}}
 @media (max-width:900px){.hero{grid-template-columns:minmax(0,1fr)}.rd{grid-template-columns:minmax(0,1fr)}.side{display:none}.how{grid-template-columns:minmax(0,1fr)}.rows li a{grid-template-columns:22px minmax(0,1fr) 104px}.rows .hm{display:none}}
 @media (max-width:600px){
  .brand .bn{display:none}
@@ -650,8 +650,12 @@ function homeView() {
   const sents = plain((D.abstract || [''])[0]).match(/[^.!?]+[.!?]+(\s|$)/g) || [];
   const lede = sents.slice(0, 3).join('').trim();
   const dls = (D.downloads || []).filter(d => d.present);
-  const qs = D.parts.slice(0, 5).map(p => { const xs = A.filter(x => x.part === p.id), st = xs.flatMap(x => x.st), first = ch.find(c => c.part === p.id);
-    return `<a class="q" href="#${first ? first.slug : 'map'}"><span class="n">${p.id}</span><h3>${esc(p.title)}</h3><span class="m">${xs.length} entries · ${st.length} tests</span>${sbar(st, false)}</a>`; }).join('');
+  const card = p => { const xs = A.filter(x => x.part === p.id), st = xs.flatMap(x => x.st), first = ch.find(c => c.part === p.id);
+    return `<a class="q" href="#${first ? first.slug : 'map'}"><span class="n">${p.id}</span><h3>${esc(p.title)}</h3><span class="m">${xs.length} entries · ${st.length} tests</span>${sbar(st, false)}</a>`; };
+  const rings = [...new Set(D.parts.map(p => p.ring).filter(Boolean))];
+  const nq = D.parts.filter(p => p.ring).length;
+  const qs = rings.map(r => { const ps = D.parts.filter(p => p.ring === r), st = ps.flatMap(p => A.filter(x => x.part === p.id).flatMap(x => x.st));
+    return `<div class="rg"><div class="rgh"><h3>${esc(r)}</h3><span>${st.length} tests</span></div>${ps.map(card).join('')}</div>`; }).join('');
   app.innerHTML = `
   <div class="wrap"><section class="hero" aria-labelledby="ttl">
     <div>
@@ -672,12 +676,12 @@ function homeView() {
   </section></div>
   <section class="mapsec" aria-labelledby="mh"><div class="wrap wide">
     <div class="head"><div><div class="kick">The map</div><h2 id="mh">Every reason, and where it stands</h2>
-      <p>The five questions any work must answer are islands, chapters are clusters, and each hexagon is one reason, striped by the status of its tests. Point at one to see it; select it to read it.</p></div>
+      <p>The nine questions any work must answer are islands, chapters are clusters, and each hexagon is one reason, striped by the status of its tests. Point at one to see it; select it to read it.</p></div>
       <a class="btn" href="#map">Full map with filters</a></div>
     <div id="homemap"></div></div></section>
   <div class="wrap">
-  <section class="sec" aria-labelledby="qh"><div class="kick">The argument</div><h2 id="qh">Five questions any work must answer</h2>
-    <p class="intro">Before work can run without people, it must answer all five. Each question is a part of the atlas, and each holds the reasons why the answer may still need a person. Two further parts take the reasons together and draw the consequences.</p>
+  <section class="sec" aria-labelledby="qh"><div class="kick">The argument</div><h2 id="qh">${nq === 9 ? 'Nine' : nq} questions any work must answer</h2>
+    <p class="intro">Before work can run without people, it must answer all of them. They fall in three rings: at the edge of the work, where people set its purpose and answer for it; inside it, where the dispute about the daily work turns; and around it, where limits mostly delay automation or warn. Each question is a part of the atlas. Two further parts take the reasons together and draw the consequences.</p>
     <div class="qs">${qs}</div></section>
   <section class="sec" style="padding-top:0" aria-labelledby="lh"><div class="kick">The tests at a glance</div><h2 id="lh">Where the ${nt} tests stand</h2>
     <p class="intro">One square per test, a row per chapter, sorted by status. Point at a square to read its test; select a row to open the chapter. A met test counts against the atlas.</p>
