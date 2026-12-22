@@ -8,6 +8,7 @@
 Each firm decides whether automation pays for itself, and that is where the last limit of this part lies.
 Firms compete, and competition can push automation further and faster than is good for firms as a group: some of its costs fall on others, and a firm that holds back loses ground.
 Automation can pay the firm and still not pay firms together.
+A flood of cheap output does the same in markets for goods: each producer dilutes the market for all the others, and someone must sort what is left (*A flood of cheap output dilutes the market, and someone must sort it*).
 One entry pulls the other way: the state, which lives largely on taxing work, prices one of these costs back, and so acts as a brake (*The state is funded by taxing work*).
 
 **Entries**
@@ -16,6 +17,7 @@ One entry pulls the other way: the state, which lives largely on taxing work, pr
 - [The state is funded by taxing work](#the-state-is-funded-by-taxing-work)
 - [Competition forces the pace](#competition-forces-the-pace)
 - [When both sides automate, the contest absorbs the gain](#when-both-sides-automate-the-contest-absorbs-the-gain)
+- [A flood of cheap output dilutes the market, and someone must sort it](#a-flood-of-cheap-output-dilutes-the-market-and-someone-must-sort-it)
 
 ## Automating firms pass costs to other firms
 
@@ -246,17 +248,71 @@ So the gains need not cancel: they cancel where the defence has nothing but the 
 
 </details>
 
+## A flood of cheap output dilutes the market, and someone must sort it
+
+*Source of the limit: market.*
+
+When anyone can make a book, an image, a song or an app, supply grows far faster than demand, and each producer floods the market for all the others.
+Buyers often cannot tell what they are buying until they have bought it, and their doubts change little: the market does not sort by quality on its own.
+Two things follow.
+Human work exposed to the flood earns less attention and less money, whatever its quality; and sorting, by labels, filters, upload limits and curation, becomes work that someone has to do and answer for.
+Where buyers can try before they buy, or a trusted seller already filters, the limit is small.
+The limit is not that people refuse AI-made goods: the evidence so far is that they buy them.
+This entry is about the market as a whole, not about one receiver losing a signal of quality or about the time people have to choose.
+
+**Example.** In a random sample of 14,419 self-published genre-fiction ebooks on Amazon, released between January 2023 and March 2026, the catalogue grew 38.3-fold while quarterly sales grew 7.3-fold (p. 3).
+Books in which a detector found substantial AI text made up 20% of the books but earned 12.1% of sales.
+Yet their share of sales rose from near zero in early 2023 to about 20% by mid-2026, and among new entrants to the top 25 of their genre it rose from near zero to 31% (p. 3).
+Revenue per book with no AI text fell in seven of eight genres (p. 3).
+None of the books disclosed AI use (p. 1).
+The authors read this as a market reshaped “through scale rather than quality” (p. 1), and they call their comparisons associational (p. 11) ([Chakrabarty et al., 2026](https://arxiv.org/abs/2607.20349)).
+
+Illustration shows the same pressure with a cleaner comparison.
+After the NovelAI image generator launched in October 2022, illustrators on Pixiv who did not use AI uploaded about 10% less than comic artists, whose work AI could not yet imitate, and the bookmarks their work drew fell by 28.5% to 32.4% (pp. 16, 20).
+Commercial creators, those whose posts link to paid channels, cut uploads most, by 14.3% against 9.4% for the rest (p. 17) ([Kim et al., 2026](https://www.nber.org/papers/w34733)).
+
+**Tests: what would show the limit giving way**
+
+- **14.5a** · not met · checked 2026-12 — After a flood of AI output, attention or revenue per human-made work in the exposed segment falls no more than in comparable unexposed segments. ([Kim et al., 2026](https://www.nber.org/papers/w34733); [Chakrabarty et al., 2026](https://arxiv.org/abs/2607.20349))
+- **14.5b** · partly met · checked 2026-12 — † A platform sorts a flood of AI output automatically, without self-reported labels, user reports or limits set by people, and overall engagement does not fall. ([Shi et al., 2026](https://arxiv.org/abs/2604.01690); [Kim et al., 2026](https://www.nber.org/papers/w34733))
+- **14.5c** · not met · checked 2026-12 — Buyers sort a flooded market themselves: work they suspect is AI-made loses sales or rank against comparable work, without platform filtering. ([Dibia, 2026](https://arxiv.org/abs/2609.33950))
+- **14.5d** · untested · checked 2026-12 — After a flood, the share of sales or attention going to established or verified producers does not rise.
+
+**Research so far.** The evidence shows dilution, not rejection.
+AI-made goods sell: the 15 best-selling books with substantial AI text each earned more than \$220,000, the top one \$643,000 (p. 7), and the market’s growth outpaced its sales, so revenue per book fell ([Chakrabarty et al., 2026](https://arxiv.org/abs/2607.20349)).
+On Pixiv, AI-made illustrations drew more bookmarks on average than human ones, 50.73 against 29.33 a month (p. 11), while the human illustrators exposed to them lost attention and posted less; the bottom half of creators by output posted 7% more, a result the authors call speculative (pp. 18–19) ([Kim et al., 2026](https://www.nber.org/papers/w34733)).
+On Kuaishou, viewers preferred human videos one for one (a valid-view rate lower by 0.076 for AI videos, pp. 4–5), but creators using the AI tool posted more and reached comparable total views, and it was the platform’s recommender, not viewers’ judgement of quality, that held the AI videos back ([Shi et al., 2026](https://arxiv.org/abs/2604.01690)).
+
+Buyers’ own doubts sort little.
+Among Amazon bestsellers, suspicion of AI authorship was rare, often a loose word for formulaic writing, and cost the suspected books nothing in rank; the author concludes that a marketplace where such concerns carry no positional consequence “has no mechanism by which those concerns correct anything” (p. 11) ([Dibia, 2026](https://arxiv.org/abs/2609.33950)).
+So far, the sorting falls to platforms: labels that rest on self-report and user reports, detectors, upload limits and recommenders tuned by people.
+
+The strongest counter is that this sorting may itself be automated, as Kuaishou’s recommender suggests, and that buyers gain variety and lower prices; the book study calls the net effect on welfare unclear (p. 10) ([Chakrabarty et al., 2026](https://arxiv.org/abs/2607.20349)).
+Whether value moves to producers who answer for quality, as models of such markets predict when an outcome warranty is on offer ([Bauer, 2026](https://arxiv.org/abs/2607.26327)), is untested: on Pixiv the best-known creators were hit hardest, not shielded.
+The entry’s claim therefore rests on the first two tests: a flood dilutes the returns to human work, and someone must sort it.
+
+<details><summary>References (5)</summary>
+
+- Tuhin Chakrabarty et al. Generative AI floods and dilutes the market for books. arXiv:2607.20349, 2026. URL https://arxiv.org/abs/2607.20349. https://arxiv.org/abs/2607.20349
+- Sueyoul Kim, Ginger Zhe Jin, and Eungik Lee. Does Generative AI Crowd Out Human Creators? Evidence from Pixiv. NBER Working Paper w34733, National Bureau of Economic Research, 2026. URL https://www.nber.org/papers/w34733. https://www.nber.org/papers/w34733
+- Tianhao Shi et al. Scale over Preference: The Impact of AI-Generated Content on Online Content Ecology. arXiv:2604.01690, 2026. URL https://arxiv.org/abs/2604.01690. https://arxiv.org/abs/2604.01690
+- Victor Dibia. "Is This Book AI-Generated?" How Authorship Suspicion Manifests in Marketplace Reviews. arXiv:2609.33950, 2026. URL https://arxiv.org/abs/2609.33950. https://arxiv.org/abs/2609.33950
+- Andreas Bauer. The Last Costly Signal: How Generative AI Collapses Competence Signaling and Why Liability Sustains Markets for Expert Services. arXiv:2607.26327, 2026. URL https://arxiv.org/abs/2607.26327. https://arxiv.org/abs/2607.26327
+
+</details>
+
 ## Where the chapter stands
 
-Of the ten tests, four are untested, five are not met and one is met in part.
+Of the fourteen tests, five are untested, seven are not met and two are met in part.
 The regional test is not met for industrial robots, whose local demand losses spilled over to nontradable work ([Acemoğlu and Restrepo, 2019](https://doi.org/10.1086/705716)).
 Competition can force automation faster than its costs are known, while some of those costs fall on others, among them the state, which lives largely on taxing work.
 The state answers back: Virginia began taxing data centres’ power in 2026 ([Assembly, 2026](https://budget.lis.virginia.gov/item/2026/2/HB30/Chapter/3/3-5.24/)), and South Korea’s cut in its automation credit slowed robot investment ([Holtmann et al., 2025](https://hdl.handle.net/10419/335022)), so those two tests are not met.
 Where AI serves both sides of a contest, the gains can cancel: in hiring and in federal courts the extra volume has so far been met by more human screening and more docket activity, not by AI, so those two tests are not met ([Ramani and Zhang, 2026](https://drive.google.com/file/d/1_u30ecKI2NnLjyE7fbSLbcpKF-njASfb/view); [Shah and Levy, 2026](https://avshah1.github.io/assets/pdf/papers/pro-se/Pro_Se_Automation.pdf)).
 Payment fraud is the counter-case, met in part: card fraud rates fell while cases rose, where banks hold signals the attacker cannot fake, but losses to scams that work through the customer rose ([Finance, 2026](https://www.ukfinance.org.uk/system/files/2026-06/UK%20Finance%20Fraud%20Report%202026.pdf)).
+A flood of cheap output is the same externality in markets for goods: books with AI text took a growing share of Amazon’s sales while revenue per book fell ([Chakrabarty et al., 2026](https://arxiv.org/abs/2607.20349)), and human illustrators exposed to AI images lost attention and posted less ([Kim et al., 2026](https://www.nber.org/papers/w34733)), so that test is not met; buyers’ own suspicion moved no rank ([Dibia, 2026](https://arxiv.org/abs/2609.33950)), and the sorting falls so far to platforms, partly automated ([Shi et al., 2026](https://arxiv.org/abs/2604.01690)).
 The strongest counter is that firms automate first where AI already performs well, and that so far the tax code favours automation more than it resists it.
 
-<details><summary>References (6)</summary>
+<details><summary>References (10)</summary>
 
 - Daron Acemoğlu and Pascual Restrepo. Robots and Jobs: Evidence from US Labor Markets. Journal of Political Economy, 2019. doi:10.1086/705716. https://doi.org/10.1086/705716
 - Virginia General Assembly. HB30 (Chapter 1), Item 3-5.24: Data Center Electricity Consumption Tax. https://budget.lis.virginia.gov/item/2026/2/HB30/Chapter/3/3-5.24/, 2026. URL https://budget.lis.virginia.gov/item/2026/2/HB30/Chapter/3/3-5.24/. https://budget.lis.virginia.gov/item/2026/2/HB30/Chapter/3/3-5.24/
@@ -264,6 +320,10 @@ The strongest counter is that firms automate first where AI already performs wel
 - Ramani and Zhang. Adversarial Hiring. https://drive.google.com/file/d/1\_u30ecKI2NnLjyE7fbSLbcpKF-njASfb/view, 2026. URL https://drive.google.com/file/d/1\_u30ecKI2NnLjyE7fbSLbcpKF-njASfb/view. https://drive.google.com/file/d/1_u30ecKI2NnLjyE7fbSLbcpKF-njASfb/view
 - Shah and Levy. Access to Justice in the Age of AI: Evidence from U.S. Federal Courts. https://avshah1.github.io/assets/pdf/papers/pro-se/Pro\_Se\_Automation.pdf, 2026. URL https://avshah1.github.io/assets/pdf/papers/pro-se/Pro\_Se\_Automation.pdf. https://avshah1.github.io/assets/pdf/papers/pro-se/Pro_Se_Automation.pdf
 - UK Finance. Annual Fraud Report 2026. https://www.ukfinance.org.uk/system/files/2026-06/UK%20Finance%20Fraud%20Report%202026.pdf, 2026. URL https://www.ukfinance.org.uk/system/files/2026-06/UK%20Finance%20Fraud%20Report%202026.pdf. https://www.ukfinance.org.uk/system/files/2026-06/UK%20Finance%20Fraud%20Report%202026.pdf
+- Tuhin Chakrabarty et al. Generative AI floods and dilutes the market for books. arXiv:2607.20349, 2026. URL https://arxiv.org/abs/2607.20349. https://arxiv.org/abs/2607.20349
+- Sueyoul Kim, Ginger Zhe Jin, and Eungik Lee. Does Generative AI Crowd Out Human Creators? Evidence from Pixiv. NBER Working Paper w34733, National Bureau of Economic Research, 2026. URL https://www.nber.org/papers/w34733. https://www.nber.org/papers/w34733
+- Victor Dibia. "Is This Book AI-Generated?" How Authorship Suspicion Manifests in Marketplace Reviews. arXiv:2609.33950, 2026. URL https://arxiv.org/abs/2609.33950. https://arxiv.org/abs/2609.33950
+- Tianhao Shi et al. Scale over Preference: The Impact of AI-Generated Content on Online Content Ecology. arXiv:2604.01690, 2026. URL https://arxiv.org/abs/2604.01690. https://arxiv.org/abs/2604.01690
 
 </details>
 
@@ -275,8 +335,9 @@ Races to adopt a new technology are a classic of industrial organisation ([Fuden
 Automation just good enough to be adopted but not much more productive than the people it replaces is their “so-so automation”; they add that tax codes that subsidise capital and tax labour push firms towards automation ([Acemoglu and Restrepo, 2019](https://www.nber.org/papers/w25682)).
 A race to automate driven by competition, when AI performs *worse* than people, appears to be open.
 Red Queen competition, in which gains are competed away, is documented in organisational evolution ([Barnett and Hansen, 1996](https://doi.org/10.1002/smj.4250171010); [Derfus et al., 2008](https://doi.org/10.5465/amj.2008.30708624)); in the resource-based view, a technology every firm can buy is no source of lasting advantage ([Mata et al., 1995](https://doi.org/10.2307/249630)), and competition for scarce AI talent raises its price ([Akcigit et al., 2026](https://www.nber.org/papers/w34964)) (Chapter [21](21-what-being-needed-is-worth.md)).
+That cheap artefacts pool good and bad sellers, and that only a costly guarantee such as an outcome warranty separates them again, is modelled by [Bauer (2026)](https://arxiv.org/abs/2607.26327).
 
-<details><summary>References (7)</summary>
+<details><summary>References (8)</summary>
 
 - Drew Fudenberg and Jean Tirole. Preemption and Rent Equalization in the Adoption of New Technology. The Review of Economic Studies, 1985. doi:10.2307/2297660. https://doi.org/10.2307/2297660
 - Acemoglu and Restrepo. The Wrong Kind of AI? Artificial Intelligence and the Future of Labor Demand. Technical Report w25682, National Bureau of Economic Research, 2019. URL https://www.nber.org/papers/w25682. https://www.nber.org/papers/w25682
@@ -285,6 +346,7 @@ Red Queen competition, in which gains are competed away, is documented in organi
 - Francisco J. Mata, William L. Fuerst, and Jay Bryan Barney. Information Technology and Sustained Competitive Advantage: A Resource-Based Analysis. MIS Quarterly, 1995. doi:10.2307/249630. https://doi.org/10.2307/249630
 - Akcigit et al. Attention (And Money) Is All You Need: Why Universities Are Struggling to Keep AI Talent. Technical Report w34964, National Bureau of Economic Research, 2026. URL https://www.nber.org/papers/w34964. https://www.nber.org/papers/w34964
 - Brett Hemenway Falk and Gerry Tsoukalas. The AI Layoff Trap. arXiv:2603.20617, 2026. URL https://arxiv.org/abs/2603.20617. https://arxiv.org/abs/2603.20617
+- Andreas Bauer. The Last Costly Signal: How Generative AI Collapses Competence Signaling and Why Liability Sustains Markets for Expert Services. arXiv:2607.26327, 2026. URL https://arxiv.org/abs/2607.26327. https://arxiv.org/abs/2607.26327
 
 </details>
 

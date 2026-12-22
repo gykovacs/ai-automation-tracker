@@ -1,0 +1,53 @@
+[
+ {
+  "id": "arxiv:2607.20349",
+  "title": "Generative AI floods and dilutes the market for books",
+  "authors": "Chakrabarty; Liu; Ginsburg; Dhillon",
+  "year": 2026,
+  "themes": [
+   "econ-value"
+  ],
+  "priority": "core",
+  "kind": "empirical",
+  "oa_pdf": "https://arxiv.org/pdf/2607.20349",
+  "note": "Read in full (v3). 14,419 self-published genre-fiction ebooks on Amazon, Jan 2023-Mar 2026; catalogue x38.3 vs sales x7.3 (p. 3); substantial-AI books 20% of titles, 12.1% of sales, rising to ~20% by 2026 Q2, 31% of new top-25 entrants (p. 3); revenue per no-AI book fell in 7 of 8 genres (p. 3); 'scale rather than quality' (p. 1); associational (p. 11). Flood entry, test 1."
+ },
+ {
+  "id": "arxiv:2609.33950",
+  "title": "\"Is This Book AI-Generated?\" How Authorship Suspicion Manifests in Marketplace Reviews",
+  "authors": "",
+  "year": 2026,
+  "themes": [
+   "econ-value"
+  ],
+  "priority": "important",
+  "kind": "empirical",
+  "oa_pdf": "https://arxiv.org/pdf/2609.33950",
+  "note": "Read in full (v1). 1,577 Amazon reviews of 78 bestsellers in 8 categories, Feb-Mar 2026; 4.4% of critical reviews flag AI (p. 6); self-published higher suspicion, d = 1.10, N = 15 vs 52 (p. 8); no rank cost, median 5.5 vs 7.0, p = 0.604 (pp. 8-9); 'no mechanism by which those concerns correct anything' (p. 11). Flood entry, test 3."
+ },
+ {
+  "id": "nber:w34733",
+  "title": "Does Generative AI Crowd Out Human Creators? Evidence from Pixiv",
+  "authors": "Kim; Jin; Lee",
+  "year": 2026,
+  "themes": [
+   "econ-value"
+  ],
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Read in full (author copy, 28 May 2026). DiD illustrators vs comic artists around NovelAI launch Oct 2022: uploads -10.1% (p. 16), bookmarks -28.5% to -32.4% (p. 20); commercial creators -14.3% vs -9.4% (p. 17); top 1% hit hardest (p. 18); AI flag self-reported, checked by detector and user reports (pp. 7-8). Printed page numbers. Flood entry, tests 1, 2, 4."
+ },
+ {
+  "id": "arxiv:2604.01690",
+  "title": "Scale over Preference: The Impact of AI-Generated Content on Online Content Ecology",
+  "authors": "",
+  "year": 2026,
+  "themes": [
+   "econ-value"
+  ],
+  "priority": "important",
+  "kind": "empirical",
+  "oa_pdf": "https://arxiv.org/pdf/2604.01690",
+  "note": "Read in full (v2). Kuaishou local-life channel, matched AIGC and HGC creators/videos 2025: per-item valid-view rate lower by 0.076 for AIGC (pp. 4-5); comparable aggregate views via volume (p. 4); recommender gives AIGC less exposure (p. 7); overall engagement elasticities 0.026/0.025 n.s. (p. 32). Observational; platform co-authors. Flood entry, test 2."
+ }
+]

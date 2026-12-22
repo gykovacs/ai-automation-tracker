@@ -21,9 +21,9 @@
 > This atlas argues that full automation by AI could fall short, for reasons that are easy to miss, and it says,
 > for every one of them, **what would prove it wrong**.
 
-It is an **atlas and a tracker**. Each of its **95 entries** names one limit on handing work to AI, gives real
+It is an **atlas and a tracker**. Each of its **96 entries** names one limit on handing work to AI, gives real
 cases, sets out the **tests** that would show the limit giving way, and reports the **research so far**, including
-the strongest evidence against it. Each of the **231 tests** carries its status as research stands, and the atlas is
+the strongest evidence against it. Each of the **235 tests** carries its status as research stands, and the atlas is
 meant to change as the evidence does.
 
 ## Contents
@@ -155,13 +155,14 @@ Every citation links to the work itself.
 </details>
 
 <details>
-<summary><b>Part VIII. What happens when everyone does it?</b> · 4 chapters, 11 entries</summary>
+<summary><b>Part VIII. What happens when everyone does it?</b> · 4 chapters, 12 entries</summary>
 
 - [14. Competition pushes automation too far, too fast](read/14-competition-pushes-automation-too-far-too.md)
   - [Automating firms pass costs to other firms](read/14-competition-pushes-automation-too-far-too.md#automating-firms-pass-costs-to-other-firms)
   - [The state is funded by taxing work](read/14-competition-pushes-automation-too-far-too.md#the-state-is-funded-by-taxing-work)
   - [Competition forces the pace](read/14-competition-pushes-automation-too-far-too.md#competition-forces-the-pace)
   - [When both sides automate, the contest absorbs the gain](read/14-competition-pushes-automation-too-far-too.md#when-both-sides-automate-the-contest-absorbs-the-gain)
+  - [A flood of cheap output dilutes the market, and someone must sort it](read/14-competition-pushes-automation-too-far-too.md#a-flood-of-cheap-output-dilutes-the-market-and-someone-must-sort-it)
 - [15. Human work is AI's raw material](read/15-human-work-is-ai-s-raw.md)
   - [AI needs the human work it displaces](read/15-human-work-is-ai-s-raw.md#ai-needs-the-human-work-it-displaces)
   - [The law may restrict what AI learns from](read/15-human-work-is-ai-s-raw.md#the-law-may-restrict-what-ai-learns-from)
@@ -249,7 +250,7 @@ people, what being needed is worth, and whether capability itself will stall.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/tests-dark.svg">
-  <img src="docs/tests-light.svg" alt="Every test as one square, a row per chapter, coloured by status: 6 met, 26 partly met, 89 not met, 110 untested" width="100%">
+  <img src="docs/tests-light.svg" alt="Every test as one square, a row per chapter, coloured by status: 6 met, 27 partly met, 91 not met, 111 untested" width="100%">
 </picture>
 
 **Met always means the limit gives way**, so every met test counts *against* the atlas. Most of the tests that would
@@ -290,7 +291,7 @@ budget in 17.5% of resamples.
 
 On the [website](https://gykovacs.github.io/ai-automation-tracker/) every hexagon opens its entry. Recolour the map by
 the status of the tests, by the source of each limit (structural, institutional, market, capability) or by its weight
-in the argument; regroup it; search it; or go straight to the [list of all 231 tests](https://gykovacs.github.io/ai-automation-tracker/#tests).
+in the argument; regroup it; search it; or go straight to the [list of all 235 tests](https://gykovacs.github.io/ai-automation-tracker/#tests).
 
 ## Help improve it
 
@@ -315,7 +316,7 @@ The studies that would settle the most open tests are collected in the [research
 ## How it is built
 
 ```
-atlas/src/entries/    95 entries, one Markdown file each: statement, examples, tests with status and evidence, research so far
+atlas/src/entries/    96 entries, one Markdown file each: statement, examples, tests with status and evidence, research so far
 atlas/src/            chapters, parts, introduction and outline.yaml, which puts the entries in order
 atlas/tools/          build.py turns the sources into LaTeX and the PDF; site_data.py into the website's data
 read/                 the atlas as GitHub Markdown, one file per chapter, generated (start at Contents above)

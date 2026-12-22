@@ -78,9 +78,9 @@ The mathematicians then defined a new quantity, the “natural slope”, conject
 By the authors’ design the machine guided “the highly tuned intuition of expert mathematicians”, so the case shows people supplying the concept, not that a machine could not ([Davies et al., 2021](https://doi.org/10.1038/s41586-021-04086-x)).
 
 On 20 May 2026 an internal OpenAI model disproved Erdős’s unit-distance conjecture of 1946, that *n* points in the plane have at most *n^1+o(1)* pairs at distance one.
-It was a general reasoning model, not one built for mathematics or aimed at this problem; its makers had tried it on a collection of Erdős problems ([OpenAI, 2026a](https://openai.com/index/model-disproves-discrete-geometry-conjecture/)).
+It was a general reasoning model, not one built for mathematics or aimed at this problem; its makers had tried it on a collection of Erdős problems ([OpenAI, 2026b](https://openai.com/index/model-disproves-discrete-geometry-conjecture/)).
 The proof used tools from algebraic number theory, infinite class field towers and Golod–Shafarevich theory, that were well known to number theorists but had not been made to work on this geometric problem before.
-Nine mathematicians checked and simplified it, and one of them, Thomas Bloom, notes that it “does not introduce any powerful new geometric tools” ([OpenAI, 2026a](https://openai.com/index/model-disproves-discrete-geometry-conjecture/); [Alon et al., 2026](https://arxiv.org/abs/2605.20695); [Kakaes, 2026](https://www.quantamagazine.org/how-ai-tore-through-a-mathematical-community-20260803/)).
+Nine mathematicians checked and simplified it, and one of them, Thomas Bloom, notes that it “does not introduce any powerful new geometric tools” ([OpenAI, 2026b](https://openai.com/index/model-disproves-discrete-geometry-conjecture/); [Alon et al., 2026](https://arxiv.org/abs/2605.20695); [Kakaes, 2026](https://www.quantamagazine.org/how-ai-tore-through-a-mathematical-community-20260803/)).
 Ideas crossed fields; the problem, and the choice to try it, came from people.
 
 **Tests: what would show capability continuing**
@@ -100,7 +100,7 @@ Research careers reward a high output of publications over slow, careful work ([
 An AI has no career.
 It can be run on one hard target for as long as someone pays, or on a whole collection of open problems.
 The 2026 Lean proof of the Riemann hypothesis was a hybrid: a mathematician who had planned since student days to attack that one problem chose it and set the strategy, and Claude supplied much of the technique over about six weeks ([Alpöge, 2026](https://alpo.ge/remark.pdf)).
-The unit-distance disproof of the example came from the other route, a general model tried on a set of problems ([OpenAI, 2026a](https://openai.com/index/model-disproves-discrete-geometry-conjecture/)).
+The unit-distance disproof of the example came from the other route, a general model tried on a set of problems ([OpenAI, 2026b](https://openai.com/index/model-disproves-discrete-geometry-conjecture/)).
 The incentive explanation is partial: some mathematicians did give their working lives to such problems, and mathematics divides unevenly among many hands ([Gowers and Nielsen, 2009](https://doi.org/10.1038/461879a)).
 Even there, people chose the problems, people must judge that the formal statement is the right one, and people must come to understand the proof.
 
@@ -133,7 +133,7 @@ If recombination at this scale suffices for the hardest open problems, the disti
 <details><summary>References (17)</summary>
 
 - Alex Davies et al. Advancing mathematics by guiding human intuition with AI. Nature, 2021. doi:10.1038/s41586-021-04086-x. https://doi.org/10.1038/s41586-021-04086-x
-- OpenAI. An OpenAI model has disproved a central conjecture in discrete geometry. https://openai.com/index/model-disproves-discrete-geometry-conjecture/, 2026a. https://openai.com/index/model-disproves-discrete-geometry-conjecture/
+- OpenAI. An OpenAI model has disproved a central conjecture in discrete geometry. https://openai.com/index/model-disproves-discrete-geometry-conjecture/, 2026b. https://openai.com/index/model-disproves-discrete-geometry-conjecture/
 - Noga Alon et al. Remarks on the disproof of the unit distance conjecture. arXiv:2605.20695, 2026. URL https://arxiv.org/abs/2605.20695. https://arxiv.org/abs/2605.20695
 - Kakaes. Why the Legendary Erdős Problems Are Falling to AI. https://www.quantamagazine.org/how-ai-tore-through-a-mathematical-community-20260803/, 2026. https://www.quantamagazine.org/how-ai-tore-through-a-mathematical-community-20260803/
 - William D. Banks. The Alpöge-Claude proof of the Riemann hypothesis. arXiv:2612.09198, 2026. URL https://arxiv.org/abs/2612.09198. https://arxiv.org/abs/2612.09198
@@ -383,7 +383,7 @@ The length of tasks that agents complete has kept doubling, recently about every
 Normal science works inside a paradigm, and new frames arrive in revolutions that the old frame cannot justify ([Kuhn, 1962](https://openlibrary.org/isbn/9780226458083)).
 High-impact science mixes conventional prior work with a few atypical combinations ([Uzzi et al., 2013](https://doi.org/10.1126/science.1240474)), and growth theory models new ideas as recombined old ones ([Weitzman, 1998](https://doi.org/10.1162/003355398555595)).
 The step analysis of the Riemann proof found an earlier argument behind most steps ([Askianakis, 2026](https://arxiv.org/abs/2612.00887)), while the Lean community’s statement speaks of “the new ideas in this proof” ([Lean FRO and Mathlib Initiative, 2026](https://leanprover-community.github.io/blog/posts/riemann-hypothesis/)); without a comparison with human proofs, which also reuse earlier arguments, this does not decide the frame claim.
-The unit-distance disproof of *New frames come from people* brought algebraic number theory to a geometric problem ([OpenAI, 2026a](https://openai.com/index/model-disproves-discrete-geometry-conjecture/); [Alon et al., 2026](https://arxiv.org/abs/2605.20695); [Kakaes, 2026](https://www.quantamagazine.org/how-ai-tore-through-a-mathematical-community-20260803/)): transfer across fields, short of a new frame.
+The unit-distance disproof of *New frames come from people* brought algebraic number theory to a geometric problem ([OpenAI, 2026b](https://openai.com/index/model-disproves-discrete-geometry-conjecture/); [Alon et al., 2026](https://arxiv.org/abs/2605.20695); [Kakaes, 2026](https://www.quantamagazine.org/how-ai-tore-through-a-mathematical-community-20260803/)): transfer across fields, short of a new frame.
 Search over programs with language models has found new constructions in combinatorics ([Romera-Paredes et al., 2023](https://doi.org/10.1038/s41586-023-06924-6)).
 
 Models degrade when familiar rules change slightly ([Wu et al., 2023](https://arxiv.org/abs/2307.02477)), and people learn concepts from few examples, arguably by building causal models ([Lake et al., 2016](https://doi.org/10.1017/s0140525x16001837)).
@@ -412,7 +412,7 @@ The first is the central disagreement about AI today; the frame claim has test c
 - Martin L. Weitzman. Recombinant Growth. The Quarterly Journal of Economics, 1998. doi:10.1162/003355398555595. https://doi.org/10.1162/003355398555595
 - Leonidas Askianakis. Recombining earlier mathematics in an AI-assisted proof: The Alpöge-Claude Lean proof of the Riemann hypothesis. arXiv:2612.00887, 2026. URL https://arxiv.org/abs/2612.00887. https://arxiv.org/abs/2612.00887
 - Lean FRO and Mathlib Initiative. Lean verification of the Riemann Hypothesis. Lean community blog, 21 November 2026, 2026. URL https://leanprover-community.github.io/blog/posts/riemann-hypothesis/. https://leanprover-community.github.io/blog/posts/riemann-hypothesis/
-- OpenAI. An OpenAI model has disproved a central conjecture in discrete geometry. https://openai.com/index/model-disproves-discrete-geometry-conjecture/, 2026a. https://openai.com/index/model-disproves-discrete-geometry-conjecture/
+- OpenAI. An OpenAI model has disproved a central conjecture in discrete geometry. https://openai.com/index/model-disproves-discrete-geometry-conjecture/, 2026b. https://openai.com/index/model-disproves-discrete-geometry-conjecture/
 - Noga Alon et al. Remarks on the disproof of the unit distance conjecture. arXiv:2605.20695, 2026. URL https://arxiv.org/abs/2605.20695. https://arxiv.org/abs/2605.20695
 - Kakaes. Why the Legendary Erdős Problems Are Falling to AI. https://www.quantamagazine.org/how-ai-tore-through-a-mathematical-community-20260803/, 2026. https://www.quantamagazine.org/how-ai-tore-through-a-mathematical-community-20260803/
 - Bernardino Romera-Paredes et al. Mathematical discoveries from program search with large language models. Nature, 2023. doi:10.1038/s41586-023-06924-6. https://doi.org/10.1038/s41586-023-06924-6

@@ -2115,6 +2115,53 @@
   "why_tex": "By mid-2025 docket entries per case were up 38\\% for self-represented litigants and 23\\% for represented ones, and judges may not use AI to draft opinions \\citep{shah2026access}."
  },
  {
+  "chapter": "Competition pushes automation too far, too fast",
+  "aspect": "A flood of cheap output dilutes the market, and someone must sort it",
+  "index": 1,
+  "test_start": "After a flood of AI output, attention or revenue per human-m",
+  "status": "not met",
+  "reason": "Pixiv, difference-in-differences against comics: bookmarks of non-adopting illustrators fell 28.5% to 32.4% and uploads about 10% after the October 2022 launch (kim2026does, pp. 16, 20). Amazon books, associational: revenue per no-AI book fell in seven of eight genres, and books with no AI text held about 63% of top-25 places in the genres most exposed to AI, against about 88% in the least exposed (chakrabarty2026generative, pp. 3, 7).",
+  "keys": [
+   "kim2026does",
+   "chakrabarty2026generative"
+  ]
+ },
+ {
+  "chapter": "Competition pushes automation too far, too fast",
+  "aspect": "A flood of cheap output dilutes the market, and someone must sort it",
+  "index": 2,
+  "test_start": "A platform sorts a flood of AI output automatically, without",
+  "status": "partly met",
+  "reason": "On Kuaishou's local-life channel the recommender gave AI-made videos less exposure (median difference −59, p. 7) while overall engagement did not fall (elasticities 0.026 and 0.025, not significant, p. 32), but AI videos were identified from the platform's own tool metadata, not detected, and the study is observational, on one channel, with platform co-authors (shi2026scale). Pixiv's AI flag rests on self-report, checked by a detector and by user reports (kim2026does, pp. 7–8).",
+  "keys": [
+   "shi2026scale",
+   "kim2026does"
+  ]
+ },
+ {
+  "chapter": "Competition pushes automation too far, too fast",
+  "aspect": "A flood of cheap output dilutes the market, and someone must sort it",
+  "index": 3,
+  "test_start": "Buyers sort a flooded market themselves: work they suspect i",
+  "status": "not met",
+  "reason": "Close proxy, rank among bestsellers: in 1,577 Amazon reviews of 78 bestselling books, 4.4% of critical reviews flagged AI authorship, and flagged books ranked no lower than unflagged ones (median 5.5 against 7.0, p = 0.604) (dibia2026is, pp. 6, 8–9). One snapshot of bestsellers only, with no sales data.",
+  "keys": [
+   "dibia2026is"
+  ]
+ },
+ {
+  "chapter": "Competition pushes automation too far, too fast",
+  "aspect": "A flood of cheap output dilutes the market, and someone must sort it",
+  "index": 4,
+  "test_start": "After a flood, the share of sales or attention going to esta",
+  "status": "untested",
+  "reason": "No study measures demand shares by producer standing after a flood. The nearest evidence is on supply and leans towards met: on Pixiv the most productive 1% and commercial creators cut uploads most (kim2026does, pp. 17–18). Readers suspected self-published books more than those of established publishers (dibia2026is, p. 8), but suspicion moved no rank.",
+  "keys": [
+   "kim2026does",
+   "dibia2026is"
+  ]
+ },
+ {
   "chapter": "Human work is AI's raw material",
   "aspect": "AI needs the human work it displaces",
   "index": 1,

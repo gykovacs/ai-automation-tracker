@@ -33,7 +33,7 @@ Nor does it claim that jobs, pay or the number of people needed are safe: the re
 
 The evidence is less settled than it looks.
 What is visible is mostly the part where AI does well: benchmarks are frozen, people hand AI the easy cases, and human steering happens out of sight.
-Many pull requests that pass an automated benchmark grader would not be merged by maintainers ([METR, 2026a](https://metr.org/notes/2026-03-10-many-swe-bench-passing-prs-would-not-be-merged-into-main/)); on the freelance projects above, a calibrated AI judge overstated the newest agents’ success two- to threefold compared with human judges ([Center for AI Safety, 2026](https://safe.ai/blog/significant-increase-in-digital-labor-automation)); and in a randomised trial, experienced developers were slower with AI while believing they were faster ([Becker et al., 2025](https://arxiv.org/abs/2507.09089)).
+Many pull requests that pass an automated benchmark grader would not be merged by maintainers ([METR, 2026](https://metr.org/notes/2026-03-10-many-swe-bench-passing-prs-would-not-be-merged-into-main/)); on the freelance projects above, a calibrated AI judge overstated the newest agents’ success two- to threefold compared with human judges ([Center for AI Safety, 2026](https://safe.ai/blog/significant-increase-in-digital-labor-automation)); and in a randomised trial, experienced developers were slower with AI while believing they were faster ([Becker et al., 2025](https://arxiv.org/abs/2507.09089)).
 The claims also come from interested parties, who publish their best results ([Singh et al., 2025](https://arxiv.org/abs/2504.20879)).
 Yet where outside bodies graded the results, frontier claims have mostly held in direction, though often for a costlier or unreleased version ([Chollet, 2024](https://arcprize.org/blog/oai-o3-pub-breakthrough); [Google DeepMind, 2025](https://deepmind.google/blog/advanced-version-of-gemini-with-deep-think-officially-achieves-gold-medal-standard-at-the-international-mathematical-olympiad/)).
 The labour-market evidence is mixed.
@@ -45,7 +45,7 @@ The atlas is ordered by nine questions that any piece of work must answer before
 The edge holds the reasons that secure a human role at the edge of the work; the inside, those on which the dispute about the daily work turns; and the ring around it, reasons that mostly delay automation, make it go too fast, or show that what is automated may not last.
 Two further parts take the reasons together (Chapter [19](19-how-the-reasons-act-together.md)) and draw the consequences (Chapters [20](20-where-ai-can-take-over-and.md)–[22](22-will-capability-itself-stall.md)).
 Each entry states a limit and says where it is small, gives an example, sets out *Tests* that would show the limit giving way, and reports the *Research so far*.
-Each of the 231 tests carries its status as of December 2026: 6 are met, 26 met in part, 89 not met and 110 untested.
+Each of the 235 tests carries its status as of December 2026: 6 are met, 27 met in part, 91 not met and 111 untested.
 A met test always counts against the atlas.
 The next section says how to read the statuses, the sources of the limits and the marks.
 
@@ -72,7 +72,7 @@ What this atlas adds is the collection, the tests, and three hypotheses (Chapter
 - Scale AI. Remote Labor Index leaderboard. https://labs.scale.com/leaderboard/rli, 2026. URL https://labs.scale.com/leaderboard/rli. https://labs.scale.com/leaderboard/rli
 - Levent Alpöge. Remark on a proof of the Riemann Hypothesis with Claude. Author's web page, 20 November 2026 (four-page note, untitled), 2026. URL https://alpo.ge/remark.pdf. https://alpo.ge/remark.pdf
 - Daron Acemoğlu and Pascual Restrepo. Automation and New Tasks: How Technology Displaces and Reinstates Labor. The Journal of Economic Perspectives, 2019. doi:10.1257/jep.33.2.3. https://doi.org/10.1257/jep.33.2.3
-- METR. Many SWE-bench-passing PRs would not be merged into main. https://metr.org/notes/2026-03-10-many-swe-bench-passing-prs-would-not-be-merged-into-main/, 2026a. URL https://metr.org/notes/2026-03-10-many-swe-bench-passing-prs-would-not-be-merged-into-main/. https://metr.org/notes/2026-03-10-many-swe-bench-passing-prs-would-not-be-merged-into-main/
+- METR. Many SWE-bench-passing PRs would not be merged into main. https://metr.org/notes/2026-03-10-many-swe-bench-passing-prs-would-not-be-merged-into-main/, 2026. URL https://metr.org/notes/2026-03-10-many-swe-bench-passing-prs-would-not-be-merged-into-main/. https://metr.org/notes/2026-03-10-many-swe-bench-passing-prs-would-not-be-merged-into-main/
 - Center for AI Safety. A Significant Increase in Digital Labor Automation (Remote Labor Index update). https://safe.ai/blog/significant-increase-in-digital-labor-automation, 2026. https://safe.ai/blog/significant-increase-in-digital-labor-automation
 - Joel Becker et al. Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity. arXiv:2507.09089, 2025. URL https://arxiv.org/abs/2507.09089. https://arxiv.org/abs/2507.09089
 - Shivalika Singh et al. The Leaderboard Illusion. arXiv:2504.20879, 2025. URL https://arxiv.org/abs/2504.20879. https://arxiv.org/abs/2504.20879

@@ -8,9 +8,9 @@ The criteria are meant to be measurable, and the text says where a test is met o
 **Two chapters are counted apart.** The 15 tests of Chapter [22](22-will-capability-itself-stall.md) concern capability itself, not a limit: there a met test means capability continues.
 The 8 tests of Chapter [21](21-what-being-needed-is-worth.md) concern claims about pay: there a met test means the claim is wrong.
 
-**The tally.** Of the 231 tests, 208 test the reasons.
-Of these, 3 are met, 22 met in part, 87 not met and 96 untested.
-Of the 87 not met, 13 concern limits at the edge of the work, 42 limits inside it, and 32 limits around it, which mostly delay automation or warn.
+**The tally.** Of the 235 tests, 212 test the reasons.
+Of these, 3 are met, 23 met in part, 89 not met and 97 untested.
+Of the 89 not met, 13 concern limits at the edge of the work, 42 limits inside it, and 34 limits around it, which mostly delay automation or warn.
 
 **The source of a limit.** Each entry names the source of its limit.
 A *structural* limit follows from the situation itself and holds at any level of capability.
@@ -25,8 +25,8 @@ Some warn that automation will go ahead, but badly.
 **The dagger.** An entry whose title is marked † rests partly on present capability: its consequence is the same, but it would weaken as capability improves.
 A † inside an entry’s text marks the part that rests on present capability.
 A test marked † is a threshold of present capability: a better model could meet it on its own, with no change in law, markets or behaviour.
-Of the 208 tests of the reasons, 75 are of this kind, among them 41 of the 87 that are not met.
-A capability test that is not met says that the limit holds today, not that it will hold; the 46 tests that are not met and are not capability thresholds are the stronger evidence.
+Of the 212 tests of the reasons, 76 are of this kind, among them 41 of the 89 that are not met.
+A capability test that is not met says that the limit holds today, not that it will hold; the 48 tests that are not met and are not capability thresholds are the stronger evidence.
 Eleven entries whose source is given as structural, and whose title carries no †, have only capability thresholds among their tests, among them *Verification needs an independent anchor*; for these the structural claim is argued here, not yet tested.
 
 **Two cautions.** Many thresholds are set near perfection and without a human baseline; where people would fail them too, “not met” says only that AI has not cleared a high bar.
