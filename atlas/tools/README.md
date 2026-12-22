@@ -10,11 +10,16 @@
   and `refs/chapter_keys.json` for `lit.py organize`.
 - `tally.py`: counts the test statuses in `atlas.tex`, to update the tallies in the text.
 - `to_markdown.py --read`: writes the atlas as GitHub Markdown into `read/` and the Contents of the root README.
+- `figures.py`: writes `fig/figures.tex` (generated, not tracked), the TikZ figures of the PDF: the map of
+  the atlas, the ledger of all tests, the part and chapter figures and the striped hexagon of each entry. It
+  reads `atlas.tex` through `site_data.build_doc()`, so the PDF's figures and the site show the same data.
+- `readme_assets.py`: writes the README's images into `../docs/` (banner, tests, map; a light and a dark SVG
+  each) by compiling the figures of `fig/figures.tex` with the PDF's fonts. Run it after `figures.py`.
 - `site_data.py`: writes `site/atlas.json` and copies the PDF to `site/pdf/`.
 - `to_markdown.py`: writes the GitHub Markdown version (README, one file per chapter, TESTS.md) into a given folder.
 - `biblinks.py`: gives every entry of `references.bib` a clickable link.
 
-Order, from `atlas/`: `build.py`, `bibsync.py`, `pdflatex atlas`, `chapterbib.py`, `pdflatex atlas` twice, then
+Order, from `atlas/`: `build.py`, `figures.py`, `bibsync.py`, `pdflatex atlas`, `chapterbib.py`, `pdflatex atlas` twice, then
 `site_data.py` and `to_markdown.py <folder>`.
 
 ## Test statuses

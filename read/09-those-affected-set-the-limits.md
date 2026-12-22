@@ -314,6 +314,16 @@ The first two criteria are not met and the third has not been measured; the firs
 
 </details>
 
+## Where the chapter stands
+
+The tests are not met where rights are at stake.
+Legitimacy is domain-specific: people accept algorithmic decisions in some settings and reverse them in others.
+Workers’ legal say is growing, and public opinion favours more regulation, which supports the claim that limits can be chosen and can be popular.
+The main agent standards were agreed among firms under neutral governance, not generated.
+Counterparties decide whether agents may act at all, and that is being negotiated in courts and protocols.
+In war, states keep a person in command of force, and none of the three tests is met: offensive systems in use leave the choice of target to a person, and every agreed text still asks for human judgement, though the main military powers resist binding rules and the person’s part is narrowing to approving what machines propose.
+Security also rations the chips that frontier AI needs, by licence rather than by ban.
+
 ## Where the ideas come from
 
 The history of resistance to labour-saving technology is well documented: technological inertia ([Mokyr, 1992](https://doi.org/10.1017/s0022050700010767)), unrest against machines ([Caprettini and Voth, 2020](https://doi.org/10.1257/aeri.20190385)), and the political economy of automation ([Frey, 2019](https://doi.org/10.1515/9780691191959)).

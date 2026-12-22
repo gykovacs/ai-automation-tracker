@@ -205,6 +205,12 @@ So deskilling depends largely on how AI is used, which firms can design against,
 
 </details>
 
+## Where the chapter stands
+
+The mechanisms are documented: over-trust in good automation, hand-backs at the worst moment, oversight reduced to a button, and skills that erode with passive use.
+Their cost, the human time for active checking and for practice, has not been measured.
+How many agents one person can steer, a separate limit, is taken up with the other bottlenecks (Chapter [11](11-the-slowest-part-sets-the-pace.md)).
+
 ## Where the ideas come from
 
 That automation makes human monitors worse is the classic irony of automation ([Bainbridge, 1983](https://doi.org/10.1016/0005-1098(83)90046-8)).

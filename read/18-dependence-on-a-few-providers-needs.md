@@ -163,6 +163,13 @@ The strongest counter is that AI can itself judge vendor output, but correlated 
 
 </details>
 
+## Where the chapter stands
+
+Serving models pays, but in 2026 staying at the frontier still cost more than half of revenue at the one lab that files its accounts (the 2026 figures are unaudited); compute is committed for years while revenue can stop within months; and much of the money comes from suppliers and debt.
+None of the five tests of the providers’ business is met.
+For a firm that builds on AI, the practical answer is a fallback: another model first, which open-weight models now nearly provide, and people where no permitted model is good enough or all fail together.
+Whether firms that hand a function to AI keep the knowledge to judge it has not been tested.
+
 ## Where the ideas come from
 
 The market for foundation models tends towards concentration ([Korinek and Vipra, 2024](https://doi.org/10.1093/epolic/eiae057)).

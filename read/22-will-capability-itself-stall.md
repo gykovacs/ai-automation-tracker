@@ -358,6 +358,21 @@ The strongest counter is the pace of the record: a different mechanism has not s
 
 </details>
 
+## Where the chapter stands
+
+The 2026 evidence moved against the bets.
+Time horizons kept doubling fast: every 3.6 months overall, as in 2024–25, and every 1.65 months on the verifiable tasks, a noisy estimate.
+ARC-AGI-2 fell at well under the human panel’s cost per task, and an open entry under the competition’s compute limit won the Grand Prize; on the interactive ARC-AGI-3, systems reached the human panel’s score, though at about \$13,000 per evaluation.
+The frame bet now has its best test case.
+The Lean proof of RH recombines documented techniques in every step examined (58 steps, chosen afterwards), which supports “recombination, not new frames”.
+But it also shows that recombination at scale can settle the hardest open problems.
+OpenAI’s claimed disproof of the smooth four-dimensional Poincaré conjecture, if it is confirmed, is a still harder case; it was unchecked in December.
+
+The brain’s lead in parameter count is about 20- to 60-fold.
+Yet a model estimated at about 640 billion parameters (90% interval 0.2 to 2 trillion) now beats or ties experts on most GDPval comparisons, by its maker’s grading, and frontier parameter counts have not risen tenfold per generation, so both branches of the efficiency bet now lean against it.
+Continual learning in deployment remains unsolved, which keeps the entry on learning on the job (Chapter [2](02-the-world-keeps-moving.md)) alive.
+Whether brains and models can do the same things is measured only in part: model activity matches the brain’s responses to language, and nothing beyond it in the works read; the physical tests of a quantum role in the brain are all open.
+
 ## Where the ideas come from
 
 Scaling laws give smooth but diminishing returns to compute ([Kaplan et al., 2020](https://arxiv.org/abs/2001.08361); [Hoffmann et al., 2022](https://arxiv.org/abs/2203.15556)), and human text may run out within years ([Villalobos et al., 2022](https://arxiv.org/abs/2211.04325)).

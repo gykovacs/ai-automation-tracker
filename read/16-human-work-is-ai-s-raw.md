@@ -117,6 +117,12 @@ The strongest support is Ross: where AI competes directly with its source, copyi
 
 </details>
 
+## Where the chapter stands
+
+AI depends on human work that it also displaces, and that work is already declining in some public forums.
+Synthetic and verifiable rewards narrow the dependence to knowledge of a changing world that no checker can judge.
+The law has not closed the tap, but where AI competes directly with its source, copying has been held unfair.
+
 ## Where the ideas come from
 
 The commons argument has strong recent evidence.

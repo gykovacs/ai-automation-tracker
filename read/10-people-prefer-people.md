@@ -182,6 +182,11 @@ The strongest counter is the persuasion evidence, which shows that the words nee
 
 </details>
 
+## Where the chapter stands
+
+The evidence splits on one line: blind, AI is often rated as well as people or better; labelled, ratings fall in art and empathy, but in the two incentivised entertainment markets willingness to pay barely moved.
+Machine errors are forgiven less, though a little control over the algorithm reduces the gap. Whether commitment, unlike persuasion, still attaches to a person with a stake is untested.
+
 ## Where the ideas come from
 
 Demand for human labour is stronger in symbolic consumption ([Granulo et al., 2020](https://doi.org/10.1002/jcpy.1181)), social skills command a growing premium ([Deming, 2017](https://doi.org/10.1093/qje/qjx022)), and positional goods are scarce by nature ([Hirsch and Lamberton, 1976](https://doi.org/10.4159/harvard.9780674497900)).

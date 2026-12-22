@@ -476,6 +476,14 @@ The strongest counter is that independent checks have so far confirmed the direc
 
 </details>
 
+## Where the chapter stands
+
+Where answers can be checked formally, AI is close to checking AI, and that part of the chapter is shrinking.
+Where they cannot, errors grow more correlated with capability, rare failures take years of evidence to rule out, models do not know reliably when they are wrong, and cheap output erodes the signals people used.
+Of those tests, one is met in part; the others are not met or not yet run.
+Signals of identity erode too: cheap fakes are moving trust about identity to channels that are hard to fake, and how much human verification work this adds has not been measured.
+Frontier capability claims, where outside graders exist, have mostly held in direction, often for a costlier or unreleased version; for a firm, the claim that counts is the one it has tested on its own work.
+
 ## Where the ideas come from
 
 Verification as the cost that does not fall is the central argument of [Catalini et al. (2026)](https://arxiv.org/abs/2602.20946), the closest work to this atlas.

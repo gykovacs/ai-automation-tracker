@@ -1,5 +1,8 @@
 <p align="center">
-  <img src="docs/banner.svg" alt="Someone Has to Check: An Atlas of the Limits of Full Automation by AI. Every entry of the atlas as a hexagon, striped by the status of its tests." width="100%">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/banner-dark.svg">
+  <img src="docs/banner-light.svg" alt="Someone Has to Check: An Atlas of the Limits of Full Automation by AI. Every entry of the atlas as a hexagon, striped by the status of its tests." width="100%">
+</picture>
 </p>
 
 <p align="center">
@@ -210,14 +213,10 @@ people, what being needed is worth, and whether capability itself will stall.
 
 ## Where the evidence stands
 
-<p align="center"><img src="docs/questions.svg" alt="Status of the tests in each part of the atlas" width="100%"></p>
-
-<p align="center">
-  <img alt="met" src="https://img.shields.io/badge/met%3A%20the%20limit%20gives%20way-6-c83c23?style=flat-square">
-  <img alt="partly met" src="https://img.shields.io/badge/partly%20met-26-e0a030?style=flat-square">
-  <img alt="not met" src="https://img.shields.io/badge/not%20met%3A%20the%20limit%20holds-89-3b5fb0?style=flat-square">
-  <img alt="untested" src="https://img.shields.io/badge/untested-110-b8ad97?style=flat-square">
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/tests-dark.svg">
+  <img src="docs/tests-light.svg" alt="Every test as one square, a row per chapter, coloured by status: 6 met, 26 partly met, 89 not met, 110 untested" width="100%">
+</picture>
 
 **Met always means the limit gives way**, so every met test counts *against* the atlas. Most of the tests that would
 decide the matter have not been run: that is the point of tracking them.
@@ -248,7 +247,12 @@ budget in 17.5% of resamples.
 
 ## Explore the map
 
-<p align="center"><a href="https://gykovacs.github.io/ai-automation-tracker/#map"><img src="docs/map.png" alt="The map of the tracker: the five questions as islands, chapters as clusters, each hexagon one entry striped by the status of its tests" width="100%"></a></p>
+<a href="https://gykovacs.github.io/ai-automation-tracker/#map">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/map-dark.svg">
+  <img src="docs/map-light.svg" alt="The map of the atlas: each row a part, each cluster a chapter, each hexagon one entry striped by the status of its tests" width="100%">
+</picture>
+</a>
 
 On the [website](https://gykovacs.github.io/ai-automation-tracker/) every hexagon opens its entry. Recolour the map by
 the status of the tests, by the source of each limit (structural, institutional, market, capability) or by its weight
@@ -290,11 +294,12 @@ One source feeds the PDF and the website, so they always say the same thing. To 
 ```sh
 cd atlas
 python3 tools/build.py                 # Markdown sources → atlas.tex, test_status.json
+python3 tools/figures.py               # → fig/figures.tex, the figures of the PDF
 python3 tools/bibsync.py
 pdflatex atlas && python3 tools/chapterbib.py && pdflatex atlas && pdflatex atlas
 python3 tools/site_data.py             # → site/atlas.json and site/pdf/
 python3 tools/to_markdown.py --read    # → read/ and the Contents of this README
-python3 tools/readme_assets.py --map   # the images in this README
+python3 tools/readme_assets.py         # the images in this README, from the PDF's figures
 ```
 
 ## About

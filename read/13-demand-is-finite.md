@@ -98,6 +98,13 @@ No elasticity of demand for an AI-exposed service has yet been estimated ([Merge
 
 </details>
 
+## Where the chapter stands
+
+This chapter’s evidence is thinner than the others’.
+In music, AI-made tracks are already 44% of new uploads but draw only 1 to 3% of listening.
+In app stores, releases of new apps doubled while their use did not rise, but that study cannot tell which apps were made with AI.
+No field study measures the uptake of AI-made output against its supply, and no elasticity of demand for an AI-exposed service has been estimated, so the size of the rebound effect is open.
+
 ## Where the ideas come from
 
 That using coal more efficiently raised total coal use is Jevons’ observation ([Jevons, 1865](https://archive.org/details/in.ernet.dli.2015.224624); [Alcott, 2005](https://doi.org/10.1016/j.ecolecon.2005.03.020)).

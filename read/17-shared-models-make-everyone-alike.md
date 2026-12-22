@@ -194,6 +194,11 @@ Proxies point against AI choosers: the best off-the-shelf judge agreed with huma
 
 </details>
 
+## Where the chapter stands
+
+Errors are strongly correlated across models and more so as capability rises, and default outputs are less varied than people’s, though sampling recovers part of the variety.
+No firm-level test of lost exploration exists, and no blind comparison of human and AI choosers on the same candidates.
+
 ## Where the ideas come from
 
 On the typical: human text is much less probable under a language model than the text the model produces when it picks the most probable words ([Holtzman et al., 2019](https://arxiv.org/abs/1904.09751)), and alignment by human feedback markedly reduces the diversity of answers to the same input, at least in summarisation, while improving generalisation ([Kirk et al., 2023](https://arxiv.org/abs/2310.06452)).

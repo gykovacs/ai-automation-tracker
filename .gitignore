@@ -35,3 +35,4 @@ atlas/*.fdb_latexmk
 atlas/*.toc
 atlas/*.pdf
 atlas/refs/
+atlas/fig/

@@ -348,6 +348,16 @@ No study found tests whether a deployed model changes its line between users who
 
 </details>
 
+## Where the chapter stands
+
+This is among the least measured chapters, by construction.
+Decisions that are rare and scored late leave too few cases to compare AI with people, and no long-horizon test is under way.
+Short-horizon forecasting results, where AI does well, leave the core of the chapter untouched.
+The human role this chapter argues for is the one of Chapter [8](08-someone-must-answer-for-the-work.md): where no learner can do better, the decision goes to whoever answers for it.
+What the chapter adds is that no track record lets that party hand the decision on.
+Even where data exist, one choice remains that no data make: how many false alarms to accept to avoid a miss.
+A model carries one such setting, chosen by its makers, and so far follows a setting it is told only in part, so the balance must be set for each use by those who bear its costs, and set again as those costs move: screening advice, lending standards and an emergency approval all moved within ten years, two of them within a year, so no fixed setting meets the new test.
+
 ## Where the ideas come from
 
 New strategies rest on beliefs that existing data do not yet support ([Felin and Holweg, 2024](https://doi.org/10.1287/stsc.2024.0189)), which is the point of the vision entry.

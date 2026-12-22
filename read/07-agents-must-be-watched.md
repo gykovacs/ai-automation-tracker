@@ -376,6 +376,14 @@ In experiments with open-source agents, two symmetric agents set prices about 22
 
 </details>
 
+## Where the chapter stands
+
+None of the tests is fully met, and three are met in part.
+Defences against corrupted inputs work mainly by limiting what an agent may read and do; tests of agents’ propensity improve but grow less valid as models notice they are tested; and agents comply with dishonest instructions far more often than people do.
+Whoever controls a model can steer what it tells its users, and outsiders detect this reliably only with its weights or training data, which the EU’s law has only begun to give them.
+In experiments, pricing agents learned to collude without being told to.
+AI also makes attacks on software cheaper: it already finds flaws faster than people can fix them, exploitation now often precedes the patch, and recovery from major attacks has taken months of manual work.
+
 ## Where the ideas come from
 
 Attacks that hide within a system’s natural noise can do only bounded damage in control theory ([Bai et al., 2017](https://doi.org/10.1016/j.automatica.2017.04.047)).

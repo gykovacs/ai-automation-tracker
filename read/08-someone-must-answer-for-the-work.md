@@ -266,6 +266,14 @@ Neither criterion is met, and no case of the second in force has been found.
 
 </details>
 
+## Where the chapter stands
+
+Where liability is strict, a firm is enough to answer, and the law has started to say so.
+Where duties of care or reserved decisions apply, a person is still required, except in driving, where US robotaxis already run without one and Britain has named a firm to answer; elsewhere the rules are being written with deadlines that keep moving.
+Ownership and risk stay with people as a legal fact.
+So a firm, not a person, can be the one who answers, with people behind it as owners and principals (*Someone must own the bet*).
+This is where the atlas’s limits have given way: both of its met tests are in this chapter.
+
 ## Where the ideas come from
 
 The responsibility gap left by learning machines is a known problem in philosophy and law ([Matthias, 2004](https://doi.org/10.1007/s10676-004-3422-1)).

@@ -1,143 +1,102 @@
-"""Images for the README, drawn from site/atlas.json so they stay current.
+"""Images for the README: the PDF's own figures, as SVG, in a light and a dark version.
 
-  python3 tools/readme_assets.py            # from atlas/; writes ../docs/banner.svg, ../docs/questions.svg
-  python3 tools/readme_assets.py --map      # also ../docs/map.png, a screenshot of the site's map
-                                            # (needs the site served on http://127.0.0.1:8765/)
+  python3 -I tools/readme_assets.py      # from atlas/, after figures.py; writes ../docs/*-light.svg, *-dark.svg
+
+It compiles fig/figures.tex (written by tools/figures.py from atlas.tex) with the PDF's fonts, once per colour
+scheme, and converts each page to SVG with pdftocairo, so the README shows exactly what the PDF shows. The
+backgrounds are transparent; the README picks the version that matches GitHub's theme with <picture>.
+
+  banner   the title and every entry as a hexagon, striped by the status of its tests
+  tests    every test as one square, a row per chapter (Figure 2 of the PDF)
+  map      the map of the atlas (Figure 1 of the PDF)
 """
-import json
-import math
 import os
+import shutil
 import subprocess
-import sys
+import tempfile
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-ROOT = os.path.dirname(os.path.dirname(HERE))
-DOCS = os.path.join(ROOT, 'docs')
-D = json.load(open(os.path.join(ROOT, 'site', 'atlas.json'), encoding='utf-8'))
+ATLAS = os.path.dirname(HERE)
+DOCS = os.path.join(os.path.dirname(ATLAS), 'docs')
+FIGS = os.path.join(ATLAS, 'fig', 'figures.tex')
 
-PAPER, INK, SOFT, LINE = '#f6f2ea', '#1c1f26', '#555a68', '#d9d0bf'
-COL = {'met': '#c83c23', 'partly met': '#e0a030', 'not met': '#3b5fb0', 'untested': '#e3dac8'}
-ORDER = ['met', 'partly met', 'not met', 'untested']
-SERIF = "'Iowan Old Style','Palatino Linotype',Palatino,Georgia,serif"
-SANS = "-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif"
+# Light is the PDF's palette on GitHub's white; dark uses the site's dark steps on GitHub's dark surface.
+SCHEMES = {
+    'light': dict(ink='1C1F26', soft='5A5F6C', accent='B23F28', rulec='DADDE3', paper='FFFFFF', stmet='C83C23',
+                  stpart='E0A030', stnot='3B5FB0', stunt='E9EBEF', stuntl='A3AAB6', hexline='A4A5A8', dotc='FFFFFF'),
+    'dark': dict(ink='E6EDF3', soft='9198A1', accent='F0896F', rulec='30363D', paper='0D1117', stmet='E8573A',
+                 stpart='D9A335', stnot='7090E0', stunt='262C36', stuntl='4E5866', hexline='59636E', dotc='0D1117'),
+}
 
+PREAMBLE = r"""\documentclass[border=4pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage{newpxtext}
+\usepackage[scale=0.92]{sourcesanspro}
+\usepackage{tikz}
+\usetikzlibrary{patterns}
+%(colours)s
+\color{ink}
+\input{%(figs)s}
+\makeatletter
+\newcommand{\fig}[1]{\csname #1\endcsname}
+\newcommand{\tally}[1]{\csname tally@#1\endcsname}
+\makeatother
+\newcommand{\swatch}[1]{\tikz[baseline=-.6pt]\path[#1, rounded corners=.6pt] (0,-.07) rectangle (.2,.13);}
+\newcommand{\key}{{\sffamily\small\color{soft}%%
+  \swatch{fill=stmet}\,met: the limit gives way \textbf{\color{ink}\tally{met}}\qquad
+  \swatch{fill=stpart}\,partly met \textbf{\color{ink}\tally{partly met}}\qquad
+  \swatch{fill=stnot}\,not met: the limit holds \textbf{\color{ink}\tally{not met}}\qquad
+  \swatch{fill=stunt, pattern=north east lines, pattern color=stuntl}\,untested \textbf{\color{ink}\tally{untested}}}}
+\begin{document}
+"""
 
-def esc(s):
-    return s.replace('&', '&amp;').replace('<', '&lt;').replace('>', '&gt;')
-
-
-def entries():
-    out = []
-    for c in D['chapters']:
-        for a in c.get('aspects') or []:
-            out.append((c.get('part') or '', [s if s in COL else 'untested' for s in a.get('status') or []], a))
-    return out
-
-
-def hexagon(cx, cy, r, statuses, uid):
-    pts = ' '.join(f'{cx + r * math.cos(math.radians(60 * k - 90)):.1f},{cy + r * math.sin(math.radians(60 * k - 90)):.1f}'
-                   for k in range(6))
-    w = 2 * r * math.cos(math.radians(30))
-    x0 = cx - w / 2
-    n = max(len(statuses), 1)
-    stripes = ''.join(f'<rect x="{x0 + k * w / n:.1f}" y="{cy - r:.1f}" width="{w / n + .4:.1f}" height="{2 * r:.1f}" fill="{COL[s]}"/>'
-                      for k, s in enumerate(statuses or ['untested']))
-    return (f'<clipPath id="h{uid}"><polygon points="{pts}"/></clipPath>'
-            f'<g clip-path="url(#h{uid})">{stripes}</g><polygon points="{pts}" fill="none" stroke="{PAPER}" stroke-width="1.6"/>')
-
-
-def banner():
-    W, H = 1280, 520
-    es = entries()
-    parts = [p for p in D['parts']]
-    s = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" '
-         f'aria-label="{esc(D["title"])}: {esc(D["subtitle"])}">',
-         f'<rect width="{W}" height="{H}" fill="{PAPER}"/>',
-         f'<text x="64" y="86" font-family="{SANS}" font-size="15" font-weight="700" letter-spacing="2.4" fill="#c83c23">'
-         f'{esc(D.get("site", "AI AUTOMATION TRACKER").upper())} · AN ATLAS AND A TRACKER</text>',
-         f'<text x="60" y="176" font-family="{SERIF}" font-size="92" font-weight="700" fill="{INK}">{esc(D["title"])}</text>',
-         f'<text x="64" y="226" font-family="{SERIF}" font-size="30" font-style="italic" fill="{SOFT}">{esc(D["subtitle"])}</text>']
-    # a band of hexagons: every entry, grouped by part, striped by the status of its tests
-    r, gap = 13.5, 3
-    w = 2 * r * math.cos(math.radians(30))
-    x, y0, uid = 64, 300, 0
-    rows = 3
-    for p in parts:
-        mine = [e for e in es if e[0] == p['id']]
-        if not mine:
-            continue
-        cols = math.ceil(len(mine) / rows)
-        for k, (_, st, _) in enumerate(mine):
-            cx = x + (k // rows) * (w + gap) + (w / 2 + gap / 2 if (k % rows) % 2 else 0) + w / 2
-            cy = y0 + (k % rows) * (1.5 * r + gap)
-            s.append(hexagon(cx, cy, r, st, uid))
-            uid += 1
-        s.append(f'<text x="{x}" y="{y0 + rows * (1.5 * r + gap) + 22}" font-family="{SERIF}" font-size="17" '
-                 f'font-weight="700" fill="{INK}">{p["id"]}</text>')
-        x += cols * (w + gap) + w / 2 + 22
-    # legend and counts
-    allst = [t for e in es for t in e[1]]
-    lab = {'met': 'met: the limit gives way', 'partly met': 'partly met', 'not met': 'not met: the limit holds',
-           'untested': 'untested'}
-    lx = 64
-    for st in ORDER:
-        n = allst.count(st)
-        s.append(f'<rect x="{lx}" y="438" width="16" height="16" rx="3" fill="{COL[st]}"/>'
-                 f'<text x="{lx + 24}" y="451" font-family="{SANS}" font-size="16" fill="{INK}"><tspan font-weight="700">{n}</tspan> {lab[st]}</text>')
-        lx += 70 + 8.6 * len(lab[st])
-    s.append(f'<text x="64" y="488" font-family="{SANS}" font-size="15" fill="{SOFT}">'
-             f'{len(es)} entries · {len(allst)} tests · each hexagon is one entry, each stripe one of its tests · by {esc(D.get("author", ""))}</text>')
-    s.append('</svg>')
-    return '\n'.join(s)
+PAGES = {
+    'banner': r"""\begin{minipage}{17cm}
+{\fontsize{34}{38}\selectfont Someone Has to Check\par}\vspace{5pt}
+{\fontsize{15}{19}\selectfont\itshape\color{soft} An Atlas of the Limits of Full Automation by AI\par}\vspace{16pt}
+\resizebox{17cm}{!}{\fig{coverart}}\par\vspace{10pt}
+\key\par\vspace{4pt}
+{\sffamily\small\color{soft}Every entry of the atlas as a hexagon, one stripe per test, coloured by its status in December 2026.\par}
+\end{minipage}""",
+    'tests': r"""\begin{minipage}{17cm}
+\key\par\vspace{4pt}
+{\sffamily\small\color{soft}One square per test, a row per chapter, sorted by status. A dot marks a threshold of present capability (\dag).\par}\vspace{12pt}
+\resizebox{17cm}{!}{\fig{testledger}}
+\end{minipage}""",
+    'map': r"""\begin{minipage}{17cm}
+\key\par\vspace{4pt}
+{\sffamily\small\color{soft}Each row is a part, each cluster a chapter, each hexagon an entry, one stripe per test; smaller hexagons carry less weight.\par}\vspace{12pt}
+\resizebox{17cm}{!}{\fig{atlasmap}}
+\end{minipage}""",
+}
 
 
-def questions():
-    es = entries()
-    parts = D['parts']
-    W, row = 1280, 64
-    H = 40 + row * len(parts) + 20
-    s = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="Test status by part">',
-         f'<rect width="{W}" height="{H}" rx="14" fill="{PAPER}"/>']
-    bx, bw = 640, 520
-    for i, p in enumerate(parts):
-        y = 40 + i * row
-        st = [t for e in es if e[0] == p['id'] for t in e[1]]
-        ne = sum(1 for e in es if e[0] == p['id'])
-        s.append(f'<text x="40" y="{y + 20}" font-family="{SERIF}" font-size="22" font-weight="700" fill="#c83c23">{p["id"]}</text>'
-                 f'<text x="96" y="{y + 20}" font-family="{SERIF}" font-size="22" fill="{INK}">{esc(p["title"])}</text>'
-                 f'<text x="96" y="{y + 44}" font-family="{SANS}" font-size="14" fill="{SOFT}">{ne} entries · {len(st)} tests</text>')
-        x = bx
-        for k in ORDER:
-            n = st.count(k)
-            if not n:
-                continue
-            ww = bw * n / max(len(st), 1)
-            s.append(f'<rect x="{x:.1f}" y="{y + 4}" width="{ww:.1f}" height="26" fill="{COL[k]}"/>')
-            if ww > 26:
-                s.append(f'<text x="{x + ww / 2:.1f}" y="{y + 22}" text-anchor="middle" font-family="{SANS}" font-size="14" '
-                         f'font-weight="700" fill="{"#fff" if k in ("met", "not met") else INK}">{n}</text>')
-            x += ww
-        if i < len(parts) - 1:
-            s.append(f'<line x1="40" x2="{W - 40}" y1="{y + row - 6}" y2="{y + row - 6}" stroke="{LINE}"/>')
-    s.append('</svg>')
-    return '\n'.join(s)
+def build(scheme, name, tmp):
+    colours = '\n'.join(r'\definecolor{%s}{HTML}{%s}' % kv for kv in SCHEMES[scheme].items())
+    tex = PREAMBLE % {'colours': colours, 'figs': FIGS} + PAGES[name] + '\n\\end{document}\n'
+    src = os.path.join(tmp, f'{name}-{scheme}.tex')
+    with open(src, 'w', encoding='utf-8') as fh:
+        fh.write(tex)
+    r = subprocess.run(['pdflatex', '-interaction=nonstopmode', '-halt-on-error', os.path.basename(src)],
+                       cwd=tmp, capture_output=True, text=True)
+    if r.returncode:
+        raise SystemExit(r.stdout[-2000:])
+    subprocess.run(['pdftocairo', '-svg', src[:-4] + '.pdf', os.path.join(DOCS, f'{name}-{scheme}.svg')], check=True)
 
 
-def map_png():
-    chrome = os.path.expanduser('~/.cache/ms-playwright/chromium_headless_shell-1217/chrome-headless-shell-linux64/chrome-headless-shell')
-    tmp = os.path.join(DOCS, '_map_full.png')
-    subprocess.run([chrome, f'--screenshot={tmp}', '--window-size=1440,1500', '--virtual-time-budget=6000',
-                    '--hide-scrollbars', 'http://127.0.0.1:8765/#map'], check=True, capture_output=True)
-    from PIL import Image
-    im = Image.open(tmp)
-    im.crop((40, 445, 1400, im.height - 60)).save(os.path.join(DOCS, 'map.png'), optimize=True)
-    os.remove(tmp)
+def main():
+    if not os.path.exists(FIGS):
+        raise SystemExit('fig/figures.tex not found: run tools/figures.py first')
+    os.makedirs(DOCS, exist_ok=True)
+    tmp = tempfile.mkdtemp()
+    try:
+        for scheme in SCHEMES:
+            for name in PAGES:
+                build(scheme, name, tmp)
+    finally:
+        shutil.rmtree(tmp)
+    print('docs/: ' + ', '.join(f'{n}-{s}.svg' for n in PAGES for s in SCHEMES))
 
 
 if __name__ == '__main__':
-    os.makedirs(DOCS, exist_ok=True)
-    open(os.path.join(DOCS, 'banner.svg'), 'w', encoding='utf-8').write(banner())
-    open(os.path.join(DOCS, 'questions.svg'), 'w', encoding='utf-8').write(questions())
-    if '--map' in sys.argv:
-        map_png()
-    print('docs/: banner.svg, questions.svg' + (', map.png' if '--map' in sys.argv else ''))
+    main()

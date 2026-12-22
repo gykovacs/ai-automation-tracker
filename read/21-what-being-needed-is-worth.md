@@ -168,6 +168,13 @@ No decomposition yet covers the years after 2022, so the first criterion is unte
 
 </details>
 
+## Where the chapter stands
+
+Being needed and being well paid are different claims, and the atlas supports only the first directly.
+The pay of the roles that remain is unmeasured.
+Theory gives reasons on both sides: wages capped at compute cost where compute can replicate the work, rising value for a bottleneck that cannot be copied, and a falling labour share that need not mean falling wages.
+The evidence on the size of the human pool is the most worrying in this atlas: displacement has outrun new work for three decades, and entry jobs in exposed occupations are shrinking.
+
 ## Where the ideas come from
 
 That wages converge to the compute cost of replicating work, with labour’s share going to zero, is the takeover result ([Restrepo, 2025](https://www.nber.org/papers/w34423)); whether wages collapse depends on the race between automation and capital, and on whether task complexity is bounded ([Korinek and Suh, 2024](https://arxiv.org/abs/2403.12107)).

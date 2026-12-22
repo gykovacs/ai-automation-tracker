@@ -269,6 +269,12 @@ On the third criterion, an analysis of business API traffic concludes that “co
 
 </details>
 
+## Where the chapter stands
+
+The gaps are well measured where benchmarks exist: on low-resource varieties of language, on sound, and on long inputs, where facts in the middle are often missed.
+What is missing is a human baseline for local, tacit and unshared knowledge.
+The structural point stands either way: someone must decide what reaches the model.
+
 ## Where the ideas come from
 
 That knowledge is dispersed and local is Hayek’s classic point ([von Hayek, 2009](https://doi.org/10.1017/cbo9780511817410.007)), and tacit knowledge is Polanyi’s ([Autor, 2014](https://www.nber.org/papers/w20485)).

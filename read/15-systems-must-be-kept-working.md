@@ -281,6 +281,12 @@ The strongest counter is Borg et al.; the strongest support is the persistence o
 
 </details>
 
+## Where the chapter stands
+
+The human work shifts to keeping the system in step: doing the unrecorded part of the process, carrying information across layers, answering disturbances no rule foresaw, keeping old systems running while they are replaced, and maintaining what AI builds.
+Old systems cut both ways: AI already writes most of the code in some migrations of modern code, but in the cases read, people still review the changes, find the funding and decide when to switch over.
+Most tests are unmet or untested; automatic faithfulness raters meet their test in part, when each claim is checked against a short passage, and the one trial on maintenance found no penalty, but over one session rather than the year its test asks.
+
 ## Where the ideas come from
 
 Work as done differs from work as imagined ([Hollnagel, 2014](https://search.worldcat.org/oclc/875819877)), much of it is invisible work of keeping things in step ([Star and Strauss, 1999](https://doi.org/10.1023/a:1008651105359)), and plans guide situated action rather than describe it ([Suchman, 2007](https://www.cambridge.org/9780521858915)).

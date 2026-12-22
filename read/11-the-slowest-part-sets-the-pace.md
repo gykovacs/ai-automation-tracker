@@ -276,6 +276,13 @@ The second depends on cost and production capacity, which grow at the double-dig
 
 </details>
 
+## Where the chapter stands
+
+The slowest link caps the gain and moves when sped up: when AI speeds one step, review, coordination and the physical work become the limit, and automated review absorbs only part of it.
+Steering agents is measurably the same skill as leading people, but no study reports how many agents one person can steer before quality falls.
+Producing is not delivering: coding agents raised commits far more than releases, AI left meeting time unchanged where colleagues must agree, and an AI tool funded for 66 NHS trusts waited months on contracts and sign-offs; only where people can work alone does coordination shrink.
+The tests for whole processes are far off, and in the one side-by-side trial a newer model did not shrink the human share.
+
 ## Where the ideas come from
 
 At the level of the economy, essential tasks that are never automated take a rising share of spending and cap growth ([Baumol, 1967](https://www.jstor.org/stable/1812111); [Aghion et al., 2019](https://doi.org/10.7208/chicago/9780226613475.003.0009)).

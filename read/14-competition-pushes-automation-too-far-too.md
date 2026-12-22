@@ -243,6 +243,27 @@ So the gains need not cancel: they cancel where the defence has nothing but the 
 
 </details>
 
+## Where the chapter stands
+
+Of the ten tests, four are untested, five are not met and one is met in part.
+The regional test is not met for industrial robots, whose local demand losses spilled over to nontradable work ([Acemoğlu and Restrepo, 2019](https://doi.org/10.1086/705716)).
+Competition can force automation faster than its costs are known, while some of those costs fall on others, among them the state, which lives largely on taxing work.
+The state answers back: Virginia began taxing data centres’ power in 2026 ([Assembly, 2026](https://budget.lis.virginia.gov/item/2026/2/HB30/Chapter/3/3-5.24/)), and South Korea’s cut in its automation credit slowed robot investment ([Holtmann et al., 2025](https://hdl.handle.net/10419/335022)), so those two tests are not met.
+Where AI serves both sides of a contest, the gains can cancel: in hiring and in federal courts the extra volume has so far been met by more human screening and more docket activity, not by AI, so those two tests are not met ([Ramani and Zhang, 2026](https://drive.google.com/file/d/1_u30ecKI2NnLjyE7fbSLbcpKF-njASfb/view); [Shah and Levy, 2026](https://avshah1.github.io/assets/pdf/papers/pro-se/Pro_Se_Automation.pdf)).
+Payment fraud is the counter-case, met in part: card fraud rates fell while cases rose, where banks hold signals the attacker cannot fake, but losses to scams that work through the customer rose ([Finance, 2026](https://www.ukfinance.org.uk/system/files/2026-06/UK%20Finance%20Fraud%20Report%202026.pdf)).
+The strongest counter is that firms automate first where AI already performs well, and that so far the tax code favours automation more than it resists it.
+
+<details><summary>References (6)</summary>
+
+- Daron Acemoğlu and Pascual Restrepo. Robots and Jobs: Evidence from US Labor Markets. Journal of Political Economy, 2019. doi:10.1086/705716. https://doi.org/10.1086/705716
+- Virginia General Assembly. HB30 (Chapter 1), Item 3-5.24: Data Center Electricity Consumption Tax. https://budget.lis.virginia.gov/item/2026/2/HB30/Chapter/3/3-5.24/, 2026. URL https://budget.lis.virginia.gov/item/2026/2/HB30/Chapter/3/3-5.24/. https://budget.lis.virginia.gov/item/2026/2/HB30/Chapter/3/3-5.24/
+- Svea Holtmann et al. Investment Effects of a Quasi-Robot Tax: Evidence from South Korea. https://hdl.handle.net/10419/335022, 2025. URL https://hdl.handle.net/10419/335022. https://hdl.handle.net/10419/335022
+- Ramani and Zhang. Adversarial Hiring. https://drive.google.com/file/d/1\_u30ecKI2NnLjyE7fbSLbcpKF-njASfb/view, 2026. URL https://drive.google.com/file/d/1\_u30ecKI2NnLjyE7fbSLbcpKF-njASfb/view. https://drive.google.com/file/d/1_u30ecKI2NnLjyE7fbSLbcpKF-njASfb/view
+- Shah and Levy. Access to Justice in the Age of AI: Evidence from U.S. Federal Courts. https://avshah1.github.io/assets/pdf/papers/pro-se/Pro\_Se\_Automation.pdf, 2026. URL https://avshah1.github.io/assets/pdf/papers/pro-se/Pro\_Se\_Automation.pdf. https://avshah1.github.io/assets/pdf/papers/pro-se/Pro_Se_Automation.pdf
+- UK Finance. Annual Fraud Report 2026. https://www.ukfinance.org.uk/system/files/2026-06/UK%20Finance%20Fraud%20Report%202026.pdf, 2026. URL https://www.ukfinance.org.uk/system/files/2026-06/UK%20Finance%20Fraud%20Report%202026.pdf. https://www.ukfinance.org.uk/system/files/2026-06/UK%20Finance%20Fraud%20Report%202026.pdf
+
+</details>
+
 ## Where the ideas come from
 
 Over-automation through a demand externality is modelled by [Falk and Tsoukalas (2026)](https://arxiv.org/abs/2603.20617).

@@ -224,6 +224,15 @@ The strongest counter is the speed of individual adoption, faster than the perso
 
 </details>
 
+## Where the chapter stands
+
+The price of a fixed capability falls fast, but the cost of using the best model and of running agents rises, and adoption costs take years.
+With review counted, AI is already cheaper than an expert on the average benchmark task, so what remains of its cost there is mostly review time.
+Compute is still rationed, which keeps work with people where their disadvantage is smallest, though at a wage set by compute.
+These limits weaken as compute grows; they do not vanish while the frontier keeps moving.
+Power is the exception: its limit does not weaken with compute.
+Where grids are tight, regulators already set the terms on which data centres connect, as Ireland and Singapore do, though so far they ration, price and relocate data centres rather than stop them.
+
 ## Where the ideas come from
 
 The energy cost of inference is substantial ([Luccioni et al., 2023](https://arxiv.org/abs/2311.16863); [de Vries, 2023](https://doi.org/10.1016/j.joule.2023.09.004)), although the price of a fixed capability falls fast ([Gundlach et al., 2025](https://arxiv.org/abs/2511.23455); [Cottier et al., 2025](https://epoch.ai/blog/llm-inference-price-trends)), so the cost argument holds mainly at the frontier.

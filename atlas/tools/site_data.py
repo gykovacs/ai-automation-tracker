@@ -59,7 +59,7 @@ def clean_tex(s):
 def read_refs():
     """key -> {cite: short author, year, text, url}."""
     refs = {}
-    for f in sorted(os.listdir(REFS)):
+    for f in sorted(os.listdir(REFS)) if os.path.isdir(REFS) else []:  # refs/ exists after chapterbib.py
         if not re.match(r'u\d+\.bbl$', f):
             continue
         body = open(os.path.join(REFS, f), encoding='utf-8').read()
@@ -455,7 +455,8 @@ def copy_pdfs():
 
 # ---------------------------------------------------------------- structure
 
-def main():
+def build_doc(with_pdfs=True):
+    """Parse atlas.tex into the site's data (also used by figures.py)."""
     lines = open(TEX, encoding='utf-8').read().split('\n')
     start = next(i for i, l in enumerate(lines) if l.startswith('\\begin{abstract}'))
     end = next(i for i, l in enumerate(lines) if l.startswith('\\end{document}'))
@@ -502,7 +503,8 @@ def main():
             cur['intro_refs'] = list(dict.fromkeys(u))
         elif sub[1]:  # starred: summary or state of research
             u = []
-            key = 'stands' if sub[0].startswith('Where') else 'research' if sub[0].startswith('State') else None
+            key = ('stands' if sub[0] == 'Where the chapter stands'
+                   else 'research' if sub[0].startswith('State') or sub[0] == 'Where the ideas come from' else None)
             block = {'title': sub[0], 'text': paragraphs(text, refs, labels, u), 'refs': list(dict.fromkeys(u))}
             if key:
                 cur[key] = block
@@ -560,14 +562,19 @@ def main():
         c.pop('_pos', None)
         c.pop('labels', None)
     doc['weights'] = WEIGHTS + [APART]
-    doc['downloads'] = copy_pdfs()
+    doc['downloads'] = copy_pdfs() if with_pdfs else []
     doc['chapters'] = chapters
     cited = sorted({k for c in chapters for a in c['aspects'] for k in a['refs']}
                    | {k for c in chapters for k in c.get('intro_refs', [])}
                    | {k for c in chapters for b in ('stands', 'research') for k in c.get(b, {}).get('refs', [])}
                    | {k for c in chapters for b in c.get('other', []) for k in b['refs']})
     doc['refs'] = {k: refs[k] for k in cited if k in refs}
-    missing = [k for k in cited if k not in refs]
+    return doc, wcount, [k for k in cited if k not in refs]
+
+
+def main():
+    doc, wcount, missing = build_doc()
+    chapters = doc['chapters']
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
     with open(OUT, 'w', encoding='utf-8') as f:
         json.dump(doc, f, ensure_ascii=False, separators=(',', ':'))

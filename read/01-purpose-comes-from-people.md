@@ -269,6 +269,14 @@ No study yet tracks escalations per case against volume over time.
 
 </details>
 
+## Where the chapter stands
+
+None of the tests is met, and all but one have not been run.
+Agents recover much of the missing detail when they can ask, but they rarely ask unprompted.
+Whether AI chooses problems that prove valuable is tested with the bets on untried options (Chapter [3](03-decisions-no-data-can-settle.md)).
+The measured gaps concern asking, eliciting and following preferences, which better models may close.
+The gaps that concern acceptance, standing and conflicting principals, which capability does not supply by itself, have not been measured.
+
 ## Where the ideas come from
 
 That cheaper prediction raises the value of judgement about payoffs, as long as judgement is not too difficult, is an established point in the economics of AI ([Agrawal et al., 2019](https://doi.org/10.7208/chicago/9780226613475.003.0003)).

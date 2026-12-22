@@ -250,6 +250,13 @@ The structural point, that someone must choose which lessons were right, is unto
 
 </details>
 
+## Where the chapter stands
+
+None of the tests is met, and most have not been run.
+Models lose accuracy as the world moves past their data and do not track changed preferences on their own; performance falls on data from new places and times; a model update can change many decisions without notice; and deployed models still learn little on the job.
+The cost of keeping specifications and checks current has not been measured.
+The target also moves because of AI itself, which no benchmark tests end to end.
+
 ## Where the ideas come from
 
 That optimising a fixed, incomplete proxy can leave the principal arbitrarily worse off, and that regular, well-chosen updates of the proxy can avoid this, has been shown in a formal model ([Zhuang and Hadfield-Menell, 2021](https://arxiv.org/abs/2102.03896)); that reward functions change and can be influenced by the system itself has been formalised ([Carroll et al., 2024](https://arxiv.org/abs/2405.17713)).

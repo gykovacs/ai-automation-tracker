@@ -348,6 +348,20 @@ And redesign defeats the argument if firms that rebuild whole processes around A
 These are the questions to watch.
 Where AI can take over, what remains for people and what that remaining work is worth follow in Part VII (Chapters [20](20-where-ai-can-take-over-and.md) and [21](21-what-being-needed-is-worth.md)).
 
+## Where the chapter stands
+
+The joint requirement (*All the hurdles must be cleared at once*) and the queue (*Attention works like a queue*) remain untested: the joint prediction has not been tested at all, and for the queue the one firm-level idle share fits it but does not show it.
+The one-pool claim (*The reasons compete for the same few people*) now has a firm-level measurement at one AI developer: sessions idle most of the time, which fits agents waiting for people, and meta-work doubling.
+It also has a benchmark-level one: review time erases most of the inference saving.
+Neither sets the demand from one reason against the wait in another, so its test is untested, and the firm is Anthropic, studying its own staff.
+The growth claim (*Many hurdles grow with AI activity*) is supported by code-volume evidence and contested by one null trial on maintenance.
+The institutional claim (*Some hurdles do not fall as capability rises*) held in part in 2026: the year’s changes to copyright and trade came through courts and rule-making, while driving rules moved over years, partly ahead of the largest safety record.
+Redesign (*Work can be redesigned around a hurdle, but not around all of them*) is the strongest counter to the joint requirement; it has paid off for earlier technologies, but the one documented AI case moved the constraint rather than removing it.
+For driving for hire, a firm now answers in place of a person, so there a hurdle outside the process has given way in part.
+Driving is the counter-case to the joint requirement: in robotaxi areas the hand-back was designed away, a firm answers for the driving, a regulator accepts no named approver, and injury crashes fell, so several hurdles gave way together.
+It is the one domain where redesign and law beat the joint requirement, and it took about a decade.
+The newest hypothesis (*Rarer errors, bigger failures*), that the worst failures may grow costlier as errors grow rarer, has evidence for each of its links, from the record of automation and one study across model families, but the one measurement of confidence across model versions runs against it, on one benchmark, and no incident record yet sets the cost of failures against reach: its first test is met in part and its second untested.
+
 ## Where the ideas come from
 
 That output can be limited by its weakest input is the O-ring theory of production ([Kremer, 1993](https://doi.org/10.2307/2118400)).

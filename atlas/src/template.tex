@@ -1,38 +1,200 @@
 \documentclass[11pt]{article}
 \usepackage[utf8]{inputenc}
 \usepackage[T1]{fontenc}
-\usepackage{lmodern}
-\usepackage[margin=1in]{geometry}
+\usepackage{newpxtext}
+\usepackage{newpxmath}
+\usepackage[scale=0.92]{sourcesanspro}
+\usepackage[letterpaper, textwidth=6in, textheight=8.75in, top=1.05in, headheight=14pt, headsep=.3in, footskip=.5in,
+  inner=1.35in]{geometry}
 \usepackage{microtype}
 \usepackage[round,authoryear]{natbib}
 \usepackage{etoolbox}
+\usepackage{xstring}
 \usepackage{xurl}
 \usepackage[hidelinks]{hyperref}
+\urlstyle{same}
 \usepackage{enumitem}
 \usepackage[most]{tcolorbox}
-\definecolor{testrule}{RGB}{38,84,124}
-\definecolor{stmet}{RGB}{30,120,60}
-\definecolor{stpart}{RGB}{170,110,0}
-\definecolor{stnot}{RGB}{170,40,40}
-\definecolor{stunt}{RGB}{110,110,110}
-\setlist{itemsep=2pt,topsep=4pt}
+\usetikzlibrary{patterns}
+\usepackage{titlesec}
+\usepackage{titletoc}
+\usepackage{fancyhdr}
+\usepackage{caption}
+\usepackage{adjustbox}
 \usepackage{booktabs}
 \usepackage{tabularx}
 
-% Run-in heads for the two parts that follow each entry.
+% ---------------------------------------------------------------- colours (as on the site)
+\definecolor{ink}{HTML}{1C1F26}
+\definecolor{soft}{HTML}{5A5F6C}
+\definecolor{accent}{HTML}{B23F28}
+\definecolor{rulec}{HTML}{DADDE3}
+\definecolor{tint}{HTML}{F4F5F7}
+\definecolor{paper}{HTML}{FFFFFF}
+\definecolor{stmet}{HTML}{C83C23}
+\definecolor{stpart}{HTML}{E0A030}
+\definecolor{stnot}{HTML}{3B5FB0}
+\definecolor{stunt}{HTML}{E9EBEF}
+\definecolor{stuntl}{HTML}{A3AAB6}
+\colorlet{testrule}{stnot}
+\colorlet{hexline}{ink!35}
+\colorlet{dotc}{white}
+\color{ink}
+\setlist{itemsep=2pt,topsep=4pt}
+\raggedbottom
+\setlength{\parindent}{1.2em}
+
+% ---------------------------------------------------------------- small type
+\newcommand{\kicker}[1]{{\sffamily\bfseries\scriptsize\color{accent}\MakeUppercase{#1}}}
+\newcommand{\metatext}[1]{{\sffamily\scriptsize\color{soft}#1}}
+\captionsetup{font={small,sf}, labelfont={bf,color=accent}, textfont={color=soft}, labelsep=period,
+  justification=raggedright, singlelinecheck=false}
+
+% ---------------------------------------------------------------- figures from tools/figures.py
+\InputIfFileExists{fig/figures.tex}{}{}
+\makeatletter
+\newcommand{\fig}[1]{\ifcsname #1\endcsname\csname #1\endcsname\fi}
+\newcommand{\tally}[1]{\ifcsname tally@#1\endcsname\csname tally@#1\endcsname\else?\fi}
+\newcommand{\swatch}[1]{\tikz[baseline=-.6pt]\path[#1, rounded corners=.6pt] (0,-.07) rectangle (.2,.13);}
+\newcommand{\statuslegend}[1][\tally]{\metatext{%
+  \swatch{fill=stmet}\,met: the limit gives way \textbf{#1{met}}\quad
+  \swatch{fill=stpart}\,partly met \textbf{#1{partly met}}\quad
+  \swatch{fill=stnot}\,not met: the limit holds \textbf{#1{not met}}\quad
+  \swatch{fill=stunt, pattern=north east lines, pattern color=stuntl}\,untested \textbf{#1{untested}}}}
+\newcommand{\statuskey}{\statuslegend[\@gobble]}
+% The tally as one segmented bar.
+\newcommand{\tallyseg}[3]{% width of the bar, status, fill
+  \pgfmathsetmacro{\w}{#1*\tally{#2}/\tally{all}}%
+  \path[#3, rounded corners=1pt] (\x,0) rectangle ++(\w-.05,.32);
+  \pgfmathsetmacro{\nx}{\x+\w}\xdef\x{\nx}}
+\newcommand{\tallybar}[1]{\begin{tikzpicture}[x=1cm,y=1cm]\gdef\x{0}%
+  \tallyseg{#1}{met}{fill=stmet}\tallyseg{#1}{partly met}{fill=stpart}\tallyseg{#1}{not met}{fill=stnot}%
+  \tallyseg{#1}{untested}{fill=stunt, pattern=north east lines, pattern color=stuntl}%
+  \end{tikzpicture}}
+\makeatother
+
+% ---------------------------------------------------------------- title page
+\makeatletter
+\def\@tpbr[#1]{\par\vspace{#1}}
+\renewcommand{\maketitle}{\begin{titlepage}
+  \def\thanks##1{\gdef\@thanksnote{##1}}%
+  \newgeometry{inner=1.35in, textwidth=6in, top=1.2in, bottom=.9in}%
+  \noindent\kicker{An atlas and a tracker}\par\vspace{18pt}
+  {\let\large\relax\def\\{\@ifnextchar[{\@tpbr}{\par}}%
+   \fontsize{40}{44}\selectfont\color{ink}\raggedright
+   \expandafter\@firsttitle\@title\@endtitle}\par
+  \vspace{26pt}
+  \noindent{\sffamily\small\color{ink}\let\normalsize\relax\def\\{\quad\color{soft}}\def\texttt##1{##1}\@author}\par
+  \vfill
+  \noindent\resizebox{\textwidth}{!}{\fig{coverart}}\par\vspace{10pt}
+  \noindent\metatext{Every entry of the atlas as a hexagon, striped by the status of its tests.}\par\vspace{4pt}
+  \noindent\statuslegend\par
+  \vspace{22pt}{\color{rulec}\hrule height .4pt}\vspace{8pt}
+  {\noindent\footnotesize\color{soft}\@thanksnote\par}
+  \end{titlepage}\restoregeometry}
+\def\@firsttitle#1\\[#2]#3\@endtitle{#1\par\vspace{12pt}{\fontsize{20}{25}\selectfont\itshape\color{soft}#3\par}}
+\renewenvironment{abstract}{\thispagestyle{plain}\vspace*{.6in}\noindent\kicker{Abstract}\par\vspace{8pt}
+  \noindent\begin{minipage}{\textwidth}\setlength{\parindent}{0pt}\fontsize{11.5}{16}\selectfont}
+  {\par\vspace{24pt}\noindent\kicker{The \tally{all} tests at a glance}\par\vspace{8pt}
+  \noindent\tallybar{15.2}\par\vspace{6pt}\noindent\statuslegend\par
+  \vspace{6pt}\noindent\metatext{A met test counts against the atlas: it shows a limit giving way.}
+  \end{minipage}}
+\makeatother
+
+% ---------------------------------------------------------------- headings
+\makeatletter
+\newif\if@afterintro
+\def\atlas@pendingpart{}
+\newcommand{\atlas@flushpart}{%
+  \ifx\atlas@pendingpart\@empty\else
+    \par\vfill\noindent\kicker{Where the tests of this part stand}\par\vspace{8pt}
+    \noindent\fig{partfig@\atlas@pendingpart}\par\vspace{6pt}\noindent\statuskey\par
+    \gdef\atlas@pendingpart{}\fi
+  \if@afterintro\global\@afterintrofalse\atlas@overview\fi}
+\newcommand{\atlas@standfirst}[1]{{\noindent\begin{minipage}{\textwidth}\sffamily\small\color{soft}#1\end{minipage}\par}\vspace{8pt}
+  \noindent\statuslegend\par\vspace{12pt}}
+\newcommand{\atlas@overview}{\clearpage
+  \thispagestyle{plain}\noindent\kicker{Figure 1\quad The atlas at a glance}\par\vspace{4pt}
+  {\noindent\fontsize{22}{26}\selectfont Every reason, and where it stands\par}\vspace{8pt}
+  \atlas@standfirst{Each row is a part, each cluster a chapter, each hexagon an entry. A hexagon is split
+  into one stripe per test, coloured by its status as of December 2026; smaller hexagons carry less weight in
+  the argument, and \dag\ marks an entry that rests partly on present capability.}
+  \noindent\adjustbox{max width=\textwidth, max totalheight=.74\textheight}{\fig{atlasmap}}\par
+  \clearpage
+  \thispagestyle{plain}\noindent\kicker{Figure 2\quad The tests at a glance}\par\vspace{4pt}
+  {\noindent\fontsize{22}{26}\selectfont Where the \tally{all} tests stand\par}\vspace{8pt}
+  \atlas@standfirst{One square per test, a row per chapter, sorted by status. A square with a dot is a
+  threshold of present capability (\dag): a better model could meet it on its own.}
+  \noindent\adjustbox{max width=\textwidth, max totalheight=.74\textheight}{\fig{testledger}}\par}
+\newcommand{\atlas@sectionbreak}{\atlas@flushpart\clearpage}
+\let\sectionbreak\atlas@sectionbreak
+
+% Numbered sections are chapters.
+\titleformat{\section}[display]{\normalfont\raggedright}
+  {\kicker{Chapter \thesection}}{6pt}{\fontsize{26}{30}\selectfont\color{ink}}
+  [\vspace{10pt}{\color{rulec}\titlerule[.5pt]}]
+\titlespacing*{\section}{0pt}{0pt}{18pt}
+% Unnumbered sections: part openers ("Part I. ...") get a page of their own; the rest are plain heads.
+\newcommand{\sectionstarfmt}[1]{\noexpandarg
+  \IfBeginWith{#1}{Part }{\StrBetween{#1}{Part }{.}[\atlas@pid]\StrBehind{#1}{. }[\atlas@pq]%
+    \vspace*{1.1in}{\rmfamily\fontsize{80}{80}\selectfont\color{accent}\atlas@pid\par}\vspace{10pt}
+    \kicker{Part \atlas@pid}\par\vspace{6pt}
+    {\fontsize{30}{35}\selectfont\itshape\color{ink}\atlas@pq\par}\vspace{8pt}
+    {\color{rulec}\rule{\textwidth}{.5pt}}\par
+    \xdef\atlas@pendingpart{\atlas@pid}\thispagestyle{plain}\xdef\atlas@mk{Part \atlas@pid}\expandafter\markboth\expandafter{\atlas@mk}{}}%
+  {\IfStrEq{#1}{Introduction}{\global\@afterintrotrue}{}%
+   \fontsize{26}{30}\selectfont\color{ink}#1\markboth{#1}{}\par\vspace{10pt}{\color{rulec}\titlerule[.5pt]}}}
+\titleformat{name=\section,numberless}[block]{\normalfont\raggedright}{}{0pt}{\sectionstarfmt}
+\titlespacing*{name=\section,numberless}{0pt}{0pt}{18pt}
+\renewcommand{\sectionmark}[1]{\markboth{\thesection.\enspace #1}{}}
+
+% Numbered subsections are entries: their striped hexagon sits in the margin.
+\newcommand{\entryglyph}{\llap{\fig{entryglyph@\arabic{section}.\arabic{subsection}}\hspace{9pt}}}
+\titleformat{\subsection}[hang]{\normalfont\fontsize{15}{19}\selectfont\color{ink}\raggedright}
+  {\entryglyph{\sffamily\footnotesize\bfseries\color{soft}\thesubsection}}{.7em}{}
+\titlespacing*{\subsection}{0pt}{30pt plus 6pt minus 4pt}{6pt}
+% Unnumbered subsections; "Where the chapter stands" carries the chapter's figure.
+\newcommand{\substarfmt}[1]{\noexpandarg\IfStrEq{#1}{Where the chapter stands}%
+  {#1\par\vspace{10pt}{\normalfont\noindent\fig{chapfig@\arabic{section}}\par}\vspace{2pt}}{#1}}
+\titleformat{name=\subsection,numberless}[block]{\normalfont\sffamily\bfseries\large\color{ink}\raggedright}{}{0pt}{\substarfmt}
+\titlespacing*{name=\subsection,numberless}{0pt}{26pt plus 6pt}{8pt}
+\makeatother
+
+% ---------------------------------------------------------------- running heads
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\metatext{\MakeUppercase{Someone Has to Check}}}
+\fancyhead[R]{\metatext{\nouppercase\leftmark}}
+\fancyfoot[C]{{\sffamily\footnotesize\color{soft}\thepage}}
+\renewcommand{\headrule}{{\color{rulec}\hrule height .4pt}}
+\fancypagestyle{plain}{\fancyhf{}\fancyfoot[C]{{\sffamily\footnotesize\color{soft}\thepage}}\renewcommand{\headrule}{}}
+
+% ---------------------------------------------------------------- contents
+\titlecontents{part}[0pt]{\addvspace{14pt}\sffamily\bfseries\small\color{accent}}{}{}{\hfill\color{soft}\mdseries\contentspage}[\addvspace{2pt}]
+\titlecontents{section}[2.4em]{\addvspace{2pt}\rmfamily\color{ink}}{\contentslabel[{\sffamily\small\color{soft}\thecontentslabel}]{2.4em}}{\hspace*{-2.4em}}{\titlerule*[.7pc]{\color{rulec}.}{\sffamily\small\color{soft}\contentspage}}
+
+% ---------------------------------------------------------------- the parts of an entry
 \newcommand{\aspecthead}[1]{\par\medskip\noindent\textbf{#1}\enspace\ignorespaces}
-\newcommand{\example}{\aspecthead{Example.}}
+\newif\ifinexample
+\newtcolorbox{examplebox}{breakable, enhanced, colback=tint, frame hidden, boxrule=0pt, arc=2pt,
+  left=12pt, right=12pt, top=9pt, bottom=7pt, before skip=12pt, after skip=10pt,
+  before upper={\setlength{\parskip}{5pt}\setlength{\parindent}{0pt}},
+  borderline west={2pt}{0pt}{accent}}
+\newcommand{\example}{\par\begin{examplebox}\inexampletrue\noindent\kicker{Example}\par\vspace{4pt}\noindent\ignorespaces}
 \newcounter{testitem}
 \newtcolorbox{testbox}{breakable, enhanced, frame hidden, interior hidden, boxrule=0pt, arc=0pt,
   left=0pt, right=0pt, top=1pt, bottom=1pt,
   before skip=6pt, after skip=8pt}
-\newcommand{\tests}[1][the limit giving way]{\par\medskip\noindent\textbf{Tests: what would show #1.}%
+\makeatletter
+\newcommand{\tests}[1][the limit giving way]{\ifinexample\end{examplebox}\fi
+  \par\medskip\noindent\kicker{Tests: what would show #1}\par\nopagebreak[4]%
   \begin{testbox}\setcounter{testitem}{0}%
-  \setlist[itemize]{leftmargin=1.4em, labelsep=0.5em, itemsep=4pt, topsep=0pt,
-    label={\stepcounter{testitem}\alph{testitem}.}}}
+  \setlist[itemize]{leftmargin=2.6em, labelsep=.6em, itemsep=7pt, topsep=2pt, align=left,
+    label={\stepcounter{testitem}{\sffamily\footnotesize\color{soft}\arabic{section}.\arabic{subsection}\alph{testitem}}}}}
+\makeatother
 \newcommand{\testsdone}{\end{testbox}}
-\newcommand{\testwhy}[1]{\par\smallskip{\small\emph{Evidence:} #1\par}}
-\newcommand{\evidence}{\aspecthead{Research so far.}}
+\newcommand{\testwhy}[1]{\par\vspace{3pt}{\small\color{soft}\emph{Evidence:} #1\par}}
+\newcommand{\evidence}{\par\medskip\noindent\kicker{Research so far}\par\nopagebreak[4]\vspace{3pt}\noindent\ignorespaces}
 \newcommand{\group}[1]{\par\medskip\noindent\textsc{#1}\par\nopagebreak}
 % A short reference list closes each part of the text that cites something: every entry
 % (subsection), the opening of each chapter, and the chapter's state of research. The lists
@@ -44,16 +206,19 @@
 \pretocmd{\section}{\flushrefs}{}{}
 \pretocmd{\subsection}{\flushrefs}{}{}
 \AtEndDocument{\flushrefs}
-\renewcommand{\bibsection}{\par\smallskip\noindent\textit{References}\par\nopagebreak}
-\renewcommand{\bibfont}{\footnotesize}
+\renewcommand{\bibsection}{\par\medskip\noindent{\sffamily\bfseries\scriptsize\color{soft}REFERENCES}\par\nopagebreak\vspace{2pt}}
+\renewcommand{\bibfont}{\footnotesize\color{soft}}
 \setlength{\bibsep}{1pt plus 0.5pt}
 \InputIfFileExists{refs/unit_refs.tex}{}{}
 % DOIs in the reference lists link to doi.org.
 \makeatletter
-\newcommand{\status}[1]{{\sffamily\scriptsize\bfseries
-  \ifstrequal{#1}{met}{\color{stmet}}{\ifstrequal{#1}{partly met}{\color{stpart}}{\ifstrequal{#1}{not met}{\color{stnot}}{\color{stunt}}}}%
-  \MakeUppercase{#1}}\enspace}
-\newcommand{\limitsource}[1]{\noindent\textsf{\footnotesize Source of the limit: #1.}\par\noindent\ignorespaces}
+\newcommand{\status}[1]{\statuspill{#1}\enspace}
+\tikzset{st/met/.style={fill=stmet, text=white}, st/partly met/.style={fill=stpart, text=ink},
+  st/not met/.style={fill=stnot, text=white}, st/untested/.style={draw=soft, dash pattern=on 1.2pt off .9pt, line width=.4pt, text=soft}}
+\newcommand{\statuspill}[1]{\tikz[baseline=(p.base)]\node[inner xsep=3pt, inner ysep=1.6pt, rounded corners=1.5pt,
+  font=\sffamily\bfseries\fontsize{6.6}{7}\selectfont, st/#1] (p) {\vphantom{Ag}\MakeUppercase{#1}};}
+\newcommand{\limitsource}[1]{\noindent\metatext{\MakeUppercase{#1} limit\quad\textcolor{rulec}{|}\quad
+  \MakeUppercase{Tests}\enspace\fig{entrymarks@\arabic{section}.\arabic{subsection}}}\par\vspace{6pt}\noindent\ignorespaces}
 \newcommand{\doi}{\begingroup\catcode`\_=12 \catcode`\%=12 \catcode`\#=12 \catcode`\&=12 \doi@}
 \newcommand{\doi@}[1]{\endgroup doi:~\href{https://doi.org/#1}{\nolinkurl{#1}}}
 \makeatother

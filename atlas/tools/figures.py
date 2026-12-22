@@ -1,0 +1,294 @@
+"""Write fig/figures.tex: the TikZ figures of the PDF, drawn from the same data as the site.
+
+  python3 -I tools/figures.py        # run after build.py, before pdflatex
+
+It parses atlas.tex with site_data.build_doc(), so the figures and the site show the same
+statuses, sources and weights. The preamble reads fig/figures.tex if it exists and defines:
+
+  \\atlasmap              full-page map: every entry a hexagon, striped by the status of its tests
+  \\testledger            every test as one square, a row per chapter, grouped by part
+  \\coverart              a band of all entries as hexagons, for the title page
+  \\partfig@<I..VII>      the ledger rows of one part, for its opening page
+  \\chapfig@<n>           one row per entry of chapter n, one square per test
+  \\entryglyph@<n>.<k>    the striped hexagon of entry k of chapter n, for its heading
+  \\entrymarks@<n>.<k>    the test squares of that entry, for its source line
+  \\tally@<status>        the number of tests with that status
+
+Colours come from the template (stmet, stpart, stnot, stunt, stuntl, ink, soft, rulec).
+"""
+import html
+import math
+import os
+import re
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import site_data  # noqa: E402
+
+OUT = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'fig', 'figures.tex')
+STK = ['met', 'partly met', 'not met', 'untested']
+FILL = {'met': 'fill=stmet', 'partly met': 'fill=stpart', 'not met': 'fill=stnot',
+        'untested': 'fill=stunt, pattern=north east lines, pattern color=stuntl'}
+ORD = {s: i for i, s in enumerate(STK)}
+WSCALE = {'Load-bearing': 1, 'Real but bounded': .86, 'Delaying or warning': .74, 'Counted apart': .64}
+
+
+def tex(s):
+    """HTML title from atlas.json -> TeX text."""
+    s = html.unescape(re.sub(r'<[^>]+>', '', s)).replace('†', '').strip()
+    s = re.sub(r'([&%$#_{}])', r'\\\1', s)
+    return s.replace('’', "'").replace('‘', '`').replace('–', '--').replace('—', '---')
+
+
+def hatch(clip, x0, y0, x1, y1, step=.075):
+    """An untested fill: the light tone with 45-degree lines, drawn as lines (not a TikZ pattern, which
+    converts to one image tile per cell in SVG)."""
+    segs, k = [], x0 - (y1 - y0)
+    while k < x1:
+        segs.append(f'({f(k)},{f(y0)}) -- ({f(k + y1 - y0)},{f(y1)})')
+        k += step
+    return (f'\\begin{{scope}}\\clip {clip};\\path[fill=stunt] ({f(x0)},{f(y0)}) rectangle ({f(x1)},{f(y1)});'
+            f'\\draw[stuntl, line width=.3pt] {" ".join(segs)};\\end{{scope}}')
+
+
+def nohyph(s):
+    """Each word in an \\mbox, so narrow labels break between words only."""
+    return ' '.join('\\mbox{%s}' % w for w in s.split())
+
+
+def f(x):
+    return f'{x:.3f}'.rstrip('0').rstrip('.')
+
+
+def hexpath(cx, cy, r):
+    pts = [(cx + r * math.cos(math.radians(60 * k - 90)), cy + r * math.sin(math.radians(60 * k - 90))) for k in range(6)]
+    return ' -- '.join(f'({f(x)},{f(y)})' for x, y in pts) + ' -- cycle'
+
+
+def hexagon(a, cx, cy, r, outline='hexline', lw=.35, badge=True):
+    """One entry: a hexagon split into vertical stripes, one per test, in status order."""
+    st = sorted(a['status'], key=lambda s: ORD.get(s, 3))
+    path = hexpath(cx, cy, r)
+    w = math.sqrt(3) * r
+    out = ['\\begin{scope}', f'\\clip {path};']
+    if not st:
+        out.append(hatch(path, cx - w / 2, cy - r, cx + w / 2, cy + r, r * .3))
+    x = cx - w / 2
+    for s in STK:
+        k = st.count(s)
+        if not k:
+            continue
+        dx = w * k / len(st)
+        rect = f'({f(x)},{f(cy - r)}) rectangle ({f(x + dx)},{f(cy + r)})'
+        out.append(hatch(rect, x, cy - r, x + dx, cy + r, r * .3) if s == 'untested' else f'\\path[{FILL[s]}] {rect};')
+        x += dx
+    # a thin paper-coloured gap between stripes
+    cum = 0
+    for s in STK[:-1]:
+        cum += st.count(s)
+        if 0 < cum < len(st):
+            xx = cx - w / 2 + w * cum / len(st)
+            out.append(f'\\draw[paper, line width=.5pt] ({f(xx)},{f(cy - r)}) -- ({f(xx)},{f(cy + r)});')
+    out.append('\\end{scope}')
+    out.append(f'\\draw[{outline}, line width={lw}pt, line join=round] {path};')
+    if a.get('dag') and badge:
+        out.append(f'\\node[circle, fill=paper, draw=ink, line width=.3pt, inner sep=0pt, minimum size={f(r * .62)}cm, '
+                   f'font=\\sffamily\\fontsize{{{f(r * 9)}}}{{{f(r * 9)}}}\\selectfont] at ({f(cx + r * .62)},{f(cy + r * .62)}) {{\\dag}};')
+    return '\n'.join(out)
+
+
+def squares(a_tests, x0, y0, s=.2, gap=.055, sort=True):
+    """One square per test, left to right; a capability test (dagger) has a dot in its centre."""
+    tl = sorted(a_tests, key=lambda t: (ORD.get(t[0], 3), not t[1])) if sort else a_tests
+    out = []
+    for i, (st, cap) in enumerate(tl):
+        x = x0 + i * (s + gap)
+        rect = f'[rounded corners=.6pt] ({f(x)},{f(y0)}) rectangle ({f(x + s)},{f(y0 + s)})'
+        out.append(hatch(rect, x, y0, x + s, y0 + s, s * .3) if st == 'untested' else f'\\path[{FILL[st]}] {rect};')
+        if cap:
+            out.append(f'\\fill[{"ink" if st == "untested" else "dotc"}] ({f(x + s / 2)},{f(y0 + s / 2)}) circle ({f(s * .17)});')
+    return out
+
+
+def tests_of(a):
+    return list(zip(a['status'], a.get('cap') or [False] * len(a['status'])))
+
+
+def spiral(n):
+    dirs = [(1, 0), (1, -1), (0, -1), (-1, 0), (-1, 1), (0, 1)]
+    out = [(0, 0)]
+    k = 1
+    while len(out) < n:
+        ring, q, r = [], -k, k
+        for i in range(6):
+            for _ in range(k):
+                ring.append((q, r))
+                q += dirs[i][0]
+                r += dirs[i][1]
+        m = min(n - len(out), len(ring))
+        if m == len(ring):
+            out += ring
+        else:
+            used = set()
+            for i in range(m):
+                x = round(i * len(ring) / m) % len(ring)
+                while x in used:
+                    x = (x + 1) % len(ring)
+                used.add(x)
+                out.append(ring[x])
+        k += 1
+    return out[:n]
+
+
+def cluster(items, r):
+    """Hex cells of a chapter, as offsets from the cluster's top-left corner; returns cells, width, height."""
+    hw = math.sqrt(3) * r
+    cells = [(hw * (q + rr / 2), -1.5 * r * rr) for q, rr in spiral(len(items))]
+    xs, ys = [c[0] for c in cells], [c[1] for c in cells]
+    x0, y1 = min(xs) - hw / 2, max(ys) + r
+    return [(x - x0, y - y1) for x, y in cells], max(xs) + hw / 2 - x0, y1 - (min(ys) - r)
+
+
+def atlas_map(doc):
+    """Rows are parts; within a row, chapters are clusters of hexagons, labelled below."""
+    r, labw, gapx, width = .3, 3.4, .45, 16.6
+    out = ['\\begin{tikzpicture}[x=1cm, y=1cm]']
+    y = 0
+    for p in doc['parts']:
+        chs = [c for c in doc['chapters'] if c['part'] == p['id'] and c['aspects']]
+        if not chs:
+            continue
+        cl = []
+        for c in chs:
+            cells, w, h = cluster(c['aspects'], r)
+            cl.append((c, cells, max(w, 2.75), w, h))
+        rowh = max(h for *_, h in cl) + 1.3
+        # part label
+        n_e = sum(len(c['aspects']) for c in chs)
+        n_t = sum(len(a['status']) for c in chs for a in c['aspects'])
+        out.append(f'\\node[anchor=north west, text width={f(labw - .3)}cm, align=left, inner sep=0pt] at (0,{f(y)}) '
+                   f'{{{{\\sffamily\\bfseries\\color{{accent}}\\large {p["id"]}}}\\par\\smallskip'
+                   f'{{\\rmfamily\\itshape\\normalsize\\color{{ink}} {tex(p["title"])}}}\\par\\smallskip'
+                   f'{{\\sffamily\\scriptsize\\color{{soft}}\\MakeUppercase{{{n_e} entries\\enspace{n_t} tests}}}}}};')
+        x = labw
+        for c, cells, slot, w, h in cl:
+            ox = x + (slot - w) / 2
+            for a, (cx, cy) in zip(c['aspects'], cells):
+                out.append(hexagon(a, ox + cx, y + cy, r * .94 * WSCALE.get(a.get('weight'), .64)))
+            out.append(f'\\node[anchor=north, text width={f(slot)}cm, align=center, inner sep=0pt, font=\\sffamily\\scriptsize, '
+                       f'text=soft] at ({f(x + slot / 2)},{f(y - h - .14)}) {{{{\\bfseries\\color{{ink}}{c["n"]}}}\\enspace {nohyph(tex(c["title"]))}}};')
+            x += slot + gapx
+        y -= rowh
+        out.append(f'\\draw[rulec, line width=.4pt] (0,{f(y + .3)}) -- ({f(width)},{f(y + .3)});')
+    out.append('\\end{tikzpicture}')
+    return '\n'.join(out)
+
+
+def ledger_rows(chs, s=.2, gap=.055, labw=7.2, rowh=.36, numw=.55):
+    out, y = [], 0
+    for c in chs:
+        tl = [t for a in c['aspects'] for t in tests_of(a)]
+        out.append(f'\\node[anchor=base west, inner sep=0pt, font=\\sffamily\\footnotesize, text=ink] at (0,{f(y + .04)}) {{\\bfseries {c["n"]}}};')
+        out.append(f'\\node[anchor=base west, inner sep=0pt, font=\\sffamily\\footnotesize, text=ink] at ({f(numw)},{f(y + .04)}) {{{tex(c["title"])}}};')
+        out += squares(tl, labw, y, s, gap)
+        out.append(f'\\node[anchor=base west, inner sep=0pt, font=\\sffamily\\scriptsize, text=soft] at ({f(labw + len(tl) * (s + gap) + .1)},{f(y + .04)}) {{{len(tl)}}};')
+        y -= rowh
+    return out, y
+
+
+def test_ledger(doc):
+    out = ['\\begin{tikzpicture}[x=1cm, y=1cm]']
+    y = 0
+    for p in doc['parts']:
+        chs = [c for c in doc['chapters'] if c['part'] == p['id'] and c['aspects']]
+        if not chs:
+            continue
+        out.append(f'\\node[anchor=base west, inner sep=0pt, font=\\sffamily\\scriptsize\\bfseries, text=accent] at (0,{f(y)}) '
+                   f'{{\\MakeUppercase{{Part {p["id"]}}}\\quad\\textcolor{{soft}}{{\\mdseries {tex(p["title"])}}}}};')
+        y -= .42
+        rows, dy = ledger_rows(chs)
+        out.append(f'\\begin{{scope}}[shift={{(0,{f(y)})}}]')
+        out += rows
+        out.append('\\end{scope}')
+        y += dy - .22
+    out.append('\\end{tikzpicture}')
+    return '\n'.join(out)
+
+
+def part_fig(doc, pid):
+    chs = [c for c in doc['chapters'] if c['part'] == pid and c['aspects']]
+    if not chs:
+        return ''
+    rows, _ = ledger_rows(chs)
+    return '\\begin{tikzpicture}[x=1cm, y=1cm]\n' + '\n'.join(rows) + '\n\\end{tikzpicture}'
+
+
+def chap_fig(c):
+    """One row per entry: its glyph, its title, one square per test (in the atlas's order: a, b, c...)."""
+    out = ['\\begin{tikzpicture}[x=1cm, y=1cm]']
+    y, labw = 0, 9.4
+    for j, a in enumerate(c['aspects']):
+        out.append(hexagon(a, .17, y + .1, .17, lw=.3, badge=False))
+        out.append(f'\\node[anchor=base west, inner sep=0pt, font=\\sffamily\\footnotesize, text=soft] at (.55,{f(y + .03)}) '
+                   f'{{{c["n"]}.{j + 1}}};')
+        dag = '\\,\\dag' if a.get('dag') else ''
+        out.append(f'\\node[anchor=base west, inner sep=0pt, font=\\sffamily\\footnotesize, text=ink, text width={f(labw - 1.6)}cm] '
+                   f'at (1.3,{f(y + .03)}) {{{tex(a["title"])}{dag}}};')
+        tl = tests_of(a)
+        for k, (st, cap) in enumerate(tl):
+            x = labw + k * .62
+            out += squares([(st, cap)], x, y, .2, 0, sort=False)
+            out.append(f'\\node[anchor=base west, inner sep=0pt, font=\\sffamily\\scriptsize, text=soft] at ({f(x + .27)},{f(y + .03)}) {{{"abcdefgh"[k]}}};')
+        y -= .46
+    out.append('\\end{tikzpicture}')
+    return '\n'.join(out)
+
+
+def cover(doc):
+    """All entries in reading order, in a honeycomb band."""
+    items = [a for c in doc['chapters'] for a in c['aspects']]
+    r, cols = .36, 19
+    hw = math.sqrt(3) * r
+    out = ['\\begin{tikzpicture}[x=1cm, y=1cm]']
+    for i, a in enumerate(items):
+        row, col = divmod(i, cols)
+        cx = col * hw + (hw / 2 if row % 2 else 0)
+        out.append(hexagon(a, cx, -row * 1.5 * r, r * .93, lw=.3, badge=False))
+    out.append('\\end{tikzpicture}')
+    return '\n'.join(out)
+
+
+def main():
+    doc, _, _ = site_data.build_doc(with_pdfs=False)
+    chs = [c for c in doc['chapters'] if c['kind'] == 'chapter']
+    allst = [s for c in chs for a in c['aspects'] for s in a['status']]
+    L = ['% GENERATED by tools/figures.py -- do not edit.', '\\makeatletter']
+
+    def define(name, body):
+        L.append('\\expandafter\\def\\csname %s\\endcsname{%%\n%s}' % (name, body))
+    define('atlasmap', atlas_map(doc))
+    define('testledger', test_ledger(doc))
+    define('coverart', cover(doc))
+    for p in doc['parts']:
+        define(f'partfig@{p["id"]}', part_fig(doc, p['id']))
+    for c in chs:
+        if not c['aspects']:
+            continue
+        define(f'chapfig@{c["n"]}', chap_fig(c))
+        for j, a in enumerate(c['aspects']):
+            define(f'entryglyph@{c["n"]}.{j + 1}', '\\begin{tikzpicture}[x=1cm,y=1cm,baseline=-.12cm]\n'
+                   + hexagon(a, 0, 0, .26, lw=.35, badge=False) + '\n\\end{tikzpicture}')
+            define(f'entrymarks@{c["n"]}.{j + 1}', '\\begin{tikzpicture}[x=1cm,y=1cm,baseline=0cm]\n'
+                   + '\n'.join(squares(tests_of(a), 0, 0, .19, .05)) + '\n\\end{tikzpicture}')
+    for s in STK:
+        define(f'tally@{s}', str(allst.count(s)))
+    define('tally@all', str(len(allst)))
+    L.append('\\makeatother')
+    os.makedirs(os.path.dirname(OUT), exist_ok=True)
+    with open(OUT, 'w', encoding='utf-8') as fh:
+        fh.write('\n'.join(L) + '\n')
+    print(f'{OUT}: {len(chs)} chapters, {len(allst)} tests')
+
+
+if __name__ == '__main__':
+    main()

@@ -5,15 +5,15 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>AI Automation Tracker</title>
 <meta name="description" content="Someone Has to Check: why full automation by AI could fall short. An atlas and an evidence tracker: the reasons, the tests that would show each limit giving way, and the research so far.">
-<meta name="claude:search" content="An evidence tracker for an atlas of why full automation by AI could fall short. The centrepiece is a map: the five questions any work must answer are islands, chapters are clusters of hexagons, each hexagon an entry striped by the status of its tests, recoloured by status, source of the limit or weight, regrouped and filtered. Readers can list and filter the entries and all tests, download the atlas as a PDF, and read each entry with its example, tests and the research so far, with author-year citations that open their reference. Warm paper and sea-chart colours, serif headings, light and dark mode.">
+<meta name="claude:search" content="An evidence tracker for an atlas of why full automation by AI could fall short. The centrepiece is a map: the five questions any work must answer are islands, chapters are clusters of hexagons, each hexagon an entry striped by the status of its tests, recoloured by status, source of the limit or weight, regrouped and filtered. Readers can list and filter the entries and all tests, download the atlas as a PDF, and read each entry with its example, tests and the research so far, with author-year citations that open their reference. Neutral white and grey surfaces, serif headings, light and dark mode.">
 <style>
 :root{color-scheme:light dark;
---paper:light-dark(#f6f2ea,#0f141d);--paper2:light-dark(#eee7d9,#151c28);--card:light-dark(#fffdf8,#1a2230);
+--paper:light-dark(#ffffff,#0f141d);--paper2:light-dark(#f3f4f6,#151c28);--card:light-dark(#ffffff,#1a2230);
 --ink:light-dark(#1c1f26,#ece8e0);--soft:light-dark(#555a68,#a9aebb);--faint:light-dark(#686d7b,#868d9c);
---line:light-dark(#ddd4c3,#2a3344);--link:light-dark(#2348a0,#9db8ff);--accent:light-dark(#b23f28,#ff8f70);
---sea:light-dark(#dce7e9,#0b1823);--grat:light-dark(#cddcdf,#11222f);--c2:light-dark(#c3d5d9,#173243);--c1:light-dark(#adc4ca,#1f4054);
---shadow:light-dark(#c2d2d6,#050d14);--coast:light-dark(#98b0b8,#3a5b70);--land:light-dark(#fbf8f2,#1c2737);--title:light-dark(#29445a,#bfd4e2);
---met:light-dark(#c83c23,#e8573a);--pm:light-dark(#e0a030,#d9a335);--nm:light-dark(#3b5fb0,#7090e0);--un:light-dark(#ebe4d6,#273142);--unl:light-dark(#c4b9a2,#475670);
+--line:light-dark(#e2e5ea,#2a3344);--link:light-dark(#2348a0,#9db8ff);--accent:light-dark(#b23f28,#ff8f70);
+--sea:light-dark(#f2f5f8,#0b1823);--grat:light-dark(#e6ebf0,#11222f);--c2:light-dark(#e4e9ef,#173243);--c1:light-dark(#d5dde6,#1f4054);
+--shadow:light-dark(#d8dfe7,#050d14);--coast:light-dark(#aeb9c6,#3a5b70);--land:light-dark(#ffffff,#1c2737);--title:light-dark(#29445a,#bfd4e2);
+--met:light-dark(#c83c23,#e8573a);--pm:light-dark(#e0a030,#d9a335);--nm:light-dark(#3b5fb0,#7090e0);--un:light-dark(#e9ebef,#273142);--unl:light-dark(#b4bbc6,#475670);
 --s0:light-dark(#257de0,#338ced);--s1:light-dark(#f47230,#e76624);--s2:light-dark(#00b894,#00a888);--s3:light-dark(#f2a600,#d28e05);
 --w0:light-dark(#1d3270,#c8d6ff);--w1:light-dark(#4a6fc0,#7d9be6);--w2:light-dark(#a2b7e4,#3f5a9c);
 --focus:light-dark(#111111,#ffd84a);
@@ -229,7 +229,33 @@ table.status th:first-child,table.status td:first-child{text-align:left}
 .bar{display:inline-flex;gap:4px;flex-wrap:wrap;vertical-align:middle}
 .bar i{display:block;width:8px;height:13px;border-radius:2px}
 .bar i.met{background:var(--met)}.bar i.pm{background:var(--pm)}.bar i.nm{background:var(--nm)}.bar i.un{background:repeating-linear-gradient(45deg,var(--un) 0 3px,var(--unl) 3px 4.5px)}
-.bar i.c{outline:1.5px solid var(--ink);outline-offset:1px}
+.bar i{position:relative}.bar i.c::after,.sq.c::after{content:'';position:absolute;inset:0;margin:auto;width:4px;height:4px;border-radius:50%;background:#fff}
+.bar i.un.c::after,.sq.un.c::after{background:var(--ink)}
+/* the ledger: one square per test */
+.ldg{margin-top:6px}
+.lpart{font:600 12.5px/1.3 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin:22px 0 6px;padding-bottom:6px;border-bottom:1px solid var(--line)}
+.lpart span{text-transform:none;letter-spacing:0;color:var(--soft);font-weight:400;margin-left:10px}
+.lrow{display:grid;grid-template-columns:2.2em minmax(0,24em) minmax(0,1fr);gap:4px 14px;align-items:center;padding:6px 8px;border-radius:8px;text-decoration:none;color:var(--ink);font-size:15px;line-height:1.3}
+.lrow:hover{background:var(--paper2)}
+.lrow .ln{font-weight:700;font-variant-numeric:tabular-nums;color:var(--ink)}
+.lrow .ln.sm{font-weight:400;color:var(--soft);font-size:13px}
+.lrow .lt{font-family:var(--serif);font-size:16.5px}
+.lrow:hover .lt{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.18em}
+.sqs{display:flex;flex-wrap:wrap;gap:3px;align-items:center}
+.sq{width:14px;height:14px;border-radius:3px;display:block;position:relative;flex:none}
+.sq.met{background:var(--met)}.sq.pm{background:var(--pm)}.sq.nm{background:var(--nm)}.sq.un{background:repeating-linear-gradient(45deg,var(--un) 0 3px,var(--unl) 3px 4.5px)}
+.sqs .n{font-size:12.5px;color:var(--soft);margin-left:7px;font-variant-numeric:tabular-nums}
+.sqs .k{font-size:12px;color:var(--faint);margin:0 8px 0 3px}
+.lkey{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:13.5px;color:var(--soft);margin:14px 0 0}
+.lkey span{display:inline-flex;align-items:center;gap:7px}
+.lkey b{color:var(--ink)}
+details.tv{margin-top:14px;font-size:14px}
+details.tv summary{cursor:pointer;color:var(--soft);min-height:36px;display:inline-flex;align-items:center}
+details.tv table{font-variant-numeric:tabular-nums}
+#tip{position:fixed;z-index:40;max-width:340px;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:10px;box-shadow:0 14px 34px -12px rgba(10,20,40,.4);padding:10px 12px;font-size:13px;line-height:1.45;pointer-events:none;display:none}
+#tip b{font-weight:600}#tip .st{margin:0 6px 0 0}
+.box .ldg{margin:4px 0 18px}
+@media (max-width:700px){.lrow{grid-template-columns:2em minmax(0,1fr)}.lrow .sqs{grid-column:2}}
 .grp{margin-top:30px}
 .grp>h2{font-size:22px;padding-bottom:8px;border-bottom:2px solid var(--ink);display:flex;gap:12px;align-items:baseline}
 .grp>h2 small{font:400 14px var(--sans);color:var(--soft)}
@@ -282,6 +308,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-betw
 <div class="ann" id="ann" hidden><div class="wrap"><span>This tracker is meant to be improved. Know a study that settles a test, or think a status is wrong?</span> <a href="#help">Help improve it →</a><button type="button" id="annx" aria-label="Hide this notice">×</button></div></div>
 <main id="app" tabindex="-1"><div class="wrap"><p id="load">Loading the atlas…</p></div></main>
 <footer><div class="wrap"><span id="foot">Evidence as it stood in December 2026.</span><span>Built from the atlas’s source text, so the site and the PDF say the same thing. Visits are counted anonymously with GoatCounter, without cookies. <a href="#help">Help improve it</a>.</span></div></footer>
+<div id="tip" aria-hidden="true"></div>
 <div id="pop" role="dialog" aria-label="Reference"><button type="button" id="popx" aria-label="Close">×</button><div id="popt"></div></div>
 <script>
 {
@@ -365,6 +392,36 @@ const ticks = st => `<span class="bar" aria-hidden="true">${st.slice().sort((p, 
 const sbar = (st, withCount = true) => { const n = count(st);
   return `<div class="sbar" aria-hidden="true">${STK.filter(s => n[s]).map(s => `<span class="c-${SCL[s]}" style="flex:${n[s]}"></span>`).join('')}</div>${withCount ? `<div class="scount">Tests: ${esc(stText(st))}</div>` : ''}`; };
 const tags = x => `<span class="tag"><i style="background:${SRCV(x.src)}"></i>${esc(cap1(x.src))}</span><span class="tag"><i style="background:${WV(x.w)}"></i>${esc(x.w)}</span>${x.a.dag ? '<span class="tag">† rests partly on present capability</span>' : ''}`;
+
+// ---------- the ledger: one square per test, as in the PDF's Figure 2
+const sqOf = (x, k, c) => { const t = x.st[k], txt = plain(daggerT(x.a.tests[k] || '')).replace(/^†\s*/, '');
+  return `<i class="sq ${SCL[t.s]}${t.cap ? ' c' : ''}" data-tip="${esc(`${tid(c || x.c, x.j, k)}|${t.s}|${x.t}|${txt.length > 170 ? txt.slice(0, 170).replace(/\s+\S*$/, '') + '…' : txt}`)}"></i>`; };
+const sortedSq = xs => xs.flatMap(x => x.st.map((t, k) => ({x, k, t})))
+  .sort((p, q) => ORD[p.t.s] - ORD[q.t.s] || (q.t.cap - p.t.cap)).map(o => sqOf(o.x, o.k)).join('');
+const lkey = (withN, st) => { const n = st ? count(st) : null;
+  return `<div class="lkey">${STK.map(s => `<span><i class="sq ${SCL[s]}" aria-hidden="true"></i>${esc(SLAB[s])}${withN ? ` <b>${n[s]}</b>` : ''}</span>`).join('')}<span><i class="sq nm c" aria-hidden="true"></i>capability test (†)</span></div>`; };
+function ledger(parts) {
+  const chs = D.chapters.filter(c => c.kind === 'chapter' && A.some(x => x.c === c));
+  const rows = parts.map(p => { const cs = chs.filter(c => c.part === p.id); if (!cs.length) return '';
+    return `<div class="lpart">Part ${p.id}<span>${esc(p.title)}</span></div>` + cs.map(c => { const xs = A.filter(x => x.c === c), st = xs.flatMap(x => x.st);
+      return `<a class="lrow" href="#${c.slug}" aria-label="${esc(`${c.n}. ${c.title}: ${stText(st)}`)}"><span class="ln">${c.n}</span><span class="lt">${esc(c.title)}</span><span class="sqs" aria-hidden="true">${sortedSq(xs)}<span class="n">${st.length}</span></span></a>`; }).join(''); }).join('');
+  const tab = `<details class="tv"><summary>Show as a table</summary><table class="status"><thead><tr><th>Chapter</th>${STK.map(s => `<th>${s}</th>`).join('')}<th>all</th></tr></thead><tbody>${
+    chs.filter(c => parts.some(p => p.id === c.part)).map(c => { const n = count(A.filter(x => x.c === c).flatMap(x => x.st)); return `<tr><td>${c.n}. ${esc(c.title)}</td>${STK.map(s => `<td>${n[s]}</td>`).join('')}<td>${STK.reduce((a, s) => a + n[s], 0)}</td></tr>`; }).join('')}</tbody></table></details>`;
+  return `<div class="ldg">${rows}</div>${tab}`;
+}
+function chapLedger(c) {
+  const xs = A.filter(x => x.c === c); if (!xs.length) return '';
+  return `<div class="ldg">${xs.map(x => `<a class="lrow" href="${x.href}" aria-label="${esc(`${x.t}: ${stText(x.st)}`)}"><span class="ln sm">${c.n}.${x.j + 1}</span><span class="lt">${esc(x.t)}${x.a.dag ? ' †' : ''}</span><span class="sqs" aria-hidden="true">${x.st.map((t, k) => sqOf(x, k, c) + `<span class="k">${'abcdefghijkl'[k]}</span>`).join('')}</span></a>`).join('')}</div>`;
+}
+{ const tip = document.getElementById('tip');
+  document.addEventListener('mouseover', e => { const el = e.target.closest && e.target.closest('[data-tip]');
+    if (!el) { tip.style.display = 'none'; return; }
+    const [id, st, title, txt] = el.dataset.tip.split('|');
+    tip.innerHTML = `<div style="color:var(--soft);font-size:12px;margin-bottom:4px">${esc(id)} · ${esc(title)}</div>${chip(st)}${esc(txt)}`;
+    tip.style.display = 'block'; const r = el.getBoundingClientRect(), w = tip.offsetWidth, h = tip.offsetHeight;
+    tip.style.left = Math.max(8, Math.min(innerWidth - w - 8, r.left + r.width / 2 - w / 2)) + 'px';
+    tip.style.top = (r.top - h - 10 < 64 ? r.bottom + 10 : r.top - h - 10) + 'px'; });
+  addEventListener('scroll', () => { tip.style.display = 'none'; }, {passive: true}); }
 
 // ---------- map layout: islands (a question, a source or a weight), clusters (chapters or questions), hexagons (entries)
 function spiral(n) {
@@ -622,6 +679,9 @@ function homeView() {
   <section class="sec" aria-labelledby="qh"><div class="kick">The argument</div><h2 id="qh">Five questions any work must answer</h2>
     <p class="intro">Before work can run without people, it must answer all five. Each question is a part of the atlas, and each holds the reasons why the answer may still need a person. Two further parts take the reasons together and draw the consequences.</p>
     <div class="qs">${qs}</div></section>
+  <section class="sec" style="padding-top:0" aria-labelledby="lh"><div class="kick">The tests at a glance</div><h2 id="lh">Where the ${nt} tests stand</h2>
+    <p class="intro">One square per test, a row per chapter, sorted by status. Point at a square to read its test; select a row to open the chapter. A met test counts against the atlas.</p>
+    ${lkey(true, all)}${ledger(D.parts)}</section>
   <section class="sec" style="padding-top:0" aria-label="How the tracker works"><div class="how">
     <div><div class="i">01</div><h3>Each entry makes one claim</h3><p>Something work needs from people, stated where it bites and where it is small, with one real example.</p></div>
     <div><div class="i">02</div><h3>Each claim names its tests</h3><p>What would show that the limit falls after all: that AI can do it, or that the law, the market or people stop requiring it. Met always means the limit gives way, so a met test counts against the atlas.</p></div>
@@ -682,7 +742,7 @@ function chapterView(c) {
       ${refList(a.refs)}
       ${D.repo || D.email ? `<a class="fix" href="${D.repo ? `${esc(D.repo)}/issues/new?title=${encodeURIComponent('Entry: ' + x.t)}` : `mailto:${esc(D.email)}?subject=${encodeURIComponent('Entry: ' + x.t)}`}">Suggest a correction or a source for this entry</a>` : ''}
     </section>`; }).join('');
-  const box = b => b ? `<section class="box"><h2>${esc(b.title)}</h2><div class="txt">${P(b.text)}</div>${refList(b.refs)}</section>` : '';
+  const box = (b, fig = '') => b ? `<section class="box"><h2>${esc(b.title)}</h2>${fig}<div class="txt">${P(b.text)}</div>${refList(b.refs)}</section>` : '';
   const kick = part ? `Part ${part.id} · ${esc(part.title)}` : c.kind === 'coda' ? 'Coda' : c.kind === 'conclusion' ? 'After the parts' : c.kind === 'note' ? 'Author’s note, outside the argument' : 'Before Part I';
   app.innerHTML = `<div class="wrap"><div class="rd">
     <nav class="side" aria-label="Chapters">${side}</nav>
@@ -692,7 +752,7 @@ function chapterView(c) {
       <h1>${esc(c.n ? `${c.n}. ${c.title}` : cap1(c.title))}</h1>
       <div class="txt lead">${P(c.intro)}</div>${refList(c.intro_refs)}
       ${asp}
-      ${box(c.stands)}${(c.other || []).map(box).join('')}${box(c.research)}
+      ${box(c.stands, chapLedger(c) + lkey(false))}${(c.other || []).map(box).join('')}${box(c.research)}
       <nav class="pn" aria-label="Previous and next">${prev ? `<a href="#${prev.slug}"><small>Previous</small>${esc(chName(prev))}</a>` : ''}${next ? `<a class="nx" href="#${next.slug}"><small>Next</small>${esc(chName(next))}</a>` : ''}</nav>
     </article></div></div>`;
 }
@@ -708,7 +768,7 @@ function listView() {
   const g0 = GROUPS[ss('lg', 'part')] ? ss('lg', 'part') : 'part';
   app.innerHTML = `<div class="wrap"><section class="pg">
     <div class="kick">Entries</div><h1>All ${A.length} entries</h1>
-    <p class="intro">Every reason in one list, grouped as you choose, with its chapter, the source of its limit, its weight in the argument and one mark per test. A mark with a dark ring is a capability test (†).</p>
+    <p class="intro">Every reason in one list, grouped as you choose, with its chapter, the source of its limit, its weight in the argument and one mark per test. A mark with a dot is a capability test (†).</p>
     <div class="filters">
       <input id="lq" type="search" placeholder="Search titles and claims, e.g. attention" aria-label="Search the entries">
       <select id="lg" aria-label="Group by">${Object.keys(GROUPS).map(k => `<option value="${k}"${k === g0 ? ' selected' : ''}>Group by ${GROUPS[k].toLowerCase()}</option>`).join('')}</select>
