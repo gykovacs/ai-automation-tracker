@@ -13,6 +13,8 @@ Where the right answer can be checked by machine, the chain can end without peop
 
 The proof is machine-certified, not yet accepted in the usual sense: no mathematician had yet read it through [@sernau2026short], and, as one expert put it, “a claimed proof is not yet an accepted proof” [@centre2026experts]. The human check moved to whether the formal statement is the right one and to understanding why the theorem is true [@fukui2026referee].
 
+Where the right answer is a judgement, the anchor is a person. In 2026 CRANE, a UK network for cybersecurity research backed by the national research funding agency, had several AI models score all 179 grant proposals it received. The top 78 went to human reviewers, and 14 were recommended for funding. One of its two main AI methods took about 30 hours of computing and cost about \$50, and CRANE defended the triage because the models agreed on a proposal's quality “far more than chance would allow”. After a backlash it suspended its decisions and had people review every proposal. Only five of the original 14 survived. Ten of the proposals finally recommended, two-thirds of them, had been discarded by the AI triage, and nine teams lost their recommendation [@offord2026after]. The models' agreement with each other was not an anchor. Nor does the re-review show that the AI was wrong: as one researcher noted, another panel of people might also have chosen differently [@offord2026after].
+
 ## Tests
 
 1. **untested** † On professional tasks with no formal specification, an AI judge from a different model family than the generator agrees with outcome-based grades as well as two independent experts agree with each other.

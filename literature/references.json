@@ -63115,5 +63115,222 @@
   "venue": "arXiv",
   "file": "Shi-etal_2026_Scale_over_Preference_Impact_AI_Generated.pdf",
   "source_url": "https://arxiv.org/pdf/2604.01690"
+ },
+ {
+  "id": "arxiv:2611.22793",
+  "title": "Does the AI Reviewer Alleviate or Aggravate the Maintenance Burden? Evidence from GitHub Copilot Reviewer",
+  "authors": [
+   " Feiyang",
+   " Xu",
+   "Poonacha K. Medappa",
+   "Murat M. Tunc"
+  ],
+  "year": "2026",
+  "priority": "core",
+  "kind": "empirical",
+  "oa_pdf": "https://arxiv.org/pdf/2611.22793",
+  "note": "Staggered DiD on Copilot reviewer adoption. Review-queue study.",
+  "themes": [
+   "verification"
+  ],
+  "added": "2026-12-22",
+  "status": "ok",
+  "pdf_urls": [
+   "https://arxiv.org/pdf/2611.22793"
+  ],
+  "match": true,
+  "venue": "arXiv",
+  "file": "Feiyang-etal_2026_Does_AI_Reviewer_Alleviate_or_Aggravate.pdf",
+  "source_url": "https://arxiv.org/pdf/2611.22793"
+ },
+ {
+  "id": "arxiv:2606.26289",
+  "title": "Augmentation with Dilution? A Large-Scale Empirical Study of Human Contributor Ecosystems After AI Coding Agent Adoption",
+  "authors": [
+   "Weixing Zhang",
+   "Bowen Jiang",
+   "Tianhai Liu",
+   "Jialong Li",
+   "Anne Koziolek"
+  ],
+  "year": "2026",
+  "priority": "core",
+  "kind": "empirical",
+  "oa_pdf": "https://arxiv.org/pdf/2606.26289",
+  "note": "Staggered DiD, 11,097 repos adopting coding agents; review depth. Review-queue study.",
+  "themes": [
+   "verification"
+  ],
+  "added": "2026-12-22",
+  "status": "ok",
+  "pdf_urls": [
+   "https://arxiv.org/pdf/2606.26289"
+  ],
+  "match": true,
+  "venue": "arXiv",
+  "file": "Zhang-etal_2026_Augmentation_Dilution_Large_Scale_Empirical_Study.pdf",
+  "source_url": "https://arxiv.org/pdf/2606.26289"
+ },
+ {
+  "id": "arxiv:2612.25469",
+  "title": "Ban, Restrict, or Permit? How AI Contribution Policies Shape Open-Source Workflows and Contributor Engagement",
+  "authors": [
+   "Mike Liu",
+   "Thomas G. Ruchti",
+   "Chris Brown"
+  ],
+  "year": "2026",
+  "priority": "important",
+  "kind": "empirical",
+  "oa_pdf": "https://arxiv.org/pdf/2612.25469",
+  "note": "DiD 102 repos with AI policies vs matched. Review-queue study.",
+  "themes": [
+   "verification"
+  ],
+  "added": "2026-12-22",
+  "status": "ok",
+  "pdf_urls": [
+   "https://arxiv.org/pdf/2612.25469"
+  ],
+  "match": true,
+  "venue": "arXiv",
+  "file": "Liu-etal_2026_Ban_Restrict_or_Permit_How_AI.pdf",
+  "source_url": "https://arxiv.org/pdf/2612.25469"
+ },
+ {
+  "id": "arxiv:2611.15159",
+  "title": "An Empirical Study of Maintainer-Identified AI Slop Pull Requests in Free and Open Source Software Projects",
+  "authors": [
+   "Hugo Raskin",
+   "Xavier Devroey",
+   "Benoît Vanderose"
+  ],
+  "year": "2026",
+  "priority": "important",
+  "kind": "empirical",
+  "oa_pdf": "https://arxiv.org/pdf/2611.15159",
+  "note": "Maintainer-identified AI slop PRs. Review-queue study.",
+  "themes": [
+   "verification"
+  ],
+  "added": "2026-12-22",
+  "status": "ok",
+  "pdf_urls": [
+   "https://arxiv.org/pdf/2611.15159"
+  ],
+  "match": true,
+  "venue": "arXiv",
+  "file": "Raskin-etal_2026_Empirical_Study_Maintainer_Identified_AI_Slop.pdf",
+  "source_url": "https://arxiv.org/pdf/2611.15159"
+ },
+ {
+  "id": "arxiv:2601.01514",
+  "title": "Group versus Individual Review Requests: Tradeoffs in Speed and Quality at Mozilla Firefox",
+  "authors": [
+   "Matej Kucera",
+   "Marco Castelluccio",
+   "Daniel Feitosa",
+   "Ayushi Rastogi"
+  ],
+  "year": "2026",
+  "priority": "important",
+  "kind": "empirical",
+  "oa_pdf": "https://arxiv.org/pdf/2601.01514",
+  "note": "Review queues, individual vs group requests. Review-queue study.",
+  "themes": [
+   "human-capacity"
+  ],
+  "added": "2026-12-22",
+  "status": "ok",
+  "pdf_urls": [
+   "https://arxiv.org/pdf/2601.01514"
+  ],
+  "match": true,
+  "venue": "arXiv",
+  "file": "Kucera-etal_2026_Group_versus_Individual_Review_Requests_Tradeoffs.pdf",
+  "source_url": "https://arxiv.org/pdf/2601.01514"
+ },
+ {
+  "id": "arxiv:2602.06009",
+  "title": "Characterizing and Modeling the GitHub Security Advisories Review Pipeline",
+  "authors": [
+   "Claudio Segal",
+   "Paulo Segal",
+   "Carlos Eduardo Banjar",
+   "Felipe de Sant'Anna Paixão",
+   "Hudson Silva Borges",
+   "Paulo Silveira",
+   "Eduardo Santana de Almeida",
+   "Joanna C. S. Santos",
+   "Anton Kocheturov",
+   "Gaurav Kumar Srivastava",
+   "Daniel Sadoc Menasché"
+  ],
+  "year": "2026",
+  "priority": "important",
+  "kind": "empirical",
+  "oa_pdf": "https://arxiv.org/pdf/2602.06009",
+  "note": "Queueing model of a review pipeline with reviewer capacity. Review-queue study.",
+  "themes": [
+   "human-capacity"
+  ],
+  "added": "2026-12-22",
+  "status": "ok",
+  "pdf_urls": [
+   "https://arxiv.org/pdf/2602.06009"
+  ],
+  "match": true,
+  "venue": "arXiv",
+  "file": "Segal-etal_2026_Characterizing_Modeling_GitHub_Security_Advisories_Review.pdf",
+  "source_url": "https://arxiv.org/pdf/2602.06009"
+ },
+ {
+  "id": "arxiv:2203.05048",
+  "title": "Mining Code Review Data to Understand Waiting Times Between Acceptance and Merging: An Empirical Analysis",
+  "authors": [
+   "Gunnar Kudrjavets",
+   "Aditya Kumar",
+   "Nachiappan Nagappan",
+   "Ayushi Rastogi"
+  ],
+  "year": "2022",
+  "priority": "background",
+  "kind": "empirical",
+  "oa_pdf": "https://arxiv.org/pdf/2203.05048",
+  "note": "Waiting times in Gerrit and Phabricator review. Review-queue study.",
+  "themes": [
+   "human-capacity"
+  ],
+  "added": "2026-12-22",
+  "status": "ok",
+  "pdf_urls": [
+   "https://arxiv.org/pdf/2203.05048"
+  ],
+  "match": true,
+  "venue": "arXiv",
+  "file": "Kudrjavets-etal_2022_Mining_Code_Review_Data_Understand_Waiting.pdf",
+  "source_url": "https://arxiv.org/pdf/2203.05048"
+ },
+ {
+  "id": "doi:10.1126/science.z4zn20b",
+  "title": "After AI backlash, a U.K. funder returned to human reviewers—and got very different results",
+  "authors": [
+   "Catherine Offord"
+  ],
+  "year": "2026",
+  "venue": "Science (ScienceInsider), 15 December 2026",
+  "priority": "frontier",
+  "kind": "report",
+  "note": "CRANE (EPSRC-backed cybersecurity network) triaged 179 proposals with several AI models, sent the top 78 to humans, recommended 14. After backlash it suspended decisions and re-reviewed everything with humans: only 5 of the 14 survived; 10 of the 15 final recommendations had been discarded by AI triage; nine teams' recommendations revoked. CRANE: models agreed 'far more than chance would allow'. Thelwall: other human panels might also differ. User-saved copy, read in full.",
+  "themes": [
+   "verification",
+   "econ-human-role"
+  ],
+  "added": "2026-12-23",
+  "status": "ok",
+  "pdf_urls": [],
+  "match": true,
+  "file": "Offord_2026_After_AI_backlash_UK_funder_returned_human.pdf",
+  "source_url": "snapshot-2026-12-23:https://www.science.org/content/article/after-ai-backlash-u-k-funder-returned-human-reviewers-and-got-very-different-results"
  }
 ]
