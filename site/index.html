@@ -67,6 +67,17 @@ nav.main a[aria-current]{color:var(--ink);background:var(--paper2);font-weight:6
 .help{border:1.5px solid var(--ink);border-radius:18px;padding:clamp(20px,3vw,36px);display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(20px,3vw,44px)}
 .help ul{margin:0;padding-left:1.1em}.help li{margin-bottom:8px}
 .help .cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.upd{display:grid;grid-template-columns:minmax(150px,1fr) 3fr;gap:8px 40px;border-top:1px solid var(--line);padding:28px 0 8px;margin-top:8px}
+.upd h2{margin:4px 0 0;font-size:clamp(22px,2.2vw,28px)}
+.upd ol{list-style:none;margin:0;padding:0;grid-column:2}
+.upd li{display:grid;grid-template-columns:9.5em 1fr;gap:16px;padding:10px 0;border-bottom:1px solid var(--line);font-size:15.5px;line-height:1.5}
+.upd li[hidden]{display:none}
+.upd li:last-child{border-bottom:0}
+.upd time{color:var(--soft);font-size:14px;font-variant-numeric:tabular-nums;padding-top:1px}
+.upd .uk{font-weight:600;margin-right:4px}
+.upd .uk::after{content:"."}
+.upd .btn{grid-column:2;justify-self:start;margin-top:6px}
+@media (max-width:720px){.upd{grid-template-columns:1fr}.upd ol,.upd .btn{grid-column:1}.upd li{grid-template-columns:1fr;gap:2px}}
 .help small{display:block;color:var(--soft);margin-top:14px;font-size:13.5px}
 @media (max-width:760px){.help{grid-template-columns:1fr}}
 a.fix{font-size:14px;color:var(--soft);margin-top:10px;display:inline-block}
@@ -644,6 +655,17 @@ function mountMap(host, full) {
   ro.observe(wrap); CLEAN.push(() => ro.disconnect());
 }
 
+// ---------- latest updates (atlas/src/updates.yaml)
+// An entry named in an update links to the entry itself, not only to its chapter.
+const linkEntries = h => h.replace(/<em>(.*?)<\/em>/g, (m, t) => { const x = A.find(a => a.t === plain(t).trim()); return x ? `<a href="${x.href}">${m}</a>` : m; });
+function updates() {
+  const U = D.updates || [], N = 3;
+  if (!U.length) return '';
+  const li = (u, i) => `<li${i >= N ? ' class="old" hidden' : ''}><time>${esc(u.date)}</time><div><span class="uk">${esc(u.kind)}</span> ${linkEntries(u.html)}</div></li>`;
+  return `<section class="upd" id="updates" aria-labelledby="uh"><div class="uhead"><div class="kick">Latest updates</div><h2 id="uh">What’s new</h2></div>
+    <ol>${U.map(li).join('')}</ol>${U.length > N ? `<button class="btn" type="button" onclick="this.previousElementSibling.querySelectorAll('li.old').forEach(e => e.hidden = !e.hidden); this.textContent = this.textContent.startsWith('Show') ? 'Show fewer' : 'Show all ${U.length} updates'">Show all ${U.length} updates</button>` : ''}</section>`;
+}
+
 // ---------- home
 function homeView() {
   const ch = D.chapters.filter(c => c.kind === 'chapter'), all = A.flatMap(x => x.st), n = count(all), nt = all.length;
@@ -673,7 +695,8 @@ function homeView() {
       <div class="hnums">${STK.map(s => `<div style="--c:var(--${SCL[s]})"><b>${n[s]}</b><span>${esc(SLAB[s])}</span></div>`).join('')}</div>
       <div class="facts"><span><b>${A.length}</b> entries</span><span><b>${ch.length}</b> chapters</span><span><b>${Object.keys(D.refs).length}</b> works cited</span></div>
     </div>
-  </section></div>
+  </section>
+  ${updates()}</div>
   <section class="mapsec" aria-labelledby="mh"><div class="wrap wide">
     <div class="head"><div><div class="kick">The map</div><h2 id="mh">Every reason, and where it stands</h2>
       <p>The nine questions any work must answer are islands, chapters are clusters, and each hexagon is one reason, striped by the status of its tests. Point at one to see it; select it to read it.</p></div>

@@ -45,6 +45,8 @@ EU law now requires that decisions to suspend or end a platform worker’s accou
 Those affected object most.
 In surveys of 3,249 people in the US and UK, welfare claimants were less willing than non-claimants to let AI decide benefit claims, non-claimants overestimated claimants’ acceptance, and telling people they could appeal to a human did not change their answers (pp. 4–5); against the entry, both groups traded some accuracy for faster decisions ([Dong et al., 2025](https://doi.org/10.1038/s41467-025-62440-3)).
 In a field experiment with over 1,500 online workers, being assigned work by an algorithm rather than a person did not change their views on AI in public decisions, while information about AI did ([Margalit and Raviv, 2026](https://doi.org/10.1017/s0007123425101282)).
+A case from research funding points the same way.
+When a UK research network rejected more than half of its 179 grant proposals by AI triage before any person read them, applicants protested that the process had not been explained in advance, and within days the network suspended all award decisions and had people review every proposal again ([Offord, 2026](https://doi.org/10.1126/science.z4zn20b)).
 
 So legitimacy is domain-specific.
 The first criterion is not met where rights are at stake, but on proxies only: surveys, hypothetical choices and a 2020 grading algorithm that was not AI.
@@ -52,7 +54,7 @@ No field study compares how people affected by AI decisions rate and appeal them
 The second has not been studied.
 Appeals also measure the decider’s side: how often they overturn automated public decisions.
 
-<details><summary>References (9)</summary>
+<details><summary>References (10)</summary>
 
 - Tes. U-turn will mean A-level and GCSE teacher grades stand. https://www.tes.com/magazine/archive/u-turn-will-mean-level-and-gcse-teacher-grades-stand, 2020. https://www.tes.com/magazine/archive/u-turn-will-mean-level-and-gcse-teacher-grades-stand
 - Gibbons. A levels 2020: 39% of teachers' grades moderated down. https://www.tes.com/news/levels-2020-39-teachers-grades-moderated-down, 2020. URL https://www.tes.com/news/levels-2020-39-teachers-grades-moderated-down. https://www.tes.com/news/levels-2020-39-teachers-grades-moderated-down
@@ -63,6 +65,7 @@ Appeals also measure the decider’s side: how often they overturn automated pub
 - Pew Research Center. How the U.S. Public and AI Experts View Artificial Intelligence. https://www.pewresearch.org/wp-content/uploads/sites/20/2025/04/pi\_2025.04.03\_us-public-and-ai-experts\_report.pdf, 2025. https://www.pewresearch.org/wp-content/uploads/sites/20/2025/04/pi_2025.04.03_us-public-and-ai-experts_report.pdf
 - European Parliament and Council of the European Union. Directive (EU) 2024/2831 on improving working conditions in platform work. https://eur-lex.europa.eu/eli/dir/2024/2831/oj, 2024. https://eur-lex.europa.eu/eli/dir/2024/2831/oj
 - Yotam M. Margalit and Shir Raviv. The Politics of Using AI in Policy Implementation: Evidence from a Field Experiment. British Journal of Political Science, 2026. doi:10.1017/s0007123425101282. https://doi.org/10.1017/s0007123425101282
+- Catherine Offord. After AI backlash, a U.K. funder returned to human reviewers—and got very different results. Science (ScienceInsider), 15 December 2026, 2026. doi:10.1126/science.z4zn20b. https://doi.org/10.1126/science.z4zn20b
 
 </details>
 

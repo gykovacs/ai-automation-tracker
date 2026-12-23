@@ -15,12 +15,16 @@
   reads `atlas.tex` through `site_data.build_doc()`, so the PDF's figures and the site show the same data.
 - `readme_assets.py`: writes the README's images into `../docs/` (banner, tests, map; a light and a dark SVG
   each) by compiling the figures of `fig/figures.tex` with the PDF's fonts. Run it after `figures.py`.
+- `updates.py`: the list of updates in `src/updates.yaml`, newest first, whose newest date is the draft's date.
+  `build.py` prints it in the PDF after the contents and `site_data.py` puts it on the site's home page; run alone,
+  after `site_data.py`, it writes the newest three into the root README. `updates.py --since REF` lists the tests
+  whose status changed since a git commit or tag, ready to paste into `src/updates.yaml`.
 - `site_data.py`: writes `site/atlas.json` and copies the PDF to `site/pdf/`.
 - `to_markdown.py`: writes the GitHub Markdown version (README, one file per chapter, TESTS.md) into a given folder.
 - `biblinks.py`: gives every entry of `references.bib` a clickable link.
 
 Order, from `atlas/`: `build.py`, `figures.py`, `bibsync.py`, `pdflatex atlas`, `chapterbib.py`, `pdflatex atlas` twice, then
-`site_data.py` and `to_markdown.py <folder>`.
+`site_data.py`, `to_markdown.py --read`, `readme_assets.py` and `updates.py`.
 
 ## Test statuses
 

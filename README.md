@@ -26,6 +26,16 @@ cases, sets out the **tests** that would show the limit giving way, and reports 
 the strongest evidence against it. Each of the **235 tests** carries its status as research stands, and the atlas is
 meant to change as the evidence does.
 
+<!-- updates:start (written by atlas/tools/updates.py from atlas/src/updates.yaml) -->
+### Latest updates
+
+- **23 December 2026** · New evidence. A UK research network that had AI triage its grant proposals had people review them again after a backlash, and two-thirds of the proposals it finally recommended were ones the AI had discarded. It is a new example in *Verification needs an independent anchor* (Chapter 8) and new research in *A decision about a person’s rights needs a person* (Chapter 3). No test changes status.
+- **22 December 2026** · New entry. *A flood of cheap output dilutes the market, and someone must sort it* (Chapter 14), on what happens to markets flooded with AI output. Of its four tests, two are not met, one is partly met and one is untested.
+- **22 December 2026** · Structure. The five questions became nine, in three rings: at the edge of the work, inside it and around it. The introduction is shorter, a new section explains how to read the atlas, and the chapters are numbered in the new order.
+
+All 5 updates are listed [on the site](https://gykovacs.github.io/ai-automation-tracker/) and at the front of the [PDF](site/pdf/someone-has-to-check.pdf).
+<!-- updates:end -->
+
 ## Contents
 
 The whole atlas can be read here on GitHub, chapter by chapter; open a part to see its chapters and entries.
@@ -335,11 +345,12 @@ pdflatex atlas && python3 tools/chapterbib.py && pdflatex atlas && pdflatex atla
 python3 tools/site_data.py             # → site/atlas.json and site/pdf/
 python3 tools/to_markdown.py --read    # → read/ and the Contents of this README
 python3 tools/readme_assets.py         # the images in this README, from the PDF's figures
+python3 tools/updates.py               # the latest updates in this README, from src/updates.yaml
 ```
 
 ## About
 
-By **Gyorgy Kovacs** ([gyuriofkovacs@gmail.com](mailto:gyuriofkovacs@gmail.com)). Draft of 21 December 2026; the
+By **Gyorgy Kovacs** ([gyuriofkovacs@gmail.com](mailto:gyuriofkovacs@gmail.com)). Draft of 23 December 2026; the
 evidence is as it stood in December 2026. The atlas was researched and drafted with the help of Claude, an AI model
 made by Anthropic; Anthropic is one of the providers the atlas discusses, and its claims were treated with the same
 scepticism as the others'.
@@ -349,7 +360,7 @@ scepticism as the others'.
   author = {Kovacs, Gyorgy},
   title  = {Someone Has to Check: An Atlas of the Limits of Full Automation by AI},
   year   = {2026},
-  note   = {Draft of 21 December 2026},
+  note   = {Draft of 23 December 2026},
   url    = {https://gykovacs.github.io/ai-automation-tracker/}
 }
 ```

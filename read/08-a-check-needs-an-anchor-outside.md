@@ -41,6 +41,16 @@ Within a week a written proof of about 700 pages, drafted with AI assistance and
 The proof is machine-certified, not yet accepted in the usual sense: no mathematician had yet read it through ([Sernau, 2026](https://github.com/lsernau/grh-lean)), and, as one expert put it, “a claimed proof is not yet an accepted proof” ([Science Media Centre, 2026](https://www.sciencemediacentre.org/experts-comment-on-announcement-from-levant-alpoge-that-he-has-solved-the-riemann-hypothesis-with-the-help-of-claude/)).
 The human check moved to whether the formal statement is the right one and to understanding why the theorem is true ([Fukui, 2026](https://arxiv.org/abs/2611.38553)).
 
+Where the right answer is a judgement, the anchor is a person.
+In 2026 CRANE, a UK network for cybersecurity research backed by the national research funding agency, had several AI models score all 179 grant proposals it received.
+The top 78 went to human reviewers, and 14 were recommended for funding.
+One of its two main AI methods took about 30 hours of computing and cost about \$50, and CRANE defended the triage because the models agreed on a proposal’s quality “far more than chance would allow”.
+After a backlash it suspended its decisions and had people review every proposal.
+Only five of the original 14 survived.
+Ten of the proposals finally recommended, two-thirds of them, had been discarded by the AI triage, and nine teams lost their recommendation ([Offord, 2026](https://doi.org/10.1126/science.z4zn20b)).
+The models’ agreement with each other was not an anchor.
+Nor does the re-review show that the AI was wrong: as one researcher noted, another panel of people might also have chosen differently ([Offord, 2026](https://doi.org/10.1126/science.z4zn20b)).
+
 **Tests: what would show the limit giving way**
 
 - **8.1a** · untested · checked 2026-12 — † On professional tasks with no formal specification, an AI judge from a different model family than the generator agrees with outcome-based grades as well as two independent experts agree with each other.
@@ -78,7 +88,7 @@ The gain in debate came where the judge lacked information, not skill; when a we
 So the criterion is close to being met where answers can be checked formally.
 Where they cannot, the gap is large and has not shrunk with capability in the studies so far, because errors grew more correlated as models improved; part of that may be mechanical, as the remaining errors gather on items that are hard for every judge.
 
-<details><summary>References (23)</summary>
+<details><summary>References (24)</summary>
 
 - John C. Knight and Nancy G. Leveson. An experimental evaluation of the assumption of independence in multiversion programming. IEEE Transactions on Software Engineering, 1986. doi:10.1109/tse.1986.6312924. https://doi.org/10.1109/tse.1986.6312924
 - Levent Alpöge. Remark on a proof of the Riemann Hypothesis with Claude. Author's web page, 20 November 2026 (four-page note, untitled), 2026. URL https://alpo.ge/remark.pdf. https://alpo.ge/remark.pdf
@@ -90,6 +100,7 @@ Where they cannot, the gap is large and has not shrunk with capability in the st
 - William D. Banks. The Alpöge-Claude proof of the Riemann hypothesis. arXiv:2612.09198, 2026. URL https://arxiv.org/abs/2612.09198. https://arxiv.org/abs/2612.09198
 - Science Media Centre. Experts comment on announcement from Levant Alpöge that he has solved the Riemann Hypothesis with the help of Claude. Science Media Centre (UK), 24 November 2026, 2026. URL https://www.sciencemediacentre.org/experts-comment-on-announcement-from-levant-alpoge-that-he-has-solved-the-riemann-hypothesis-with-the-help-of-claude/. https://www.sciencemediacentre.org/experts-comment-on-announcement-from-levant-alpoge-that-he-has-solved-the-riemann-hypothesis-with-the-help-of-claude/
 - Hiroki Fukui. The Referee Was Right, and So Was Lean: Proof, Peer Review, and the Machine, 1665–2026. arXiv:2611.38553, 2026. URL https://arxiv.org/abs/2611.38553. https://arxiv.org/abs/2611.38553
+- Catherine Offord. After AI backlash, a U.K. funder returned to human reviewers—and got very different results. Science (ScienceInsider), 15 December 2026, 2026. doi:10.1126/science.z4zn20b. https://doi.org/10.1126/science.z4zn20b
 - Chengguang Gan et al. Certified Selective Automation of LLM Agent Evaluation. arXiv:2609.34320, 2026. URL https://arxiv.org/abs/2609.34320. https://arxiv.org/abs/2609.34320
 - Sergiu Bursuc et al. A benchmark for vericoding: formally verified program synthesis. arXiv:2509.22908, 2025. URL https://arxiv.org/abs/2509.22908. https://arxiv.org/abs/2509.22908
 - Leo Yao. Automating Formal Verification with Agent-Guided Tree Search. arXiv:2605.27485, 2026. URL https://arxiv.org/abs/2605.27485. https://arxiv.org/abs/2605.27485

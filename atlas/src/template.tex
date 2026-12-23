@@ -228,10 +228,15 @@
   \MakeUppercase{Tests}\enspace\fig{entrymarks@\arabic{section}.\arabic{subsection}}}\par\vspace{6pt}\noindent\ignorespaces}
 \newcommand{\doi}{\begingroup\catcode`\_=12 \catcode`\%=12 \catcode`\#=12 \catcode`\&=12 \doi@}
 \newcommand{\doi@}[1]{\endgroup doi:~\href{https://doi.org/#1}{\nolinkurl{#1}}}
+% The list of updates at the front (src/updates.yaml): date in the margin, then kind and text.
+\newenvironment{updates}{\begin{list}{}{\setlength{\leftmargin}{7.4em}\setlength{\labelwidth}{7em}%
+  \setlength{\labelsep}{.4em}\setlength{\itemsep}{7pt}\setlength{\parsep}{0pt}%
+  \renewcommand{\makelabel}[1]{{\sffamily\footnotesize\color{soft}##1}\hfil}}\small}{\end{list}}
+\newcommand{\update}[3]{\item[#1]{\sffamily\footnotesize\bfseries #2.}\enspace #3}
 \makeatother
 
 \title{Someone Has to Check\\[0.4em]\large An Atlas of the Limits of Full Automation by AI}
-\author{Gyorgy Kovacs\\\normalsize\texttt{gyuriofkovacs@gmail.com}\thanks{Draft of 21 December 2026. The atlas was
+\author{Gyorgy Kovacs\\\normalsize\texttt{gyuriofkovacs@gmail.com}\thanks{Draft of %%DATE%%. The atlas was
 researched and drafted with the help of Claude, an AI model made by Anthropic. Anthropic is one of the providers the
 atlas discusses, and its claims and filings were treated with the same scepticism as the others'.}}
 \date{}
@@ -250,5 +255,6 @@ atlas discusses, and its claims and filings were treated with the same scepticis
 \refsontrue
 \clearpage
 
+%%UPDATES%%
 %%BODY%%
 \end{document}

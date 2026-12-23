@@ -1,0 +1,41 @@
+# What changed in the atlas, newest first. tools/build.py prints these in the PDF,
+# tools/site_data.py puts them on the site's home page, and tools/updates.py writes the
+# newest into the README. The newest date is the date of the draft.
+#
+# date:  YYYY-MM-DD
+# kind:  one of: Status change, New entry, New evidence, Structure, Design, Release
+# text:  one or two sentences of Markdown; [[entry-id]] names an entry with its chapter.
+#
+# To find status changes since a commit or tag: python3 tools/updates.py --since <ref>
+
+- date: 2026-12-23
+  kind: New evidence
+  text: >-
+    A UK research network that had AI triage its grant proposals had people review them again
+    after a backlash, and two-thirds of the proposals it finally recommended were ones the AI had
+    discarded. It is a new example in [[verification-needs-an-independent-anchor]] and new research
+    in [[a-decision-about-a-persons-rights-needs-a-person]]. No test changes status.
+
+- date: 2026-12-22
+  kind: New entry
+  text: >-
+    [[a-flood-of-cheap-output-dilutes-the-market-and-someone-must-sort-it]], on what happens to
+    markets flooded with AI output. Of its four tests, two are not met, one is partly met and one
+    is untested.
+
+- date: 2026-12-22
+  kind: Structure
+  text: >-
+    The five questions became nine, in three rings: at the edge of the work, inside it and around
+    it. The introduction is shorter, a new section explains how to read the atlas, and the
+    chapters are numbered in the new order.
+
+- date: 2026-12-22
+  kind: Design
+  text: >-
+    New figures drawn from the data, the same in the PDF, on the site and in the README.
+
+- date: 2026-12-21
+  kind: Release
+  text: >-
+    First release: 95 entries and 231 tests, with the evidence as it stood in December 2026.

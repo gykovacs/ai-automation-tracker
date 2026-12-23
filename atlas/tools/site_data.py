@@ -458,6 +458,10 @@ def copy_pdfs():
 def build_doc(with_pdfs=True):
     """Parse atlas.tex into the site's data (also used by figures.py)."""
     lines = open(TEX, encoding='utf-8').read().split('\n')
+    # the list of updates (build.py writes it between two marker comments) is not part of the text
+    ub = next(i for i, l in enumerate(lines) if l.startswith('% UPDATES-BEGIN'))
+    ue = next(i for i, l in enumerate(lines) if l.startswith('% UPDATES-END'))
+    ulines, lines = lines[ub:ue + 1], lines[:ub] + lines[ue + 1:]
     start = next(i for i, l in enumerate(lines) if l.startswith('\\begin{abstract}'))
     end = next(i for i, l in enumerate(lines) if l.startswith('\\end{document}'))
     abstract_end = next(i for i, l in enumerate(lines) if l.startswith('\\end{abstract}'))
@@ -486,6 +490,13 @@ def build_doc(with_pdfs=True):
         offs.append(o)
         o += len(l) + 1
     used = []
+    doc['updates'] = []
+    for l in ulines:
+        if l.startswith('\\update{'):
+            d, j = braced(l, len('\\update'))
+            k, j = braced(l, j)
+            t, _ = braced(l, j)
+            doc['updates'].append({'date': d, 'kind': k, 'html': inline(t, refs, labels, used)})
     doc['abstract'] = paragraphs('\n'.join(lines[start + 1:abstract_end]), refs, labels, used)
 
     chapters, cur, sub, buf = [], None, None, []

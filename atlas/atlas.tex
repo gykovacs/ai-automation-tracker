@@ -229,10 +229,15 @@
   \MakeUppercase{Tests}\enspace\fig{entrymarks@\arabic{section}.\arabic{subsection}}}\par\vspace{6pt}\noindent\ignorespaces}
 \newcommand{\doi}{\begingroup\catcode`\_=12 \catcode`\%=12 \catcode`\#=12 \catcode`\&=12 \doi@}
 \newcommand{\doi@}[1]{\endgroup doi:~\href{https://doi.org/#1}{\nolinkurl{#1}}}
+% The list of updates at the front (src/updates.yaml): date in the margin, then kind and text.
+\newenvironment{updates}{\begin{list}{}{\setlength{\leftmargin}{7.4em}\setlength{\labelwidth}{7em}%
+  \setlength{\labelsep}{.4em}\setlength{\itemsep}{7pt}\setlength{\parsep}{0pt}%
+  \renewcommand{\makelabel}[1]{{\sffamily\footnotesize\color{soft}##1}\hfil}}\small}{\end{list}}
+\newcommand{\update}[3]{\item[#1]{\sffamily\footnotesize\bfseries #2.}\enspace #3}
 \makeatother
 
 \title{Someone Has to Check\\[0.4em]\large An Atlas of the Limits of Full Automation by AI}
-\author{Gyorgy Kovacs\\\normalsize\texttt{gyuriofkovacs@gmail.com}\thanks{Draft of 21 December 2026. The atlas was
+\author{Gyorgy Kovacs\\\normalsize\texttt{gyuriofkovacs@gmail.com}\thanks{Draft of 23 December 2026. The atlas was
 researched and drafted with the help of Claude, an AI model made by Anthropic. Anthropic is one of the providers the
 atlas discusses, and its claims and filings were treated with the same scepticism as the others'.}}
 \date{}
@@ -250,6 +255,21 @@ atlas discusses, and its claims and filings were treated with the same scepticis
 \tableofcontents
 \refsontrue
 \clearpage
+
+% UPDATES-BEGIN (src/updates.yaml; site_data.py reads this block)
+\section*{What's new}
+\addcontentsline{toc}{section}{What's new}
+\noindent Changes to the atlas, newest first. A change of status matters most, because that is where the atlas meets the evidence.
+
+\begin{updates}
+\update{23 December 2026}{New evidence}{A UK research network that had AI triage its grant proposals had people review them again after a backlash, and two-thirds of the proposals it finally recommended were ones the AI had discarded. It is a new example in \emph{Verification needs an independent anchor} (Chapter~\ref{ch:check}) and new research in \emph{A decision about a person's rights needs a person} (Chapter~\ref{ch:consent}). No test changes status.}
+\update{22 December 2026}{New entry}{\emph{A flood of cheap output dilutes the market, and someone must sort it} (Chapter~\ref{ch:compete}), on what happens to markets flooded with AI output. Of its four tests, two are not met, one is partly met and one is untested.}
+\update{22 December 2026}{Structure}{The five questions became nine, in three rings: at the edge of the work, inside it and around it. The introduction is shorter, a new section explains how to read the atlas, and the chapters are numbered in the new order.}
+\update{22 December 2026}{Design}{New figures drawn from the data, the same in the PDF, on the site and in the README.}
+\update{21 December 2026}{Release}{First release: 95 entries and 231 tests, with the evidence as it stood in December 2026.}
+\end{updates}
+\clearpage
+% UPDATES-END
 
 \section*{Introduction}
 \addcontentsline{toc}{section}{Introduction}
@@ -574,7 +594,7 @@ In Austria a mobile operator refused a customer a contract worth €10 a month b
 \end{itemize}
 \testsdone
 
-\evidence People often prefer algorithms in the abstract. Over 60\% of participants in an experiment chose an algorithm over a human to make redistributive decisions, yet rated the decisions made by humans more favourably \citep{chugunova2024ruled}. In a US survey of 5,410 adults, 63\% said AI will never reach a point where they would trust it to make important decisions for them; 13\% said it will \citep{center2025u}. EU law now requires that decisions to suspend or end a platform worker's account be taken by a human being \citep{union2024directive}. Those affected object most. In surveys of 3,249 people in the US and UK, welfare claimants were less willing than non-claimants to let AI decide benefit claims, non-claimants overestimated claimants' acceptance, and telling people they could appeal to a human did not change their answers (pp.~4--5); against the entry, both groups traded some accuracy for faster decisions \citep{dong2025heterogeneous}. In a field experiment with over 1,500 online workers, being assigned work by an algorithm rather than a person did not change their views on AI in public decisions, while information about AI did \citep{margalit2026politics}.
+\evidence People often prefer algorithms in the abstract. Over 60\% of participants in an experiment chose an algorithm over a human to make redistributive decisions, yet rated the decisions made by humans more favourably \citep{chugunova2024ruled}. In a US survey of 5,410 adults, 63\% said AI will never reach a point where they would trust it to make important decisions for them; 13\% said it will \citep{center2025u}. EU law now requires that decisions to suspend or end a platform worker's account be taken by a human being \citep{union2024directive}. Those affected object most. In surveys of 3,249 people in the US and UK, welfare claimants were less willing than non-claimants to let AI decide benefit claims, non-claimants overestimated claimants' acceptance, and telling people they could appeal to a human did not change their answers (pp.~4--5); against the entry, both groups traded some accuracy for faster decisions \citep{dong2025heterogeneous}. In a field experiment with over 1,500 online workers, being assigned work by an algorithm rather than a person did not change their views on AI in public decisions, while information about AI did \citep{margalit2026politics}. A case from research funding points the same way. When a UK research network rejected more than half of its 179 grant proposals by AI triage before any person read them, applicants protested that the process had not been explained in advance, and within days the network suspended all award decisions and had people review every proposal again \citep{offord2026after}.
 
 So legitimacy is domain-specific. The first criterion is not met where rights are at stake, but on proxies only: surveys, hypothetical choices and a 2020 grading algorithm that was not AI. No field study compares how people affected by AI decisions rate and appeal them. The second has not been studied. Appeals also measure the decider's side: how often they overturn automated public decisions.
 
@@ -1143,6 +1163,8 @@ Output must be checked, and a check is only as good as what it rests on. Where c
 Where the right answer can be checked by machine, the chain can end without people. In November 2026 Levent Alp\"oge, a mathematician at Anthropic, released a Lean proof, found with Claude, of the Riemann hypothesis and of its generalisation to Dirichlet $L$-functions. A day later the Lean FRO and the Mathlib Initiative certified the proof of the Riemann hypothesis, stated as in Mathlib, without refereeing; within a week independent checkers confirmed all five theorems, including the generalisation \citep{alpoge2026remark,fro2026lean,sutherland2026verification,rubinstein2026alpoge}. Five days after the release Luke Sernau, with colleagues at Anthropic and Claude, rewrote the 17-million-line proof in about 76,000 lines \citep{sernau2026short,rubinstein2026alpoge}. Within a week a written proof of about 700 pages, drafted with AI assistance and not yet refereed, appeared as a preprint that does not rely on the Lean code \citep{liu2026complete}, and a shorter exposition outlines the core \citep{banks2026alpoge}.
 
 The proof is machine-certified, not yet accepted in the usual sense: no mathematician had yet read it through \citep{sernau2026short}, and, as one expert put it, ``a claimed proof is not yet an accepted proof'' \citep{centre2026experts}. The human check moved to whether the formal statement is the right one and to understanding why the theorem is true \citep{fukui2026referee}.
+
+Where the right answer is a judgement, the anchor is a person. In 2026 CRANE, a UK network for cybersecurity research backed by the national research funding agency, had several AI models score all 179 grant proposals it received. The top 78 went to human reviewers, and 14 were recommended for funding. One of its two main AI methods took about 30 hours of computing and cost about \$50, and CRANE defended the triage because the models agreed on a proposal's quality ``far more than chance would allow''. After a backlash it suspended its decisions and had people review every proposal. Only five of the original 14 survived. Ten of the proposals finally recommended, two-thirds of them, had been discarded by the AI triage, and nine teams lost their recommendation \citep{offord2026after}. The models' agreement with each other was not an anchor. Nor does the re-review show that the AI was wrong: as one researcher noted, another panel of people might also have chosen differently \citep{offord2026after}.
 
 \tests
 \begin{itemize}
