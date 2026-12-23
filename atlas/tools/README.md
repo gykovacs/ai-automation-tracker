@@ -19,12 +19,15 @@
   `build.py` prints it in the PDF after the contents and `site_data.py` puts it on the site's home page; run alone,
   after `site_data.py`, it writes the newest three into the root README. `updates.py --since REF` lists the tests
   whose status changed since a git commit or tag, ready to paste into `src/updates.yaml`.
+- `signals.py`: checks the news filed in `../signals/*.yaml` (chapters, entries and test ids must exist; see
+  `signals/README.md`) and writes `site/signals.json` for the site's Signals view. Run it after `site_data.py`.
+  Signals never change a test's status.
 - `site_data.py`: writes `site/atlas.json` and copies the PDF to `site/pdf/`.
 - `to_markdown.py`: writes the GitHub Markdown version (README, one file per chapter, TESTS.md) into a given folder.
 - `biblinks.py`: gives every entry of `references.bib` a clickable link.
 
 Order, from `atlas/`: `build.py`, `figures.py`, `bibsync.py`, `pdflatex atlas`, `chapterbib.py`, `pdflatex atlas` twice, then
-`site_data.py`, `to_markdown.py --read`, `readme_assets.py` and `updates.py`.
+`site_data.py`, `to_markdown.py --read`, `readme_assets.py`, `updates.py` and `signals.py`.
 
 ## Test statuses
 

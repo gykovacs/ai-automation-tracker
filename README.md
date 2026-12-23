@@ -29,11 +29,11 @@ meant to change as the evidence does.
 <!-- updates:start (written by atlas/tools/updates.py from atlas/src/updates.yaml) -->
 ### Latest updates
 
+- **23 December 2026** · Structure. The site gains Signals: news about AI and work, read and filed under the nine questions, and where it fits under an entry or a test, marked as pointing to a limit giving way or holding. Signals never change a test’s status, and the PDF leaves them out.
+- **23 December 2026** · New source. Clark and Brennan’s account of communication (1991), in which people minimise the effort of both sides together, explains in *Cheap output stops signalling quality* (Chapter 8) why cheap writing moves the cost to readers, and a 2025 survey of US desk workers puts a first number on it: about two hours lost to each piece of AI-generated “workslop” received. No test changes status.
 - **23 December 2026** · New evidence. A UK research network that had AI triage its grant proposals had people review them again after a backlash, and two-thirds of the proposals it finally recommended were ones the AI had discarded. It is a new example in *Verification needs an independent anchor* (Chapter 8) and new research in *A decision about a person’s rights needs a person* (Chapter 3). No test changes status.
-- **22 December 2026** · New entry. *A flood of cheap output dilutes the market, and someone must sort it* (Chapter 14), on what happens to markets flooded with AI output. Of its four tests, two are not met, one is partly met and one is untested.
-- **22 December 2026** · Structure. The five questions became nine, in three rings: at the edge of the work, inside it and around it. The introduction is shorter, a new section explains how to read the atlas, and the chapters are numbered in the new order.
 
-All 5 updates are listed [on the site](https://gykovacs.github.io/ai-automation-tracker/) and at the front of the [PDF](site/pdf/someone-has-to-check.pdf).
+All 7 updates are listed [on the site](https://gykovacs.github.io/ai-automation-tracker/) and at the front of the [PDF](site/pdf/someone-has-to-check.pdf).
 <!-- updates:end -->
 
 ## Contents
@@ -331,6 +331,7 @@ atlas/src/            chapters, parts, introduction and outline.yaml, which puts
 atlas/tools/          build.py turns the sources into LaTeX and the PDF; site_data.py into the website's data
 read/                 the atlas as GitHub Markdown, one file per chapter, generated (start at Contents above)
 site/                 the AI Automation Tracker: one self-contained page, no libraries; anonymous visit counts
+signals/              news filed against the questions and entries; never changes a status
 literature/           the record of every work consulted: references.json, the catalogue and the bibliography
 ```
 
@@ -346,6 +347,7 @@ python3 tools/site_data.py             # → site/atlas.json and site/pdf/
 python3 tools/to_markdown.py --read    # → read/ and the Contents of this README
 python3 tools/readme_assets.py         # the images in this README, from the PDF's figures
 python3 tools/updates.py               # the latest updates in this README, from src/updates.yaml
+python3 tools/signals.py               # news filed against the atlas (../signals/) → site/signals.json
 ```
 
 ## About

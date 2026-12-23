@@ -22,7 +22,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ATLAS = os.path.dirname(HERE)
 ROOT = os.path.dirname(ATLAS)
 SRC = os.path.join(ATLAS, 'src', 'updates.yaml')
-KINDS = ('Status change', 'New entry', 'New evidence', 'Structure', 'Design', 'Release')
+KINDS = ('Status change', 'New entry', 'New evidence', 'New source', 'Structure', 'Design', 'Release')
 README_N = 3
 
 

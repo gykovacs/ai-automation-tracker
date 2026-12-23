@@ -3,10 +3,25 @@
 # newest into the README. The newest date is the date of the draft.
 #
 # date:  YYYY-MM-DD
-# kind:  one of: Status change, New entry, New evidence, Structure, Design, Release
+# kind:  one of: Status change, New entry, New evidence, New source, Structure, Design, Release
 # text:  one or two sentences of Markdown; [[entry-id]] names an entry with its chapter.
 #
 # To find status changes since a commit or tag: python3 tools/updates.py --since <ref>
+
+- date: 2026-12-23
+  kind: Structure
+  text: >-
+    The site gains Signals: news about AI and work, read and filed under the nine questions, and
+    where it fits under an entry or a test, marked as pointing to a limit giving way or holding.
+    Signals never change a test's status, and the PDF leaves them out.
+
+- date: 2026-12-23
+  kind: New source
+  text: >-
+    Clark and Brennan's account of communication (1991), in which people minimise the effort of
+    both sides together, explains in [[cheap-output-stops-signalling-quality]] why cheap writing
+    moves the cost to readers, and a 2025 survey of US desk workers puts a first number on it:
+    about two hours lost to each piece of AI-generated “workslop” received. No test changes status.
 
 - date: 2026-12-23
   kind: New evidence

@@ -334,7 +334,20 @@ Reviews are written with the same tools: between 6.5% and 16.9% of peer-review t
 - **8.6b** · untested · checked 2026-12 — After LLM adoption, hiring markets show no fall in how often top-ability workers are hired.
 - **8.6c** · untested · checked 2026-12 — † Provenance or AI-detection tools reliably separate effortful from generated work at scale, so that effort can again serve as a signal.
 
-**Research so far.** For the freelance platform in the example, a structural model estimates that if written applications stop signalling ability, workers in the top fifth are hired 19% less often and those in the bottom fifth 14% more often ([Galdin and Silbert, 2025](https://arxiv.org/abs/2511.08785)).
+**Research so far.** Why the cost lands on the receiver follows from an older account of communication.
+Clark and Brennan treat it as a joint activity in which people try to minimise the work both sides do, from the start of each message to its being understood, not only their own.
+Of the costs they list, formulating and producing a message fall on the sender, and receiving and understanding it on the addressee.
+Where the addressee cannot ask back at once, as in email and letters, repairs by others are very costly, so senders revise before sending, and a fault is less excusable because the sender had the chance to revise; with a group of readers, the costs of reading, of faults and of repairs all rise (pp. 135–136, 142–147) ([Clark and Brennan, 1991](https://doi.org/10.1037/10096-006)).
+A language model cuts the sender’s cost of formulating and producing to almost nothing and leaves the reader’s cost where it was, so the sender’s effort no longer rises with what a message asks of its readers.
+The chapter, from 1991, concerns two-way personal media and leaves books and other one-way media aside (p. 141); applying it to AI-written work is the atlas’s reading, not the authors’.
+
+How large the shifted cost is has been measured so far only by asking the receivers.
+In an online survey of 1,150 full-time US desk workers in September 2025 by BetterUp and the Stanford Social Media Lab, 40% said they had received “workslop” in the past month: AI-generated work that looks good but lacks the substance to move a task forward.
+They put it at about 15% of the work they receive and spent on average 1 hour 56 minutes dealing with each instance, which the researchers value at \$186 per employee a month from self-reported salaries.
+About half saw the sender as less creative, capable and reliable afterwards, and about a third were less willing to work with them ([Liu, 2025](https://www.cnbc.com/make-it/2025/09/23/ai-generated-workslop-is-destroying-productivity-and-teams-researchers-say.html); [BetterUp, 2025](https://www.betterup.com/workslop)).
+The figures are self-reported, the survey’s method has not been published in detail, and they leave out the time the tools saved those who sent the work.
+
+For the freelance platform in the example, a structural model estimates that if written applications stop signalling ability, workers in the top fifth are hired 19% less often and those in the bottom fifth 14% more often ([Galdin and Silbert, 2025](https://arxiv.org/abs/2511.08785)).
 Theory predicts pooling once cheap artefacts look as good as costly ones.
 In simulation, the high-quality seller’s premium collapsed from 0.20 of the problem’s value to zero, and participation by high types fell from 88% to 68% ([Bauer, 2026](https://arxiv.org/abs/2607.26327)).
 
@@ -347,11 +360,14 @@ The nearest observed evidence comes from nearly 10,000 firms: AI-written edits c
 That measures the average quality and number of hires, not how often top-ability workers are hired, so the test is untested.
 Liability, reputation and close reading remain the substitutes, and all take people’s time or an answerable party.
 
-<details><summary>References (5)</summary>
+<details><summary>References (8)</summary>
 
 - Stenberg. The end of the curl bug-bounty. https://daniel.haxx.se/blog/2026/01/26/the-end-of-the-curl-bug-bounty/, 2026. https://daniel.haxx.se/blog/2026/01/26/the-end-of-the-curl-bug-bounty/
 - Anais Galdin and Jesse Silbert. Making Talk Cheap: Generative AI and Labor Market Signaling. arXiv:2511.08785, 2025. URL https://arxiv.org/abs/2511.08785. https://arxiv.org/abs/2511.08785
 - Weixin Liang et al. Monitoring AI-Modified Content at Scale: A Case Study on the Impact of ChatGPT on AI Conference Peer Reviews. arXiv:2403.07183, 2024. URL https://arxiv.org/abs/2403.07183. https://arxiv.org/abs/2403.07183
+- Herbert H. Clark and Susan E. Brennan. Grounding in communication. In Lauren B. Resnick, John M. Levine, and Stephanie D. Teasley, editors, Perspectives on Socially Shared Cognition, pages 127–149. American Psychological Association, Washington, DC, 1991. doi:10.1037/10096-006. https://doi.org/10.1037/10096-006
+- Jennifer Liu. AI-generated 'workslop' is here. It's killing teamwork and causing a multimillion dollar productivity problem, researchers say. CNBC Make It, 23 September 2025, 2025. URL https://www.cnbc.com/make-it/2025/09/23/ai-generated-workslop-is-destroying-productivity-and-teams-researchers-say.html. https://www.cnbc.com/make-it/2025/09/23/ai-generated-workslop-is-destroying-productivity-and-teams-researchers-say.html
+- BetterUp. Workslop: The Hidden Cost of AI-Generated Busywork. BetterUp Labs, 2025. URL https://www.betterup.com/workslop. https://www.betterup.com/workslop
 - Andreas Bauer. The Last Costly Signal: How Generative AI Collapses Competence Signaling and Why Liability Sustains Markets for Expert Services. arXiv:2607.26327, 2026. URL https://arxiv.org/abs/2607.26327. https://arxiv.org/abs/2607.26327
 - Ramani and Zhang. Adversarial Hiring. https://drive.google.com/file/d/1\_u30ecKI2NnLjyE7fbSLbcpKF-njASfb/view, 2026. URL https://drive.google.com/file/d/1\_u30ecKI2NnLjyE7fbSLbcpKF-njASfb/view. https://drive.google.com/file/d/1_u30ecKI2NnLjyE7fbSLbcpKF-njASfb/view
 

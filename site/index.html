@@ -78,6 +78,37 @@ nav.main a[aria-current]{color:var(--ink);background:var(--paper2);font-weight:6
 .upd .uk::after{content:"."}
 .upd .btn{grid-column:2;justify-self:start;margin-top:6px}
 @media (max-width:720px){.upd{grid-template-columns:1fr}.upd ol,.upd .btn{grid-column:1}.upd li{grid-template-columns:1fr;gap:2px}}
+.sigp{display:grid;grid-template-columns:minmax(150px,1fr) 3fr;gap:8px 40px;border-top:1px solid var(--line);padding:28px 0 8px;margin-top:8px}
+.sigp h2{margin:4px 0 0;font-size:clamp(22px,2.2vw,28px)}
+.sigp .soft{font-size:14px;margin:10px 0 12px;max-width:30ch}
+.soft{color:var(--soft)}
+.skey{display:flex;flex-direction:column;gap:6px}
+.sglist{display:flex;flex-direction:column;min-width:0}
+.sqr{display:grid;grid-template-columns:minmax(0,15em) 120px 2.2em minmax(0,1fr);gap:14px;align-items:center;padding:9px 0;border-bottom:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:14.5px}
+.sqr:hover .sqn{text-decoration:underline}
+.sqr.none{color:var(--soft)}
+.sqn{font-weight:600}
+.sqb{display:flex;height:10px;background:var(--paper2);border-radius:2px;overflow:hidden;gap:2px}
+.sqb .gw{background:var(--ink)}
+.sqb .ho{background:var(--faint);opacity:.55}
+.sqc{font-variant-numeric:tabular-nums;text-align:right;font-weight:600}
+.sql{color:var(--soft);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sigp .btn{margin-top:14px}
+.sdir{display:inline-flex;align-items:center;gap:7px;font-size:13px;font-weight:600;color:var(--ink)}
+.sdir i{width:10px;height:10px;border-radius:2px;display:inline-block}
+.sdir.giving-way i{background:var(--ink)}
+.sdir.holding i{background:var(--faint);opacity:.55}
+.sig{border:1px solid var(--line);border-radius:10px;padding:14px 18px;margin:10px 0;background:var(--paper)}
+.sig .sm{font-size:13px;color:var(--soft)}
+.sig h3{margin:6px 0 4px;font-size:17px;line-height:1.35;font-family:var(--sans,inherit)}
+.sig h3 a{color:var(--ink)}
+.sig p{margin:4px 0;font-size:15px;line-height:1.5}
+.sig .sw{color:var(--soft)}
+.sig .sf{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center;margin-top:8px;font-size:13px}
+.sig .sfl{color:var(--soft)}
+.ss.vendor{font-weight:600;color:var(--ink)}
+.sstrip{margin:4px 0 14px}
+@media (max-width:720px){.sigp{grid-template-columns:1fr}.sigp .btn{grid-column:1!important}.sqr{grid-template-columns:1fr 80px 2em}.sql{grid-column:1/-1}}
 .help small{display:block;color:var(--soft);margin-top:14px;font-size:13.5px}
 @media (max-width:760px){.help{grid-template-columns:1fr}}
 a.fix{font-size:14px;color:var(--soft);margin-top:10px;display:inline-block}
@@ -313,7 +344,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-betw
 </defs></svg>
 <header class="top"><div class="wrap">
 <a class="brand" href="#home" aria-label="AI Automation Tracker, home"><svg width="26" height="28" viewBox="-13 -14 26 28" aria-hidden="true"><path d="M0-13 11.3-6.5V6.5L0 13-11.3 6.5V-6.5Z" fill="var(--nm)"/><path d="M0-13 11.3-6.5V6.5L0 13Z" fill="var(--met)"/><path d="M0-6 5.2-3V3L0 6-5.2 3V-3Z" fill="var(--paper)"/></svg><span class="bn" id="sitename">AI Automation Tracker</span></a>
-<nav class="main" aria-label="Main"><a href="#home" id="n-home">Home</a><a href="#map" id="n-map">Map</a><a href="#list" id="n-list">Entries</a><a href="#tests" id="n-tests">Tests</a><a href="#introduction" id="n-read">Read</a></nav>
+<nav class="main" aria-label="Main"><a href="#home" id="n-home">Home</a><a href="#map" id="n-map">Map</a><a href="#list" id="n-list">Entries</a><a href="#tests" id="n-tests">Tests</a><a href="#signals" id="n-signals">Signals</a><a href="#introduction" id="n-read">Read</a></nav>
 <button id="theme" type="button" aria-label="Colour theme: automatic"></button>
 </div></header>
 <div class="ann" id="ann" hidden><div class="wrap"><span>This tracker is meant to be improved. Know a study that settles a test, or think a status is wrong?</span> <a href="#help">Help improve it →</a><button type="button" id="annx" aria-label="Hide this notice">×</button></div></div>
@@ -328,7 +359,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-betw
   document.getElementById('annx').addEventListener('click', () => { ann.hidden = true; try { localStorage.setItem(k, '1'); } catch (e) {} }); }
 const app = document.getElementById('app');
 const $ = id => document.getElementById(id);
-let D = null, A = [], VIEW = '', EXPORT = null, CLEAN = [];
+let D = null, A = [], VIEW = '', EXPORT = null, CLEAN = [], S = null;
 const esc = s => String(s).replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c]));
 const plain = h => { const d = document.createElement('div'); d.innerHTML = h; return d.textContent; };
 const P = a => (a || []).map(p => /^<(ul|ol|table)/.test(p) ? `<div class="p">${p}</div>` : `<p>${p}</p>`).join('');
@@ -666,6 +697,75 @@ function updates() {
     <ol>${U.map(li).join('')}</ol>${U.length > N ? `<button class="btn" type="button" onclick="this.previousElementSibling.querySelectorAll('li.old').forEach(e => e.hidden = !e.hidden); this.textContent = this.textContent.startsWith('Show') ? 'Show fewer' : 'Show all ${U.length} updates'">Show all ${U.length} updates</button>` : ''}</section>`;
 }
 
+// ---------- signals (signals/*.yaml, built by atlas/tools/signals.py): news filed against the atlas.
+// A signal never changes a test's status; it shows where things are moving.
+const MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+const sdate = d => { const [y, m, dd] = d.split('-'); return `${+dd} ${MON[+m - 1]} ${y}`; };
+const SDIR = {'giving-way': 'Limit giving way', holding: 'Limit holding'};
+const SSRC = {primary: 'Primary source', news: 'News report', vendor: 'Vendor claim'};
+const sgroup = id => (S.groups || []).find(g => g.id === id);
+const sqLabel = id => { const g = sgroup(id); return g ? (/^[IVX]+$/.test(id) ? `${id}. ${g.title}` : g.title) : id; };
+const sdirTag = d => `<span class="sdir ${d}"><i aria-hidden="true"></i>${SDIR[d]}</span>`;
+function sigCard(s, withQ = true) {
+  const filed = [withQ ? `<a href="#signals/${s.question}">${esc(sqLabel(s.question))}</a>` : '',
+    s.chapters.map(c => `<a href="${c.href}">${c.n}. ${esc(c.title)}</a>`).join(' and '),
+    s.entry ? `<a href="${s.entry.href}"><em>${esc(s.entry.title)}</em></a>` : '', s.test ? `test ${esc(s.test)}` : ''].filter(Boolean).join(' <span aria-hidden="true">›</span> ');
+  return `<article class="sig"><div class="sm"><time>${sdate(s.date)}</time> · ${esc(s.outlet)} · <span class="ss ${s.source}">${SSRC[s.source]}</span> · ${esc(s.kind)} · ${esc(s.sector)}</div>
+    <h3><a href="${esc(s.url)}" rel="noopener" target="_blank">${esc(s.title)}</a></h3><p>${esc(s.summary)}</p><p class="sw">${esc(s.why)}</p>
+    <div class="sf">${sdirTag(s.direction)}${filed ? `<span class="sfl">Filed under ${filed}</span>` : ''}</div></article>`;
+}
+const recent = (days = 30) => { if (!S || !S.updated) return []; const t = Date.parse(S.updated) - days * 864e5; return S.signals.filter(s => Date.parse(s.date) >= t); };
+function sigPanel() {
+  if (!S || !S.signals.length) return '';
+  const R = recent(), max = Math.max(1, ...S.groups.map(g => R.filter(s => s.question === g.id).length));
+  const rows = S.groups.map(g => { const xs = R.filter(s => s.question === g.id), gw = xs.filter(s => s.direction === 'giving-way').length;
+    if (!xs.length && g.id === 'U') return '';
+    return `<a class="sqr${xs.length ? '' : ' none'}" href="#signals/${g.id}"><span class="sqn">${esc(sqLabel(g.id))}</span>
+      <span class="sqb" aria-hidden="true"><span style="width:${100 * gw / max}%" class="gw"></span><span style="width:${100 * (xs.length - gw) / max}%" class="ho"></span></span>
+      <span class="sqc">${xs.length || '–'}</span><span class="sql">${xs[0] ? esc(xs[0].title) : '<span class="soft">No signals in the last 30 days</span>'}</span></a>`; }).join('');
+  return `<section class="sigp" aria-labelledby="sgh"><div class="uhead"><div class="kick">Signals</div><h2 id="sgh">Where the news is moving</h2>
+    <p class="soft">News filed against the nine questions, last 30 days. Signals show direction; only research settles a test.</p>
+    <div class="skey">${sdirTag('giving-way')}${sdirTag('holding')}</div></div>
+    <div class="sglist">${rows}</div><a class="btn" href="#signals" style="grid-column:2;justify-self:start">All ${S.signals.length} signals</a></section>`;
+}
+function sigStrip(x) {
+  if (!S) return '';
+  const xs = S.signals.filter(s => s.entry && s.entry.href === x.href);
+  if (!xs.length) return '';
+  return `<div class="lab">Recent signals <span style="text-transform:none;letter-spacing:0;font-weight:400;color:var(--soft)">(news, not evidence: they do not change a status)</span></div>
+    <div class="sstrip">${xs.slice(0, 3).map(s => sigCard(s, false)).join('')}</div>`;
+}
+function signalsView(q0) {
+  if (!S || !S.signals.length) { app.innerHTML = '<div class="wrap"><section class="pg"><h1>Signals</h1><p class="intro">No signals yet.</p></section></div>'; return; }
+  const opts = (vals, lab) => `<option value="">${lab}</option>` + vals.map(([v, t]) => `<option value="${esc(v)}">${esc(t)}</option>`).join('');
+  const uniq = f => [...new Set(S.signals.map(f))].sort();
+  app.innerHTML = `<div class="wrap"><section class="pg">
+    <div class="kick">Signals</div><h1>Where the news is moving</h1>
+    <p class="intro">News about AI and work, filed against the atlas: each signal sits under one of the nine questions, then a chapter, and where it fits an entry or a test. A signal shows direction, whether a limit looks to be giving way or holding. It never changes a test's status: only published research, read in full, does that. Every item was read before it was filed, and vendor claims are marked.</p>
+    <div class="filters">
+      <input id="sgq" type="search" placeholder="Search headlines and summaries" aria-label="Search the signals">
+      <select id="sgg" aria-label="Question">${opts(S.groups.map(g => [g.id, sqLabel(g.id)]), 'Every question')}</select>
+      <select id="sgd" aria-label="Direction">${opts(Object.entries(SDIR), 'Either direction')}</select>
+      <select id="sgk" aria-label="Kind">${opts(uniq(s => s.kind).map(k => [k, cap1(k)]), 'Any kind')}</select>
+      <select id="sgs" aria-label="Sector">${opts(uniq(s => s.sector).map(k => [k, cap1(k)]), 'Any sector')}</select>
+      <select id="sgr" aria-label="Source">${opts(Object.entries(SSRC), 'Any source')}</select>
+      <output id="sgc" aria-live="polite"></output>
+    </div><div id="sgl"></div></section></div>`;
+  $('sgg').value = q0;
+  const draw = () => {
+    const w = $('sgq').value.trim().toLowerCase(), g = $('sgg').value, d = $('sgd').value, k = $('sgk').value, se = $('sgs').value, r = $('sgr').value;
+    const xs = S.signals.filter(s => (!g || s.question === g) && (!d || s.direction === d) && (!k || s.kind === k) && (!se || s.sector === se) && (!r || s.source === r)
+      && (!w || (s.title + ' ' + s.summary + ' ' + s.outlet).toLowerCase().includes(w)));
+    $('sgl').innerHTML = S.groups.map(gr => { const ys = xs.filter(s => s.question === gr.id); if (!ys.length) return '';
+      const gw = ys.filter(s => s.direction === 'giving-way').length;
+      return `<div class="grp"><h2>${esc(sqLabel(gr.id))}<small>${ys.length} · ${gw} giving way, ${ys.length - gw} holding</small></h2>${ys.map(s => sigCard(s, false)).join('')}</div>`; }).join('') || '<p>No signal matches.</p>';
+    $('sgc').textContent = `${xs.length} of ${S.signals.length} signals`;
+    const h = g ? '#signals/' + g : '#signals'; if (location.hash !== h) history.replaceState(null, '', h);
+  };
+  ['sgg', 'sgd', 'sgk', 'sgs', 'sgr'].forEach(id => $(id).addEventListener('change', draw)); $('sgq').addEventListener('input', draw); draw();
+  EXPORT = () => S.signals.map(s => ({Date: s.date, Headline: s.title, Outlet: s.outlet, Question: sqLabel(s.question), Entry: s.entry ? s.entry.title : '', Test: s.test || '', Direction: SDIR[s.direction], Source: SSRC[s.source], URL: s.url}));
+}
+
 // ---------- home
 function homeView() {
   const ch = D.chapters.filter(c => c.kind === 'chapter'), all = A.flatMap(x => x.st), n = count(all), nt = all.length;
@@ -696,7 +796,7 @@ function homeView() {
       <div class="facts"><span><b>${A.length}</b> entries</span><span><b>${ch.length}</b> chapters</span><span><b>${Object.keys(D.refs).length}</b> works cited</span></div>
     </div>
   </section>
-  ${updates()}</div>
+  ${updates()}${sigPanel()}</div>
   <section class="mapsec" aria-labelledby="mh"><div class="wrap wide">
     <div class="head"><div><div class="kick">The map</div><h2 id="mh">Every reason, and where it stands</h2>
       <p>The nine questions any work must answer are islands, chapters are clusters, and each hexagon is one reason, striped by the status of its tests. Point at one to see it; select it to read it.</p></div>
@@ -765,6 +865,7 @@ function chapterView(c) {
       ${a.example ? `<div class="ex"><div class="lab">Example</div><div class="txt">${P(a.example)}</div></div>` : ''}
       ${a.tests && a.tests.length ? `<div class="lab">${esc(plain(a.tests_head || 'Tests: what would show the limit giving way'))}${a.tests_qual ? ` <span style="text-transform:none;letter-spacing:0;font-weight:400;color:var(--soft)">(${a.tests_qual})</span>` : ''}</div>
         <ul class="tests">${a.tests.map((t, k) => { const s = x.st[k].s; return `<li style="--c:var(--${SCL[s]})"><span class="id">${tid(c, j, k)}</span><span>${chip(s)}${ev(daggerT(t))}</span></li>`; }).join('')}</ul>${a.tests_note ? `<div class="tnote">${P(a.tests_note)}</div>` : ''}` : ''}
+      ${sigStrip(x)}
       ${a.evidence ? `<div class="lab">Research so far</div><div class="txt">${P(a.evidence)}</div>` : ''}
       ${refList(a.refs)}
       ${D.repo || D.email ? `<a class="fix" href="${D.repo ? `${esc(D.repo)}/issues/new?title=${encodeURIComponent('Entry: ' + x.t)}` : `mailto:${esc(D.email)}?subject=${encodeURIComponent('Entry: ' + x.t)}`}">Suggest a correction or a source for this entry</a>` : ''}
@@ -874,18 +975,19 @@ function route() {
   let h = decodeURIComponent(location.hash.slice(1)) || 'home';
   if (h === 'grid' || h === 'network') { history.replaceState(null, '', '#map'); h = 'map'; }
   const [slug, sub] = h.split('/'), c = D.chapters.find(x => x.slug === slug);
-  const key = c ? 'ch:' + slug : (['map', 'list', 'tests'].includes(h) ? h : 'home');
+  const key = c ? 'ch:' + slug : slug === 'signals' ? 'signals:' + (sub || '') : (['map', 'list', 'tests'].includes(h) ? h : 'home');
   pop.style.display = 'none';
   if (key !== VIEW) {
     CLEAN.forEach(f => f()); CLEAN = []; EXPORT = null; VIEW = key;
     document.querySelectorAll('nav.main a').forEach(a => a.removeAttribute('aria-current'));
-    $({home: 'n-home', map: 'n-map', list: 'n-list', tests: 'n-tests'}[key] || 'n-read').setAttribute('aria-current', 'page');
-    if (c) chapterView(c); else ({home: homeView, map: mapView, list: listView, tests: testsView}[key])();
-    document.title = c ? `${chName(c)} · ${D.site}` : key === 'home' ? `${D.site}: ${D.title}` : `${{map: 'Map', list: 'Entries', tests: 'Tests'}[key]} · ${D.site}`;
+    const sg = key.startsWith('signals:');
+    $(sg ? 'n-signals' : {home: 'n-home', map: 'n-map', list: 'n-list', tests: 'n-tests'}[key] || 'n-read').setAttribute('aria-current', 'page');
+    if (c) chapterView(c); else if (sg) signalsView(sub || ''); else ({home: homeView, map: mapView, list: listView, tests: testsView}[key])();
+    document.title = c ? `${chName(c)} · ${D.site}` : sg ? `Signals · ${D.site}` : key === 'home' ? `${D.site}: ${D.title}` : `${{map: 'Map', list: 'Entries', tests: 'Tests'}[key]} · ${D.site}`;
     const cur = document.querySelector('.side a.cur'); if (cur) { const sd = cur.closest('.side'); sd.scrollTop = cur.offsetTop - sd.clientHeight / 3; }
   }
   if (c) document.querySelectorAll('.side a.sub').forEach(a => a.classList.toggle('cur', a.getAttribute('href') === '#' + h));
-  const el = sub && document.getElementById(sub);
+  const el = sub && !h.startsWith('signals') && document.getElementById(sub);
   const hp = h === 'help' && document.getElementById('help');
   if (el) { el.scrollIntoView(); el.setAttribute('tabindex', '-1'); el.focus({preventScroll: true}); }
   else if (hp) hp.scrollIntoView();
@@ -895,9 +997,10 @@ function route() {
 }
 
 async function load() {
-  const r = await fetch('atlas.json');
+  const r = await fetch('atlas.json', {cache: 'no-cache'});   // revalidate, so an update shows at once
   if (!r.ok) throw new Error(r.status + ' ' + r.statusText);
   D = await r.json();
+  try { const rs = await fetch('signals.json', {cache: 'no-cache'}); if (rs.ok) S = await rs.json(); } catch (e) { S = null; }
   D.site = D.site || 'AI Automation Tracker';
   $('sitename').textContent = D.site;
   $('foot').textContent = `${D.author ? D.author + ' · ' : ''}${D.date ? 'Draft of ' + D.date + '. ' : ''}Evidence as it stood in December 2026.`;
