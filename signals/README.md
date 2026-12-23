@@ -29,4 +29,8 @@ story; file at the deepest level that truly fits; every collection also looks fo
 The question of each signal follows from its chapter. A signal with no chapter is **unfiled**: when several unfiled
 signals share a theme, the theme is a candidate for a new entry.
 
+`sources.yaml` lists the sources every collection checks besides web search, grouped by type, with the questions their
+items usually land under. Search barely indexes the last few days, so these carry each run; they never replace reading
+the item itself.
+
 `python3 atlas/tools/signals.py` checks every record against the atlas and writes `site/signals.json`.

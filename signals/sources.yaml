@@ -1,0 +1,65 @@
+# Sources every collection checks, besides web search. Each loaded for an automated reader on
+# 23 December 2026. A source's items are still read in full before they are filed; vendor
+# sources (a company writing about itself) give vendor claims. `questions` lists where its
+# items usually land: I-IX, C (consequences: jobs, pay and capability), or all.
+#
+# Left out because they refused automated readers on 23 December 2026: Reuters, AP News,
+# the FTC's press releases, the Council of the EU's press releases and Meta's AI blog.
+# Paywalled outlets (FT, Bloomberg, NYT, The Information) are not checked; their stories are
+# filed only from a readable report elsewhere.
+
+aggregators:
+  - {name: Techmeme (river and daily archive), url: "https://www.techmeme.com/river", questions: [all],
+     note: "Daily archive pages, techmeme.com/YYMMDD/p1, cover a day even when search has not indexed it."}
+
+ai_labs:            # vendor claims: label them so
+  - {name: Anthropic news, url: "https://www.anthropic.com/news", questions: [VI, VII, C], vendor: true}
+  - {name: OpenAI news, url: "https://openai.com/news/", questions: [VI, VII, C], vendor: true}
+  - {name: Google DeepMind blog, url: "https://deepmind.google/discover/blog/", questions: [VII, C], vendor: true}
+  - {name: Mistral AI news, url: "https://mistral.ai/news", questions: [VIII, C], vendor: true}
+
+evaluators_and_research:
+  - {name: METR, url: "https://metr.org/blog", questions: [V, VI, C]}
+  - {name: Epoch AI data insights, url: "https://epoch.ai/data-insights", questions: [VII, VIII, C]}
+  - {name: UK AI Security Institute, url: "https://www.aisi.gov.uk/blog", questions: [V, VI]}
+  - {name: Stanford HAI news, url: "https://hai.stanford.edu/news", questions: [all]}
+  - {name: Indeed Hiring Lab, url: "https://www.hiringlab.org/", questions: [C]}
+
+incidents:
+  - {name: AI Incident Database, url: "https://incidentdatabase.ai/", questions: [II, V, VI, IX]}
+  - {name: OECD AI Incidents Monitor, url: "https://oecd.ai/en/incidents", questions: [II, III, VI]}
+  - {name: AI Hallucination Cases (Charlotin), url: "https://www.damiencharlotin.com/hallucinations/", questions: [II, V],
+     note: "Court decisions on AI-fabricated citations."}
+  - {name: Retraction Watch, url: "https://retractionwatch.com/", questions: [V, VIII]}
+  - {name: CISA cybersecurity advisories, url: "https://www.cisa.gov/news-events/cybersecurity-advisories", questions: [VI, IX]}
+
+law_and_regulation:
+  - {name: EU digital strategy news (AI Office), url: "https://digital-strategy.ec.europa.eu/en/news", questions: [II, III]}
+  - {name: US Federal Register, AI documents, url: "https://www.federalregister.gov/documents/search?conditions%5Bterm%5D=artificial+intelligence", questions: [II, III]}
+  - {name: NIST artificial intelligence, url: "https://www.nist.gov/artificial-intelligence", questions: [V, VI]}
+  - {name: UK government news on AI, url: "https://www.gov.uk/search/news-and-communications?keywords=artificial+intelligence", questions: [II, III, VIII]}
+  - {name: Database of AI Litigation (GWU), url: "https://blogs.gwu.edu/law-eti/ai-litigation-database/", questions: [II, III, VIII]}
+  - {name: CourtListener, url: "https://www.courtlistener.com/", questions: [II, III],
+     note: "Its search pages time out for automated readers; open dockets named in news reports."}
+
+labour:
+  - {name: Challenger, Gray & Christmas job-cut reports, url: "https://www.challengergray.com/blog/", questions: [C],
+     note: "Monthly US job cuts with the reasons employers give, AI among them."}
+  - {name: Layoffs.fyi, url: "https://layoffs.fyi/", questions: [C]}
+
+costs_and_energy:
+  - {name: IEA news, url: "https://www.iea.org/news", questions: [VII]}
+
+news:
+  - {name: The Register, url: "https://www.theregister.com/", questions: [VI, VII, IX]}
+  - {name: TechCrunch AI, url: "https://techcrunch.com/category/artificial-intelligence/", questions: [all]}
+  - {name: Ars Technica AI, url: "https://arstechnica.com/ai/", questions: [all]}
+  - {name: The Decoder, url: "https://the-decoder.com/", questions: [VII, C]}
+  - {name: Rest of World, url: "https://restofworld.org/", questions: [III, VIII, C],
+     note: "Outside the US and Europe, which the other sources under-cover."}
+  - {name: 404 Media, url: "https://www.404media.co/", questions: [II, VIII], note: "Some articles are for subscribers only."}
+
+commentary:          # file only for new facts they report, not for opinion
+  - {name: Simon Willison's weblog, url: "https://simonwillison.net/", questions: [V, VI, C]}
+  - {name: One Useful Thing (Ethan Mollick), url: "https://www.oneusefulthing.org/", questions: [C]}
+  - {name: Understanding AI (Timothy B. Lee), url: "https://www.understandingai.org/", questions: [C, VII]}
