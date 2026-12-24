@@ -27,7 +27,7 @@ OUT = os.path.join('..', 'site', 'atlas.json')
 PDF_DIR = os.path.join('..', 'site', 'pdf')
 # The downloadable PDF: (source PDF in atlas/, name served on the site, label, one line on what it holds).
 DOWNLOADS = [
-    ('atlas.pdf', 'someone-has-to-check.pdf', 'The atlas', 'All the entries along the nine questions any work must answer, each limit with its example, tests and the research so far.'),
+    ('atlas.pdf', 'someone-has-to-check.pdf', 'The atlas', 'All the entries along the six questions any work must answer, each limit with its example, tests and the research so far.'),
 ]
 WEIGHTS = ['Load-bearing', 'Real but bounded', 'Delaying or warning']
 APART = 'Counted apart'

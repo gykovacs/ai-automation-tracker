@@ -11,7 +11,14 @@
 - date: 2026-12-24
   kind: Structure
   text: >-
-    A second way to read the atlas: Figure 3 of the PDF and the site's Grid place every entry by
+    The atlas is now built on the six questions: its parts are Why?, What?, How?, Done?, Who? and
+    Worth it?, the grid is its main view, and the map is retired. Chapters are renumbered, so test
+    ids and chapter links have changed; entries and their tests are unchanged.
+
+- date: 2026-12-24
+  kind: Structure
+  text: >-
+    A second way to read the atlas: Figures 1 and 2 of the PDF and the site's Grid place every entry by
     six questions (why, what, how, done, who, worth it) and six levels, from the task itself to
     society, and mark whether each need should grow as AI does more, stay fixed, or fall as AI
     gets better.

@@ -1,6 +1,6 @@
-# 13. Demand is finite
+# 15. Demand is finite
 
-*Part VII. Does it add up?*
+*Part VI. Worth it?*
 
 Even where AI is cheap, cheaper output is worth only as much as people use.
 AI can multiply output, but people’s time and wants set how much of it is used.
@@ -29,8 +29,8 @@ The study cannot tell which apps were made with AI, nor whether the extra apps w
 
 **Tests: what would show the limit giving way**
 
-- **13.1a** · untested · checked 2026-12 — † AI agents that choose for people among new options (products, services, tools) reach satisfaction measured after use at or above people’s own choices, while the people spend at least 80% less time choosing. This should hold in categories new to the user.
-- **13.1b** · untested · checked 2026-12 — Uptake of AI-generated variety, measured as the share of new options that are tried and kept, grows in proportion to supply rather than flattening.
+- **15.1a** · untested · checked 2026-12 — † AI agents that choose for people among new options (products, services, tools) reach satisfaction measured after use at or above people’s own choices, while the people spend at least 80% less time choosing. This should hold in categories new to the user.
+- **15.1b** · untested · checked 2026-12 — Uptake of AI-generated variety, measured as the share of new options that are tried and kept, grows in proportion to supply rather than flattening.
 
 **Research so far.** The constraint is the person’s attention and the articulation of preferences.
 In a 2026 model of agentic commerce, consumers have a finite attention budget.
@@ -74,8 +74,8 @@ The US translation industry’s revenue grew from \$33.5 billion in 2012 to \$37
 
 **Tests: what would show the limit giving way**
 
-- **13.2a** · untested · checked 2026-12 — Measured price elasticities of demand for AI-exposed services at or below the elasticity of substitution between AI and labour, together with falling human employment in those services, would show that the demand route does not hold: cheaper output would then not raise demand for human work enough to offset the substitution.
-- **13.2b** · partly met · checked 2026-12 — Employment falling where AI does the whole job, even as output rises, would also show that the demand route does not hold. *Evidence:* The substitution half holds: substitutable freelance skills fell 20–50% against trend ([Teutloff et al., 2025](https://doi.org/10.1016/j.jebo.2024.106845)), young workers in exposed jobs are 19% below peers ([Brynjolfsson et al., 2025](https://digitaleconomy.stanford.edu/publications/canaries-in-the-coal-mine)), and across twelve historical episodes automation lowered incumbent employment where it replaced the whole job ([Mergen, 2026](https://www.gokhanmergen.com/pubs/cheaper-intelligence/cheaper-intelligence.pdf)); rising output is shown only for translation, where revenue rose from \$33.5bn to \$37bn as about 28,000 fewer jobs were created ([Llanos-Paredes and Frey, 2025](https://www.oxfordmartin.ox.ac.uk/publications/lost-in-translation-artificial-intelligence-and-the-demand-for-foreign-language-skills)).
+- **15.2a** · untested · checked 2026-12 — Measured price elasticities of demand for AI-exposed services at or below the elasticity of substitution between AI and labour, together with falling human employment in those services, would show that the demand route does not hold: cheaper output would then not raise demand for human work enough to offset the substitution.
+- **15.2b** · partly met · checked 2026-12 — Employment falling where AI does the whole job, even as output rises, would also show that the demand route does not hold. *Evidence:* The substitution half holds: substitutable freelance skills fell 20–50% against trend ([Teutloff et al., 2025](https://doi.org/10.1016/j.jebo.2024.106845)), young workers in exposed jobs are 19% below peers ([Brynjolfsson et al., 2025](https://digitaleconomy.stanford.edu/publications/canaries-in-the-coal-mine)), and across twelve historical episodes automation lowered incumbent employment where it replaced the whole job ([Mergen, 2026](https://www.gokhanmergen.com/pubs/cheaper-intelligence/cheaper-intelligence.pdf)); rising output is shown only for translation, where revenue rose from \$33.5bn to \$37bn as about 28,000 fewer jobs were created ([Llanos-Paredes and Frey, 2025](https://www.oxfordmartin.ox.ac.uk/publications/lost-in-translation-artificial-intelligence-and-the-demand-for-foreign-language-skills)).
 
 **Research so far.** Early field evidence fits the substitution branch.
 On a large freelancing platform, demand for substitutable skills such as writing and translation fell by 20–50% relative to trend after ChatGPT’s launch, while demand rose in complementary and unaffected clusters ([Teutloff et al., 2025](https://doi.org/10.1016/j.jebo.2024.106845)).
@@ -132,4 +132,4 @@ No elasticity of demand has been measured for AI-exposed services.
 
 ---
 
-[← 12. AI is not free](12-ai-is-not-free.md) · [Contents](../README.md#contents) · [14. Competition pushes automation too far, too fast →](14-competition-pushes-automation-too-far-too.md)
+[← 14. AI is not free](14-ai-is-not-free.md) · [Contents](../README.md#contents) · [16. Competition pushes automation too far, too fast →](16-competition-pushes-automation-too-far-too.md)

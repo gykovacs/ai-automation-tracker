@@ -42,6 +42,9 @@
 \definecolor{trgrows}{HTML}{0E3D7E}
 \definecolor{trfixed}{HTML}{257DE0}
 \definecolor{trfalls}{HTML}{84B9F3}
+\definecolor{trgtext}{HTML}{FFFFFF}
+\definecolor{trftext}{HTML}{FFFFFF}
+\definecolor{trltext}{HTML}{0E3D7E}
 \colorlet{dotc}{white}
 \color{ink}
 \setlist{itemsep=2pt,topsep=4pt}
@@ -119,26 +122,25 @@
   \noindent\statuslegend\par\vspace{12pt}}
 \newcommand{\atlas@overview}{\clearpage
   \thispagestyle{plain}\noindent\kicker{Figure 1\quad The atlas at a glance}\par\vspace{4pt}
-  {\noindent\fontsize{22}{26}\selectfont Every reason, and where it stands\par}\vspace{8pt}
-  \atlas@standfirst{Each band is a ring of questions, each heading a part, each cluster a chapter, each hexagon an entry. A hexagon is split
-  into one stripe per test, coloured by its status as of December 2026; smaller hexagons carry less weight in
-  the argument, and \dag\ marks an entry that rests partly on present capability.}
-  \noindent\adjustbox{max width=\textwidth, max totalheight=.8\textheight}{\fig{atlasmap}}\par
+  {\noindent\fontsize{22}{26}\selectfont What each need asks, and where it binds\par}\vspace{8pt}
+  {\noindent\begin{minipage}{\textwidth}\sffamily\small\color{soft}Each row is one of the six questions and a part of
+  the atlas, each column the level at which a need binds, from the task itself to society, and each hexagon one of the
+  \fig{axes@needs} needs. Its shade says whether the need should grow as AI does more, stay fixed, or fall as AI gets
+  better; a dark outline marks an entry that carries weight in the argument. Empty cells are explained in How to read
+  the atlas; the hypotheses, consequences and bets sit outside the grid.\end{minipage}\par}\vspace{14pt}
+  \noindent\adjustbox{max width=\textwidth, max totalheight=.76\textheight}{\fig{axesgrid}}\par
   \clearpage
-  \thispagestyle{plain}\noindent\kicker{Figure 2\quad The tests at a glance}\par\vspace{4pt}
+  \thispagestyle{plain}\noindent\kicker{Figure 2\quad The evidence at a glance}\par\vspace{4pt}
+  {\noindent\fontsize{22}{26}\selectfont Every need, and where its tests stand\par}\vspace{8pt}
+  \atlas@standfirst{The same grid, each hexagon in the same place. Here it is split into one stripe per test, coloured by
+  its status as of December 2026; \dag\ marks an entry that rests partly on present capability.}
+  \noindent\adjustbox{max width=\textwidth, max totalheight=.74\textheight}{\fig{axesstatus}}\par
+  \clearpage
+  \thispagestyle{plain}\noindent\kicker{Figure 3\quad The tests at a glance}\par\vspace{4pt}
   {\noindent\fontsize{22}{26}\selectfont Where the \tally{all} tests stand\par}\vspace{8pt}
   \atlas@standfirst{One square per test, a row per chapter, sorted by status. A square with a dot is a
   threshold of present capability (\dag): a better model could meet it on its own.}
-  \noindent\adjustbox{max width=\textwidth, max totalheight=.74\textheight}{\fig{testledger}}\par
-  \clearpage
-  \thispagestyle{plain}\noindent\kicker{Figure 3\quad Six questions, six levels}\par\vspace{4pt}
-  {\noindent\fontsize{22}{26}\selectfont What each need asks, and where it binds\par}\vspace{8pt}
-  {\noindent\begin{minipage}{\textwidth}\sffamily\small\color{soft}Another way to read the same entries. Each row is a
-  question any work must answer, each column the level at which the need binds, from the task itself to society, and
-  each hexagon one of the \fig{axes@needs} needs. Its shade says whether the need should grow as AI does more, stay
-  fixed, or fall as AI gets better; a dark outline marks an entry that carries weight in the argument. Two cells are
-  empty on purpose (see How to read the atlas). The hypotheses, consequences and bets sit outside the grid.\end{minipage}\par}\vspace{14pt}
-  \noindent\adjustbox{max width=\textwidth, max totalheight=.76\textheight}{\fig{axesgrid}}\par}
+  \noindent\adjustbox{max width=\textwidth, max totalheight=.74\textheight}{\fig{testledger}}\par}
 % \partring{ring} comes before a part's heading: the group of questions the part belongs to. A new ring
 % also gets a line of its own in the contents.
 \def\atlas@ring{}\def\atlas@lastring{}

@@ -1,9 +1,9 @@
-# 2. Someone must answer for the work and own it
+# 11. Someone must answer for the work and own it
 
-*Part II. Who answers for it?*
+*Part V. Who?*
 
-> When work goes wrong, someone must answer for it, and someone must own the bet that it was worth doing.
-> This part asks who that can be when AI did the work: the law’s duties of care, the decisions licences reserve, and the owners who carry the risk.
+> *Who answers for it, and who has to agree?* When work goes wrong, someone must answer for it and own the bet that it was worth doing, and work that runs without people still needs the consent of those it affects.
+> This part asks who can answer when AI did the work, who bears a loss too large for anyone else, where the people affected set the limits, and where people prefer people.
 
 Contracts, liability and the law need someone who can be held to account and someone who bears the risk.
 
@@ -15,6 +15,7 @@ Contracts, liability and the law need someone who can be held to account and som
 - [Licences reserve some decisions for qualified people](#licences-reserve-some-decisions-for-qualified-people)
 - [Unclear rules keep a person in the loop](#unclear-rules-keep-a-person-in-the-loop)
 - [The state must use its own judgement](#the-state-must-use-its-own-judgement)
+- [When many firms fail together, the public pays](#when-many-firms-fail-together-the-public-pays)
 
 ## Someone must answer for harm
 
@@ -35,9 +36,9 @@ Named people remain, but for the truth of safety information, not for the drivin
 
 **Tests: what would show the limit giving way**
 
-- **2.1a** · met · checked 2026-12 — In a major jurisdiction, strict liability for harm caused by AI systems attaches to a firm, so victims are compensated with no named person in the chain. This is already a legal fact for product harms in the EU (see below). *Evidence:* The EU’s new product liability directive applies no-fault liability to software, including AI, for products placed on the market after 9 December 2026, so a firm answers for defective-product harms ([European Parliament and Council of the European Union, 2024](https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202402853)).
-- **2.1b** · partly met · checked 2026-12 — Insurers write affirmative cover, not only silent or excluded cover, for losses from autonomous agent actions, priced from loss data, across the main lines. *Evidence:* Insurers affirmatively cover 17% of 55 threat classes by 26 products, against 9% silent and 6% excluded ([Leung et al., 2026](https://arxiv.org/abs/2605.18784)), and Waymo’s driverless claims are measured from loss data ([Swiss Re, 2026](https://www.swissre.com/reinsurance/insights/waymo-safety.html)); but no affirmative AI product has published loss data, a new agent policy starts in 2027 unpriced ([Insurance Journal, 2026](https://www.insurancejournal.com/news/national/2026/11/13/892540.htm)), and exclusions appeared in 2,369 filings ([Insurance Business, 2026](https://www.insurancebusinessmag.com/us/news/professional-liability/isos-generative-ai-exclusion-is-already-on-thousands-of-cgl-policies-589971.aspx)).
-- **2.1c** · untested · checked 2026-12 — Under negligence, a court holds a firm liable for harm from an AI system’s decision that no named person approved, so that the firm’s want of reasonable care, not a person’s, decides the case.
+- **11.1a** · met · checked 2026-12 — In a major jurisdiction, strict liability for harm caused by AI systems attaches to a firm, so victims are compensated with no named person in the chain. This is already a legal fact for product harms in the EU (see below). *Evidence:* The EU’s new product liability directive applies no-fault liability to software, including AI, for products placed on the market after 9 December 2026, so a firm answers for defective-product harms ([European Parliament and Council of the European Union, 2024](https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202402853)).
+- **11.1b** · partly met · checked 2026-12 — Insurers write affirmative cover, not only silent or excluded cover, for losses from autonomous agent actions, priced from loss data, across the main lines. *Evidence:* Insurers affirmatively cover 17% of 55 threat classes by 26 products, against 9% silent and 6% excluded ([Leung et al., 2026](https://arxiv.org/abs/2605.18784)), and Waymo’s driverless claims are measured from loss data ([Swiss Re, 2026](https://www.swissre.com/reinsurance/insights/waymo-safety.html)); but no affirmative AI product has published loss data, a new agent policy starts in 2027 unpriced ([Insurance Journal, 2026](https://www.insurancejournal.com/news/national/2026/11/13/892540.htm)), and exclusions appeared in 2,369 filings ([Insurance Business, 2026](https://www.insurancebusinessmag.com/us/news/professional-liability/isos-generative-ai-exclusion-is-already-on-thousands-of-cgl-policies-589971.aspx)).
+- **11.1c** · untested · checked 2026-12 — Under negligence, a court holds a firm liable for harm from an AI system’s decision that no named person approved, so that the firm’s want of reasonable care, not a person’s, decides the case.
 
 **Research so far.** The EU’s new product liability directive makes no-fault liability for defective products cover software, including AI systems, for products placed on the market after 9 December 2026 ([European Parliament and Council of the European Union, 2024](https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202402853)).
 This meets the first criterion for the harms the directive covers.
@@ -95,9 +96,9 @@ An earlier study of Windows Vista and Windows 7 found the same: parts of the cod
 
 **Tests: what would show the limit giving way**
 
-- **2.2a** · untested · checked 2026-12 — In a field study lasting at least six months, questions about code or reports made mainly by AI agents with no single human owner (“why is this so?”) are answered as quickly, and escalated as rarely, as questions about comparable work with a human owner.
-- **2.2b** · untested · checked 2026-12 — † In a blinded study with recorded design decisions as ground truth, reviewers judge an AI’s explanation of why an artefact is as it is to be accurate and sufficient at least as often as the explanation of its human author.
-- **2.2c** · not met · checked 2026-12 — People understand code they generated with an AI as well as code they wrote themselves, measured by how fast they find seeded errors in a controlled experiment. *Evidence:* In a crossover experiment with 35 participants, errors took 32.5 seconds each to find in self-written code, 41.6 seconds in code produced with a language model and 87.2 seconds in code never seen before ([Oertel et al., 2026](https://arxiv.org/abs/2611.24216)).
+- **11.2a** · untested · checked 2026-12 — In a field study lasting at least six months, questions about code or reports made mainly by AI agents with no single human owner (“why is this so?”) are answered as quickly, and escalated as rarely, as questions about comparable work with a human owner.
+- **11.2b** · untested · checked 2026-12 — † In a blinded study with recorded design decisions as ground truth, reviewers judge an AI’s explanation of why an artefact is as it is to be accurate and sufficient at least as often as the explanation of its human author.
+- **11.2c** · not met · checked 2026-12 — People understand code they generated with an AI as well as code they wrote themselves, measured by how fast they find seeded errors in a controlled experiment. *Evidence:* In a crossover experiment with 35 participants, errors took 32.5 seconds each to find in self-written code, 41.6 seconds in code produced with a language model and 87.2 seconds in code never seen before ([Oertel et al., 2026](https://arxiv.org/abs/2611.24216)).
 
 **Research so far.** The software evidence predates AI and is consistent within Microsoft.
 In Windows Vista and Windows 7, adding the number of minor contributors to the usual predictors of size, complexity and churn markedly improved the prediction of failures ([Bird et al., 2011](https://doi.org/10.1145/2025113.2025119)).
@@ -144,8 +145,8 @@ In 2026 a Delaware subcommittee released draft legislation allowing “AI Compan
 
 **Tests: what would show the limit giving way**
 
-- **2.3a** · not met · checked 2026-12 — A jurisdiction lets an AI system hold property, contract in its own name, bear liability without a human or corporate principal, or hold the residual claim on a firm. *Evidence:* No jurisdiction lets an AI hold property, contract in its own name or bear liability without a principal: at least four US states explicitly prohibit AI personhood ([Hoel and Aguirre, 2026](https://arxiv.org/abs/2612.00121)), by default AI systems are their makers’ property ([Salib and Goldstein, 2024](https://doi.org/10.2139/ssrn.4913167)), a US appeals court held that an AI cannot even be an author ([United States Court of Appeals for the District of Columbia Circuit, 2025](https://media.cadc.uscourts.gov/opinions/docs/2025/03/23-5233.pdf)), limited personhood exists only as a proposal ([Leibo et al., 2025](https://arxiv.org/abs/2510.26396)), and an algorithm controlling an American LLC still has the LLC as corporate principal ([LoPucki, 2018](https://journals.library.wustl.edu/lawreview/article/id/3143/)).
-- **2.3b** · untested · checked 2026-12 — AI agents bear losses at scale through capital posted in their own name, for example bonds or collateral, with no human or corporate owner behind them.
+- **11.3a** · not met · checked 2026-12 — A jurisdiction lets an AI system hold property, contract in its own name, bear liability without a human or corporate principal, or hold the residual claim on a firm. *Evidence:* No jurisdiction lets an AI hold property, contract in its own name or bear liability without a principal: at least four US states explicitly prohibit AI personhood ([Hoel and Aguirre, 2026](https://arxiv.org/abs/2612.00121)), by default AI systems are their makers’ property ([Salib and Goldstein, 2024](https://doi.org/10.2139/ssrn.4913167)), a US appeals court held that an AI cannot even be an author ([United States Court of Appeals for the District of Columbia Circuit, 2025](https://media.cadc.uscourts.gov/opinions/docs/2025/03/23-5233.pdf)), limited personhood exists only as a proposal ([Leibo et al., 2025](https://arxiv.org/abs/2510.26396)), and an algorithm controlling an American LLC still has the LLC as corporate principal ([LoPucki, 2018](https://journals.library.wustl.edu/lawreview/article/id/3143/)).
+- **11.3b** · untested · checked 2026-12 — AI agents bear losses at scale through capital posted in their own name, for example bonds or collateral, with no human or corporate owner behind them.
 
 **Research so far.** No jurisdiction found meets either criterion.
 Proposals for a pragmatic, limited personhood treat it as a bundle of obligations that makes an AI “addressable” ([Leibo et al., 2025](https://arxiv.org/abs/2510.26396)).
@@ -193,8 +194,8 @@ In Utah’s 2026 pilot of AI prescription renewals, two clinicians in most cases
 
 **Tests: what would show the limit giving way**
 
-- **2.4a** · met · checked 2026-12 — In a jurisdiction, a regulator accepts an AI system’s sign-off, with no named responsible person, for a licensed activity: diagnosis, legal advice, an audit opinion or driving for hire. *Evidence:* Robotaxis carry paying passengers with nobody behind the wheel ([Kusano et al., 2025](https://doi.org/10.1080/15389588.2025.2499887)), and their claims are handled under ordinary negligence law with no named approver ([Swiss Re, 2026](https://www.swissre.com/reinsurance/insights/waymo-safety.html)), which meets the criterion for driving for hire; the autonomous retinopathy device does not, being a prescription device “indicated for use by health care providers” ([U.S. Food and Drug Administration, 2018](https://www.accessdata.fda.gov/cdrh_docs/reviews/DEN180001.pdf)).
-- **2.4b** · partly met · checked 2026-12 — Rules that reserve decisions are changed in several sectors within a few years once evidence is strong. *Evidence:* Rules changed for driving for hire ([Kusano et al., 2025](https://doi.org/10.1080/15389588.2025.2499887); [UK Parliament, 2024](https://www.legislation.gov.uk/ukpga/2024/10)) and in part for one diagnostic task ([U.S. Food and Drug Administration, 2018](https://www.accessdata.fda.gov/cdrh_docs/reviews/DEN180001.pdf)), but breast screening kept both readers ([Eisemann et al., 2025](https://doi.org/10.1038/s41591-024-03408-6)) and Utah’s AI completed fewer than 600 of 2,317 renewal requests ([KUER, 2026](https://www.kuer.org/health/2026-10-22/utah-ai-prescription-pilot-doctronics)), so several sectors are not shown.
+- **11.4a** · met · checked 2026-12 — In a jurisdiction, a regulator accepts an AI system’s sign-off, with no named responsible person, for a licensed activity: diagnosis, legal advice, an audit opinion or driving for hire. *Evidence:* Robotaxis carry paying passengers with nobody behind the wheel ([Kusano et al., 2025](https://doi.org/10.1080/15389588.2025.2499887)), and their claims are handled under ordinary negligence law with no named approver ([Swiss Re, 2026](https://www.swissre.com/reinsurance/insights/waymo-safety.html)), which meets the criterion for driving for hire; the autonomous retinopathy device does not, being a prescription device “indicated for use by health care providers” ([U.S. Food and Drug Administration, 2018](https://www.accessdata.fda.gov/cdrh_docs/reviews/DEN180001.pdf)).
+- **11.4b** · partly met · checked 2026-12 — Rules that reserve decisions are changed in several sectors within a few years once evidence is strong. *Evidence:* Rules changed for driving for hire ([Kusano et al., 2025](https://doi.org/10.1080/15389588.2025.2499887); [UK Parliament, 2024](https://www.legislation.gov.uk/ukpga/2024/10)) and in part for one diagnostic task ([U.S. Food and Drug Administration, 2018](https://www.accessdata.fda.gov/cdrh_docs/reviews/DEN180001.pdf)), but breast screening kept both readers ([Eisemann et al., 2025](https://doi.org/10.1038/s41591-024-03408-6)) and Utah’s AI completed fewer than 600 of 2,317 renewal requests ([KUER, 2026](https://www.kuer.org/health/2026-10-22/utah-ai-prescription-pilot-doctronics)), so several sectors are not shown.
 
 **Research so far.** Driving for hire is the clearest case.
 Robotaxis carry passengers with nobody behind the wheel ([Kusano et al., 2025](https://doi.org/10.1080/15389588.2025.2499887)).
@@ -239,8 +240,8 @@ The study is correlational, and it measures fear of being sued, not unclear rule
 
 **Tests: what would show the limit giving way**
 
-- **2.5a** · not met · checked 2026-12 — In the main markets, the high-risk and liability rules for AI are in force, stable for several years and backed by harmonised standards. *Evidence:* The AI Act’s high-risk dates have moved twice: as adopted, most rules applied from 2 August 2026 ([European Parliament and Council of the European Union, 2024](https://eur-lex.europa.eu/eli/reg/2024/1689/oj)); the Commission proposed tying them to standards ([European Commission, 2025](https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:52025PC0836)); the institutions agreed fixed dates of 2 December 2027 and 2 August 2028 ([Gibson Dunn, 2026](https://www.gibsondunn.com/eu-ai-act-omnibus-agreement-postponed-high-risk-deadlines-and-other-key-changes/)), published on 24 July 2026, with the harmonised standards whose delay drove the change still missing ([Future of Privacy Forum, 2026](https://fpf.org/blog/the-ai-act-implementation-timeline-what-changes-under-the-ai-omnibus)). Only product liability became clearer, on 9 December 2026 ([European Parliament and Council of the European Union, 2024](https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202402853)).
-- **2.5b** · untested · checked 2026-12 — Firms drop defensive sign-offs as the rules become clear, and this is measured in staffing or process data.
+- **11.5a** · not met · checked 2026-12 — In the main markets, the high-risk and liability rules for AI are in force, stable for several years and backed by harmonised standards. *Evidence:* The AI Act’s high-risk dates have moved twice: as adopted, most rules applied from 2 August 2026 ([European Parliament and Council of the European Union, 2024](https://eur-lex.europa.eu/eli/reg/2024/1689/oj)); the Commission proposed tying them to standards ([European Commission, 2025](https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:52025PC0836)); the institutions agreed fixed dates of 2 December 2027 and 2 August 2028 ([Gibson Dunn, 2026](https://www.gibsondunn.com/eu-ai-act-omnibus-agreement-postponed-high-risk-deadlines-and-other-key-changes/)), published on 24 July 2026, with the harmonised standards whose delay drove the change still missing ([Future of Privacy Forum, 2026](https://fpf.org/blog/the-ai-act-implementation-timeline-what-changes-under-the-ai-omnibus)). Only product liability became clearer, on 9 December 2026 ([European Parliament and Council of the European Union, 2024](https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202402853)).
+- **11.5b** · untested · checked 2026-12 — Firms drop defensive sign-offs as the rules become clear, and this is measured in staffing or process data.
 
 **Research so far.** The AI Act’s dates have moved.
 As adopted, its first rules applied from February 2025, the rules for general-purpose models from August 2025, most rules from 2 August 2026 and the rest from August 2027 ([European Parliament and Council of the European Union, 2024](https://eur-lex.europa.eu/eli/reg/2024/1689/oj)).
@@ -287,8 +288,8 @@ Budgeted to save A\$4.772 billion, the scheme saved an estimated A\$406 million 
 
 **Tests: what would show the limit giving way**
 
-- **2.6a** · untested · checked 2026-12 — An automated public decision system with discretion runs at scale for several years. Appeals overturn its decisions no more often than human decisions, and courts uphold it on review.
-- **2.6b** · not met · checked 2026-12 — A jurisdiction’s administrative law accepts the automated exercise of a discretion granted by statute. *Evidence:* English law, as read in 2019, treats automating a statutory discretion as a risk of fettering or unlawful sub-delegation ([Cobbe, 2019](https://doi.org/10.1017/lst.2019.9)); the UK’s 2026 change narrows only the data-protection bar ([UK Parliament, 2025](https://www.legislation.gov.uk/ukpga/2025/18/section/80)), and the Australian bill allowing it was read only as introduced ([UTS Human Technology Institute, 2026](https://www.uts.edu.au/news/2026/06/the-ndis-bill-opens-the-door-to-another-robodebt-disaster)).
+- **11.6a** · untested · checked 2026-12 — An automated public decision system with discretion runs at scale for several years. Appeals overturn its decisions no more often than human decisions, and courts uphold it on review.
+- **11.6b** · not met · checked 2026-12 — A jurisdiction’s administrative law accepts the automated exercise of a discretion granted by statute. *Evidence:* English law, as read in 2019, treats automating a statutory discretion as a risk of fettering or unlawful sub-delegation ([Cobbe, 2019](https://doi.org/10.1017/lst.2019.9)); the UK’s 2026 change narrows only the data-protection bar ([UK Parliament, 2025](https://www.legislation.gov.uk/ukpga/2025/18/section/80)), and the Australian bill allowing it was read only as introduced ([UTS Human Technology Institute, 2026](https://www.uts.edu.au/news/2026/06/the-ndis-bill-opens-the-door-to-another-robodebt-disaster)).
 
 **Research so far.** Under English administrative law, automated decisions can be unlawful if they fetter a discretion, amount to unlawful sub-delegation or prevent the giving of reasons.
 In 2019 there was no clear understanding of how these duties apply to machine-learning systems, which apply one model to every case and so may fetter discretion ([Cobbe, 2019](https://doi.org/10.1017/lst.2019.9)).
@@ -310,6 +311,49 @@ Neither criterion is met, and no case of the second in force has been found.
 
 </details>
 
+## When many firms fail together, the public pays
+
+*Source of the limit: market.*
+
+Insurance works by pooling losses that do not strike at once.
+When many firms rely on the same few models, one failure upstream strikes them all together, and no premium can cover that maximum loss.
+What private markets cannot hold has in the past fallen on the state, and through it on taxpayers.
+So someone must decide in advance how much correlated AI risk the public will carry.
+This entry covers who ends up bearing a loss too large and too correlated for private cover, not the correlation itself or the cover firms can buy.
+
+**Example.** In 2022 the US Government Accountability Office found that private cyber insurance and the federal terrorism backstop were both “limited in their ability to cover potentially catastrophic losses from systemic cyberattacks”.
+Insurers were excluding cyber warfare and infrastructure outages, and the GAO asked the Treasury and the national cyber agency to assess whether a federal insurance response was needed ([U.S. Government Accountability Office, 2022](https://www.gao.gov/products/gao-22-104256)).
+Under the terrorism programme, once an insurer has paid its deductible, the government reimburses 80% of further losses, up to a cap of \$100 billion ([U.S. Government Accountability Office, 2022](https://www.gao.gov/products/gao-22-104256)).
+
+**Tests: what would show the limit giving way**
+
+- **11.7a** · untested · checked 2026-12 — By 2030 private capital takes on the risk of many firms failing together through one AI provider, without public support: a catastrophe bond or reinsurance pool with a published trigger tied to provider incidents is placed.
+- **11.7b** · untested · checked 2026-12 — A correlated AI failure causing losses of at least \$1 billion is borne by insurers and the firms hit, without government guarantees, liquidity facilities or statutory schemes.
+
+**Research so far.** The chain from shared models to public losses has each of its links documented, but not yet for AI as a whole.
+The Financial Stability Board warns that shocks to firms using the same models and data “could affect the segment as if it were a single institution” ([Financial Stability Board, 2024](https://www.fsb.org/2024/11/the-financial-stability-implications-of-artificial-intelligence/)).
+AI systems in finance see risk in the same way and are surprised in the same way, which amplifies booms and busts ([Daníelsson et al., 2021](https://doi.org/10.1016/j.jbankfin.2021.106290)).
+Correlated losses break insurability: in 994 cyber losses, interrelated losses were among the main obstacles to a sustainable market, and the state as insurer of last resort was discussed as a remedy for the lack of reinsurance ([Biener et al., 2014](https://doi.org/10.1057/gpp.2014.19)).
+For foundation models, loss independence and economic feasibility both fail for structural reasons; a public backstop is the structure that can hold the tail, but it is likely to come last ([Leung et al., 2026](https://arxiv.org/abs/2605.18784)).
+
+Where private markets could not hold such losses, the public did.
+The median direct fiscal cost of a systemic banking crisis is 6.7% of GDP in high-income countries, and guarantees are not counted in that figure.
+In March 2023 uninsured depositors at two failed US banks were fully protected, backed by a Treasury guarantee ([Laeven and Valencia, 2026](https://www.imf.org/-/media/files/publications/wp/2026/english/wpiea2026094-source-pdf.pdf)).
+
+How far from the criterion: untested; no AI loss has yet been carried by the public.
+The strongest counter is that the first responses are private: insurers cap and exclude aggregate AI risk, which leaves the loss with the firms hit rather than with the state, at least until a failure is large enough to force a rescue.
+
+<details><summary>References (6)</summary>
+
+- U.S. Government Accountability Office. Cyber Insurance: Action Needed to Assess Potential Federal Response to Catastrophic Attacks. GAO-22-104256, 2022. URL https://www.gao.gov/products/gao-22-104256. https://www.gao.gov/products/gao-22-104256
+- Financial Stability Board. The Financial Stability Implications of Artificial Intelligence. https://www.fsb.org/2024/11/the-financial-stability-implications-of-artificial-intelligence/, 2024. URL https://www.fsb.org/2024/11/the-financial-stability-implications-of-artificial-intelligence/. https://www.fsb.org/2024/11/the-financial-stability-implications-of-artificial-intelligence/
+- Jón Daníelsson, Robert Macrae, and Andreas Uthemann. Artificial intelligence and systemic risk. Journal of Banking & Finance, 2021. doi:10.1016/j.jbankfin.2021.106290. https://doi.org/10.1016/j.jbankfin.2021.106290
+- Christian Gottlob Biener, Martin Eling, and Jan Hendrik Wirfs. Insurability of Cyber Risk: An Empirical Analysis. The Geneva Papers on Risk and Insurance - Issues and Practice, 2014. doi:10.1057/gpp.2014.19. https://doi.org/10.1057/gpp.2014.19
+- Alex Leung et al. The Insurability Frontier of AI Risk: Mapping Threats to Affirmative Coverage, Silent Exposures, and Exclusions. arXiv:2605.18784, 2026. URL https://arxiv.org/abs/2605.18784. https://arxiv.org/abs/2605.18784
+- Luc Laeven and Fabián Valencia. Systemic Banking Crises Database: 1970-2025. IMF Working Paper WP/26/94, 2026. URL https://www.imf.org/-/media/files/publications/wp/2026/english/wpiea2026094-source-pdf.pdf. https://www.imf.org/-/media/files/publications/wp/2026/english/wpiea2026094-source-pdf.pdf
+
+</details>
+
 ## Where the chapter stands
 
 Where liability is strict, a firm is enough to answer, and the law has started to say so.
@@ -318,6 +362,7 @@ Ownership and risk stay with people as a legal fact.
 So a firm, not a person, can be the one who answers, with people behind it as owners and principals (*Someone must own the bet*).
 This is where the atlas’s limits have given way: both of its met tests are in this chapter.
 Answering for the work before anything goes wrong is untested for AI-made work; so far people understand code they generated with AI less well than code they wrote.
+And when many firms fail together through the same models, the loss can end with the public: no AI loss has yet been carried by the state, and the first responses are private caps and exclusions.
 
 ## Where the ideas come from
 
@@ -332,9 +377,11 @@ Proposals to give AI agents legal personality or rights exist ([Salib and Goldst
 
 Answerability and legal reservation vary less, but they too differ by jurisdiction and change with the law: the high-risk obligations of the European AI Act were postponed to 2027 and 2028 by an amendment agreed in May and adopted in June 2026 ([European Commission, 2025](https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:52025PC0836); [Gibson Dunn, 2026](https://www.gibsondunn.com/eu-ai-act-omnibus-agreement-postponed-high-risk-deadlines-and-other-key-changes/); [Future of Privacy Forum, 2026](https://fpf.org/blog/the-ai-act-implementation-timeline-what-changes-under-the-ai-omnibus)), and liability without clear rules breeds defensive precaution ([Kessler and McClellan, 1996](https://doi.org/10.2307/2946682)).
 
+That correlated losses defeat private insurance, and that the state then becomes the insurer of last resort, is established for cyber risk ([Biener et al., 2014](https://doi.org/10.1057/gpp.2014.19); [U.S. Government Accountability Office, 2022](https://www.gao.gov/products/gao-22-104256)) and for banking crises ([Laeven and Valencia, 2026](https://www.imf.org/-/media/files/publications/wp/2026/english/wpiea2026094-source-pdf.pdf)).
+
 Public law often requires reasons, review and genuine discretion, which constrains automated decisions ([Cobbe, 2019](https://doi.org/10.1017/lst.2019.9)), and an automated welfare-debt scheme in Australia was found unlawful and unwound ([Royal Commission into the Robodebt Scheme, 2023](https://robodebt.royalcommission.gov.au/)).
 
-<details><summary>References (24)</summary>
+<details><summary>References (27)</summary>
 
 - Andreas Matthias. The responsibility gap: Ascribing responsibility for the actions of learning automata. Ethics and Information Technology, 2004. doi:10.1007/s10676-004-3422-1. https://doi.org/10.1007/s10676-004-3422-1
 - Steven Shavell. Strict Liability versus Negligence. The Journal of Legal Studies, 1980. doi:10.1086/467626. https://doi.org/10.1086/467626
@@ -358,6 +405,9 @@ Public law often requires reasons, review and genuine discretion, which constrai
 - Gibson Dunn. EU AI Act Omnibus Agreement: Postponed High-Risk Deadlines and Other Key Changes. https://www.gibsondunn.com/eu-ai-act-omnibus-agreement-postponed-high-risk-deadlines-and-other-key-changes/, 2026. https://www.gibsondunn.com/eu-ai-act-omnibus-agreement-postponed-high-risk-deadlines-and-other-key-changes/
 - Future of Privacy Forum. The AI Act Implementation Timeline: What Changes Under the AI Omnibus? https://fpf.org/blog/the-ai-act-implementation-timeline-what-changes-under-the-ai-omnibus, 2026. URL https://fpf.org/blog/the-ai-act-implementation-timeline-what-changes-under-the-ai-omnibus. https://fpf.org/blog/the-ai-act-implementation-timeline-what-changes-under-the-ai-omnibus
 - Daniel P. Kessler and Mark McClellan. Do Doctors Practice Defensive Medicine? The Quarterly Journal of Economics, 1996. doi:10.2307/2946682. https://doi.org/10.2307/2946682
+- Christian Gottlob Biener, Martin Eling, and Jan Hendrik Wirfs. Insurability of Cyber Risk: An Empirical Analysis. The Geneva Papers on Risk and Insurance - Issues and Practice, 2014. doi:10.1057/gpp.2014.19. https://doi.org/10.1057/gpp.2014.19
+- U.S. Government Accountability Office. Cyber Insurance: Action Needed to Assess Potential Federal Response to Catastrophic Attacks. GAO-22-104256, 2022. URL https://www.gao.gov/products/gao-22-104256. https://www.gao.gov/products/gao-22-104256
+- Luc Laeven and Fabián Valencia. Systemic Banking Crises Database: 1970-2025. IMF Working Paper WP/26/94, 2026. URL https://www.imf.org/-/media/files/publications/wp/2026/english/wpiea2026094-source-pdf.pdf. https://www.imf.org/-/media/files/publications/wp/2026/english/wpiea2026094-source-pdf.pdf
 - Jennifer Cobbe. Administrative law and the machines of government: judicial review of automated public-sector decision-making. Legal Studies, 2019. doi:10.1017/lst.2019.9. https://doi.org/10.1017/lst.2019.9
 - Royal Commission into the Robodebt Scheme. Royal Commission into the Robodebt Scheme: Report. https://robodebt.royalcommission.gov.au/, 2023. https://robodebt.royalcommission.gov.au/
 
@@ -365,4 +415,4 @@ Public law often requires reasons, review and genuine discretion, which constrai
 
 ---
 
-[← 1. Purpose comes from people](01-purpose-comes-from-people.md) · [Contents](../README.md#contents) · [3. Those affected set the limits →](03-those-affected-set-the-limits.md)
+[← 10. Systems must be kept working](10-systems-must-be-kept-working.md) · [Contents](../README.md#contents) · [12. Those affected set the limits →](12-those-affected-set-the-limits.md)

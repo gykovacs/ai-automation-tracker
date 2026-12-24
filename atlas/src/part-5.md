@@ -1,6 +1,6 @@
 ---
 kind: part
-title: Part V. Who checks it?
-ring: Inside the work
+title: Part V. Who?
+ring: At the edge of the work
 ---
-A result is of use only if it can be trusted, and a check is only as good as what it rests on. This part asks what a check must end in, outside the AI, and what happens to the signals of quality, identity and capability when output is cheap.
+*Who answers for it, and who has to agree?* When work goes wrong, someone must answer for it and own the bet that it was worth doing, and work that runs without people still needs the consent of those it affects. This part asks who can answer when AI did the work, who bears a loss too large for anyone else, where the people affected set the limits, and where people prefer people.

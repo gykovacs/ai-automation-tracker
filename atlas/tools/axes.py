@@ -60,7 +60,7 @@ def load(doc=None):
                 continue
             e = {'n': f"{c['n']}.{j}", 'id': eid, 'title': re.sub(r'<[^>]+>', '', a['title']).replace('†', '').strip(),
                  'summary': re.sub(r'<[^>]+>', '', a.get('summary', '')), 'href': f"#{c['slug']}/a{j}",
-                 'weight': a.get('weight'), 'dag': bool(a.get('dag'))}
+                 'weight': a.get('weight'), 'dag': bool(a.get('dag')), 'status': list(a.get('status') or [])}
             if p.get('kind'):
                 if p['kind'] not in KINDS:
                     bad.append(f'{eid}: unknown kind {p["kind"]}')

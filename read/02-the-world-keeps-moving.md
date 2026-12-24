@@ -1,9 +1,9 @@
-# 5. The world keeps moving
+# 2. The world keeps moving
 
-*Part IV. What can be known?*
+*Part II. What?*
 
-> A model can use only what reaches it.
-> This part asks what never does: a world that moves past the data, decisions for which no data can exist, and knowledge that stays with people, in their heads, their sound or their files.
+> *What do we actually know?* A model can use only what reaches it.
+> This part asks what never does: a world that moves past the data, decisions for which no data can exist, knowledge that stays with people, in their heads, their sound or their files, and the human work from which AI learns and which the law may keep from it.
 
 What a model knows was true of the world it learned from, and that world does not stand still.
 Data drift, places and times differ from those in the training data, and AI itself changes the behaviour it predicts.
@@ -34,8 +34,8 @@ Lazer and colleagues judge it likely that part of the error came from Google’s
 
 **Tests: what would show the limit giving way**
 
-- **5.1a** · untested · checked 2026-12 — A deployed predictive or pricing system that changes the behaviour it predicts keeps its accuracy and its intended objective over several retraining cycles, without people restating the objective, in a field setting with measured feedback (performative stability reached in practice, not only in theory).
-- **5.1b** · untested · checked 2026-12 — When AI creates options that customers have never seen, it predicts their adoption before launch with error no larger than for familiar options.
+- **2.1a** · untested · checked 2026-12 — A deployed predictive or pricing system that changes the behaviour it predicts keeps its accuracy and its intended objective over several retraining cycles, without people restating the objective, in a field setting with measured feedback (performative stability reached in practice, not only in theory).
+- **2.1b** · untested · checked 2026-12 — When AI creates options that customers have never seen, it predicts their adoption before launch with error no larger than for familiar options.
 
 **Research so far.** Theory and field evidence show the loop. Performative prediction formalises how a deployed model shifts the data on which it is later judged ([Perdomo et al., 2020](https://arxiv.org/abs/2002.06673)).
 Recommender systems optimised over long horizons have an incentive to shift users’ preferences so that they are easier to satisfy, and such shifts can be estimated and penalised only if someone decides which shifts are acceptable ([Carroll et al., 2022](https://arxiv.org/abs/2204.11966)).
@@ -76,9 +76,9 @@ Part of what they had learnt was local: a network could tell which system an X-r
 
 **Tests: what would show the limit giving way**
 
-- **5.2a** · untested · checked 2026-12 — † On distribution-shift benchmarks across sites, such as WILDS (hospitals, cameras, regions) and Wild-Time (years), general models deployed without local tuning lose no more than 2 points between in-distribution and out-of-distribution data, and they flag the cases where they fail.
-- **5.2b** · not met · checked 2026-12 — † In multi-site external validation of a clinical or industrial model, performance at new sites, without local retraining, stays within the confidence interval of the development site for at least two years. *Evidence:* Without local retraining, the Epic Sepsis Model missed two-thirds of sepsis cases at Michigan Medicine while alerting on 18% of stays ([Wong et al., 2021](https://doi.org/10.1001/jamainternmed.2021.2626)), and chest X-ray models did significantly worse at another hospital in 3 of 5 comparisons ([Zech et al., 2018](https://doi.org/10.1371/journal.pmed.1002683)); on the WILDS benchmark, a tumour classifier fell from 93.2% in distribution to 70.3% at an unseen hospital ([Koh et al., 2020](https://arxiv.org/abs/2012.07421)).
-- **5.2c** · not met · checked 2026-12 — † A deployed system keeps its accuracy on questions about events after its training cut-off, with a fall of no more than 2 points a year, without a person retraining or re-specifying it. *Evidence:* On Daily Oracle, true/false accuracy fell from 64.68% to 50.74% over 2020–2024, about 3.5 points a year against the 2 allowed, and GPT-4 lost 18.54% a year on multiple-choice questions after its cut-off; retrieval did not close the gap ([Dai et al., 2024](https://arxiv.org/abs/2411.08324)). Older language models did up to 16% worse on articles written after their training period ([Lazaridou et al., 2021](https://arxiv.org/abs/2102.01951)).
+- **2.2a** · untested · checked 2026-12 — † On distribution-shift benchmarks across sites, such as WILDS (hospitals, cameras, regions) and Wild-Time (years), general models deployed without local tuning lose no more than 2 points between in-distribution and out-of-distribution data, and they flag the cases where they fail.
+- **2.2b** · not met · checked 2026-12 — † In multi-site external validation of a clinical or industrial model, performance at new sites, without local retraining, stays within the confidence interval of the development site for at least two years. *Evidence:* Without local retraining, the Epic Sepsis Model missed two-thirds of sepsis cases at Michigan Medicine while alerting on 18% of stays ([Wong et al., 2021](https://doi.org/10.1001/jamainternmed.2021.2626)), and chest X-ray models did significantly worse at another hospital in 3 of 5 comparisons ([Zech et al., 2018](https://doi.org/10.1371/journal.pmed.1002683)); on the WILDS benchmark, a tumour classifier fell from 93.2% in distribution to 70.3% at an unseen hospital ([Koh et al., 2020](https://arxiv.org/abs/2012.07421)).
+- **2.2c** · not met · checked 2026-12 — † A deployed system keeps its accuracy on questions about events after its training cut-off, with a fall of no more than 2 points a year, without a person retraining or re-specifying it. *Evidence:* On Daily Oracle, true/false accuracy fell from 64.68% to 50.74% over 2020–2024, about 3.5 points a year against the 2 allowed, and GPT-4 lost 18.54% a year on multiple-choice questions after its cut-off; retrieval did not close the gap ([Dai et al., 2024](https://arxiv.org/abs/2411.08324)). Older language models did up to 16% worse on articles written after their training period ([Lazaridou et al., 2021](https://arxiv.org/abs/2102.01951)).
 
 **Research so far.** The gap is documented, and general models that are fed local data narrow it.
 On WILDS, a tumour classifier trained on some hospitals reached 93.2% accuracy in distribution and 70.3% at an unseen hospital, a gap of 22.9 points ([Koh et al., 2020](https://arxiv.org/abs/2012.07421)).
@@ -130,9 +130,9 @@ The best system (Claude Code with Opus 5) cleared 47.67% of levels, even with fe
 
 **Tests: what would show the limit giving way**
 
-- **5.3a** · not met · checked 2026-12 — † On continual-learning benchmarks in stateful professional environments, such as CL-Bench and CLE, agents clear at least 90% of the levels of realistic professional tasks, gain at least as much from experience as a human newcomer to the role does over the same number of episodes, and retain what they learned without forgetting. *Evidence:* On CLE the best system (Claude Code with Opus 5) cleared 47.67% of levels, about half the 90% required, and completed all five levels in only 23.3% of tasks ([Zhao et al., 2026](https://arxiv.org/abs/2610.33956)); on CL-Bench the best system captured only 25.4% of the possible improvement over its stateless baseline ([Asawa et al., 2026](https://arxiv.org/abs/2606.05661)). Neither reports a human-newcomer baseline for the rate part.
-- **5.3b** · untested · checked 2026-12 — † A deployed assistant’s error rate on a firm’s recurring tasks falls over months of use, with no human editing of its instructions or memory, at the rate a new hire’s falls.
-- **5.3c** · not met · checked 2026-12 — † Weight updates during deployment, such as self-editing, add new knowledge without measurable loss of old skills over at least 100 sequential updates. *Evidence:* Over only eight sequential self-edits, performance on earlier passages declined steadily, which the authors read as catastrophic forgetting, far short of 100 updates without loss ([Zweiger et al., 2025](https://arxiv.org/abs/2506.10943)); deep networks also lose plasticity as they keep learning ([Dohare et al., 2024](https://doi.org/10.1038/s41586-024-07711-7)).
+- **2.3a** · not met · checked 2026-12 — † On continual-learning benchmarks in stateful professional environments, such as CL-Bench and CLE, agents clear at least 90% of the levels of realistic professional tasks, gain at least as much from experience as a human newcomer to the role does over the same number of episodes, and retain what they learned without forgetting. *Evidence:* On CLE the best system (Claude Code with Opus 5) cleared 47.67% of levels, about half the 90% required, and completed all five levels in only 23.3% of tasks ([Zhao et al., 2026](https://arxiv.org/abs/2610.33956)); on CL-Bench the best system captured only 25.4% of the possible improvement over its stateless baseline ([Asawa et al., 2026](https://arxiv.org/abs/2606.05661)). Neither reports a human-newcomer baseline for the rate part.
+- **2.3b** · untested · checked 2026-12 — † A deployed assistant’s error rate on a firm’s recurring tasks falls over months of use, with no human editing of its instructions or memory, at the rate a new hire’s falls.
+- **2.3c** · not met · checked 2026-12 — † Weight updates during deployment, such as self-editing, add new knowledge without measurable loss of old skills over at least 100 sequential updates. *Evidence:* Over only eight sequential self-edits, performance on earlier passages declined steadily, which the authors read as catastrophic forgetting, far short of 100 updates without loss ([Zweiger et al., 2025](https://arxiv.org/abs/2506.10943)); deep networks also lose plasticity as they keep learning ([Dohare et al., 2024](https://doi.org/10.1038/s41586-024-07711-7)).
 
 **Research so far.** Learning on the job is now benchmarked directly, and the gap is large.
 On CL-Bench, across six expert-validated domains, the best system (full-context in-context learning with Claude Sonnet 4.6) captured only 25.4% of the possible improvement over its stateless baseline.
@@ -211,4 +211,4 @@ The lack of learning on the job is a recurring theme of recent assessments of ge
 
 ---
 
-[← 4. People prefer people](04-people-prefer-people.md) · [Contents](../README.md#contents) · [6. Decisions no data can settle →](06-decisions-no-data-can-settle.md)
+[← 1. Purpose comes from people](01-purpose-comes-from-people.md) · [Contents](../README.md#contents) · [3. Decisions no data can settle →](03-decisions-no-data-can-settle.md)

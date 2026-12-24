@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>AI Automation Tracker</title>
 <meta name="description" content="Someone Has to Check: why full automation by AI could fall short. An atlas and an evidence tracker: the reasons, the tests that would show each limit giving way, and the research so far.">
-<meta name="claude:search" content="An evidence tracker for an atlas of why full automation by AI could fall short. The centrepiece is a map: the nine questions any work must answer, in three rings, are islands, chapters are clusters of hexagons, each hexagon an entry striped by the status of its tests, recoloured by status, source of the limit or weight, regrouped and filtered. Readers can list and filter the entries and all tests, download the atlas as a PDF, and read each entry with its example, tests and the research so far, with author-year citations that open their reference. Neutral white and grey surfaces, serif headings, light and dark mode.">
+<meta name="claude:search" content="An evidence tracker for an atlas of why full automation by AI could fall short. The centrepiece is a grid: the six questions any work must answer are rows, the levels where a need binds are columns, and each entry is a hexagon, shaded by whether better AI will remove its need or striped by the status of its tests. Readers can list and filter the entries and all tests, download the atlas as a PDF, and read each entry with its example, tests and the research so far, with author-year citations that open their reference. Neutral white and grey surfaces, serif headings, light and dark mode.">
 <style>
 :root{color-scheme:light dark;
 --paper:light-dark(#ffffff,#0f141d);--paper2:light-dark(#f3f4f6,#151c28);--card:light-dark(#ffffff,#1a2230);
@@ -126,10 +126,11 @@ a.fix{font-size:14px;color:var(--soft);margin-top:10px;display:inline-block}
 .sec h2{font-size:clamp(28px,3.4vw,40px);margin-bottom:10px}
 .sec .intro{color:var(--soft);max-width:62ch;margin:0 0 26px;font-size:17px}
 .kick{font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);font-weight:600;margin-bottom:10px}
-.qs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}.rg{display:flex;flex-direction:column;gap:12px}.rgh{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px solid var(--line);padding-bottom:8px}.rgh h3{font:italic 400 20px/1.2 var(--serif)}.rgh span{font-size:13px;color:var(--soft)}.rg .q{flex:1}
+.qs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}.rg{display:flex;flex-direction:column;gap:12px}.rgh{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px solid var(--line);padding-bottom:8px}.rgh h3{font:italic 400 20px/1.2 var(--serif)}.rgh span{font-size:13px;color:var(--soft)}.rg .q{flex:0 0 auto}
 .q{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 18px 16px;text-decoration:none;color:var(--ink);display:flex;flex-direction:column;gap:10px;transition:transform .15s,box-shadow .15s}
 .q:hover{transform:translateY(-2px);box-shadow:0 10px 30px -12px rgba(20,30,50,.3)}
 .q .n{font:600 34px/1 var(--serif);color:var(--accent)}
+.q .qq{display:block;font:italic 14px/1.4 var(--serif);color:var(--soft);margin:-2px 0 8px}
 .q h3{font-size:19px;line-height:1.2}
 .q .m{font-size:13px;color:var(--soft);margin-top:auto}
 .how{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,44px)}
@@ -431,6 +432,12 @@ svg.g6map{display:block;width:100%;min-width:1100px;height:auto;font-family:var(
 .hx polygon{fill:var(--t);stroke:var(--card);stroke-width:1.5;transition:transform .15s}
 .hx text{fill:var(--tt);font:700 13px var(--sans);pointer-events:none}
 .hx.lb polygon{stroke:var(--ink);stroke-width:2}
+.hx.hs .hso{fill:none;stroke:var(--card);stroke-width:1.5;transform:none!important}.hx.hs.lb .hso{stroke:var(--ink);stroke-width:2.2}
+.hx.hs:hover .hso,.hx.hs:focus-visible .hso{stroke:var(--ink);stroke-width:3}
+.ax-mode{display:inline-flex;align-items:center;gap:4px;margin:0 0 12px;padding:3px;border:1px solid var(--line);border-radius:999px;font:13.5px var(--sans)}
+.ax-mode span{padding:0 8px 0 10px;color:var(--soft)}.ax-mode button{border:0;background:none;padding:6px 13px;border-radius:999px;font:inherit;color:var(--ink);cursor:pointer}
+.ax-mode button[aria-pressed=true]{background:var(--ink);color:var(--paper)}
+.g6sl{display:inline-flex;align-items:center;gap:6px;margin-right:16px;font:13.5px var(--sans);color:var(--soft)}.g6sl b{color:var(--ink)}
 .hx.cand polygon{fill:var(--card);stroke:var(--soft);stroke-width:1.4;stroke-dasharray:3 2.5}.hx.cand text{fill:var(--soft)}
 .hx:hover polygon,.hx:focus-visible polygon{stroke:var(--ink);stroke-width:2.6}
 .hx:focus{outline:none}
@@ -460,7 +467,7 @@ svg.g6map{display:block;width:100%;min-width:1100px;height:auto;font-family:var(
 </defs></svg>
 <header class="top"><div class="wrap">
 <a class="brand" href="#home" aria-label="AI Automation Tracker, home"><svg width="26" height="28" viewBox="-13 -14 26 28" aria-hidden="true"><path d="M0-13 11.3-6.5V6.5L0 13-11.3 6.5V-6.5Z" fill="var(--nm)"/><path d="M0-13 11.3-6.5V6.5L0 13Z" fill="var(--met)"/><path d="M0-6 5.2-3V3L0 6-5.2 3V-3Z" fill="var(--paper)"/></svg><span class="bn" id="sitename">AI Automation Tracker</span></a>
-<nav class="main" aria-label="Main"><a href="#home" id="n-home">Home</a><a href="#map" id="n-map">Map</a><a href="#axes" id="n-axes">Grid</a><a href="#list" id="n-list">Entries</a><a href="#tests" id="n-tests">Tests</a><a href="#signals" id="n-signals">Signals</a><a href="#introduction" id="n-read">Read</a></nav>
+<nav class="main" aria-label="Main"><a href="#home" id="n-home">Home</a><a href="#axes" id="n-axes">Grid</a><a href="#list" id="n-list">Entries</a><a href="#tests" id="n-tests">Tests</a><a href="#signals" id="n-signals">Signals</a><a href="#introduction" id="n-read">Read</a></nav>
 <button id="theme" type="button" aria-label="Colour theme: automatic"></button>
 </div></header>
 <div class="ann" id="ann" hidden><div class="wrap"><span>This tracker is meant to be improved. Know a study that settles a test, or think a status is wrong?</span> <a href="#help">Help improve it →</a><button type="button" id="annx" aria-label="Hide this notice">×</button></div></div>
@@ -840,7 +847,7 @@ function sigPanel() {
       <span class="sqb" aria-hidden="true"><span style="width:${100 * gw / max}%" class="gw"></span><span style="width:${100 * (xs.length - gw) / max}%" class="ho"></span></span>
       <span class="sqc">${xs.length || '–'}</span><span class="sql">${xs[0] ? esc(xs[0].title) : '<span class="soft">No signals in the last 30 days</span>'}</span></a>`; }).join('');
   return `<section class="sigp" aria-labelledby="sgh"><div class="uhead"><div class="kick">Signals</div><h2 id="sgh">Where the news is moving</h2>
-    <p class="soft">News filed against the nine questions, last 30 days. Signals show direction; only research settles a test.</p>
+    <p class="soft">News filed against the six questions, last 30 days. Signals show direction; only research settles a test.</p>
     <div class="skey">${sdirTag('giving-way')}${sdirTag('holding')}</div></div>
     <div class="sglist">${rows}</div><a class="btn" href="#signals" style="grid-column:2;justify-self:start">All ${S.signals.length} signals</a></section>`;
 }
@@ -857,7 +864,7 @@ function signalsView(q0) {
   const uniq = f => [...new Set(S.signals.map(f))].sort();
   app.innerHTML = `<div class="wrap"><section class="pg">
     <div class="kick">Signals</div><h1>Where the news is moving</h1>
-    <p class="intro">News about AI and work, filed against the atlas: each signal sits under one of the nine questions, then a chapter, and where it fits an entry or a test. A signal shows direction, whether a limit looks to be giving way or holding. It never changes a test's status: only published research, read in full, does that. Every item was read before it was filed, and vendor claims are marked.</p>
+    <p class="intro">News about AI and work, filed against the atlas: each signal sits under one of the six questions, then a chapter, and where it fits an entry or a test. A signal shows direction, whether a limit looks to be giving way or holding. It never changes a test's status: only published research, read in full, does that. Every item was read before it was filed, and vendor claims are marked.</p>
     <div class="filters">
       <input id="sgq" type="search" placeholder="Search headlines and summaries" aria-label="Search the signals">
       <select id="sgg" aria-label="Question">${opts(S.groups.map(g => [g.id, sqLabel(g.id)]), 'Every question')}</select>
@@ -889,7 +896,8 @@ function homeView() {
   const lede = sents.slice(0, 3).join('').trim();
   const dls = (D.downloads || []).filter(d => d.present);
   const card = p => { const xs = A.filter(x => x.part === p.id), st = xs.flatMap(x => x.st), first = ch.find(c => c.part === p.id);
-    return `<a class="q" href="#${first ? first.slug : 'map'}"><span class="n">${p.id}</span><h3>${esc(p.title)}</h3><span class="m">${xs.length} entries · ${st.length} tests</span>${sbar(st, false)}</a>`; };
+    const gq = G6Q.find(q => q[1] === p.title);
+    return `<a class="q" href="#${first ? first.slug : 'axes'}"><span class="n">${p.id}</span><h3>${esc(p.title)}</h3>${gq ? `<span class="qq">${esc(gq[2])}</span>` : ''}<span class="m">${xs.length} entries · ${st.length} tests</span>${sbar(st, false)}</a>`; };
   const rings = [...new Set(D.parts.map(p => p.ring).filter(Boolean))];
   const nq = D.parts.filter(p => p.ring).length;
   const qs = rings.map(r => { const ps = D.parts.filter(p => p.ring === r), st = ps.flatMap(p => A.filter(x => x.part === p.id).flatMap(x => x.st));
@@ -902,7 +910,7 @@ function homeView() {
       <p class="sub">${esc(D.subtitle || '')}</p>
       ${D.author ? `<p class="byline">By <b>${esc(D.author)}</b>${D.email ? ` · <a href="mailto:${esc(D.email)}">${esc(D.email)}</a>` : ''}${D.date ? ` · ${esc(D.date)}` : ''}</p>` : ''}
       <p class="lede">${esc(lede)}</p>
-      <div class="cta"><a class="btn pri" href="#map">Explore the map</a>${dls[0] ? `<a class="btn" href="${esc(dls[0].file)}">Download the atlas</a>` : ''}<a class="btn" href="#introduction">Start reading</a></div>
+      <div class="cta"><a class="btn pri" href="#axes">Explore the grid</a>${dls[0] ? `<a class="btn" href="${esc(dls[0].file)}">Download the atlas</a>` : ''}<a class="btn" href="#introduction">Start reading</a></div>
     </div>
     <div class="ledger">
       <div class="big">${nt}</div>
@@ -914,13 +922,13 @@ function homeView() {
   </section>
   ${updates()}${sigPanel()}</div>
   <section class="mapsec" aria-labelledby="mh"><div class="wrap wide">
-    <div class="head"><div><div class="kick">The map</div><h2 id="mh">Every reason, and where it stands</h2>
-      <p>The nine questions any work must answer are islands, chapters are clusters, and each hexagon is one reason, striped by the status of its tests. Point at one to see it; select it to read it.</p></div>
-      <a class="btn" href="#map">Full map with filters</a></div>
+    <div class="head"><div><div class="kick">The grid</div><h2 id="mh">Every need, and where its tests stand</h2>
+      <p>Each row is one of the six questions, each column the level where a need binds, and each hexagon one entry, split by the status of its tests. Point at one to see it; select it to read it.</p></div>
+      <a class="btn" href="#axes">Full grid, by trend or by status</a></div>
     <div id="homemap"></div></div></section>
   <div class="wrap">
-  <section class="sec" aria-labelledby="qh"><div class="kick">The argument</div><h2 id="qh">${nq === 9 ? 'Nine' : nq} questions any work must answer</h2>
-    <p class="intro">Before work can run without people, it must answer all of them. They fall in three rings: at the edge of the work, where people set its purpose and answer for it; inside it, where the dispute about the daily work turns; and around it, where limits mostly delay automation or warn. Each question is a part of the atlas. Two further parts take the reasons together and draw the consequences.</p>
+  <section class="sec" aria-labelledby="qh"><div class="kick">The argument</div><h2 id="qh">${nq === 6 ? 'Six' : nq} questions any work must answer</h2>
+    <p class="intro">Before work can run without people, it must answer all of them. Why and who lie at the edge of the work, where people set its purpose and answer for it; what, how and done lie inside it, where the dispute about the daily work turns; and worth it lies around it, where limits mostly delay automation or warn. Each question is a part of the atlas. Two further parts take the reasons together and draw the consequences.</p>
     <div class="qs">${qs}</div></section>
   <section class="sec" style="padding-top:0" aria-labelledby="lh"><div class="kick">The tests at a glance</div><h2 id="lh">Where the ${nt} tests stand</h2>
     <p class="intro">One square per test, a row per chapter, sorted by status. Point at a square to read its test; select a row to open the chapter. A met test counts against the atlas.</p>
@@ -946,7 +954,8 @@ function homeView() {
   <section class="sec" style="padding-top:0" aria-labelledby="abh"><div class="kick">Abstract</div><h2 id="abh" style="margin-bottom:18px">What the atlas argues</h2><div class="abs">${P(D.abstract)}</div>
   <p style="margin-top:20px"><a href="#introduction">Start with the introduction</a> · <a href="#list">all ${A.length} entries in a list</a> · <a href="#tests">all ${nt} tests</a></p></section>
   </div>`;
-  mountMap($('homemap'), false);
+  (async () => { if (!AX) { const r = await fetch('axes-draft.json', {cache: 'no-cache'}); AX = await r.json(); } if (VIEW !== 'home' || !$('homemap')) return;
+    const [mh, sv] = gridSvg(AX.entries.filter(e => e.type === 'need'), 'status'); $('homemap').innerHTML = `<div class="g6wrap g6mapw">${mh}${sv}</div>`; })();
 }
 
 function mapView() {
@@ -1099,6 +1108,42 @@ const G6L = [['work', 'The work', 'the task itself'], ['person', 'The person', '
 const AXT = {grows: ['↑', 'Grows with AI', 'more or better AI makes the need larger'], fixed: ['→', 'Fixed', 'better AI does not remove it'], falls: ['↓', 'Falls with capability', 'better AI should remove it']};
 const AXW = {'Load-bearing': 'load-bearing', 'Real but bounded': 'real but bounded', 'Delaying or warning': 'delaying or warning'};
 const hexIco = (t, cand, g) => `<svg class="hxi tr-${t}${cand ? ' cand' : ''}" width="22" height="22" viewBox="-11 -11 22 22" aria-hidden="true"><polygon points="${[0, 1, 2, 3, 4, 5].map(k => { const a = Math.PI / 180 * (60 * k - 30); return (10 * Math.cos(a)).toFixed(2) + ',' + (10 * Math.sin(a)).toFixed(2); }).join(' ')}"/><text y="4" text-anchor="middle">${g || AXT[t][0]}</text></svg>`;
+let AXMODE = 'trend';
+// the grid as an SVG with HTML column heads; mode 'trend' shades by trend, 'status' splits each hexagon by its tests
+const stLabel = st => STK.map(k => [k, st.filter(t => t === k).length]).filter(x => x[1]).map(([k, c]) => `${c} ${k}`).join(', ') || 'no tests';
+function gridSvg(all, mode) {
+  const HR = 17, SQ = Math.sqrt(3), CW = 178, RH = 142, LW = 210, TH = 8;
+  const place = n => { const per = n <= 4 ? n : n <= 8 ? Math.ceil(n / 2) : 4, rows = Math.ceil(n / per), w = HR * SQ, out = [];
+    for (let i = 0; i < n; i++) { const r = Math.floor(i / per), inRow = Math.min(per, n - r * per), c = i % per;
+      out.push([(c - (inRow - 1) / 2) * w + (rows > 1 && r % 2 ? w / 4 : rows > 1 ? -w / 4 : 0), (r - (rows - 1) / 2) * HR * 1.5]); } return out; };
+  const hexp = (cx, cy, r) => [0, 1, 2, 3, 4, 5].map(k => { const t = Math.PI / 180 * (60 * k - 30); return `${(cx + r * Math.cos(t)).toFixed(1)},${(cy + r * Math.sin(t)).toFixed(1)}`; }).join(' ');
+  const ord = {grows: 0, fixed: 1, falls: 2};
+  const W = LW + CW * 6, H = TH + RH * 6 + 10;
+  let svg = `<svg class="g6map" viewBox="0 0 ${W} ${H}" role="img" aria-label="Each entry as a hexagon, by question and level, ${mode === 'status' ? 'split by the status of its tests' : 'shaded by trend'}"><defs><clipPath id="axhc${mode}"><polygon points="${hexp(0, 0, HR - 1.2)}"/></clipPath></defs>`;
+  // the column heads are HTML, not SVG, so they can stay in view while the rows scroll past
+  const mhead = `<div class="g6stick g6mhead" style="grid-template-columns:${LW}fr repeat(6,${CW}fr)" aria-hidden="true"><span></span>${G6L.map(([, n, g], k) => `<div><svg width="26" height="26" viewBox="-13 -13 26 26"><circle r="${4 + k * 1.6}" class="g6mc" style="opacity:${.35 + k * .13}"/></svg><b>${n}</b><small>${g}</small></div>`).join('')}</div>`;
+  G6Q.forEach(([id, q, sub, ring], i) => {
+    const y0 = TH + RH * i, cy = y0 + RH / 2;
+    svg += `<rect x="0" y="${y0 + 3}" width="${W}" height="${RH - 6}" rx="14" class="g6band${i % 2 ? ' alt' : ''}"/>`;
+    svg += `<text x="20" y="${cy - 14}" class="g6mr">${ring}</text><text x="20" y="${cy + 16}" class="g6mq">${q}</text><text x="20" y="${cy + 38}" class="g6ms">${esc(sub.length > 30 ? sub.split(',')[0] + ',' : sub)}</text>${sub.length > 30 ? `<text x="20" y="${cy + 56}" class="g6ms">${esc(sub.split(',').slice(1).join(',').trim())}</text>` : ''}`;
+    G6L.forEach(([lv], k) => {
+      const cx = LW + CW * k + CW / 2;
+      const ys = all.filter(e => e.q6 === id && e.level6 === lv).sort((a, b) => (a.type === 'candidate') - (b.type === 'candidate') || ord[a.trend] - ord[b.trend]);
+      const ps = place(ys.length);
+      ys.forEach((e, m) => { const [dx, dy] = ps[m];
+        const x = cx + dx, y = cy + dy, lb = e.weight === 'Load-bearing' ? ' lb' : '', lab = esc(e.title + ' (' + (mode === 'status' && e.type !== 'candidate' ? stLabel(e.status) : AXT[e.trend][1]) + (e.type === 'candidate' ? ', idea' : '') + ')');
+        if (mode === 'status' && e.type !== 'candidate') {
+          const n = e.status.length, w = SQ * (HR - 1.2); let cum = 0, st = '';
+          for (const k of STK) { const c = e.status.filter(t => t === k).length; if (!c) continue;
+            st += `<rect x="${(-w / 2 + w * cum / n).toFixed(1)}" y="${-HR}" width="${(w * c / n).toFixed(1)}" height="${2 * HR}" class="f-${SCL[k]}"/>`; cum += c; }
+          svg += `<a class="hx hs${lb}" data-n="${e.n}" data-t="${e.trend}" href="${e.href}" aria-label="${lab}"><g transform="translate(${x.toFixed(1)},${y.toFixed(1)})"><g clip-path="url(#axhcstatus)">${n ? st : '<rect x="-20" y="-20" width="40" height="40" class="f-un"/>'}</g><polygon class="hso" points="${hexp(0, 0, HR - 1.2)}"/></g></a>`;
+          return; }
+        svg += `<a class="hx tr-${e.trend}${e.type === 'candidate' ? ' cand' : ''}${lb}" data-n="${e.n}" data-t="${e.trend}" href="${e.href || '#axes'}" aria-label="${lab}"><polygon points="${hexp(cx + dx, cy + dy, HR - 1.2)}"/><text x="${(cx + dx).toFixed(1)}" y="${(cy + dy + 4.5).toFixed(1)}" text-anchor="middle">${AXT[e.trend][0]}</text></a>`; });
+    });
+  });
+  svg += `</svg>`;
+  return [mhead, svg];
+}
 async function axesView() {
   if (!AX) { const r = await fetch('axes-draft.json', {cache: 'no-cache'}); AX = await r.json(); }
   if (VIEW !== 'axes') return;
@@ -1111,41 +1156,20 @@ async function axesView() {
     return `<div class="g6c g6q"><span class="g6ring">${ring}</span><b>${q}</b><small>${sub}</small>${bar(xs)}<em>${xs.length} entries</em></div>` +
       G6L.map(([lv]) => { const ys = all.filter(e => e.q6 === id && e.level6 === lv); return `<div class="g6c g6cell${ys.length ? '' : ' empty'}" style="--n:${Math.min(ys.filter(e => e.type === 'need').length, 8)}">${ys.map(chip).join('')}</div>`; }).join(''); }).join('');
   const foot = `<div class="g6c g6q g6tot"><b style="font-size:16px">All levels</b></div>` + G6L.map(([lv]) => { const xs = needs.filter(e => e.level6 === lv); return `<div class="g6c g6tot">${bar(xs)}<em>${xs.length} entries</em></div>`; }).join('');
-  const HR = 17, SQ = Math.sqrt(3), CW = 178, RH = 142, LW = 210, TH = 8;
-  const place = n => { const per = n <= 4 ? n : n <= 8 ? Math.ceil(n / 2) : 4, rows = Math.ceil(n / per), w = HR * SQ, out = [];
-    for (let i = 0; i < n; i++) { const r = Math.floor(i / per), inRow = Math.min(per, n - r * per), c = i % per;
-      out.push([(c - (inRow - 1) / 2) * w + (rows > 1 && r % 2 ? w / 4 : rows > 1 ? -w / 4 : 0), (r - (rows - 1) / 2) * HR * 1.5]); } return out; };
-  const hexp = (cx, cy, r) => [0, 1, 2, 3, 4, 5].map(k => { const t = Math.PI / 180 * (60 * k - 30); return `${(cx + r * Math.cos(t)).toFixed(1)},${(cy + r * Math.sin(t)).toFixed(1)}`; }).join(' ');
-  const ord = {grows: 0, fixed: 1, falls: 2};
-  const W = LW + CW * 6, H = TH + RH * 6 + 10;
-  let svg = `<svg class="g6map" viewBox="0 0 ${W} ${H}" role="img" aria-labelledby="g6mt"><title id="g6mt">Each entry as a hexagon, by question and level, shaded by trend</title>`;
-  // the column heads are HTML, not SVG, so they can stay in view while the rows scroll past
-  const mhead = `<div class="g6stick g6mhead" style="grid-template-columns:${LW}fr repeat(6,${CW}fr)" aria-hidden="true"><span></span>${G6L.map(([, n, g], k) => `<div><svg width="26" height="26" viewBox="-13 -13 26 26"><circle r="${4 + k * 1.6}" class="g6mc" style="opacity:${.35 + k * .13}"/></svg><b>${n}</b><small>${g}</small></div>`).join('')}</div>`;
-  G6Q.forEach(([id, q, sub, ring], i) => {
-    const y0 = TH + RH * i, cy = y0 + RH / 2;
-    svg += `<rect x="0" y="${y0 + 3}" width="${W}" height="${RH - 6}" rx="14" class="g6band${i % 2 ? ' alt' : ''}"/>`;
-    svg += `<text x="20" y="${cy - 14}" class="g6mr">${ring}</text><text x="20" y="${cy + 16}" class="g6mq">${q}</text><text x="20" y="${cy + 38}" class="g6ms">${esc(sub.length > 30 ? sub.split(',')[0] + ',' : sub)}</text>${sub.length > 30 ? `<text x="20" y="${cy + 56}" class="g6ms">${esc(sub.split(',').slice(1).join(',').trim())}</text>` : ''}`;
-    G6L.forEach(([lv], k) => {
-      const cx = LW + CW * k + CW / 2;
-      const ys = all.filter(e => e.q6 === id && e.level6 === lv).sort((a, b) => (a.type === 'candidate') - (b.type === 'candidate') || ord[a.trend] - ord[b.trend]);
-      const ps = place(ys.length);
-      ys.forEach((e, m) => { const [dx, dy] = ps[m];
-        svg += `<a class="hx tr-${e.trend}${e.type === 'candidate' ? ' cand' : ''}${e.weight === 'Load-bearing' ? ' lb' : ''}" data-n="${e.n}" data-t="${e.trend}" href="${e.href || '#axes'}" aria-label="${esc(e.title + ' (' + AXT[e.trend][1] + (e.type === 'candidate' ? ', idea' : '') + ')')}"><polygon points="${hexp(cx + dx, cy + dy, HR - 1.2)}"/><text x="${(cx + dx).toFixed(1)}" y="${(cy + dy + 4.5).toFixed(1)}" text-anchor="middle">${AXT[e.trend][0]}</text></a>`; });
-    });
-  });
-  svg += `</svg>`;
+  const [mhead, svg] = gridSvg(all, AXMODE);
   const out = (ty, h, g) => `<div><h3>${h}</h3><p class="g">${g}</p>${E.filter(e => e.type === ty).map(e => `<a href="${e.href}">${esc(e.n + ' ' + e.title)}<small>${esc(e.summary.slice(0, 120))}…</small></a>`).join('')}</div>`;
   document.documentElement.style.setProperty('--hdr', document.querySelector('header.top').offsetHeight + 'px');
   app.innerHTML = `<div class="wrap"><section class="pg g6pg">
-    <div class="kick">Another view of the atlas · Figure 3 of the PDF</div>
+    <div class="kick">The atlas at a glance · Figures 1 and 2 of the PDF</div>
     <h1>Six questions any work must answer</h1>
     <p class="intro">Before work can run without people, someone has to say why it is done, know what is true, steer how it gets done, confirm it is done, answer for it, and judge whether it was worth it. Each entry of the atlas is one thing the work still needs from people, placed by its <b>question</b> and by the <b>level</b> where it binds, from the task itself to society. Its arrow says whether better AI should remove the need.</p>
     <div class="g6sum"><div>${bar(needs, true)}<div class="g6leg">${tc(needs).map(([t, k]) => `<span>${hexIco(t)}<b>${k}</b> ${{grows: 'grow with AI', fixed: 'are fixed', falls: 'fall with capability'}[t]}</span>`).join('')}</div></div><p>Of the atlas’s ${needs.length} needs, only ${needs.filter(e => e.trend === 'falls').length} should fall as AI gets better. ${needs.filter(e => e.trend === 'grows').length} grow as AI does more.</p></div>
-    <div class="ax-key" role="group" aria-label="Pick out one trend">${Object.entries(AXT).map(([t, [ar, n, g]]) => `<button type="button" data-t="${t}" aria-pressed="false" title="${esc(g)}">${hexIco(t)}${n}</button>`).join('')}
+    <div class="ax-mode" role="group" aria-label="Colour the grid by"><span>Colour by</span>${[['trend', 'Trend'], ['status', 'Test status']].map(([m, l]) => `<button type="button" data-m="${m}" aria-pressed="${AXMODE === m}">${l}</button>`).join('')}</div>
+    ${AXMODE === 'status' ? `<div class="ax-key">${(() => { const st = needs.flatMap(e => e.status); return STK.map(k => `<span class="g6sl"><svg width="16" height="18" viewBox="-8 -9 16 18" aria-hidden="true"><path d="${hexD(0, 0, 8)}" class="f-${SCL[k]}"/></svg><b>${st.filter(t => t === k).length}</b> ${esc(SLAB[k])}</span>`).join(''); })()}<span class="g6lb">${hexIco('fixed').replace('class="hxi', 'class="hxi lb')}Dark outline: load-bearing</span><span class="sp"></span><button type="button" id="axtb" aria-pressed="false">Show as a table</button></div>` : `<div class="ax-key" role="group" aria-label="Pick out one trend">${Object.entries(AXT).map(([t, [ar, n, g]]) => `<button type="button" data-t="${t}" aria-pressed="false" title="${esc(g)}">${hexIco(t)}${n}</button>`).join('')}
       <button type="button" data-t="cand" aria-pressed="false">${hexIco('fixed', true, '+')}Ideas for new entries · ${cands.length}</button><span class="g6lb">${hexIco('fixed').replace('class="hxi', 'class="hxi lb')}Dark outline: load-bearing</span>
-      <span class="sp"></span><button type="button" id="axtb" aria-pressed="false">Show as a table</button></div>
+      <span class="sp"></span><button type="button" id="axtb" aria-pressed="false">Show as a table</button></div>`}
     <div class="g6wrap g6mapw" id="axm">${mhead}${svg}</div>
-    <p class="g6empty"><b>Two cells are empty on purpose.</b> <i>Why? × The market</i>: where a firm should compete is a choice, but the evidence that data cannot make it is mixed, so it stays inside the entries on shared models and on visions as bets. <i>Done? × The economy</i>: the skills to repair old systems that nobody runs by hand any more are real, but no study yet shows them growing scarce across the economy, so they stay inside the entry on old systems that must keep running.</p>
+    <p class="g6empty"><b>Three cells are empty.</b> <i>Why? × The market</i>: where a firm should compete is a choice, but the evidence that data cannot make it is mixed, so it stays inside the entries on shared models and on visions as bets. <i>Done? × The economy</i>: the skills to repair old systems nobody runs by hand are real, but no study yet shows them growing scarce across the economy, so they stay inside the entry on old systems. <i>What? × The economy</i>: what is known about AI’s gains for the economy as a whole is covered, for now, by the lag of the statistics in the entry on adoption costs.</p>
     <h2 class="g6h2" style="margin-top:34px">Every entry, cell by cell</h2>
     <div class="g6wrap" id="axg" style="margin-top:14px"><div class="g6">${head}${rows}${foot}</div></div>
     <div id="axlist" hidden></div>
@@ -1155,12 +1179,13 @@ async function axesView() {
   </section></div>`;
   const card = document.body.appendChild(Object.assign(document.createElement('div'), {id: 'axcard'})); CLEAN.push(() => card.remove());
   const show = a => { const e = E.find(x => x.n === a.dataset.n); if (!e) return;
-    card.innerHTML = `<b>${esc(e.title)}</b>${esc(e.summary)}<div class="m"><i class="tr-${e.trend}">${AXT[e.trend][0]}</i> ${AXT[e.trend][1]} · ${G6Q.find(q => q[0] === e.q6)[1]} · ${G6L.find(l => l[0] === e.level6)[1]}${e.type === 'candidate' ? '<br>Idea for a new entry, ' + esc(e.evidence) : (e.weight ? ' · ' + esc(AXW[e.weight] || e.weight) : '') + ' · entry ' + e.n}</div>`;
+    card.innerHTML = `<b>${esc(e.title)}</b>${esc(e.summary)}<div class="m"><i class="tr-${e.trend}">${AXT[e.trend][0]}</i> ${AXT[e.trend][1]} · ${G6Q.find(q => q[0] === e.q6)[1]} · ${G6L.find(l => l[0] === e.level6)[1]}${e.type === 'candidate' ? '<br>Idea for a new entry, ' + esc(e.evidence) : (e.weight ? ' · ' + esc(AXW[e.weight] || e.weight) : '') + ' · entry ' + e.n + '<br>Tests: ' + stLabel(e.status)}</div>`;
     card.style.display = 'block'; const b = a.getBoundingClientRect(), w = card.offsetWidth, h = card.offsetHeight;
     card.style.left = (b.right + 12 + w < innerWidth ? b.right + 12 : Math.max(12, b.left - w - 12)) + 'px'; card.style.top = Math.max(12, Math.min(b.top - 6, innerHeight - h - 12)) + 'px'; };
   const hide = () => card.style.display = 'none';
   document.querySelectorAll('.g6e[data-n], .hx[data-n]').forEach(a => { a.addEventListener('mouseenter', () => show(a)); a.addEventListener('focus', () => show(a)); a.addEventListener('mouseleave', hide); a.addEventListener('blur', hide);
     if (a.classList.contains('cand')) a.addEventListener('click', ev => { ev.preventDefault(); show(a); }); });
+  document.querySelectorAll('.ax-mode button').forEach(b => b.addEventListener('click', () => { if (AXMODE === b.dataset.m) return; AXMODE = b.dataset.m; const y = scrollY; axesView().then(() => scrollTo(0, y)); }));
   let sel = null;
   document.querySelectorAll('.ax-key button[data-t]').forEach(b => b.addEventListener('click', () => {
     sel = sel === b.dataset.t ? null : b.dataset.t;
@@ -1178,17 +1203,17 @@ async function axesView() {
 function route() {
   if (!D) return;
   let h = decodeURIComponent(location.hash.slice(1)) || 'home';
-  if (h === 'grid' || h === 'network') { history.replaceState(null, '', '#map'); h = 'map'; }
+  if (h === 'grid' || h === 'network' || h === 'map') { history.replaceState(null, '', '#axes'); h = 'axes'; }
   const [slug, sub] = h.split('/'), c = D.chapters.find(x => x.slug === slug);
-  const key = c ? 'ch:' + slug : slug === 'signals' ? 'signals:' + (sub || '') : (['map', 'list', 'tests', 'axes'].includes(h) ? h : 'home');
+  const key = c ? 'ch:' + slug : slug === 'signals' ? 'signals:' + (sub || '') : (['list', 'tests', 'axes'].includes(h) ? h : 'home');
   pop.style.display = 'none';
   if (key !== VIEW) {
     CLEAN.forEach(f => f()); CLEAN = []; EXPORT = null; VIEW = key;
     document.querySelectorAll('nav.main a').forEach(a => a.removeAttribute('aria-current'));
     const sg = key.startsWith('signals:');
-    $(sg ? 'n-signals' : {home: 'n-home', map: 'n-map', axes: 'n-axes', list: 'n-list', tests: 'n-tests'}[key] || 'n-read').setAttribute('aria-current', 'page');
-    if (c) chapterView(c); else if (sg) signalsView(sub || ''); else ({home: homeView, map: mapView, list: listView, tests: testsView, axes: axesView}[key])();
-    document.title = c ? `${chName(c)} · ${D.site}` : sg ? `Signals · ${D.site}` : key === 'home' ? `${D.site}: ${D.title}` : `${{map: 'Map', list: 'Entries', tests: 'Tests', axes: 'Six questions, six levels'}[key]} · ${D.site}`;
+    $(sg ? 'n-signals' : {home: 'n-home', axes: 'n-axes', list: 'n-list', tests: 'n-tests'}[key] || 'n-read').setAttribute('aria-current', 'page');
+    if (c) chapterView(c); else if (sg) signalsView(sub || ''); else ({home: homeView, list: listView, tests: testsView, axes: axesView}[key])();
+    document.title = c ? `${chName(c)} · ${D.site}` : sg ? `Signals · ${D.site}` : key === 'home' ? `${D.site}: ${D.title}` : `${{list: 'Entries', tests: 'Tests', axes: 'Six questions, six levels'}[key]} · ${D.site}`;
     const cur = document.querySelector('.side a.cur'); if (cur) { const sd = cur.closest('.side'); sd.scrollTop = cur.offsetTop - sd.clientHeight / 3; }
   }
   if (c) document.querySelectorAll('.side a.sub').forEach(a => a.classList.toggle('cur', a.getAttribute('href') === '#' + h));

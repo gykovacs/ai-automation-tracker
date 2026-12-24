@@ -8,7 +8,8 @@ backgrounds are transparent; the README picks the version that matches GitHub's 
 
   banner   the title and every entry as a hexagon, striped by the status of its tests
   tests    every test as one square, a row per chapter (Figure 2 of the PDF)
-  map      the map of the atlas (Figure 1 of the PDF)
+  grid     the six questions by six levels, shaded by trend (Figure 1 of the PDF)
+  status   the same grid, striped by test status (Figure 2 of the PDF)
 """
 import os
 import shutil
@@ -23,9 +24,11 @@ FIGS = os.path.join(ATLAS, 'fig', 'figures.tex')
 # Light is the PDF's palette on GitHub's white; dark uses the site's dark steps on GitHub's dark surface.
 SCHEMES = {
     'light': dict(ink='1C1F26', soft='5A5F6C', accent='B23F28', rulec='DADDE3', paper='FFFFFF', stmet='C83C23',
-                  stpart='E0A030', stnot='3B5FB0', stunt='E9EBEF', stuntl='A3AAB6', hexline='A4A5A8', dotc='FFFFFF'),
+                  stpart='E0A030', stnot='3B5FB0', stunt='E9EBEF', stuntl='A3AAB6', hexline='A4A5A8', dotc='FFFFFF', tint='F4F5F7',
+                  trgrows='0E3D7E', trfixed='257DE0', trfalls='84B9F3', trgtext='FFFFFF', trftext='FFFFFF', trltext='0E3D7E'),
     'dark': dict(ink='E6EDF3', soft='9198A1', accent='F0896F', rulec='30363D', paper='0D1117', stmet='E8573A',
-                 stpart='D9A335', stnot='7090E0', stunt='262C36', stuntl='4E5866', hexline='59636E', dotc='0D1117'),
+                 stpart='D9A335', stnot='7090E0', stunt='262C36', stuntl='4E5866', hexline='59636E', dotc='0D1117', tint='161B22',
+                 trgrows='B6D5F8', trfixed='519CED', trfalls='1757AC', trgtext='0B2447', trftext='0B2447', trltext='E6F0FD'),
 }
 
 PREAMBLE = r"""\documentclass[border=4pt]{standalone}
@@ -63,10 +66,14 @@ PAGES = {
 {\sffamily\small\color{soft}One square per test, a row per chapter, sorted by status. A dot marks a threshold of present capability (\dag).\par}\vspace{12pt}
 \resizebox{17cm}{!}{\fig{testledger}}
 \end{minipage}""",
-    'map': r"""\begin{minipage}{17cm}
+    'grid': r"""\begin{minipage}{17cm}
+{\sffamily\small\color{soft}Each row is one of the six questions, each column the level where a need binds, each hexagon an entry. The shade says whether better AI will remove the need: it grows with AI activity, stays fixed or falls with capability. A dark outline marks an entry that carries the argument.\par}\vspace{12pt}
+\resizebox{17cm}{!}{\fig{axesgrid}}
+\end{minipage}""",
+    'status': r"""\begin{minipage}{17cm}
 \key\par\vspace{4pt}
-{\sffamily\small\color{soft}Each band is a ring of questions, each heading a part, each cluster a chapter, each hexagon an entry, one stripe per test; smaller hexagons carry less weight.\par}\vspace{12pt}
-\resizebox{17cm}{!}{\fig{atlasmap}}
+{\sffamily\small\color{soft}The same grid, each hexagon striped by the status of its tests.\par}\vspace{12pt}
+\resizebox{17cm}{!}{\fig{axesstatus}}
 \end{minipage}""",
 }
 

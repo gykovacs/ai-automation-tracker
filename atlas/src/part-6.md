@@ -1,6 +1,6 @@
 ---
 kind: part
-title: Part VI. Who stays in control?
-ring: Inside the work
+title: Part VI. Worth it?
+ring: Around the work
 ---
-A person kept in the loop is meant to catch what the AI gets wrong, and agents that act must be watched. This part asks why the human in the loop is a fragile check, and what agents must be watched for.
+*Is it worth it, and for whom?* Work that can be automated must still be worth automating, and some costs are invisible to any one firm. This part asks what AI itself costs, how far cheaper output raises demand, why competition can push automation further and faster than pays for firms as a group, and what follows when many rely on the same few models and providers.

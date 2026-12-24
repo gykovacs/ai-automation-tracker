@@ -1,9 +1,9 @@
 # 1. Purpose comes from people
 
-*Part I. Who decides what it's for?*
+*Part I. Why?*
 
-> Every piece of work serves someone’s purpose, and the purpose is set, weighed and changed by people.
-> This part asks what the work needs from them before any task can start: a problem worth solving, ground shared with the AI, weights between those it serves, moral limits, and word of when any of these change.
+> *Why are we doing this, and who decides?* Every piece of work serves someone’s purpose, and the purpose is set, weighed and changed by people.
+> This part asks what the work needs from them before any task can start: a problem worth solving, ground shared with the AI, a rule for when the work is done, weights between those it serves and for the economy as a whole, moral limits, and word of when any of these change.
 
 Every piece of work serves someone’s purpose.
 The purpose, the weights between conflicting goals and the moral limits come from the people the work is for, and much of it is never written down.
@@ -406,7 +406,7 @@ The second criterion, the cost of keeping specifications current, is unmeasured.
 
 None of the tests is met, and most have not been run.
 Agents recover much of the missing detail when they can ask, but they rarely ask unprompted.
-Whether AI chooses problems that prove valuable is tested with the bets on untried options (Chapter [6](06-decisions-no-data-can-settle.md)).
+Whether AI chooses problems that prove valuable is tested with the bets on untried options (Chapter [3](03-decisions-no-data-can-settle.md)).
 Nor do they detect from behaviour alone a preference that changes during a long interaction, and the cost of keeping specifications current as wants change has not been measured.
 Models meet requirements a prompt leaves unstated in fewer than half of cases, and no benchmark yet holds back a requester’s own rule for when a task is finished.
 For the economy as a whole, no forecast has replaced a political choice of weights, and start-ups’ investment does not follow what workers want automated.
@@ -421,7 +421,7 @@ It has been shown for assistance games ([Fickinger et al., 2020](https://arxiv.o
 Communicating preferences to an AI is costly, and that cost homogenises outputs ([Castro et al., 2023](https://arxiv.org/abs/2309.10448)).
 The strongest counter is AI that asks: models can elicit preferences by asking questions ([Li et al., 2023](https://arxiv.org/abs/2310.11589)) and help groups find common ground ([Tessler et al., 2024](https://doi.org/10.1126/science.adq2852)).
 This makes each human input cheaper, but a person is still asked.
-In a practitioner survey, two-thirds of deployed agents ran at most ten steps before a person stepped in, a limit teams set on purpose for reliability ([Pan et al., 2025](https://arxiv.org/abs/2512.04123)) (Chapter [11](11-the-slowest-part-sets-the-pace.md)).
+In a practitioner survey, two-thirds of deployed agents ran at most ten steps before a person stepped in, a limit teams set on purpose for reliability ([Pan et al., 2025](https://arxiv.org/abs/2512.04123)) (Chapter [8](08-the-slowest-part-sets-the-pace.md)).
 Speakers rely on common ground built up between them ([Clark and Wilkes-Gibbs, 1986](https://doi.org/10.1016/0010-0277(86)90010-7)); models tested in 2023 handled ambiguity poorly ([Liu et al., 2023](https://arxiv.org/abs/2304.14399)), and models still do worse when a task is revealed over several turns ([Laban et al., 2025](https://arxiv.org/abs/2505.06120)).
 
 That the direction of technology is chosen, and that markets push it towards automation for reasons of their own, is the economics of directed technical change ([Acemoglu and Restrepo, 2019](https://www.nber.org/papers/w25682)); how much to automate then depends on the weight given to workers ([Korinek and Stiglitz, 2020](https://conference.nber.org/conf_papers/f143989.pdf)).
@@ -465,4 +465,4 @@ Whether clarifying questions per action fall with volume as rules accumulate has
 
 ---
 
-[← How to read the atlas](00-how-to-read-the-atlas.md) · [Contents](../README.md#contents) · [2. Someone must answer for the work and own it →](02-someone-must-answer-for-the-work.md)
+[← How to read the atlas](00-how-to-read-the-atlas.md) · [Contents](../README.md#contents) · [2. The world keeps moving →](02-the-world-keeps-moving.md)

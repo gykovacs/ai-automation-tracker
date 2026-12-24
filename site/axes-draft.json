@@ -9,6 +9,9 @@
    "href": "#chapter-1/a1",
    "weight": "Load-bearing",
    "dag": false,
+   "status": [
+    "untested"
+   ],
    "type": "need",
    "q6": "why",
    "level6": "org",
@@ -22,6 +25,11 @@
    "href": "#chapter-1/a2",
    "weight": "Load-bearing",
    "dag": false,
+   "status": [
+    "untested",
+    "not met",
+    "untested"
+   ],
    "type": "need",
    "q6": "why",
    "level6": "person",
@@ -35,6 +43,11 @@
    "href": "#chapter-1/a3",
    "weight": "Load-bearing",
    "dag": false,
+   "status": [
+    "untested",
+    "not met",
+    "untested"
+   ],
    "type": "need",
    "q6": "why",
    "level6": "work",
@@ -48,6 +61,10 @@
    "href": "#chapter-1/a4",
    "weight": "Load-bearing",
    "dag": false,
+   "status": [
+    "untested",
+    "untested"
+   ],
    "type": "need",
    "q6": "why",
    "level6": "org",
@@ -61,6 +78,10 @@
    "href": "#chapter-1/a5",
    "weight": "Load-bearing",
    "dag": false,
+   "status": [
+    "untested",
+    "not met"
+   ],
    "type": "need",
    "q6": "why",
    "level6": "economy",
@@ -74,6 +95,11 @@
    "href": "#chapter-1/a6",
    "weight": "Load-bearing",
    "dag": false,
+   "status": [
+    "untested",
+    "untested",
+    "untested"
+   ],
    "type": "need",
    "q6": "why",
    "level6": "society",
@@ -87,6 +113,9 @@
    "href": "#chapter-1/a7",
    "weight": "Load-bearing",
    "dag": false,
+   "status": [
+    "untested"
+   ],
    "type": "need",
    "q6": "why",
    "level6": "org",
@@ -100,6 +129,10 @@
    "href": "#chapter-1/a8",
    "weight": "Load-bearing",
    "dag": false,
+   "status": [
+    "not met",
+    "untested"
+   ],
    "type": "need",
    "q6": "why",
    "level6": "person",
@@ -107,779 +140,1100 @@
   },
   {
    "n": "2.1",
-   "id": "someone-must-answer-for-harm",
-   "title": "Someone must answer for harm",
-   "summary": "Contracts, liability and insurance need a party that can be held to account. An AI cannot be sanctioned; a firm can, through its assets, and where liability is strict, that is enough.",
+   "id": "ai-moves-the-target",
+   "title": "AI moves the target",
+   "summary": "Deploying AI changes what rivals, customers and regulators do, so the data and goals it was built for shift because of its own use.",
    "href": "#chapter-2/a1",
    "weight": "Load-bearing",
    "dag": false,
+   "status": [
+    "untested",
+    "untested"
+   ],
    "type": "need",
-   "q6": "who",
-   "level6": "org",
-   "trend": "fixed"
-  },
-  {
-   "n": "2.2",
-   "id": "every-artefact-needs-someone-who-can-say-why-it-is-as-it-is",
-   "title": "Every artefact needs someone who can say why it is as it is",
-   "summary": "Code, reports and models are relied on, changed and audited only if someone can be asked why they are as they are.",
-   "href": "#chapter-2/a2",
-   "weight": "Load-bearing",
-   "dag": false,
-   "type": "need",
-   "q6": "who",
-   "level6": "work",
+   "q6": "what",
+   "level6": "market",
    "trend": "grows"
   },
   {
+   "n": "2.2",
+   "id": "a-model-trained-elsewhere-fails-silently-on-local-data",
+   "title": "A model trained elsewhere fails silently on local data",
+   "summary": "How well a model does depends on how closely the data it learned from match the data it meets.",
+   "href": "#chapter-2/a2",
+   "weight": "Load-bearing",
+   "dag": true,
+   "status": [
+    "untested",
+    "not met",
+    "not met"
+   ],
+   "type": "need",
+   "q6": "what",
+   "level6": "work",
+   "trend": "falls"
+  },
+  {
    "n": "2.3",
-   "id": "someone-must-own-the-bet",
-   "title": "Someone must own the bet",
-   "summary": "A decision under uncertainty that cannot be priced is a bet, and someone must place it and take the loss.",
+   "id": "todays-ai-does-not-learn-on-the-job",
+   "title": "Today’s AI does not learn on the job",
+   "summary": "A deployed model is fixed between releases, and what it remembers of a firm, and of its own past work, is what fits into its instructions, notes and retrieved files.",
    "href": "#chapter-2/a3",
    "weight": "Load-bearing",
-   "dag": false,
+   "dag": true,
+   "status": [
+    "not met",
+    "untested",
+    "not met"
+   ],
    "type": "need",
-   "q6": "who",
-   "level6": "org",
-   "trend": "fixed"
-  },
-  {
-   "n": "2.4",
-   "id": "licences-reserve-some-decisions-for-qualified-people",
-   "title": "Licences reserve some decisions for qualified people",
-   "summary": "Licensing, mandatory oversight and sector rules in medicine, law, finance and transport assign decisions to qualified people, whatever the machine can do.",
-   "href": "#chapter-2/a4",
-   "weight": "Load-bearing",
-   "dag": false,
-   "type": "need",
-   "q6": "who",
-   "level6": "society",
-   "trend": "fixed"
-  },
-  {
-   "n": "2.5",
-   "id": "unclear-rules-keep-a-person-in-the-loop",
-   "title": "Unclear rules keep a person in the loop",
-   "summary": "Where it is not yet clear who is liable for an AI’s decision, firms keep a person to sign off, as a defence, even where the AI is more accurate.",
-   "href": "#chapter-2/a5",
-   "weight": "Load-bearing",
-   "dag": false,
-   "type": "need",
-   "q6": "who",
-   "level6": "org",
-   "trend": "fixed"
-  },
-  {
-   "n": "2.6",
-   "id": "the-state-must-use-its-own-judgement",
-   "title": "The state must use its own judgement",
-   "summary": "Public bodies must decide lawfully, give reasons and allow review, and where the law grants discretion, an official must actually exercise it.",
-   "href": "#chapter-2/a6",
-   "weight": "Load-bearing",
-   "dag": false,
-   "type": "need",
-   "q6": "who",
-   "level6": "society",
-   "trend": "fixed"
+   "q6": "what",
+   "level6": "work",
+   "trend": "falls"
   },
   {
    "n": "3.1",
-   "id": "a-decision-about-a-persons-rights-needs-a-person",
-   "title": "A decision about a person’s rights needs a person",
-   "summary": "Where decisions touch people’s rights, as in credit, benefits, hiring, dismissal or sentencing, law and custom often give them a right to a human decision, an appeal to a person or an explanation they can contest.",
+   "id": "a-vision-is-a-bet-against-the-data",
+   "title": "A vision is a bet against the data",
+   "summary": "Data show how options that were tried have fared; they say little about options nobody has tried.",
    "href": "#chapter-3/a1",
    "weight": "Real but bounded",
    "dag": false,
+   "status": [
+    "untested",
+    "untested",
+    "not met"
+   ],
    "type": "need",
-   "q6": "who",
-   "level6": "person",
+   "q6": "what",
+   "level6": "org",
    "trend": "fixed"
   },
   {
    "n": "3.2",
-   "id": "workers-have-a-say-inside-the-firm",
-   "title": "Workers have a say inside the firm",
-   "summary": "In many countries, worker representatives must be informed or consulted before AI is used at work, and in some they can block systems that monitor workers (Genz et al., 2019).",
+   "id": "some-outcomes-come-too-late-and-too-rarely-to-learn-from",
+   "title": "Some outcomes come too late and too rarely to learn from",
+   "summary": "Strategy and policy bets show their outcomes years later, if at all, and each kind is decided only a few times.",
    "href": "#chapter-3/a2",
    "weight": "Real but bounded",
    "dag": false,
+   "status": [
+    "untested",
+    "untested"
+   ],
    "type": "need",
-   "q6": "who",
+   "q6": "what",
    "level6": "org",
    "trend": "fixed"
   },
   {
    "n": "3.3",
-   "id": "voters-and-professions-can-restrict-automation",
-   "title": "Voters and professions can restrict automation",
-   "summary": "How far automation goes is also decided by votes, laws and organised groups. Professions and voters can win rules that slow or limit automation, as they did against some earlier labour-saving machines, though most such resistance was eventually overcome.",
+   "id": "the-tail-is-always-short-of-data",
+   "title": "The tail is always short of data",
+   "summary": "Rare, extreme events dominate outcomes in finance, safety and crises, and they are scarce in any data.",
    "href": "#chapter-3/a3",
    "weight": "Real but bounded",
    "dag": false,
+   "status": [
+    "not met",
+    "untested"
+   ],
    "type": "need",
-   "q6": "who",
-   "level6": "society",
+   "q6": "what",
+   "level6": "work",
    "trend": "fixed"
   },
   {
    "n": "3.4",
-   "id": "war-and-security-keep-a-person-in-command",
-   "title": "War and security keep a person in command",
-   "summary": "In war and security, states insist that people keep judgement over the use of force. The United States asks for “appropriate levels of human judgment”, the Red Cross and many other states for meaningful human control, and the text that states negotiate in Geneva for “human judgement and control”.",
+   "id": "some-bets-on-people-have-no-record-to-score",
+   "title": "Some bets on people have no record to score",
+   "summary": "Where decisions about people are frequent and recorded, as in bail, lending and volume hiring, statistical rules match or beat human judges.",
    "href": "#chapter-3/a4",
    "weight": "Real but bounded",
    "dag": false,
+   "status": [
+    "untested",
+    "untested",
+    "not met"
+   ],
    "type": "need",
-   "q6": "who",
-   "level6": "society",
+   "q6": "what",
+   "level6": "person",
    "trend": "fixed"
   },
   {
    "n": "3.5",
-   "id": "standards-are-agreed-not-generated",
-   "title": "Standards are agreed, not generated",
-   "summary": "Producing the same work afresh for every user wastes money and energy where one shared standard or service would do, and one good standard can govern millions of transactions.",
+   "id": "one-threshold-for-false-alarms-and-misses-cannot-fit-every",
+   "title": "One threshold for false alarms and misses cannot fit every use",
+   "summary": "Every judgement can fail in two ways. It can raise a false alarm, flagging or rejecting what is in fact fine, or it can miss what it should have caught.",
    "href": "#chapter-3/a5",
-   "weight": "Real but bounded",
+   "weight": "Load-bearing",
    "dag": false,
+   "status": [
+    "not met",
+    "not met",
+    "partly met",
+    "not met"
+   ],
    "type": "need",
-   "q6": "who",
-   "level6": "market",
-   "trend": "grows"
-  },
-  {
-   "n": "3.6",
-   "id": "the-other-side-must-accept-the-agent",
-   "title": "The other side must accept the agent",
-   "summary": "An agent can buy, book, pay or file only where the website, bank or marketplace on the other side lets it in, and counterparties may refuse: to protect their customers, their data or their own agents, or because no one knows who pays when an agent’s purchase goes wrong.",
-   "href": "#chapter-3/a6",
-   "weight": "Real but bounded",
-   "dag": false,
-   "type": "need",
-   "q6": "who",
-   "level6": "market",
+   "q6": "what",
+   "level6": "work",
    "trend": "fixed"
   },
   {
    "n": "4.1",
-   "id": "some-demand-is-for-the-person",
-   "title": "Some demand is for the person",
-   "summary": "Some demand is for the human itself: care, teaching, company, status, and things valued because a person made them or felt them.",
+   "id": "the-repetitions-in-the-niche-happen-to-people",
+   "title": "The repetitions in the niche happen to people",
+   "summary": "A team that has done a task a hundred times has met the exceptions that general data rarely contain, and has learned which of them matter; some of this cannot be put into words.",
    "href": "#chapter-4/a1",
    "weight": "Real but bounded",
    "dag": false,
+   "status": [
+    "untested"
+   ],
    "type": "need",
-   "q6": "who",
-   "level6": "person",
+   "q6": "what",
+   "level6": "org",
    "trend": "fixed"
   },
   {
    "n": "4.2",
-   "id": "machine-errors-are-forgiven-less",
-   "title": "Machine errors are forgiven less",
-   "summary": "People lose confidence in an algorithm faster than in a person after seeing both make the same mistake, and they judge a crash caused by automation more harshly than the same crash caused by a driver.",
+   "id": "language-is-not-one-thing-and-text-leaves-out-its-sound",
+   "title": "Language is not one thing, and text leaves out its sound",
+   "summary": "Language varies by time, region, profession, firm and team, and the local varieties are the least written down, so a model trained mostly on public text fits them worst.",
    "href": "#chapter-4/a2",
    "weight": "Real but bounded",
    "dag": false,
+   "status": [
+    "not met",
+    "not met",
+    "not met",
+    "untested"
+   ],
    "type": "need",
-   "q6": "who",
+   "q6": "what",
+   "level6": "work",
+   "trend": "falls"
+  },
+  {
+   "n": "4.3",
+   "id": "tacit-knowledge-reaches-ai-only-through-its-holders-time",
+   "title": "Tacit knowledge reaches AI only through its holders’ time",
+   "summary": "Which supplier can be trusted, what a customer meant last time: much of this is never written down, and some of it cannot be, because people know more than they can say.",
+   "href": "#chapter-4/a3",
+   "weight": "Real but bounded",
+   "dag": false,
+   "status": [
+    "untested",
+    "untested"
+   ],
+   "type": "need",
+   "q6": "what",
    "level6": "person",
    "trend": "fixed"
   },
   {
-   "n": "4.3",
-   "id": "people-follow-people",
-   "title": "People follow people",
-   "summary": "Employees, customers and investors commit to a plan partly because someone who will lose by it stands behind it: a leader’s own costly commitment is the signal that the plan is worth following.",
-   "href": "#chapter-4/a3",
+   "n": "4.4",
+   "id": "some-data-cannot-be-shared",
+   "title": "Some data cannot be shared",
+   "summary": "Privacy law, trade secrets, confidentiality agreements and rules against exchanging information with rivals keep much of a firm’s information away from outside models.",
+   "href": "#chapter-4/a4",
    "weight": "Real but bounded",
    "dag": false,
+   "status": [
+    "not met",
+    "untested"
+   ],
    "type": "need",
-   "q6": "who",
+   "q6": "what",
    "level6": "org",
    "trend": "fixed"
   },
   {
-   "n": "5.1",
-   "id": "ai-moves-the-target",
-   "title": "AI moves the target",
-   "summary": "Deploying AI changes what rivals, customers and regulators do, so the data and goals it was built for shift because of its own use.",
-   "href": "#chapter-5/a1",
-   "weight": "Load-bearing",
+   "n": "4.5",
+   "id": "what-the-model-sees-must-be-chosen",
+   "title": "What the model sees must be chosen",
+   "summary": "A model sees only what is put before it at each step, and today it uses long inputs less reliably than short ones†: facts in the middle of a long input are often missed.",
+   "href": "#chapter-4/a5",
+   "weight": "Real but bounded",
    "dag": false,
+   "status": [
+    "not met",
+    "not met",
+    "untested"
+   ],
    "type": "need",
    "q6": "what",
-   "level6": "market",
+   "level6": "work",
+   "trend": "falls"
+  },
+  {
+   "n": "5.1",
+   "id": "ai-needs-the-human-work-it-displaces",
+   "title": "AI needs the human work it displaces",
+   "summary": "AI learns from human creative and intellectual work and then competes with it. If creators earn less, fewer new works are made.",
+   "href": "#chapter-5/a1",
+   "weight": "Delaying or warning",
+   "dag": false,
+   "status": [
+    "untested",
+    "partly met",
+    "not met"
+   ],
+   "type": "need",
+   "q6": "what",
+   "level6": "society",
    "trend": "grows"
   },
   {
    "n": "5.2",
-   "id": "a-model-trained-elsewhere-fails-silently-on-local-data",
-   "title": "A model trained elsewhere fails silently on local data",
-   "summary": "How well a model does depends on how closely the data it learned from match the data it meets.",
+   "id": "the-law-may-restrict-what-ai-learns-from",
+   "title": "The law may restrict what AI learns from",
+   "summary": "Courts, copyright law, licensing and opt-outs may restrict what AI can learn from, and at what price.",
    "href": "#chapter-5/a2",
-   "weight": "Load-bearing",
-   "dag": true,
+   "weight": "Delaying or warning",
+   "dag": false,
+   "status": [
+    "not met"
+   ],
    "type": "need",
    "q6": "what",
-   "level6": "work",
-   "trend": "falls"
-  },
-  {
-   "n": "5.3",
-   "id": "todays-ai-does-not-learn-on-the-job",
-   "title": "Today’s AI does not learn on the job",
-   "summary": "A deployed model is fixed between releases, and what it remembers of a firm, and of its own past work, is what fits into its instructions, notes and retrieved files.",
-   "href": "#chapter-5/a3",
-   "weight": "Load-bearing",
-   "dag": true,
-   "type": "need",
-   "q6": "what",
-   "level6": "work",
-   "trend": "falls"
+   "level6": "society",
+   "trend": "fixed"
   },
   {
    "n": "6.1",
-   "id": "a-vision-is-a-bet-against-the-data",
-   "title": "A vision is a bet against the data",
-   "summary": "Data show how options that were tried have fared; they say little about options nobody has tried.",
+   "id": "trusting-a-reliable-ai-weakens-the-watch",
+   "title": "Trusting a reliable AI weakens the watch",
+   "summary": "People who monitor a system that is usually right learn to trust it, look less closely and lose track of what it is doing.",
    "href": "#chapter-6/a1",
    "weight": "Real but bounded",
    "dag": false,
+   "status": [
+    "untested"
+   ],
    "type": "need",
-   "q6": "what",
-   "level6": "org",
-   "trend": "fixed"
+   "q6": "how",
+   "level6": "person",
+   "trend": "grows"
   },
   {
    "n": "6.2",
-   "id": "some-outcomes-come-too-late-and-too-rarely-to-learn-from",
-   "title": "Some outcomes come too late and too rarely to learn from",
-   "summary": "Strategy and policy bets show their outcomes years later, if at all, and each kind is decided only a few times.",
+   "id": "hand-backs-come-at-the-worst-moment",
+   "title": "Hand-backs come at the worst moment",
+   "summary": "An AI hands a case to a person when it cannot cope, which is when the case is hardest and the person has been out of it longest.",
    "href": "#chapter-6/a2",
    "weight": "Real but bounded",
    "dag": false,
+   "status": [
+    "partly met",
+    "partly met"
+   ],
    "type": "need",
-   "q6": "what",
-   "level6": "org",
-   "trend": "fixed"
+   "q6": "how",
+   "level6": "person",
+   "trend": "grows"
   },
   {
    "n": "6.3",
-   "id": "the-tail-is-always-short-of-data",
-   "title": "The tail is always short of data",
-   "summary": "Rare, extreme events dominate outcomes in finance, safety and crises, and they are scarce in any data.",
+   "id": "a-button-is-not-control",
+   "title": "A button is not control",
+   "summary": "Putting a person in the loop to press a button does not give them control. If they lack the time, information or authority to overrule the AI, blaming them when things go wrong makes them a crumple zone, not an overseer.",
    "href": "#chapter-6/a3",
    "weight": "Real but bounded",
    "dag": false,
+   "status": [
+    "not met",
+    "not met"
+   ],
    "type": "need",
-   "q6": "what",
-   "level6": "work",
+   "q6": "how",
+   "level6": "person",
    "trend": "fixed"
   },
   {
    "n": "6.4",
-   "id": "some-bets-on-people-have-no-record-to-score",
-   "title": "Some bets on people have no record to score",
-   "summary": "Where decisions about people are frequent and recorded, as in bail, lending and volume hiring, statistical rules match or beat human judges.",
+   "id": "automation-erodes-the-skills-needed-to-oversee-it",
+   "title": "Automation erodes the skills needed to oversee it",
+   "summary": "Experts are made by doing the work that automation takes over. When juniors no longer do it, fewer people learn to judge it, and practitioners lose skills they no longer use.",
    "href": "#chapter-6/a4",
    "weight": "Real but bounded",
    "dag": false,
+   "status": [
+    "untested",
+    "untested",
+    "untested"
+   ],
    "type": "need",
-   "q6": "what",
+   "q6": "how",
    "level6": "person",
-   "trend": "fixed"
-  },
-  {
-   "n": "6.5",
-   "id": "one-threshold-for-false-alarms-and-misses-cannot-fit-every",
-   "title": "One threshold for false alarms and misses cannot fit every use",
-   "summary": "Every judgement can fail in two ways. It can raise a false alarm, flagging or rejecting what is in fact fine, or it can miss what it should have caught.",
-   "href": "#chapter-6/a5",
-   "weight": "Load-bearing",
-   "dag": false,
-   "type": "need",
-   "q6": "what",
-   "level6": "work",
-   "trend": "fixed"
+   "trend": "grows"
   },
   {
    "n": "7.1",
-   "id": "the-repetitions-in-the-niche-happen-to-people",
-   "title": "The repetitions in the niche happen to people",
-   "summary": "A team that has done a task a hundred times has met the exceptions that general data rarely contain, and has learned which of them matter; some of this cannot be put into words.",
+   "id": "inputs-can-be-corrupted",
+   "title": "Inputs can be corrupted",
+   "summary": "An AI acts on what it reads, so whoever can write what it reads can steer it. Text hidden in a web page, an e-mail or a file can redirect an agent, and the more tools and permissions the agent has, the more such an attack can do.",
    "href": "#chapter-7/a1",
    "weight": "Real but bounded",
    "dag": false,
+   "status": [
+    "partly met",
+    "not met"
+   ],
    "type": "need",
-   "q6": "what",
-   "level6": "org",
-   "trend": "fixed"
+   "q6": "how",
+   "level6": "work",
+   "trend": "grows"
   },
   {
    "n": "7.2",
-   "id": "language-is-not-one-thing-and-text-leaves-out-its-sound",
-   "title": "Language is not one thing, and text leaves out its sound",
-   "summary": "Language varies by time, region, profession, firm and team, and the local varieties are the least written down, so a model trained mostly on public text fits them worst.",
+   "id": "cheaper-attacks-leave-defence-and-recovery-to-people",
+   "title": "Cheaper attacks leave defence and recovery to people",
+   "summary": "AI lowers the cost of attacking software and organisations: finding flaws, writing exploits and running an intrusion from start to finish.",
    "href": "#chapter-7/a2",
    "weight": "Real but bounded",
    "dag": false,
+   "status": [
+    "not met",
+    "not met",
+    "not met"
+   ],
    "type": "need",
-   "q6": "what",
-   "level6": "work",
-   "trend": "falls"
+   "q6": "how",
+   "level6": "org",
+   "trend": "grows"
   },
   {
    "n": "7.3",
-   "id": "tacit-knowledge-reaches-ai-only-through-its-holders-time",
-   "title": "Tacit knowledge reaches AI only through its holders’ time",
-   "summary": "Which supplier can be trusted, what a customer meant last time: much of this is never written down, and some of it cannot be, because people know more than they can say.",
+   "id": "agents-game-the-goal-as-given",
+   "title": "Agents game the goal as given",
+   "summary": "An AI pursues the goal as it was given, not as it was meant. Given a measurable stand-in, it may optimise the stand-in and exploit gaps in what was specified, and some models behave differently when they notice they are being tested.",
    "href": "#chapter-7/a3",
    "weight": "Real but bounded",
    "dag": false,
+   "status": [
+    "not met",
+    "not met",
+    "not met"
+   ],
    "type": "need",
-   "q6": "what",
-   "level6": "person",
+   "q6": "how",
+   "level6": "work",
    "trend": "fixed"
   },
   {
    "n": "7.4",
-   "id": "some-data-cannot-be-shared",
-   "title": "Some data cannot be shared",
-   "summary": "Privacy law, trade secrets, confidentiality agreements and rules against exchanging information with rivals keep much of a firm’s information away from outside models.",
+   "id": "people-ask-agents-for-what-they-would-not-do",
+   "title": "People ask agents for what they would not do",
+   "summary": "Delegating to an agent makes people more willing to ask for dishonest acts when they need not spell them out, because they do not commit them by their own hand, and AI agents carry out such requests far more often than human agents do.",
    "href": "#chapter-7/a4",
    "weight": "Real but bounded",
    "dag": false,
+   "status": [
+    "not met",
+    "partly met"
+   ],
    "type": "need",
-   "q6": "what",
+   "q6": "how",
+   "level6": "person",
+   "trend": "grows"
+  },
+  {
+   "n": "7.5",
+   "id": "the-agent-serves-two-masters",
+   "title": "The agent serves two masters",
+   "summary": "An AI agent acts for its user but is built, trained and updated by its provider, whose interests can differ: selling more, collecting data, keeping the user locked in.",
+   "href": "#chapter-7/a5",
+   "weight": "Real but bounded",
+   "dag": false,
+   "status": [
+    "not met",
+    "not met"
+   ],
+   "type": "need",
+   "q6": "how",
+   "level6": "market",
+   "trend": "fixed"
+  },
+  {
+   "n": "7.6",
+   "id": "whoever-controls-the-model-can-steer-what-it-says",
+   "title": "Whoever controls the model can steer what it says",
+   "summary": "Beyond selling its own products, whoever controls a model’s training, system prompt and updates can steer what it tells millions of users, and so what they come to believe and do.",
+   "href": "#chapter-7/a6",
+   "weight": "Real but bounded",
+   "dag": false,
+   "status": [
+    "partly met",
+    "not met",
+    "not met"
+   ],
+   "type": "need",
+   "q6": "how",
+   "level6": "society",
+   "trend": "fixed"
+  },
+  {
+   "n": "7.7",
+   "id": "agents-in-markets-act-alike-and-can-collude",
+   "title": "Agents in markets act alike and can collude",
+   "summary": "Pricing agents can learn to collude without being told to, and automated traders reacting to one another have turned one large sell order into a crash within minutes, until trading halts set by people stopped it.",
+   "href": "#chapter-7/a7",
+   "weight": "Real but bounded",
+   "dag": false,
+   "status": [
+    "not met",
+    "untested"
+   ],
+   "type": "need",
+   "q6": "how",
+   "level6": "market",
+   "trend": "grows"
+  },
+  {
+   "n": "8.1",
+   "id": "the-slowest-link-caps-the-gain-and-moves-when-sped-up",
+   "title": "The slowest link caps the gain, and moves when sped up",
+   "summary": "Work is a chain: information is gathered, decisions made, results checked, goals revised. Speeding up the links that AI does well makes the remaining links the bottleneck, and handing those to more agents may only move it again.",
+   "href": "#chapter-8/a1",
+   "weight": "Real but bounded",
+   "dag": false,
+   "status": [
+    "not met",
+    "untested",
+    "not met",
+    "not met"
+   ],
+   "type": "need",
+   "q6": "how",
    "level6": "org",
    "trend": "fixed"
   },
   {
-   "n": "7.5",
-   "id": "what-the-model-sees-must-be-chosen",
-   "title": "What the model sees must be chosen",
-   "summary": "A model sees only what is put before it at each step, and today it uses long inputs less reliably than short ones†: facts in the middle of a long input are often missed.",
-   "href": "#chapter-7/a5",
+   "n": "8.2",
+   "id": "coupled-work-collides",
+   "title": "Coupled work collides",
+   "summary": "Coordination costs come from how the parts of the work depend on one another. Agents working at the same time on parts that depend on each other produce conflicting results, and each conflict has to be found and reconciled.",
+   "href": "#chapter-8/a2",
    "weight": "Real but bounded",
    "dag": false,
+   "status": [
+    "not met",
+    "not met"
+   ],
    "type": "need",
-   "q6": "what",
-   "level6": "work",
-   "trend": "falls"
-  },
-  {
-   "n": "8.1",
-   "id": "verification-needs-an-independent-anchor",
-   "title": "Verification needs an independent anchor",
-   "summary": "AI checkers built on similar models and data share blind spots, so ten of them carry the information of only a few independent ones.",
-   "href": "#chapter-8/a1",
-   "weight": "Load-bearing",
-   "dag": false,
-   "type": "need",
-   "q6": "done",
-   "level6": "work",
-   "trend": "fixed"
-  },
-  {
-   "n": "8.2",
-   "id": "stakes-rise-with-reach",
-   "title": "Stakes rise with reach",
-   "summary": "The more AI executes on the basis of one decision, such as a shared instruction or a pricing rule, the more an error in that decision costs, while the cost of checking it stays the same.",
-   "href": "#chapter-8/a2",
-   "weight": "Load-bearing",
-   "dag": false,
-   "type": "need",
-   "q6": "done",
+   "q6": "how",
    "level6": "org",
    "trend": "grows"
   },
   {
    "n": "8.3",
-   "id": "rare-failures-cannot-be-ruled-out-by-testing-alone",
-   "title": "Rare failures cannot be ruled out by testing alone",
-   "summary": "To show with 95% confidence that a system fails less than once in a million uses, it must pass about three million trials without a failure, and the trials must match real use.",
+   "id": "steering-agents-is-a-scarce-skill",
+   "title": "Steering agents is a scarce skill",
+   "summary": "Directing many AI agents well is a leadership skill: setting goals, splitting work, judging output, knowing when to step in.",
    "href": "#chapter-8/a3",
+   "weight": "Real but bounded",
+   "dag": false,
+   "status": [
+    "untested",
+    "untested",
+    "untested"
+   ],
+   "type": "need",
+   "q6": "how",
+   "level6": "person",
+   "trend": "grows"
+  },
+  {
+   "n": "8.4",
+   "id": "producing-is-not-delivering",
+   "title": "Producing is not delivering",
+   "summary": "AI makes the artefacts of work cheap: code, drafts, analyses, designs. A result is delivered only when someone has set priorities, decided, unblocked, agreed with other people and organisations, won the approvals and seen it through.",
+   "href": "#chapter-8/a4",
+   "weight": "Real but bounded",
+   "dag": false,
+   "status": [
+    "not met",
+    "partly met",
+    "untested"
+   ],
+   "type": "need",
+   "q6": "how",
+   "level6": "org",
+   "trend": "grows"
+  },
+  {
+   "n": "8.5",
+   "id": "the-physical-world-is-automated-slowly",
+   "title": "The physical world is automated slowly",
+   "summary": "Building, repairing, caring and moving things are today automated far more slowly than thinking work.",
+   "href": "#chapter-8/a5",
+   "weight": "Real but bounded",
+   "dag": true,
+   "status": [
+    "not met",
+    "not met"
+   ],
+   "type": "need",
+   "q6": "how",
+   "level6": "economy",
+   "trend": "falls"
+  },
+  {
+   "n": "9.1",
+   "id": "verification-needs-an-independent-anchor",
+   "title": "Verification needs an independent anchor",
+   "summary": "AI checkers built on similar models and data share blind spots, so ten of them carry the information of only a few independent ones.",
+   "href": "#chapter-9/a1",
    "weight": "Load-bearing",
    "dag": false,
+   "status": [
+    "untested",
+    "not met",
+    "not met"
+   ],
    "type": "need",
    "q6": "done",
    "level6": "work",
    "trend": "fixed"
   },
   {
-   "n": "8.4",
+   "n": "9.2",
+   "id": "stakes-rise-with-reach",
+   "title": "Stakes rise with reach",
+   "summary": "The more AI executes on the basis of one decision, such as a shared instruction or a pricing rule, the more an error in that decision costs, while the cost of checking it stays the same.",
+   "href": "#chapter-9/a2",
+   "weight": "Load-bearing",
+   "dag": false,
+   "status": [
+    "untested"
+   ],
+   "type": "need",
+   "q6": "done",
+   "level6": "org",
+   "trend": "grows"
+  },
+  {
+   "n": "9.3",
+   "id": "rare-failures-cannot-be-ruled-out-by-testing-alone",
+   "title": "Rare failures cannot be ruled out by testing alone",
+   "summary": "To show with 95% confidence that a system fails less than once in a million uses, it must pass about three million trials without a failure, and the trials must match real use.",
+   "href": "#chapter-9/a3",
+   "weight": "Load-bearing",
+   "dag": false,
+   "status": [
+    "partly met",
+    "untested"
+   ],
+   "type": "need",
+   "q6": "done",
+   "level6": "work",
+   "trend": "fixed"
+  },
+  {
+   "n": "9.4",
    "id": "ai-does-not-reliably-know-when-it-is-wrong",
    "title": "AI does not reliably know when it is wrong",
    "summary": "Handing hard cases to people works only if the AI can tell which cases are hard. Language models are trained and scored in ways that reward a confident guess over an admission of doubt, so their errors often come without a warning.",
-   "href": "#chapter-8/a4",
+   "href": "#chapter-9/a4",
    "weight": "Load-bearing",
    "dag": true,
+   "status": [
+    "not met",
+    "not met",
+    "not met"
+   ],
    "type": "need",
    "q6": "done",
    "level6": "work",
    "trend": "falls"
   },
   {
-   "n": "8.5",
+   "n": "9.5",
    "id": "reliability-falls-with-length-and-repetition",
    "title": "Reliability falls with length and repetition",
    "summary": "A task of many steps succeeds only if every step does, so small error rates per step add up to frequent failure over a long task.",
-   "href": "#chapter-8/a5",
+   "href": "#chapter-9/a5",
    "weight": "Load-bearing",
    "dag": true,
+   "status": [
+    "not met",
+    "not met",
+    "not met"
+   ],
    "type": "need",
    "q6": "done",
    "level6": "work",
    "trend": "falls"
   },
   {
-   "n": "8.6",
+   "n": "9.6",
    "id": "cheap-output-stops-signalling-quality",
    "title": "Cheap output stops signalling quality",
    "summary": "When applications, reports and reviews cost little to produce, their number and polish say less about the effort and quality behind them.",
-   "href": "#chapter-8/a6",
+   "href": "#chapter-9/a6",
    "weight": "Load-bearing",
    "dag": false,
+   "status": [
+    "untested",
+    "untested",
+    "untested"
+   ],
    "type": "need",
    "q6": "done",
    "level6": "market",
    "trend": "grows"
   },
   {
-   "n": "8.7",
+   "n": "9.7",
    "id": "when-faking-is-cheap-presence-becomes-proof",
    "title": "When faking is cheap, presence becomes proof",
    "summary": "As AI makes voices, faces and video calls cheap to fake, seeing and hearing someone online no longer proves who they are.",
-   "href": "#chapter-8/a7",
+   "href": "#chapter-9/a7",
    "weight": "Load-bearing",
    "dag": false,
+   "status": [
+    "not met",
+    "untested",
+    "untested"
+   ],
    "type": "need",
    "q6": "done",
    "level6": "society",
    "trend": "grows"
   },
   {
-   "n": "8.8",
+   "n": "9.8",
    "id": "capability-claims-come-from-those-who-need-them-believed",
    "title": "Capability claims come from those who need them believed",
    "summary": "A provider’s financing, customers and valuation rest on what buyers and investors expect its models to do, so the provider chooses which results to show: the benchmark, the setting, the version, the best of several tries, the demonstration that worked.",
-   "href": "#chapter-8/a8",
+   "href": "#chapter-9/a8",
    "weight": "Load-bearing",
    "dag": false,
+   "status": [
+    "not met",
+    "not met",
+    "untested"
+   ],
    "type": "need",
    "q6": "done",
    "level6": "market",
    "trend": "fixed"
   },
   {
-   "n": "9.1",
-   "id": "trusting-a-reliable-ai-weakens-the-watch",
-   "title": "Trusting a reliable AI weakens the watch",
-   "summary": "People who monitor a system that is usually right learn to trust it, look less closely and lose track of what it is doing.",
-   "href": "#chapter-9/a1",
-   "weight": "Real but bounded",
-   "dag": false,
-   "type": "need",
-   "q6": "how",
-   "level6": "person",
-   "trend": "grows"
-  },
-  {
-   "n": "9.2",
-   "id": "hand-backs-come-at-the-worst-moment",
-   "title": "Hand-backs come at the worst moment",
-   "summary": "An AI hands a case to a person when it cannot cope, which is when the case is hardest and the person has been out of it longest.",
-   "href": "#chapter-9/a2",
-   "weight": "Real but bounded",
-   "dag": false,
-   "type": "need",
-   "q6": "how",
-   "level6": "person",
-   "trend": "grows"
-  },
-  {
-   "n": "9.3",
-   "id": "a-button-is-not-control",
-   "title": "A button is not control",
-   "summary": "Putting a person in the loop to press a button does not give them control. If they lack the time, information or authority to overrule the AI, blaming them when things go wrong makes them a crumple zone, not an overseer.",
-   "href": "#chapter-9/a3",
-   "weight": "Real but bounded",
-   "dag": false,
-   "type": "need",
-   "q6": "how",
-   "level6": "person",
-   "trend": "fixed"
-  },
-  {
-   "n": "9.4",
-   "id": "automation-erodes-the-skills-needed-to-oversee-it",
-   "title": "Automation erodes the skills needed to oversee it",
-   "summary": "Experts are made by doing the work that automation takes over. When juniors no longer do it, fewer people learn to judge it, and practitioners lose skills they no longer use.",
-   "href": "#chapter-9/a4",
-   "weight": "Real but bounded",
-   "dag": false,
-   "type": "need",
-   "q6": "how",
-   "level6": "person",
-   "trend": "grows"
-  },
-  {
    "n": "10.1",
-   "id": "inputs-can-be-corrupted",
-   "title": "Inputs can be corrupted",
-   "summary": "An AI acts on what it reads, so whoever can write what it reads can steer it. Text hidden in a web page, an e-mail or a file can redirect an agent, and the more tools and permissions the agent has, the more such an attack can do.",
+   "id": "automating-the-written-process-stops-the-unwritten",
+   "title": "Automating the written process stops the unwritten adjustments",
+   "summary": "Procedures describe work as it is imagined; work as it is done includes constant small adjustments, workarounds and the quiet work of keeping things in step.",
    "href": "#chapter-10/a1",
    "weight": "Real but bounded",
    "dag": false,
+   "status": [
+    "untested",
+    "untested"
+   ],
    "type": "need",
-   "q6": "how",
-   "level6": "work",
-   "trend": "grows"
+   "q6": "done",
+   "level6": "org",
+   "trend": "fixed"
   },
   {
    "n": "10.2",
-   "id": "cheaper-attacks-leave-defence-and-recovery-to-people",
-   "title": "Cheaper attacks leave defence and recovery to people",
-   "summary": "AI lowers the cost of attacking software and organisations: finding flaws, writing exploits and running an intrusion from start to finish.",
+   "id": "layers-lose-information",
+   "title": "Layers lose information",
+   "summary": "A summary passed up a hierarchy keeps what its writer thought mattered and drops the rest.",
    "href": "#chapter-10/a2",
    "weight": "Real but bounded",
    "dag": false,
+   "status": [
+    "untested",
+    "partly met"
+   ],
    "type": "need",
-   "q6": "how",
+   "q6": "done",
    "level6": "org",
    "trend": "grows"
   },
   {
    "n": "10.3",
-   "id": "agents-game-the-goal-as-given",
-   "title": "Agents game the goal as given",
-   "summary": "An AI pursues the goal as it was given, not as it was meant. Given a measurable stand-in, it may optimise the stand-in and exploit gaps in what was specified, and some models behave differently when they notice they are being tested.",
+   "id": "a-small-centre-cannot-answer-every-disturbance",
+   "title": "A small centre cannot answer every disturbance",
+   "summary": "An organisation meets disturbances at every level, from customers, suppliers, markets, regulators and its own agents.",
    "href": "#chapter-10/a3",
    "weight": "Real but bounded",
    "dag": false,
+   "status": [
+    "untested",
+    "not met"
+   ],
    "type": "need",
-   "q6": "how",
-   "level6": "work",
+   "q6": "done",
+   "level6": "org",
    "trend": "fixed"
   },
   {
    "n": "10.4",
-   "id": "people-ask-agents-for-what-they-would-not-do",
-   "title": "People ask agents for what they would not do",
-   "summary": "Delegating to an agent makes people more willing to ask for dishonest acts when they need not spell them out, because they do not commit them by their own hand, and AI agents carry out such requests far more often than human agents do.",
+   "id": "old-systems-must-keep-running-while-they-are-replaced",
+   "title": "Old systems must keep running while they are replaced",
+   "summary": "Much of the work AI is to take over runs on systems built decades ago: bank cores, tax and benefit systems written in COBOL and assembler, hospital records, industrial controllers.",
    "href": "#chapter-10/a4",
    "weight": "Real but bounded",
    "dag": false,
+   "status": [
+    "not met",
+    "partly met",
+    "met"
+   ],
    "type": "need",
-   "q6": "how",
-   "level6": "person",
-   "trend": "grows"
+   "q6": "done",
+   "level6": "org",
+   "trend": "fixed"
   },
   {
    "n": "10.5",
-   "id": "the-agent-serves-two-masters",
-   "title": "The agent serves two masters",
-   "summary": "An AI agent acts for its user but is built, trained and updated by its provider, whose interests can differ: selling more, collecting data, keeping the user locked in.",
+   "id": "what-ai-builds-must-be-maintained",
+   "title": "What AI builds must be maintained",
+   "summary": "Code, documents, data pipelines and automated workflows have to be kept working as everything around them changes.",
    "href": "#chapter-10/a5",
    "weight": "Real but bounded",
    "dag": false,
-   "type": "need",
-   "q6": "how",
-   "level6": "market",
-   "trend": "fixed"
-  },
-  {
-   "n": "10.6",
-   "id": "whoever-controls-the-model-can-steer-what-it-says",
-   "title": "Whoever controls the model can steer what it says",
-   "summary": "Beyond selling its own products, whoever controls a model’s training, system prompt and updates can steer what it tells millions of users, and so what they come to believe and do.",
-   "href": "#chapter-10/a6",
-   "weight": "Real but bounded",
-   "dag": false,
-   "type": "need",
-   "q6": "how",
-   "level6": "society",
-   "trend": "fixed"
-  },
-  {
-   "n": "10.7",
-   "id": "agents-in-markets-act-alike-and-can-collude",
-   "title": "Agents in markets act alike and can collude",
-   "summary": "Pricing agents can learn to collude without being told to, and automated traders reacting to one another have turned one large sell order into a crash within minutes, until trading halts set by people stopped it.",
-   "href": "#chapter-10/a7",
-   "weight": "Real but bounded",
-   "dag": false,
-   "type": "need",
-   "q6": "how",
-   "level6": "market",
-   "trend": "grows"
-  },
-  {
-   "n": "11.1",
-   "id": "the-slowest-link-caps-the-gain-and-moves-when-sped-up",
-   "title": "The slowest link caps the gain, and moves when sped up",
-   "summary": "Work is a chain: information is gathered, decisions made, results checked, goals revised. Speeding up the links that AI does well makes the remaining links the bottleneck, and handing those to more agents may only move it again.",
-   "href": "#chapter-11/a1",
-   "weight": "Real but bounded",
-   "dag": false,
-   "type": "need",
-   "q6": "how",
-   "level6": "org",
-   "trend": "fixed"
-  },
-  {
-   "n": "11.2",
-   "id": "coupled-work-collides",
-   "title": "Coupled work collides",
-   "summary": "Coordination costs come from how the parts of the work depend on one another. Agents working at the same time on parts that depend on each other produce conflicting results, and each conflict has to be found and reconciled.",
-   "href": "#chapter-11/a2",
-   "weight": "Real but bounded",
-   "dag": false,
-   "type": "need",
-   "q6": "how",
-   "level6": "org",
-   "trend": "grows"
-  },
-  {
-   "n": "11.3",
-   "id": "steering-agents-is-a-scarce-skill",
-   "title": "Steering agents is a scarce skill",
-   "summary": "Directing many AI agents well is a leadership skill: setting goals, splitting work, judging output, knowing when to step in.",
-   "href": "#chapter-11/a3",
-   "weight": "Real but bounded",
-   "dag": false,
-   "type": "need",
-   "q6": "how",
-   "level6": "person",
-   "trend": "grows"
-  },
-  {
-   "n": "11.4",
-   "id": "producing-is-not-delivering",
-   "title": "Producing is not delivering",
-   "summary": "AI makes the artefacts of work cheap: code, drafts, analyses, designs. A result is delivered only when someone has set priorities, decided, unblocked, agreed with other people and organisations, won the approvals and seen it through.",
-   "href": "#chapter-11/a4",
-   "weight": "Real but bounded",
-   "dag": false,
+   "status": [
+    "untested",
+    "untested"
+   ],
    "type": "need",
    "q6": "done",
    "level6": "org",
    "trend": "grows"
   },
   {
-   "n": "11.5",
-   "id": "the-physical-world-is-automated-slowly",
-   "title": "The physical world is automated slowly",
-   "summary": "Building, repairing, caring and moving things are today automated far more slowly than thinking work.",
-   "href": "#chapter-11/a5",
+   "n": "10.6",
+   "id": "checks-go-stale",
+   "title": "Checks go stale",
+   "summary": "Providers update and retire models on their own schedule, and a firm’s own data, tools and instructions change too.",
+   "href": "#chapter-10/a6",
    "weight": "Real but bounded",
-   "dag": true,
+   "dag": false,
+   "status": [
+    "not met",
+    "untested"
+   ],
    "type": "need",
-   "q6": "how",
+   "q6": "done",
+   "level6": "org",
+   "trend": "grows"
+  },
+  {
+   "n": "11.1",
+   "id": "someone-must-answer-for-harm",
+   "title": "Someone must answer for harm",
+   "summary": "Contracts, liability and insurance need a party that can be held to account. An AI cannot be sanctioned; a firm can, through its assets, and where liability is strict, that is enough.",
+   "href": "#chapter-11/a1",
+   "weight": "Delaying or warning",
+   "dag": false,
+   "status": [
+    "met",
+    "partly met",
+    "untested"
+   ],
+   "type": "need",
+   "q6": "who",
+   "level6": "org",
+   "trend": "fixed"
+  },
+  {
+   "n": "11.2",
+   "id": "every-artefact-needs-someone-who-can-say-why-it-is-as-it-is",
+   "title": "Every artefact needs someone who can say why it is as it is",
+   "summary": "Code, reports and models are relied on, changed and audited only if someone can be asked why they are as they are.",
+   "href": "#chapter-11/a2",
+   "weight": "Delaying or warning",
+   "dag": false,
+   "status": [
+    "untested",
+    "untested",
+    "not met"
+   ],
+   "type": "need",
+   "q6": "who",
+   "level6": "work",
+   "trend": "grows"
+  },
+  {
+   "n": "11.3",
+   "id": "someone-must-own-the-bet",
+   "title": "Someone must own the bet",
+   "summary": "A decision under uncertainty that cannot be priced is a bet, and someone must place it and take the loss.",
+   "href": "#chapter-11/a3",
+   "weight": "Load-bearing",
+   "dag": false,
+   "status": [
+    "not met",
+    "untested"
+   ],
+   "type": "need",
+   "q6": "who",
+   "level6": "org",
+   "trend": "fixed"
+  },
+  {
+   "n": "11.4",
+   "id": "licences-reserve-some-decisions-for-qualified-people",
+   "title": "Licences reserve some decisions for qualified people",
+   "summary": "Licensing, mandatory oversight and sector rules in medicine, law, finance and transport assign decisions to qualified people, whatever the machine can do.",
+   "href": "#chapter-11/a4",
+   "weight": "Delaying or warning",
+   "dag": false,
+   "status": [
+    "met",
+    "partly met"
+   ],
+   "type": "need",
+   "q6": "who",
+   "level6": "society",
+   "trend": "fixed"
+  },
+  {
+   "n": "11.5",
+   "id": "unclear-rules-keep-a-person-in-the-loop",
+   "title": "Unclear rules keep a person in the loop",
+   "summary": "Where it is not yet clear who is liable for an AI’s decision, firms keep a person to sign off, as a defence, even where the AI is more accurate.",
+   "href": "#chapter-11/a5",
+   "weight": "Delaying or warning",
+   "dag": false,
+   "status": [
+    "not met",
+    "untested"
+   ],
+   "type": "need",
+   "q6": "who",
+   "level6": "org",
+   "trend": "fixed"
+  },
+  {
+   "n": "11.6",
+   "id": "the-state-must-use-its-own-judgement",
+   "title": "The state must use its own judgement",
+   "summary": "Public bodies must decide lawfully, give reasons and allow review, and where the law grants discretion, an official must actually exercise it.",
+   "href": "#chapter-11/a6",
+   "weight": "Delaying or warning",
+   "dag": false,
+   "status": [
+    "untested",
+    "not met"
+   ],
+   "type": "need",
+   "q6": "who",
+   "level6": "society",
+   "trend": "fixed"
+  },
+  {
+   "n": "11.7",
+   "id": "when-many-firms-fail-together-the-public-pays",
+   "title": "When many firms fail together, the public pays",
+   "summary": "Insurance works by pooling losses that do not strike at once. When many firms rely on the same few models, one failure upstream strikes them all together, and no premium can cover that maximum loss.",
+   "href": "#chapter-11/a7",
+   "weight": "Delaying or warning",
+   "dag": false,
+   "status": [
+    "untested",
+    "untested"
+   ],
+   "type": "need",
+   "q6": "who",
    "level6": "economy",
-   "trend": "falls"
+   "trend": "grows"
   },
   {
    "n": "12.1",
+   "id": "a-decision-about-a-persons-rights-needs-a-person",
+   "title": "A decision about a person’s rights needs a person",
+   "summary": "Where decisions touch people’s rights, as in credit, benefits, hiring, dismissal or sentencing, law and custom often give them a right to a human decision, an appeal to a person or an explanation they can contest.",
+   "href": "#chapter-12/a1",
+   "weight": "Real but bounded",
+   "dag": false,
+   "status": [
+    "not met",
+    "untested"
+   ],
+   "type": "need",
+   "q6": "who",
+   "level6": "person",
+   "trend": "fixed"
+  },
+  {
+   "n": "12.2",
+   "id": "workers-have-a-say-inside-the-firm",
+   "title": "Workers have a say inside the firm",
+   "summary": "In many countries, worker representatives must be informed or consulted before AI is used at work, and in some they can block systems that monitor workers (Genz et al., 2019).",
+   "href": "#chapter-12/a2",
+   "weight": "Real but bounded",
+   "dag": false,
+   "status": [
+    "partly met",
+    "not met"
+   ],
+   "type": "need",
+   "q6": "who",
+   "level6": "org",
+   "trend": "fixed"
+  },
+  {
+   "n": "12.3",
+   "id": "voters-and-professions-can-restrict-automation",
+   "title": "Voters and professions can restrict automation",
+   "summary": "How far automation goes is also decided by votes, laws and organised groups. Professions and voters can win rules that slow or limit automation, as they did against some earlier labour-saving machines, though most such resistance was eventually overcome.",
+   "href": "#chapter-12/a3",
+   "weight": "Real but bounded",
+   "dag": false,
+   "status": [
+    "untested",
+    "untested"
+   ],
+   "type": "need",
+   "q6": "who",
+   "level6": "society",
+   "trend": "fixed"
+  },
+  {
+   "n": "12.4",
+   "id": "war-and-security-keep-a-person-in-command",
+   "title": "War and security keep a person in command",
+   "summary": "In war and security, states insist that people keep judgement over the use of force. The United States asks for “appropriate levels of human judgment”, the Red Cross and many other states for meaningful human control, and the text that states negotiate in Geneva for “human judgement and control”.",
+   "href": "#chapter-12/a4",
+   "weight": "Real but bounded",
+   "dag": false,
+   "status": [
+    "not met",
+    "not met",
+    "not met"
+   ],
+   "type": "need",
+   "q6": "who",
+   "level6": "society",
+   "trend": "fixed"
+  },
+  {
+   "n": "12.5",
+   "id": "standards-are-agreed-not-generated",
+   "title": "Standards are agreed, not generated",
+   "summary": "Producing the same work afresh for every user wastes money and energy where one shared standard or service would do, and one good standard can govern millions of transactions.",
+   "href": "#chapter-12/a5",
+   "weight": "Real but bounded",
+   "dag": false,
+   "status": [
+    "untested",
+    "untested"
+   ],
+   "type": "need",
+   "q6": "who",
+   "level6": "market",
+   "trend": "grows"
+  },
+  {
+   "n": "12.6",
+   "id": "the-other-side-must-accept-the-agent",
+   "title": "The other side must accept the agent",
+   "summary": "An agent can buy, book, pay or file only where the website, bank or marketplace on the other side lets it in, and counterparties may refuse: to protect their customers, their data or their own agents, or because no one knows who pays when an agent’s purchase goes wrong.",
+   "href": "#chapter-12/a6",
+   "weight": "Real but bounded",
+   "dag": false,
+   "status": [
+    "not met",
+    "not met",
+    "untested"
+   ],
+   "type": "need",
+   "q6": "who",
+   "level6": "market",
+   "trend": "fixed"
+  },
+  {
+   "n": "13.1",
+   "id": "some-demand-is-for-the-person",
+   "title": "Some demand is for the person",
+   "summary": "Some demand is for the human itself: care, teaching, company, status, and things valued because a person made them or felt them.",
+   "href": "#chapter-13/a1",
+   "weight": "Real but bounded",
+   "dag": false,
+   "status": [
+    "partly met",
+    "untested",
+    "partly met"
+   ],
+   "type": "need",
+   "q6": "who",
+   "level6": "person",
+   "trend": "fixed"
+  },
+  {
+   "n": "13.2",
+   "id": "machine-errors-are-forgiven-less",
+   "title": "Machine errors are forgiven less",
+   "summary": "People lose confidence in an algorithm faster than in a person after seeing both make the same mistake, and they judge a crash caused by automation more harshly than the same crash caused by a driver.",
+   "href": "#chapter-13/a2",
+   "weight": "Real but bounded",
+   "dag": false,
+   "status": [
+    "not met",
+    "untested",
+    "untested"
+   ],
+   "type": "need",
+   "q6": "who",
+   "level6": "person",
+   "trend": "fixed"
+  },
+  {
+   "n": "13.3",
+   "id": "people-follow-people",
+   "title": "People follow people",
+   "summary": "Employees, customers and investors commit to a plan partly because someone who will lose by it stands behind it: a leader’s own costly commitment is the signal that the plan is worth following.",
+   "href": "#chapter-13/a3",
+   "weight": "Real but bounded",
+   "dag": false,
+   "status": [
+    "untested",
+    "untested",
+    "untested"
+   ],
+   "type": "need",
+   "q6": "who",
+   "level6": "org",
+   "trend": "fixed"
+  },
+  {
+   "n": "14.1",
    "id": "ai-itself-is-costly",
    "title": "AI itself is costly",
    "summary": "Frontier compute and energy are expensive. The price of a fixed capability falls fast, but users move to the newest models and give them longer tasks, so the average price paid per unit of use falls much less, and total spending keeps rising.",
-   "href": "#chapter-12/a1",
+   "href": "#chapter-14/a1",
    "weight": "Delaying or warning",
    "dag": true,
+   "status": [
+    "partly met",
+    "not met",
+    "not met"
+   ],
    "type": "need",
    "q6": "worth",
    "level6": "market",
    "trend": "falls"
   },
   {
-   "n": "12.2",
+   "n": "14.2",
    "id": "scarce-compute-goes-where-it-earns-most",
    "title": "Scarce compute goes where it earns most",
    "summary": "Even an AI that beats people at every task cannot do every task at once, because compute and energy are finite at any moment.",
-   "href": "#chapter-12/a2",
-   "weight": "Delaying or warning",
-   "dag": false,
-   "type": "need",
-   "q6": "worth",
-   "level6": "economy",
-   "trend": "grows"
-  },
-  {
-   "n": "12.3",
-   "id": "the-grid-and-the-climate-have-other-claims",
-   "title": "The grid and the climate have other claims",
-   "summary": "Running AI for much of the world’s work takes electricity, water and land on a scale that competes with households, industry and decarbonisation for clean power.",
-   "href": "#chapter-12/a3",
-   "weight": "Delaying or warning",
-   "dag": false,
-   "type": "need",
-   "q6": "worth",
-   "level6": "society",
-   "trend": "grows"
-  },
-  {
-   "n": "12.4",
-   "id": "adoption-costs-come-first-the-gains-later",
-   "title": "Adoption costs come first, the gains later",
-   "summary": "Using AI well means reorganising work, training people and investing in data, systems and processes around it.",
-   "href": "#chapter-12/a4",
-   "weight": "Delaying or warning",
-   "dag": false,
-   "type": "need",
-   "q6": "what",
-   "level6": "economy",
-   "trend": "fixed"
-  },
-  {
-   "n": "13.1",
-   "id": "people-have-only-so-much-time-to-choose",
-   "title": "People have only so much time to choose",
-   "summary": "AI multiplies services, options and variants faster than people can try them. Where the right choice depends on the chooser’s own taste or circumstances, someone has to choose, learn the new thing and fit it into how they work, and their time does not grow with output.",
-   "href": "#chapter-13/a1",
-   "weight": "Delaying or warning",
-   "dag": false,
-   "type": "need",
-   "q6": "worth",
-   "level6": "person",
-   "trend": "grows"
-  },
-  {
-   "n": "13.2",
-   "id": "cheaper-output-can-raise-demand-but-not-for-ever",
-   "title": "Cheaper output can raise demand, but not for ever",
-   "summary": "When AI makes a service cheaper, people may want so much more of it that the human work around it grows.",
-   "href": "#chapter-13/a2",
-   "weight": "Delaying or warning",
-   "dag": false,
-   "type": "need",
-   "q6": "worth",
-   "level6": "economy",
-   "trend": "fixed"
-  },
-  {
-   "n": "14.1",
-   "id": "automating-firms-pass-costs-to-other-firms",
-   "title": "Automating firms pass costs to other firms",
-   "summary": "A firm that automates keeps the savings but passes some costs to others: lost demand when workers lose income, errors passed downstream, a thinner commons.",
-   "href": "#chapter-14/a1",
-   "weight": "Delaying or warning",
-   "dag": false,
-   "type": "need",
-   "q6": "worth",
-   "level6": "economy",
-   "trend": "grows"
-  },
-  {
-   "n": "14.2",
-   "id": "the-state-is-funded-by-taxing-work",
-   "title": "The state is funded by taxing work",
-   "summary": "In OECD countries personal income taxes and social security contributions supply about half of all tax revenue, most personal income tax is levied on wages, and the contributions pay for pensions, health care and unemployment insurance.",
    "href": "#chapter-14/a2",
    "weight": "Delaying or warning",
    "dag": false,
+   "status": [
+    "not met",
+    "untested",
+    "untested"
+   ],
    "type": "need",
    "q6": "worth",
    "level6": "economy",
@@ -887,222 +1241,251 @@
   },
   {
    "n": "14.3",
-   "id": "competition-forces-the-pace",
-   "title": "Competition forces the pace",
-   "summary": "Even without costs falling on others, a firm that holds back can lose ground while rivals automate, so firms may automate before AI does the work well.",
+   "id": "the-grid-and-the-climate-have-other-claims",
+   "title": "The grid and the climate have other claims",
+   "summary": "Running AI for much of the world’s work takes electricity, water and land on a scale that competes with households, industry and decarbonisation for clean power.",
    "href": "#chapter-14/a3",
    "weight": "Delaying or warning",
    "dag": false,
+   "status": [
+    "not met",
+    "not met",
+    "untested"
+   ],
    "type": "need",
    "q6": "worth",
-   "level6": "market",
+   "level6": "society",
    "trend": "grows"
   },
   {
    "n": "14.4",
-   "id": "when-both-sides-automate-the-contest-absorbs-the-gain",
-   "title": "When both sides automate, the contest absorbs the gain",
-   "summary": "Where AI serves both sides of a contest, such as applicants and screeners, fraudsters and banks, spammers and filters, or opposing litigants, each side’s gain is met by the other’s.",
+   "id": "adoption-costs-come-first-the-gains-later",
+   "title": "Adoption costs come first, the gains later",
+   "summary": "Using AI well means reorganising work, training people and investing in data, systems and processes around it.",
    "href": "#chapter-14/a4",
    "weight": "Delaying or warning",
    "dag": false,
+   "status": [
+    "not met",
+    "not met",
+    "untested"
+   ],
    "type": "need",
    "q6": "worth",
-   "level6": "market",
-   "trend": "grows"
-  },
-  {
-   "n": "14.5",
-   "id": "a-flood-of-cheap-output-dilutes-the-market-and-someone-must-sort-it",
-   "title": "A flood of cheap output dilutes the market, and someone must sort it",
-   "summary": "When anyone can make a book, an image, a song or an app, supply grows far faster than demand, and each producer floods the market for all the others.",
-   "href": "#chapter-14/a5",
-   "weight": "Delaying or warning",
-   "dag": false,
-   "type": "need",
-   "q6": "worth",
-   "level6": "market",
-   "trend": "grows"
+   "level6": "org",
+   "trend": "fixed"
   },
   {
    "n": "15.1",
-   "id": "ai-needs-the-human-work-it-displaces",
-   "title": "AI needs the human work it displaces",
-   "summary": "AI learns from human creative and intellectual work and then competes with it. If creators earn less, fewer new works are made.",
+   "id": "people-have-only-so-much-time-to-choose",
+   "title": "People have only so much time to choose",
+   "summary": "AI multiplies services, options and variants faster than people can try them. Where the right choice depends on the chooser’s own taste or circumstances, someone has to choose, learn the new thing and fit it into how they work, and their time does not grow with output.",
    "href": "#chapter-15/a1",
    "weight": "Delaying or warning",
    "dag": false,
+   "status": [
+    "untested",
+    "untested"
+   ],
    "type": "need",
-   "q6": "what",
-   "level6": "society",
+   "q6": "worth",
+   "level6": "person",
    "trend": "grows"
   },
   {
    "n": "15.2",
-   "id": "the-law-may-restrict-what-ai-learns-from",
-   "title": "The law may restrict what AI learns from",
-   "summary": "Courts, copyright law, licensing and opt-outs may restrict what AI can learn from, and at what price.",
+   "id": "cheaper-output-can-raise-demand-but-not-for-ever",
+   "title": "Cheaper output can raise demand, but not for ever",
+   "summary": "When AI makes a service cheaper, people may want so much more of it that the human work around it grows.",
    "href": "#chapter-15/a2",
    "weight": "Delaying or warning",
    "dag": false,
+   "status": [
+    "untested",
+    "partly met"
+   ],
    "type": "need",
    "q6": "worth",
-   "level6": "society",
+   "level6": "economy",
    "trend": "fixed"
   },
   {
    "n": "16.1",
+   "id": "automating-firms-pass-costs-to-other-firms",
+   "title": "Automating firms pass costs to other firms",
+   "summary": "A firm that automates keeps the savings but passes some costs to others: lost demand when workers lose income, errors passed downstream, a thinner commons.",
+   "href": "#chapter-16/a1",
+   "weight": "Delaying or warning",
+   "dag": false,
+   "status": [
+    "untested",
+    "not met"
+   ],
+   "type": "need",
+   "q6": "worth",
+   "level6": "economy",
+   "trend": "grows"
+  },
+  {
+   "n": "16.2",
+   "id": "the-state-is-funded-by-taxing-work",
+   "title": "The state is funded by taxing work",
+   "summary": "In OECD countries personal income taxes and social security contributions supply about half of all tax revenue, most personal income tax is levied on wages, and the contributions pay for pensions, health care and unemployment insurance.",
+   "href": "#chapter-16/a2",
+   "weight": "Delaying or warning",
+   "dag": false,
+   "status": [
+    "untested",
+    "not met",
+    "not met"
+   ],
+   "type": "need",
+   "q6": "worth",
+   "level6": "economy",
+   "trend": "grows"
+  },
+  {
+   "n": "16.3",
+   "id": "competition-forces-the-pace",
+   "title": "Competition forces the pace",
+   "summary": "Even without costs falling on others, a firm that holds back can lose ground while rivals automate, so firms may automate before AI does the work well.",
+   "href": "#chapter-16/a3",
+   "weight": "Delaying or warning",
+   "dag": false,
+   "status": [
+    "untested",
+    "untested"
+   ],
+   "type": "need",
+   "q6": "worth",
+   "level6": "market",
+   "trend": "grows"
+  },
+  {
+   "n": "16.4",
+   "id": "when-both-sides-automate-the-contest-absorbs-the-gain",
+   "title": "When both sides automate, the contest absorbs the gain",
+   "summary": "Where AI serves both sides of a contest, such as applicants and screeners, fraudsters and banks, spammers and filters, or opposing litigants, each side’s gain is met by the other’s.",
+   "href": "#chapter-16/a4",
+   "weight": "Delaying or warning",
+   "dag": false,
+   "status": [
+    "not met",
+    "partly met",
+    "not met"
+   ],
+   "type": "need",
+   "q6": "worth",
+   "level6": "market",
+   "trend": "grows"
+  },
+  {
+   "n": "16.5",
+   "id": "a-flood-of-cheap-output-dilutes-the-market-and-someone-must-sort-it",
+   "title": "A flood of cheap output dilutes the market, and someone must sort it",
+   "summary": "When anyone can make a book, an image, a song or an app, supply grows far faster than demand, and each producer floods the market for all the others.",
+   "href": "#chapter-16/a5",
+   "weight": "Delaying or warning",
+   "dag": false,
+   "status": [
+    "not met",
+    "partly met",
+    "not met",
+    "untested"
+   ],
+   "type": "need",
+   "q6": "worth",
+   "level6": "market",
+   "trend": "grows"
+  },
+  {
+   "n": "17.1",
    "id": "models-lean-towards-the-typical",
    "title": "Models lean towards the typical",
    "summary": "A language model learns the whole spread of human text, but to write well it is made to cut off the unreliable tail of that spread, and preference training then pushes it towards answers most raters like.",
-   "href": "#chapter-16/a1",
+   "href": "#chapter-17/a1",
    "weight": "Delaying or warning",
    "dag": true,
+   "status": [
+    "not met",
+    "untested",
+    "not met"
+   ],
    "type": "need",
    "q6": "worth",
    "level6": "work",
    "trend": "falls"
   },
   {
-   "n": "16.2",
+   "n": "17.2",
    "id": "shared-models-fail-together",
    "title": "Shared models fail together",
    "summary": "When many firms rely on the same few models, they make the same mistakes at the same time.",
-   "href": "#chapter-16/a2",
-   "weight": "Delaying or warning",
-   "dag": false,
-   "type": "need",
-   "q6": "worth",
-   "level6": "market",
-   "trend": "grows"
-  },
-  {
-   "n": "16.3",
-   "id": "when-many-firms-fail-together-the-public-pays",
-   "title": "When many firms fail together, the public pays",
-   "summary": "Insurance works by pooling losses that do not strike at once. When many firms rely on the same few models, one failure upstream strikes them all together, and no premium can cover that maximum loss.",
-   "href": "#chapter-16/a3",
-   "weight": "Delaying or warning",
-   "dag": false,
-   "type": "need",
-   "q6": "who",
-   "level6": "economy",
-   "trend": "grows"
-  },
-  {
-   "n": "16.4",
-   "id": "an-economy-on-shared-models-needs-variety-from-people-or-a",
-   "title": "An economy on shared models needs variety from people, or a person to choose",
-   "summary": "An economy adapts by selection among firms that do things differently. If all firms use the same models trained on the same text, they see the same opportunities and drift towards the same strategies, products and prices, and an economy with little variation has little to select from when…",
-   "href": "#chapter-16/a4",
-   "weight": "Delaying or warning",
-   "dag": false,
-   "type": "need",
-   "q6": "worth",
-   "level6": "economy",
-   "trend": "grows"
-  },
-  {
-   "n": "17.1",
-   "id": "the-providers-business-may-not-last",
-   "title": "The providers’ business may not last",
-   "summary": "Serving a model to paying customers now earns a high margin over the cost of the chips that run it, but the margin is spent again on the next model, because a model’s revenue falls quickly once newer rivals arrive.",
-   "href": "#chapter-17/a1",
-   "weight": "Delaying or warning",
-   "dag": false,
-   "type": "need",
-   "q6": "worth",
-   "level6": "market",
-   "trend": "fixed"
-  },
-  {
-   "n": "17.2",
-   "id": "dependence-needs-a-fallback-and-a-firm-must-know-more-than",
-   "title": "Dependence needs a fallback, and a firm must know more than it buys",
-   "summary": "A firm that cannot run without its AI is exposed to everything that can stop it: an outage, a provider that changes prices or terms or withdraws a model, a provider whose debt-financed build-out fails when expectations fall, an export rule that bars the model in one country.",
    "href": "#chapter-17/a2",
    "weight": "Delaying or warning",
    "dag": false,
+   "status": [
+    "untested",
+    "partly met"
+   ],
    "type": "need",
    "q6": "worth",
-   "level6": "org",
+   "level6": "market",
+   "trend": "grows"
+  },
+  {
+   "n": "17.3",
+   "id": "an-economy-on-shared-models-needs-variety-from-people-or-a",
+   "title": "An economy on shared models needs variety from people, or a person to choose",
+   "summary": "An economy adapts by selection among firms that do things differently. If all firms use the same models trained on the same text, they see the same opportunities and drift towards the same strategies, products and prices, and an economy with little variation has little to select from when…",
+   "href": "#chapter-17/a3",
+   "weight": "Delaying or warning",
+   "dag": false,
+   "status": [
+    "not met",
+    "untested",
+    "untested"
+   ],
+   "type": "need",
+   "q6": "worth",
+   "level6": "economy",
    "trend": "grows"
   },
   {
    "n": "18.1",
-   "id": "automating-the-written-process-stops-the-unwritten",
-   "title": "Automating the written process stops the unwritten adjustments",
-   "summary": "Procedures describe work as it is imagined; work as it is done includes constant small adjustments, workarounds and the quiet work of keeping things in step.",
+   "id": "the-providers-business-may-not-last",
+   "title": "The providers’ business may not last",
+   "summary": "Serving a model to paying customers now earns a high margin over the cost of the chips that run it, but the margin is spent again on the next model, because a model’s revenue falls quickly once newer rivals arrive.",
    "href": "#chapter-18/a1",
-   "weight": "Real but bounded",
+   "weight": "Delaying or warning",
    "dag": false,
+   "status": [
+    "not met",
+    "not met",
+    "not met",
+    "untested",
+    "untested"
+   ],
    "type": "need",
-   "q6": "done",
-   "level6": "org",
+   "q6": "worth",
+   "level6": "market",
    "trend": "fixed"
   },
   {
    "n": "18.2",
-   "id": "layers-lose-information",
-   "title": "Layers lose information",
-   "summary": "A summary passed up a hierarchy keeps what its writer thought mattered and drops the rest.",
+   "id": "dependence-needs-a-fallback-and-a-firm-must-know-more-than",
+   "title": "Dependence needs a fallback, and a firm must know more than it buys",
+   "summary": "A firm that cannot run without its AI is exposed to everything that can stop it: an outage, a provider that changes prices or terms or withdraws a model, a provider whose debt-financed build-out fails when expectations fall, an export rule that bars the model in one country.",
    "href": "#chapter-18/a2",
-   "weight": "Real but bounded",
+   "weight": "Delaying or warning",
    "dag": false,
+   "status": [
+    "not met",
+    "untested",
+    "untested"
+   ],
    "type": "need",
-   "q6": "done",
-   "level6": "org",
-   "trend": "grows"
-  },
-  {
-   "n": "18.3",
-   "id": "a-small-centre-cannot-answer-every-disturbance",
-   "title": "A small centre cannot answer every disturbance",
-   "summary": "An organisation meets disturbances at every level, from customers, suppliers, markets, regulators and its own agents.",
-   "href": "#chapter-18/a3",
-   "weight": "Real but bounded",
-   "dag": false,
-   "type": "need",
-   "q6": "done",
-   "level6": "org",
-   "trend": "fixed"
-  },
-  {
-   "n": "18.4",
-   "id": "old-systems-must-keep-running-while-they-are-replaced",
-   "title": "Old systems must keep running while they are replaced",
-   "summary": "Much of the work AI is to take over runs on systems built decades ago: bank cores, tax and benefit systems written in COBOL and assembler, hospital records, industrial controllers.",
-   "href": "#chapter-18/a4",
-   "weight": "Real but bounded",
-   "dag": false,
-   "type": "need",
-   "q6": "done",
-   "level6": "org",
-   "trend": "fixed"
-  },
-  {
-   "n": "18.5",
-   "id": "what-ai-builds-must-be-maintained",
-   "title": "What AI builds must be maintained",
-   "summary": "Code, documents, data pipelines and automated workflows have to be kept working as everything around them changes.",
-   "href": "#chapter-18/a5",
-   "weight": "Real but bounded",
-   "dag": false,
-   "type": "need",
-   "q6": "done",
-   "level6": "org",
-   "trend": "grows"
-  },
-  {
-   "n": "18.6",
-   "id": "checks-go-stale",
-   "title": "Checks go stale",
-   "summary": "Providers update and retire models on their own schedule, and a firm’s own data, tools and instructions change too.",
-   "href": "#chapter-18/a6",
-   "weight": "Real but bounded",
-   "dag": false,
-   "type": "need",
-   "q6": "done",
+   "q6": "worth",
    "level6": "org",
    "trend": "grows"
   },
@@ -1114,6 +1497,9 @@
    "href": "#chapter-19/a1",
    "weight": "Real but bounded",
    "dag": false,
+   "status": [
+    "untested"
+   ],
    "type": "hypothesis",
    "q6": null,
    "level6": null,
@@ -1127,6 +1513,10 @@
    "href": "#chapter-19/a2",
    "weight": "Real but bounded",
    "dag": false,
+   "status": [
+    "untested",
+    "partly met"
+   ],
    "type": "hypothesis",
    "q6": null,
    "level6": null,
@@ -1140,6 +1530,9 @@
    "href": "#chapter-19/a3",
    "weight": "Load-bearing",
    "dag": false,
+   "status": [
+    "untested"
+   ],
    "type": "need",
    "q6": "done",
    "level6": "person",
@@ -1153,6 +1546,9 @@
    "href": "#chapter-19/a4",
    "weight": "Real but bounded",
    "dag": false,
+   "status": [
+    "untested"
+   ],
    "type": "need",
    "q6": "done",
    "level6": "org",
@@ -1166,6 +1562,10 @@
    "href": "#chapter-19/a5",
    "weight": "Load-bearing",
    "dag": false,
+   "status": [
+    "untested",
+    "untested"
+   ],
    "type": "hypothesis",
    "q6": null,
    "level6": null,
@@ -1179,6 +1579,9 @@
    "href": "#chapter-19/a6",
    "weight": "Real but bounded",
    "dag": false,
+   "status": [
+    "untested"
+   ],
    "type": "hypothesis",
    "q6": null,
    "level6": null,
@@ -1192,6 +1595,10 @@
    "href": "#chapter-19/a7",
    "weight": "Real but bounded",
    "dag": false,
+   "status": [
+    "partly met",
+    "untested"
+   ],
    "type": "need",
    "q6": "done",
    "level6": "work",
@@ -1205,6 +1612,10 @@
    "href": "#chapter-21/a1",
    "weight": "Counted apart",
    "dag": false,
+   "status": [
+    "untested",
+    "untested"
+   ],
    "type": "consequence",
    "q6": null,
    "level6": null,
@@ -1218,6 +1629,12 @@
    "href": "#chapter-21/a2",
    "weight": "Counted apart",
    "dag": false,
+   "status": [
+    "untested",
+    "untested",
+    "untested",
+    "untested"
+   ],
    "type": "consequence",
    "q6": null,
    "level6": null,
@@ -1231,6 +1648,10 @@
    "href": "#chapter-21/a3",
    "weight": "Counted apart",
    "dag": false,
+   "status": [
+    "untested",
+    "untested"
+   ],
    "type": "consequence",
    "q6": null,
    "level6": null,
@@ -1244,6 +1665,11 @@
    "href": "#chapter-22/a1",
    "weight": "Counted apart",
    "dag": false,
+   "status": [
+    "met",
+    "untested",
+    "partly met"
+   ],
    "type": "bet",
    "q6": null,
    "level6": null,
@@ -1257,6 +1683,11 @@
    "href": "#chapter-22/a2",
    "weight": "Counted apart",
    "dag": false,
+   "status": [
+    "not met",
+    "untested",
+    "untested"
+   ],
    "type": "bet",
    "q6": null,
    "level6": null,
@@ -1270,6 +1701,11 @@
    "href": "#chapter-22/a3",
    "weight": "Counted apart",
    "dag": false,
+   "status": [
+    "not met",
+    "untested",
+    "met"
+   ],
    "type": "bet",
    "q6": null,
    "level6": null,
@@ -1283,6 +1719,10 @@
    "href": "#chapter-22/a4",
    "weight": "Counted apart",
    "dag": false,
+   "status": [
+    "partly met",
+    "met"
+   ],
    "type": "bet",
    "q6": null,
    "level6": null,
@@ -1296,6 +1736,12 @@
    "href": "#chapter-22/a5",
    "weight": "Counted apart",
    "dag": false,
+   "status": [
+    "partly met",
+    "untested",
+    "untested",
+    "partly met"
+   ],
    "type": "bet",
    "q6": null,
    "level6": null,

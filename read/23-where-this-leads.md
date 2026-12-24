@@ -9,7 +9,7 @@ The entries do not show that this role is large, well paid or safe for any given
 
 The record is uneven, and the tests say where.
 Of all 246 tests, 6 are met, 27 met in part, 94 not met and 119 untested, as of December 2026.
-Of the 223 that test the reasons, 92 are not met: 16 concern limits at the edge of the work, 42 limits inside it, and 34 limits around it, which mostly delay automation or warn. 79 of the 223 are thresholds of present capability, and many may be met one by one as models improve; each one met weakens the entry it belongs to.
+Of the 223 that test the reasons, 92 are not met: 16 concern limits at the edge of the work, 55 limits inside it, and 21 limits around it, which mostly delay automation or warn. 79 of the 223 are thresholds of present capability, and many may be met one by one as models improve; each one met weakens the entry it belongs to.
 The 50 tests that are not met and do not depend on capability, and the 75 untested tests that are not capability thresholds either, are where the question will be decided.
 
 Most of them will not be decided by AI developers.

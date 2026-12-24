@@ -1,6 +1,5 @@
 ---
 kind: part
-title: Part VII. Does it add up?
-ring: Around the work
+title: Part VII. Taken together
 ---
-Work that can be automated must still be worth automating. This part asks what the slowest step does to the gain, what AI itself costs, and how far cheaper output raises demand.
+The reasons interact. This part asks how they act together, which of them carry the weight, and what the strongest answer to them, redesigning the work, can and cannot do.

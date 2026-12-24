@@ -1,6 +1,6 @@
 # 22. Will capability itself stall?
 
-*Part XI. What follows*
+*Part VIII. What follows*
 
 The main reasons do not depend on a ceiling for capability, though the entries marked † rest partly on present capability, and many tests elsewhere are, for now, thresholds of capability.
 The following are claims that capability itself may stall or stay uneven.
@@ -370,7 +370,7 @@ OpenAI’s claimed disproof of the smooth four-dimensional Poincaré conjecture,
 
 The brain’s lead in parameter count is about 20- to 60-fold.
 Yet a model estimated at about 640 billion parameters (90% interval 0.2 to 2 trillion) now beats or ties experts on most GDPval comparisons, by its maker’s grading, and frontier parameter counts have not risen tenfold per generation, so both branches of the efficiency bet now lean against it.
-Continual learning in deployment remains unsolved, which keeps the entry on learning on the job (Chapter [5](05-the-world-keeps-moving.md)) alive.
+Continual learning in deployment remains unsolved, which keeps the entry on learning on the job (Chapter [2](02-the-world-keeps-moving.md)) alive.
 Whether brains and models can do the same things is measured only in part: model activity matches the brain’s responses to language, and nothing beyond it in the works read; the physical tests of a quantum role in the brain are all open.
 
 ## Where the ideas come from

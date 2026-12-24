@@ -1,5 +1,5 @@
 # Where each entry sits on the three dimensions: question (row), level (column) and trend.
-# tools/axes.py turns this into site/axes-draft.json; tools/figures.py draws it for the PDF (Figure 3).
+# tools/axes.py turns this into site/axes-draft.json; tools/figures.py draws it for the PDF (Figures 1 and 2).
 #
 # question: why | what | how | done | who | worth
 # level:    work | person | org | market | economy | society
@@ -65,12 +65,12 @@ entries:
   the-slowest-link-caps-the-gain-and-moves-when-sped-up: {question: how, level: org, trend: fixed}
   coupled-work-collides: {question: how, level: org, trend: grows}
   steering-agents-is-a-scarce-skill: {question: how, level: person, trend: grows}
-  producing-is-not-delivering: {question: done, level: org, trend: grows}
+  producing-is-not-delivering: {question: how, level: org, trend: grows}
   the-physical-world-is-automated-slowly: {question: how, level: economy, trend: falls}
   ai-itself-is-costly: {question: worth, level: market, trend: falls}
   scarce-compute-goes-where-it-earns-most: {question: worth, level: economy, trend: grows}
   the-grid-and-the-climate-have-other-claims: {question: worth, level: society, trend: grows}
-  adoption-costs-come-first-the-gains-later: {question: what, level: economy, trend: fixed}
+  adoption-costs-come-first-the-gains-later: {question: worth, level: org, trend: fixed}
   people-have-only-so-much-time-to-choose: {question: worth, level: person, trend: grows}
   cheaper-output-can-raise-demand-but-not-for-ever: {question: worth, level: economy, trend: fixed}
   automating-firms-pass-costs-to-other-firms: {question: worth, level: economy, trend: grows}
@@ -79,7 +79,7 @@ entries:
   when-both-sides-automate-the-contest-absorbs-the-gain: {question: worth, level: market, trend: grows}
   a-flood-of-cheap-output-dilutes-the-market-and-someone-must-sort-it: {question: worth, level: market, trend: grows}
   ai-needs-the-human-work-it-displaces: {question: what, level: society, trend: grows}
-  the-law-may-restrict-what-ai-learns-from: {question: worth, level: society, trend: fixed}
+  the-law-may-restrict-what-ai-learns-from: {question: what, level: society, trend: fixed}
   models-lean-towards-the-typical: {question: worth, level: work, trend: falls}
   shared-models-fail-together: {question: worth, level: market, trend: grows}
   when-many-firms-fail-together-the-public-pays: {question: who, level: economy, trend: grows}

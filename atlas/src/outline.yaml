@@ -8,33 +8,30 @@ files:
   - part-1.md
   - chapters/01-purpose.md
   - part-2.md
-  - chapters/08-account.md
-  - part-3.md
-  - chapters/09-consent.md
-  - chapters/10-prefer.md
-  - part-4.md
   - chapters/02-goals.md
   - chapters/03-nodata.md
   - chapters/04-know.md
-  - part-5.md
-  - chapters/05-check.md
-  - part-6.md
+  - chapters/16-commons.md
+  - part-3.md
   - chapters/06-loop.md
   - chapters/07-control.md
-  - part-7.md
   - chapters/11-fit.md
+  - part-4.md
+  - chapters/05-check.md
+  - chapters/15-keep.md
+  - part-5.md
+  - chapters/08-account.md
+  - chapters/09-consent.md
+  - chapters/10-prefer.md
+  - part-6.md
   - chapters/12-cost.md
   - chapters/13-demand.md
-  - part-8.md
   - chapters/14-compete.md
-  - chapters/16-commons.md
   - chapters/17-same.md
   - chapters/18-depend.md
-  - part-9.md
-  - chapters/15-keep.md
-  - part-10.md
+  - part-7.md
   - chapters/19-together.md
-  - part-11.md
+  - part-8.md
   - chapters/20-takeover.md
   - chapters/21-worth.md
   - chapters/22-bets.md

@@ -289,12 +289,13 @@ def cover(doc):
 
 
 TRFILL = {'grows': 'trgrows', 'fixed': 'trfixed', 'falls': 'trfalls'}
-TRTEXT = {'grows': 'white', 'fixed': 'white', 'falls': 'trgrows'}
+TRTEXT = {'grows': 'trgtext', 'fixed': 'trftext', 'falls': 'trltext'}
 TRGLYPH = {'grows': '$\\uparrow$', 'fixed': '$\\rightarrow$', 'falls': '$\\downarrow$'}
 
 
-def axes_grid(doc):
-    """The six questions as rows and the six levels as columns; each entry a hexagon coloured by its trend."""
+def axes_grid(doc, mode='trend'):
+    """The six questions as rows and the six levels as columns; each entry a hexagon coloured by its trend, or
+    (mode='status') split into one stripe per test, coloured by status, as on the old map."""
     E = [e for e in axes.load(doc) if e['type'] == 'need']
     r, labw, colw, top = .26, 3.55, 2.2, 0
     hw = math.sqrt(3) * r
@@ -339,11 +340,17 @@ def axes_grid(doc):
                     e = items[i]; i += 1
                     xx = x0 + hw * j
                     lb = e.get('weight') == 'Load-bearing'
+                    if mode == 'status':
+                        out.append(hexagon(e, xx, yy, r * .97, outline='ink' if lb else 'hexline', lw=.8 if lb else .35))
+                        continue
                     out.append(f'\\path[fill={TRFILL[e["trend"]]}, draw={"ink" if lb else "paper"}, line width={".7" if lb else ".5"}pt, '
                                f'line join=round] {hexpath(xx, yy, r * .97)};')
                     out.append(f'\\node[inner sep=0pt, text={TRTEXT[e["trend"]]}, font=\\sffamily\\fontsize{{7}}{{7}}\\selectfont] '
                                f'at ({f(xx)},{f(yy - .01)}) {{{TRGLYPH[e["trend"]]}}};')
         y -= bh + .14
+    if mode == 'status':
+        out.append('\\end{tikzpicture}')
+        return '\n'.join(out)
     # the key
     y -= .2
     x = labw
@@ -372,6 +379,7 @@ def main():
     define('testledger', test_ledger(doc))
     define('coverart', cover(doc))
     define('axesgrid', axes_grid(doc))
+    define('axesstatus', axes_grid(doc, 'status'))
     needs = [e for e in axes.load(doc) if e['type'] == 'need']
     define('axes@needs', str(len(needs)))
     for t in ('grows', 'fixed', 'falls'):

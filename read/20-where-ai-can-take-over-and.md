@@ -1,6 +1,6 @@
 # 20. Where AI can take over, and what remains for people
 
-*Part XI. What follows*
+*Part VIII. What follows*
 
 > This part draws the consequences: where AI can take over and what remains for people, what being needed is worth, and the bets on capability that would change the picture.
 
@@ -55,7 +55,7 @@ People remain needed:
 - to create the new work that AI learns from;
 - to authorise the use of force, where states require a person to;
 - and to decide, together and with the people affected, how far automation should go. 
- AI will take over parts of some of these roles, such as routine checking (Chapter [8](08-a-check-needs-an-anchor-outside.md)) and, more slowly, physical work (Chapter [11](11-the-slowest-part-sets-the-pace.md)). The roles that rest on entries marked † may shrink as AI improves. The others are not lowered directly by better AI, though AI may take over parts of them, and several grow with AI use (Chapter [19](19-how-the-reasons-act-together.md), *Many hurdles grow with AI activity*). This is not a promise that every job survives, nor that the work which remains is well paid or needs many people (Chapter [21](21-what-being-needed-is-worth.md)). It is a reason to expect that people keep a role in the work: at its edge, and, where checking and attention bind, inside it.
+ AI will take over parts of some of these roles, such as routine checking (Chapter [9](09-a-check-needs-an-anchor-outside.md)) and, more slowly, physical work (Chapter [8](08-the-slowest-part-sets-the-pace.md)). The roles that rest on entries marked † may shrink as AI improves. The others are not lowered directly by better AI, though AI may take over parts of them, and several grow with AI use (Chapter [19](19-how-the-reasons-act-together.md), *Many hurdles grow with AI activity*). This is not a promise that every job survives, nor that the work which remains is well paid or needs many people (Chapter [21](21-what-being-needed-is-worth.md)). It is a reason to expect that people keep a role in the work: at its edge, and, where checking and attention bind, inside it.
 
 ---
 

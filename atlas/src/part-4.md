@@ -1,6 +1,6 @@
 ---
 kind: part
-title: Part IV. What can be known?
+title: Part IV. Done?
 ring: Inside the work
 ---
-A model can use only what reaches it. This part asks what never does: a world that moves past the data, decisions for which no data can exist, and knowledge that stays with people, in their heads, their sound or their files.
+*Is it done, and does it stay done?* A result is of use only if it can be trusted, and what is automated must be kept working. This part asks what a check must end in, outside the AI, what happens to the signals of quality, identity and capability when output is cheap, and who keeps the parts fitting, the information flowing and the checks current over time.

@@ -1,6 +1,6 @@
-# 16. Shared models make everyone alike
+# 17. Shared models make everyone alike
 
-*Part VIII. What happens when everyone does it?*
+*Part VI. Worth it?*
 
 What feeds the models also makes them alike.
 When everyone uses the same few models, everyone gets similar answers and makes similar mistakes.
@@ -9,7 +9,6 @@ When everyone uses the same few models, everyone gets similar answers and makes 
 
 - [Models lean towards the typical†](#models-lean-towards-the-typical)
 - [Shared models fail together](#shared-models-fail-together)
-- [When many firms fail together, the public pays](#when-many-firms-fail-together-the-public-pays)
 - [An economy on shared models needs variety from people, or a person to choose](#an-economy-on-shared-models-needs-variety-from-people-or-a-person-to-choose)
 
 ## Models lean towards the typical†
@@ -33,9 +32,9 @@ Overall the model outputs were 78% more similar lexically and 51% more similar s
 
 **Tests: what would show the limit giving way**
 
-- **16.1a** · not met · checked 2026-12 — † On diversity benchmarks such as NoveltyBench and Infinity-Chat, default model outputs (no special prompting) match the diversity of a comparable human population. *Evidence:* At default settings all 20 models tested were significantly less diverse than human writers on NoveltyBench ([Zhang et al., 2025b](https://arxiv.org/abs/2504.05228)); in teaching tasks model outputs were 78% more similar lexically and 51% more semantically than human-written ones ([Tan et al., 2026](https://arxiv.org/abs/2611.14828)); on creativity tests models’ responses are far more alike than people’s ([Wenger and Kenett, 2026](https://doi.org/10.1093/pnasnexus/pgag042)); and in 79% of cases a model’s answers to one open query exceed 0.8 average similarity ([Jiang et al., 2025](https://arxiv.org/abs/2510.22954)). Parity came only with special prompting.
-- **16.1b** · untested · checked 2026-12 — In blind judging by experts, not only lay readers, AI work wins juried prizes or top placements where novelty is the criterion (literary, design or research awards), at a rate comparable to human entrants.
-- **16.1c** · not met · checked 2026-12 — † AI-proposed research ideas keep their novelty advantage after they are carried out, judged blind by experts. *Evidence:* In the one study that carried ideas out, AI-proposed research ideas, rated more novel than experts’ beforehand, lost that edge once executed and scored no higher than the experts’ ([Si et al., 2025](https://arxiv.org/abs/2506.20803)).
+- **17.1a** · not met · checked 2026-12 — † On diversity benchmarks such as NoveltyBench and Infinity-Chat, default model outputs (no special prompting) match the diversity of a comparable human population. *Evidence:* At default settings all 20 models tested were significantly less diverse than human writers on NoveltyBench ([Zhang et al., 2025b](https://arxiv.org/abs/2504.05228)); in teaching tasks model outputs were 78% more similar lexically and 51% more semantically than human-written ones ([Tan et al., 2026](https://arxiv.org/abs/2611.14828)); on creativity tests models’ responses are far more alike than people’s ([Wenger and Kenett, 2026](https://doi.org/10.1093/pnasnexus/pgag042)); and in 79% of cases a model’s answers to one open query exceed 0.8 average similarity ([Jiang et al., 2025](https://arxiv.org/abs/2510.22954)). Parity came only with special prompting.
+- **17.1b** · untested · checked 2026-12 — In blind judging by experts, not only lay readers, AI work wins juried prizes or top placements where novelty is the criterion (literary, design or research awards), at a rate comparable to human entrants.
+- **17.1c** · not met · checked 2026-12 — † AI-proposed research ideas keep their novelty advantage after they are carried out, judged blind by experts. *Evidence:* In the one study that carried ideas out, AI-proposed research ideas, rated more novel than experts’ beforehand, lost that edge once executed and scored no higher than the experts’ ([Si et al., 2025](https://arxiv.org/abs/2506.20803)).
 
 **Research so far.** At default settings, models are less diverse than people, but much of the gap can be prompted away.
 NoveltyBench finds that 20 leading models produce significantly less diversity than human writers, and larger models in a family are often less diverse.
@@ -91,8 +90,8 @@ When Amazon’s sentiment service cut its error rate on one dataset by 2.5% betw
 
 **Tests: what would show the limit giving way**
 
-- **16.2a** · untested · checked 2026-12 — † Across frontier models from different providers, agreement conditional on both being wrong is no higher than among independent human experts answering the same held-out multiple-choice items.
-- **16.2b** · partly met · checked 2026-12 — Insurers offer affirmative AI cover without aggregate exclusions for foundation-model failure. *Evidence:* Affirmative cover exists, such as a Lloyd’s coverholder’s policies since April 2025 that pay when an AI system underperforms ([Armilla AI, 2025](https://www.armilla.ai/resources/armilla-launches-affirmative-ai-liability-insurance-with-lloyds-underwriter-chaucer)), but no public product covers aggregation across many insureds ([Leung et al., 2026](https://arxiv.org/abs/2605.18784)); generative-AI exclusions for general liability have been available since January 2026 ([Insurance Journal, 2026a](https://www.insurancejournal.com/magazines/mag-features/2026/12/07/894423.htm)), and insurers have begun to exclude AI risks from standard cover ([Insurance Journal, 2026b](https://www.insurancejournal.com/magazines/mag-features/2026/08/17/881424.htm)).
+- **17.2a** · untested · checked 2026-12 — † Across frontier models from different providers, agreement conditional on both being wrong is no higher than among independent human experts answering the same held-out multiple-choice items.
+- **17.2b** · partly met · checked 2026-12 — Insurers offer affirmative AI cover without aggregate exclusions for foundation-model failure. *Evidence:* Affirmative cover exists, such as a Lloyd’s coverholder’s policies since April 2025 that pay when an AI system underperforms ([Armilla AI, 2025](https://www.armilla.ai/resources/armilla-launches-affirmative-ai-liability-insurance-with-lloyds-underwriter-chaucer)), but no public product covers aggregation across many insureds ([Leung et al., 2026](https://arxiv.org/abs/2605.18784)); generative-AI exclusions for general liability have been available since January 2026 ([Insurance Journal, 2026a](https://www.insurancejournal.com/magazines/mag-features/2026/12/07/894423.htm)), and insurers have begun to exclude AI risks from standard cover ([Insurance Journal, 2026b](https://www.insurancejournal.com/magazines/mag-features/2026/08/17/881424.htm)).
 
 **Research so far.** Errors are strongly correlated.
 On HELM, pairs of models agree about 60% of the time when both are wrong, against 33% by chance; people’s errors are correlated too ([Hedden and Raghavan, 2026](https://arxiv.org/abs/2604.06047)), and in one dermatology comparison human dermatologists were more alike than the models ([Toups et al., 2023](https://arxiv.org/abs/2307.05862)), but no study found measures human experts on the same multiple-choice items, so the first criterion is untested.
@@ -121,49 +120,6 @@ The strongest counter is that welfare costs of monoculture are debated ([Hedden 
 - Brian Hedden and Manish Raghavan. Algorithmic Monoculture and its Critics. arXiv:2604.06047, 2026. URL https://arxiv.org/abs/2604.06047. https://arxiv.org/abs/2604.06047
 - Yuxiang Wei et al. Second Opinions or Echoes? Measuring Shared Errors Across LLM Peer Review Stages. arXiv:2612.05742, 2026. URL https://arxiv.org/abs/2612.05742. https://arxiv.org/abs/2612.05742
 - Elliot Kim et al. Correlated Errors in Large Language Models. arXiv:2506.07962, 2025. URL https://arxiv.org/abs/2506.07962. https://arxiv.org/abs/2506.07962
-
-</details>
-
-## When many firms fail together, the public pays
-
-*Source of the limit: market.*
-
-Insurance works by pooling losses that do not strike at once.
-When many firms rely on the same few models, one failure upstream strikes them all together, and no premium can cover that maximum loss.
-What private markets cannot hold has in the past fallen on the state, and through it on taxpayers.
-So someone must decide in advance how much correlated AI risk the public will carry.
-This entry covers who ends up bearing a loss too large and too correlated for private cover, not the correlation itself or the cover firms can buy.
-
-**Example.** In 2022 the US Government Accountability Office found that private cyber insurance and the federal terrorism backstop were both “limited in their ability to cover potentially catastrophic losses from systemic cyberattacks”.
-Insurers were excluding cyber warfare and infrastructure outages, and the GAO asked the Treasury and the national cyber agency to assess whether a federal insurance response was needed ([U.S. Government Accountability Office, 2022](https://www.gao.gov/products/gao-22-104256)).
-Under the terrorism programme, once an insurer has paid its deductible, the government reimburses 80% of further losses, up to a cap of \$100 billion ([U.S. Government Accountability Office, 2022](https://www.gao.gov/products/gao-22-104256)).
-
-**Tests: what would show the limit giving way**
-
-- **16.3a** · untested · checked 2026-12 — By 2030 private capital takes on the risk of many firms failing together through one AI provider, without public support: a catastrophe bond or reinsurance pool with a published trigger tied to provider incidents is placed.
-- **16.3b** · untested · checked 2026-12 — A correlated AI failure causing losses of at least \$1 billion is borne by insurers and the firms hit, without government guarantees, liquidity facilities or statutory schemes.
-
-**Research so far.** The chain from shared models to public losses has each of its links documented, but not yet for AI as a whole.
-The Financial Stability Board warns that shocks to firms using the same models and data “could affect the segment as if it were a single institution” ([Financial Stability Board, 2024](https://www.fsb.org/2024/11/the-financial-stability-implications-of-artificial-intelligence/)).
-AI systems in finance see risk in the same way and are surprised in the same way, which amplifies booms and busts ([Daníelsson et al., 2021](https://doi.org/10.1016/j.jbankfin.2021.106290)).
-Correlated losses break insurability: in 994 cyber losses, interrelated losses were among the main obstacles to a sustainable market, and the state as insurer of last resort was discussed as a remedy for the lack of reinsurance ([Biener et al., 2014](https://doi.org/10.1057/gpp.2014.19)).
-For foundation models, loss independence and economic feasibility both fail for structural reasons; a public backstop is the structure that can hold the tail, but it is likely to come last ([Leung et al., 2026](https://arxiv.org/abs/2605.18784)).
-
-Where private markets could not hold such losses, the public did.
-The median direct fiscal cost of a systemic banking crisis is 6.7% of GDP in high-income countries, and guarantees are not counted in that figure.
-In March 2023 uninsured depositors at two failed US banks were fully protected, backed by a Treasury guarantee ([Laeven and Valencia, 2026](https://www.imf.org/-/media/files/publications/wp/2026/english/wpiea2026094-source-pdf.pdf)).
-
-How far from the criterion: untested; no AI loss has yet been carried by the public.
-The strongest counter is that the first responses are private: insurers cap and exclude aggregate AI risk, which leaves the loss with the firms hit rather than with the state, at least until a failure is large enough to force a rescue.
-
-<details><summary>References (6)</summary>
-
-- U.S. Government Accountability Office. Cyber Insurance: Action Needed to Assess Potential Federal Response to Catastrophic Attacks. GAO-22-104256, 2022. URL https://www.gao.gov/products/gao-22-104256. https://www.gao.gov/products/gao-22-104256
-- Financial Stability Board. The Financial Stability Implications of Artificial Intelligence. https://www.fsb.org/2024/11/the-financial-stability-implications-of-artificial-intelligence/, 2024. URL https://www.fsb.org/2024/11/the-financial-stability-implications-of-artificial-intelligence/. https://www.fsb.org/2024/11/the-financial-stability-implications-of-artificial-intelligence/
-- Jón Daníelsson, Robert Macrae, and Andreas Uthemann. Artificial intelligence and systemic risk. Journal of Banking & Finance, 2021. doi:10.1016/j.jbankfin.2021.106290. https://doi.org/10.1016/j.jbankfin.2021.106290
-- Christian Gottlob Biener, Martin Eling, and Jan Hendrik Wirfs. Insurability of Cyber Risk: An Empirical Analysis. The Geneva Papers on Risk and Insurance - Issues and Practice, 2014. doi:10.1057/gpp.2014.19. https://doi.org/10.1057/gpp.2014.19
-- Alex Leung et al. The Insurability Frontier of AI Risk: Mapping Threats to Affirmative Coverage, Silent Exposures, and Exclusions. arXiv:2605.18784, 2026. URL https://arxiv.org/abs/2605.18784. https://arxiv.org/abs/2605.18784
-- Luc Laeven and Fabián Valencia. Systemic Banking Crises Database: 1970-2025. IMF Working Paper WP/26/94, 2026. URL https://www.imf.org/-/media/files/publications/wp/2026/english/wpiea2026094-source-pdf.pdf. https://www.imf.org/-/media/files/publications/wp/2026/english/wpiea2026094-source-pdf.pdf
 
 </details>
 
@@ -198,9 +154,9 @@ In Ireland, where people depended most on the potato, the famine that followed k
 
 **Tests: what would show the limit giving way**
 
-- **16.4a** · not met · checked 2026-12 — † Responses to open-ended prompts pooled across models are as diverse as responses pooled across people, at the same quality, against a human baseline and with a demanding null (same prompt, different idea), and outputs from different providers are no more similar to each other than human responses are, so that variety need not come from people. *Evidence:* Against a human baseline, LLM responses on creativity tests are far more alike than people’s ([Wenger and Kenett, 2026](https://doi.org/10.1093/pnasnexus/pgag042)); on 100 open-ended prompts, inter-model homogeneity is pronounced ([Jiang et al., 2025](https://arxiv.org/abs/2510.22954)). Under a demanding null, 20–32% of pairs with different ideas still exceed the similarity threshold, against 28–44% of all pairs, which weakens but does not reverse it ([Schaeffer et al., 2026](https://arxiv.org/abs/2609.33936)).
-- **16.4b** · untested · checked 2026-12 — Firms that rely on the same model show no more convergence in product descriptions, prices or strategy than firms that rely on different models or none.
-- **16.4c** · untested · checked 2026-12 — † On open tasks without an automatic check, an AI chooser that picks among several AI candidates selects the candidate that experts rate best, in blind ratings, as often as a skilled human chooser does.
+- **17.3a** · not met · checked 2026-12 — † Responses to open-ended prompts pooled across models are as diverse as responses pooled across people, at the same quality, against a human baseline and with a demanding null (same prompt, different idea), and outputs from different providers are no more similar to each other than human responses are, so that variety need not come from people. *Evidence:* Against a human baseline, LLM responses on creativity tests are far more alike than people’s ([Wenger and Kenett, 2026](https://doi.org/10.1093/pnasnexus/pgag042)); on 100 open-ended prompts, inter-model homogeneity is pronounced ([Jiang et al., 2025](https://arxiv.org/abs/2510.22954)). Under a demanding null, 20–32% of pairs with different ideas still exceed the similarity threshold, against 28–44% of all pairs, which weakens but does not reverse it ([Schaeffer et al., 2026](https://arxiv.org/abs/2609.33936)).
+- **17.3b** · untested · checked 2026-12 — Firms that rely on the same model show no more convergence in product descriptions, prices or strategy than firms that rely on different models or none.
+- **17.3c** · untested · checked 2026-12 — † On open tasks without an automatic check, an AI chooser that picks among several AI candidates selects the candidate that experts rate best, in blind ratings, as often as a skilled human chooser does.
 
 **Research so far.** Different models give similar open-ended answers: on 100 open-ended prompts drawn from 26,000 real ones, intra-model repetition and inter-model homogeneity are pronounced ([Jiang et al., 2025](https://arxiv.org/abs/2510.22954)).
 A re-analysis finds the evidence weaker than claimed.
@@ -242,7 +198,6 @@ Proxies point against AI choosers: the best off-the-shelf judge agreed with huma
 
 Errors are strongly correlated across models and more so as capability rises, and default outputs are less varied than people’s, though sampling recovers part of the variety.
 No firm-level test of lost exploration exists, and no blind comparison of human and AI choosers on the same candidates.
-No AI loss has yet been carried by the public; the first responses to correlated AI risk are private caps and exclusions.
 
 ## Where the ideas come from
 
@@ -263,9 +218,7 @@ Different language models give strikingly similar answers to open questions ([Ji
 AI assistance reduces the diversity of ideas and writing ([Doshi and Hauser, 2024](https://doi.org/10.1126/sciadv.adn5290); [Agarwal et al., 2024](https://arxiv.org/abs/2409.11360)), and preference optimisation pushes models’ forecasts together ([Begin et al., 2026](https://arxiv.org/abs/2606.26583)).
 Management fashion spread practices across firms long before AI ([Abrahamson, 1991](https://doi.org/10.2307/258919)).
 
-That correlated losses defeat private insurance, and that the state then becomes the insurer of last resort, is established for cyber risk ([Biener et al., 2014](https://doi.org/10.1057/gpp.2014.19); [U.S. Government Accountability Office, 2022](https://www.gao.gov/products/gao-22-104256)) and for banking crises ([Laeven and Valencia, 2026](https://www.imf.org/-/media/files/publications/wp/2026/english/wpiea2026094-source-pdf.pdf)).
-
-<details><summary>References (27)</summary>
+<details><summary>References (24)</summary>
 
 - Ari Holtzman et al. The Curious Case of Neural Text Degeneration. arXiv:1904.09751, 2019. URL https://arxiv.org/abs/1904.09751. https://arxiv.org/abs/1904.09751
 - Robert Kirk et al. Understanding the Effects of RLHF on LLM Generalisation and Diversity. arXiv:2310.06452, 2023. URL https://arxiv.org/abs/2310.06452. https://arxiv.org/abs/2310.06452
@@ -291,12 +244,9 @@ That correlated losses defeat private insurance, and that the state then becomes
 - Dhruv Agarwal, Mor Naaman, and Aditya Vashistha. AI Suggestions Homogenize Writing Toward Western Styles and Diminish Cultural Nuances. arXiv:2409.11360, 2024. URL https://arxiv.org/abs/2409.11360. https://arxiv.org/abs/2409.11360
 - James Begin et al. Preference Optimization Drives Monoculture in LLM Prediction Markets. arXiv:2606.26583, 2026. URL https://arxiv.org/abs/2606.26583. https://arxiv.org/abs/2606.26583
 - Eric Abrahamson. Managerial Fads and Fashions: The Diffusion and Rejection of Innovations. Academy of Management Review, 1991. doi:10.2307/258919. https://doi.org/10.2307/258919
-- Christian Gottlob Biener, Martin Eling, and Jan Hendrik Wirfs. Insurability of Cyber Risk: An Empirical Analysis. The Geneva Papers on Risk and Insurance - Issues and Practice, 2014. doi:10.1057/gpp.2014.19. https://doi.org/10.1057/gpp.2014.19
-- U.S. Government Accountability Office. Cyber Insurance: Action Needed to Assess Potential Federal Response to Catastrophic Attacks. GAO-22-104256, 2022. URL https://www.gao.gov/products/gao-22-104256. https://www.gao.gov/products/gao-22-104256
-- Luc Laeven and Fabián Valencia. Systemic Banking Crises Database: 1970-2025. IMF Working Paper WP/26/94, 2026. URL https://www.imf.org/-/media/files/publications/wp/2026/english/wpiea2026094-source-pdf.pdf. https://www.imf.org/-/media/files/publications/wp/2026/english/wpiea2026094-source-pdf.pdf
 
 </details>
 
 ---
 
-[← 15. Human work is AI's raw material](15-human-work-is-ai-s-raw.md) · [Contents](../README.md#contents) · [17. Dependence on a few providers needs a fallback →](17-dependence-on-a-few-providers-needs.md)
+[← 16. Competition pushes automation too far, too fast](16-competition-pushes-automation-too-far-too.md) · [Contents](../README.md#contents) · [18. Dependence on a few providers needs a fallback →](18-dependence-on-a-few-providers-needs.md)

@@ -1,6 +1,6 @@
 ---
 kind: part
-title: Part II. Who answers for it?
-ring: At the edge of the work
+title: Part II. What?
+ring: Inside the work
 ---
-When work goes wrong, someone must answer for it, and someone must own the bet that it was worth doing. This part asks who that can be when AI did the work: the law's duties of care, the decisions licences reserve, and the owners who carry the risk.
+*What do we actually know?* A model can use only what reaches it. This part asks what never does: a world that moves past the data, decisions for which no data can exist, knowledge that stays with people, in their heads, their sound or their files, and the human work from which AI learns and which the law may keep from it.
