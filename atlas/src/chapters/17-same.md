@@ -10,11 +10,13 @@ What feeds the models also makes them alike. When everyone uses the same few mod
 
 {{entry shared-models-fail-together}}
 
+{{entry when-many-firms-fail-together-the-public-pays}}
+
 {{entry an-economy-on-shared-models-needs-variety-from-people-or-a}}
 
 ## Where the chapter stands
 
-Errors are strongly correlated across models and more so as capability rises, and default outputs are less varied than people's, though sampling recovers part of the variety. No firm-level test of lost exploration exists, and no blind comparison of human and AI choosers on the same candidates.
+Errors are strongly correlated across models and more so as capability rises, and default outputs are less varied than people's, though sampling recovers part of the variety. No firm-level test of lost exploration exists, and no blind comparison of human and AI choosers on the same candidates. No AI loss has yet been carried by the public; the first responses to correlated AI risk are private caps and exclusions.
 
 ## Where the ideas come from
 
@@ -23,3 +25,5 @@ On the typical: human text is much less probable under a language model than the
 The typical is a limit on range, not on quality, and it is partly a design choice.
 
 Algorithmic monoculture makes errors correlated [@kleinberg2021algorithmic; @goel2026ai], though the welfare costs are debated [@hedden2026algorithmic]. Economic change runs on variation and selection among firms' routines [@nelson1982evolutionary], and in March's model fast mutual learning destroys the diversity on which long-run learning depends [@march1991exploration]. Different language models give strikingly similar answers to open questions [@jiang2025artificial; @wenger2026large], though a re-evaluation questions how strong that evidence is [@schaeffer2026strong], and asking models for a distribution of answers recovers much diversity [@zhang2025verbalized]. AI assistance reduces the diversity of ideas and writing [@doshi2024generative; @agarwal2024ai], and preference optimisation pushes models' forecasts together [@begin2026preference]. Management fashion spread practices across firms long before AI [@abrahamson1991managerial].
+
+That correlated losses defeat private insurance, and that the state then becomes the insurer of last resort, is established for cyber risk [@biener2014insurability; @office2022cyber] and for banking crises [@laeven2026systemic].

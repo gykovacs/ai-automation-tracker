@@ -45,7 +45,7 @@ The atlas is ordered by nine questions that any piece of work must answer before
 The edge holds the reasons that secure a human role at the edge of the work; the inside, those on which the dispute about the daily work turns; and the ring around it, reasons that mostly delay automation, make it go too fast, or show that what is automated may not last.
 Two further parts take the reasons together (Chapter [19](19-how-the-reasons-act-together.md)) and draw the consequences (Chapters [20](20-where-ai-can-take-over-and.md)–[22](22-will-capability-itself-stall.md)).
 Each entry states a limit and says where it is small, gives an example, sets out *Tests* that would show the limit giving way, and reports the *Research so far*.
-Each of the 235 tests carries its status as of December 2026: 6 are met, 27 met in part, 91 not met and 111 untested.
+Each of the 246 tests carries its status as of December 2026: 6 are met, 27 met in part, 94 not met and 119 untested.
 A met test always counts against the atlas.
 The next section says how to read the statuses, the sources of the limits and the marks.
 

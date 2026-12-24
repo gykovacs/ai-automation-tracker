@@ -1,0 +1,148 @@
+# Where each entry sits on the three dimensions: question (row), level (column) and trend.
+# tools/axes.py turns this into site/axes-draft.json; tools/figures.py draws it for the PDF (Figure 3).
+#
+# question: why | what | how | done | who | worth
+# level:    work | person | org | market | economy | society
+# trend:    grows (with AI activity) | fixed | falls (with capability)
+# Entries of the hypotheses, consequences and bets sit outside the grid: kind: hypothesis | consequence | bet.
+
+entries:
+  deciding-which-problem-to-solve: {question: why, level: org, trend: fixed}
+  requests-rest-on-shared-ground-the-ai-lacks: {question: why, level: person, trend: falls}
+  only-the-person-who-wants-the-work-can-say-when-it-is-done: {question: why, level: work, trend: fixed}
+  many-principals-must-be-weighed-and-no-data-say-how: {question: why, level: org, trend: fixed}
+  what-an-economy-is-for-is-decided-by-votes-not-forecasts: {question: why, level: economy, trend: fixed}
+  morals-come-from-outside-the-model: {question: why, level: society, trend: fixed}
+  some-cases-nobody-has-decided: {question: why, level: org, trend: fixed}
+  what-people-want-changes-and-only-they-can-say-so: {question: why, level: person, trend: fixed}
+  someone-must-answer-for-harm: {question: who, level: org, trend: fixed}
+  every-artefact-needs-someone-who-can-say-why-it-is-as-it-is: {question: who, level: work, trend: grows}
+  someone-must-own-the-bet: {question: who, level: org, trend: fixed}
+  licences-reserve-some-decisions-for-qualified-people: {question: who, level: society, trend: fixed}
+  unclear-rules-keep-a-person-in-the-loop: {question: who, level: org, trend: fixed}
+  the-state-must-use-its-own-judgement: {question: who, level: society, trend: fixed}
+  a-decision-about-a-persons-rights-needs-a-person: {question: who, level: person, trend: fixed}
+  workers-have-a-say-inside-the-firm: {question: who, level: org, trend: fixed}
+  voters-and-professions-can-restrict-automation: {question: who, level: society, trend: fixed}
+  war-and-security-keep-a-person-in-command: {question: who, level: society, trend: fixed}
+  standards-are-agreed-not-generated: {question: who, level: market, trend: grows}
+  the-other-side-must-accept-the-agent: {question: who, level: market, trend: fixed}
+  some-demand-is-for-the-person: {question: who, level: person, trend: fixed}
+  machine-errors-are-forgiven-less: {question: who, level: person, trend: fixed}
+  people-follow-people: {question: who, level: org, trend: fixed}
+  ai-moves-the-target: {question: what, level: market, trend: grows}
+  a-model-trained-elsewhere-fails-silently-on-local-data: {question: what, level: work, trend: falls}
+  todays-ai-does-not-learn-on-the-job: {question: what, level: work, trend: falls}
+  a-vision-is-a-bet-against-the-data: {question: what, level: org, trend: fixed}
+  some-outcomes-come-too-late-and-too-rarely-to-learn-from: {question: what, level: org, trend: fixed}
+  the-tail-is-always-short-of-data: {question: what, level: work, trend: fixed}
+  some-bets-on-people-have-no-record-to-score: {question: what, level: person, trend: fixed}
+  one-threshold-for-false-alarms-and-misses-cannot-fit-every: {question: what, level: work, trend: fixed}
+  the-repetitions-in-the-niche-happen-to-people: {question: what, level: org, trend: fixed}
+  language-is-not-one-thing-and-text-leaves-out-its-sound: {question: what, level: work, trend: falls}
+  tacit-knowledge-reaches-ai-only-through-its-holders-time: {question: what, level: person, trend: fixed}
+  some-data-cannot-be-shared: {question: what, level: org, trend: fixed}
+  what-the-model-sees-must-be-chosen: {question: what, level: work, trend: falls}
+  verification-needs-an-independent-anchor: {question: done, level: work, trend: fixed}
+  stakes-rise-with-reach: {question: done, level: org, trend: grows}
+  rare-failures-cannot-be-ruled-out-by-testing-alone: {question: done, level: work, trend: fixed}
+  ai-does-not-reliably-know-when-it-is-wrong: {question: done, level: work, trend: falls}
+  reliability-falls-with-length-and-repetition: {question: done, level: work, trend: falls}
+  cheap-output-stops-signalling-quality: {question: done, level: market, trend: grows}
+  when-faking-is-cheap-presence-becomes-proof: {question: done, level: society, trend: grows}
+  capability-claims-come-from-those-who-need-them-believed: {question: done, level: market, trend: fixed}
+  trusting-a-reliable-ai-weakens-the-watch: {question: how, level: person, trend: grows}
+  hand-backs-come-at-the-worst-moment: {question: how, level: person, trend: grows}
+  a-button-is-not-control: {question: how, level: person, trend: fixed}
+  automation-erodes-the-skills-needed-to-oversee-it: {question: how, level: person, trend: grows}
+  inputs-can-be-corrupted: {question: how, level: work, trend: grows}
+  cheaper-attacks-leave-defence-and-recovery-to-people: {question: how, level: org, trend: grows}
+  agents-game-the-goal-as-given: {question: how, level: work, trend: fixed}
+  people-ask-agents-for-what-they-would-not-do: {question: how, level: person, trend: grows}
+  the-agent-serves-two-masters: {question: how, level: market, trend: fixed}
+  whoever-controls-the-model-can-steer-what-it-says: {question: how, level: society, trend: fixed}
+  agents-in-markets-act-alike-and-can-collude: {question: how, level: market, trend: grows}
+  the-slowest-link-caps-the-gain-and-moves-when-sped-up: {question: how, level: org, trend: fixed}
+  coupled-work-collides: {question: how, level: org, trend: grows}
+  steering-agents-is-a-scarce-skill: {question: how, level: person, trend: grows}
+  producing-is-not-delivering: {question: done, level: org, trend: grows}
+  the-physical-world-is-automated-slowly: {question: how, level: economy, trend: falls}
+  ai-itself-is-costly: {question: worth, level: market, trend: falls}
+  scarce-compute-goes-where-it-earns-most: {question: worth, level: economy, trend: grows}
+  the-grid-and-the-climate-have-other-claims: {question: worth, level: society, trend: grows}
+  adoption-costs-come-first-the-gains-later: {question: what, level: economy, trend: fixed}
+  people-have-only-so-much-time-to-choose: {question: worth, level: person, trend: grows}
+  cheaper-output-can-raise-demand-but-not-for-ever: {question: worth, level: economy, trend: fixed}
+  automating-firms-pass-costs-to-other-firms: {question: worth, level: economy, trend: grows}
+  the-state-is-funded-by-taxing-work: {question: worth, level: economy, trend: grows}
+  competition-forces-the-pace: {question: worth, level: market, trend: grows}
+  when-both-sides-automate-the-contest-absorbs-the-gain: {question: worth, level: market, trend: grows}
+  a-flood-of-cheap-output-dilutes-the-market-and-someone-must-sort-it: {question: worth, level: market, trend: grows}
+  ai-needs-the-human-work-it-displaces: {question: what, level: society, trend: grows}
+  the-law-may-restrict-what-ai-learns-from: {question: worth, level: society, trend: fixed}
+  models-lean-towards-the-typical: {question: worth, level: work, trend: falls}
+  shared-models-fail-together: {question: worth, level: market, trend: grows}
+  when-many-firms-fail-together-the-public-pays: {question: who, level: economy, trend: grows}
+  an-economy-on-shared-models-needs-variety-from-people-or-a: {question: worth, level: economy, trend: grows}
+  the-providers-business-may-not-last: {question: worth, level: market, trend: fixed}
+  dependence-needs-a-fallback-and-a-firm-must-know-more-than: {question: worth, level: org, trend: grows}
+  automating-the-written-process-stops-the-unwritten: {question: done, level: org, trend: fixed}
+  layers-lose-information: {question: done, level: org, trend: grows}
+  a-small-centre-cannot-answer-every-disturbance: {question: done, level: org, trend: fixed}
+  old-systems-must-keep-running-while-they-are-replaced: {question: done, level: org, trend: fixed}
+  what-ai-builds-must-be-maintained: {question: done, level: org, trend: grows}
+  checks-go-stale: {question: done, level: org, trend: grows}
+  the-reasons-compete-for-the-same-few-people: {question: done, level: person, trend: grows}
+  attention-works-like-a-queue: {question: done, level: org, trend: grows}
+  rarer-errors-bigger-failures: {question: done, level: work, trend: grows}
+  all-the-hurdles-must-be-cleared-at-once: {kind: hypothesis}
+  work-can-be-redesigned-around-a-hurdle-but-not-around-all-of: {kind: hypothesis}
+  many-hurdles-grow-with-ai-activity: {kind: hypothesis}
+  some-hurdles-do-not-fall-as-capability-rises: {kind: hypothesis}
+  being-needed-is-not-being-well-paid: {kind: consequence}
+  a-bottleneck-that-cannot-be-copied-gains-value-as-the-rest: {kind: consequence}
+  the-pool-can-be-small-and-its-gains-unequal: {kind: consequence}
+  every-exponential-bends: {kind: bet}
+  new-frames-come-from-people: {kind: bet}
+  learning-from-a-handful-of-examples: {kind: bet}
+  the-brain-is-efficient-and-its-units-are-rich: {kind: bet}
+  a-model-is-not-a-brain: {kind: bet}
+
+# Ideas for new entries, not yet researched or written. Shown dashed on the site, left out of the PDF.
+ideas:
+  - title: "The person who signs carries the blame"
+    question: who
+    level: person
+    trend: grows
+    summary: "When a system and a person share a decision, the blame for failure tends to land on the person, even when they had little real control: the ‘moral crumple zone’."
+    evidence: "known work: Elish 2019"
+  - title: "Insurers decide what can be automated"
+    question: who
+    level: market
+    trend: fixed
+    summary: "Cover for AI-driven work is priced and conditioned by insurers, who may require human oversight or exclude AI losses, and so set the terms of automation."
+    evidence: "to research"
+  - title: "The entry rung disappears"
+    question: worth
+    level: person
+    trend: grows
+    summary: "When AI does the junior tasks across a whole labour market, fewer people get the first jobs where future experts are made."
+    evidence: "known work: early-career employment studies, 2025"
+  - title: "Agents break when the tools they use change"
+    question: done
+    level: work
+    trend: grows
+    summary: "An agent works through websites, forms and interfaces that change without notice. Each change can silently break a task that worked yesterday."
+    evidence: "to research"
+  - title: "People disengage from work that is no longer theirs"
+    question: done
+    level: person
+    trend: grows
+    summary: "When work shrinks to supervising AI, it loses meaning, and with it the care and attention that keep systems running."
+    evidence: "known work: meaningful-work studies"
+  - title: "Shared infrastructure rests on unpaid upkeep"
+    question: done
+    level: society
+    trend: grows
+    summary: "Much of the software AI builds on is maintained by volunteers, and AI-generated contributions, reports and scraping add to their load."
+    evidence: "to research"

@@ -11171,14 +11171,16 @@
    "econ-value"
   ],
   "added": "2026-12-18",
-  "status": "bad-response 403",
+  "status": "ok",
   "pdf_urls": [
    "https://academic.oup.com/economicpolicy/advance-article-pdf/doi/10.1093/epolic/eiae042/58749539/eiae042.pdf"
   ],
   "oa": true,
   "match": true,
   "venue": "Economic Policy",
-  "bibkey": "acemoglu2024simple"
+  "bibkey": "acemoglu2024simple",
+  "file": "Acemoglu_2024_Simple_Macroeconomics_AI.pdf",
+  "source_url": "https://economics.mit.edu/sites/default/files/2024-04/The%20Simple%20Macroeconomics%20of%20AI.pdf"
  },
  {
   "id": "book:9781633695672",
@@ -29831,21 +29833,23 @@
   "year": "2024",
   "priority": "important",
   "kind": "empirical",
-  "note": "ChatGPT cut Stack Overflow activity, with weaker effects where communities have social fabric (Reddit); complements del Rio-Chanona et al. on the erosion of public knowledge commons.",
+  "note": "ChatGPT cut Stack Overflow activity, with weaker effects where communities have social fabric (Reddit); complements del Rio-Chanona et al. on the erosion of public knowledge commons. [read in full 2026-12-24 from the PMC copy, saved as PDF] Stack Overflow traffic fell about 1 million visitors a day (about 12%); Reddit developer communities showed no decline, which the authors attribute to social fabric; remaining questions became more complex.",
   "themes": [
    "econ-human-role",
    "econ-measurement",
    "econ-value"
   ],
   "added": "2026-12-18",
-  "status": "bad-response 200",
+  "status": "ok",
   "pdf_urls": [
    "https://pmc.ncbi.nlm.nih.gov/articles/PMC11074245/pdf/41598_2024_Article_61221.pdf"
   ],
   "oa": true,
   "match": true,
   "venue": "Scientific Reports",
-  "bibkey": "burtch2024consequences"
+  "bibkey": "burtch2024consequences",
+  "file": "Burtch-etal_2024_Consequences_Generative_AI_Online_Knowledge.pdf",
+  "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11074245/"
  },
  {
   "id": "arxiv:2409.05506",
@@ -63397,5 +63401,269 @@
   "match": true,
   "file": "BetterUp_2025_Workslop_Hidden_Cost_AI_Generated_Busywork.pdf",
   "source_url": "snapshot-2026-12-23:https://www.betterup.com/workslop"
+ },
+ {
+  "id": "arxiv:2505.13360",
+  "title": "What Prompts Don't Say: Understanding and Managing Underspecification in LLM Prompts",
+  "authors": [
+   "Chenyang Yang",
+   "Yike Shi",
+   "Qianou Ma",
+   "Michael Xieyang Liu",
+   "Christian Kästner",
+   "Tongshuang Wu"
+  ],
+  "year": "2025",
+  "priority": "important",
+  "kind": "empirical",
+  "oa_pdf": "https://arxiv.org/pdf/2505.13360",
+  "note": "Models guess unspecified requirements 41.1% of the time; unspecified requirements regress about twice as often across model updates; specifying all 19 requirements still leaves accuracy at 79.7-85.0%. Entry: Only the person who wants the work can say when it is done.",
+  "themes": [
+   "econ-human-role"
+  ],
+  "added": "2026-12-24",
+  "status": "ok",
+  "pdf_urls": [
+   "https://arxiv.org/pdf/2505.13360"
+  ],
+  "match": true,
+  "venue": "arXiv",
+  "file": "Yang-etal_2025_What_Prompts_Don_t_Say_Understanding.pdf",
+  "source_url": "https://arxiv.org/pdf/2505.13360"
+ },
+ {
+  "id": "arxiv:2506.06576",
+  "title": "Future of Work with AI Agents: Auditing Automation and Augmentation Potential across the U.S. Workforce",
+  "authors": [
+   "Yijia Shao",
+   "Humishka Zope",
+   "Yucheng Jiang",
+   "Jiaxin Pei",
+   "David Nguyen",
+   "Erik Brynjolfsson",
+   "Diyi Yang"
+  ],
+  "year": "2025",
+  "priority": "important",
+  "kind": "empirical",
+  "oa_pdf": "https://arxiv.org/pdf/2506.06576",
+  "note": "WORKBank: 1,500 workers and 52 experts on 844 tasks; workers want 46.1% of tasks automated; 41.0% of Y Combinator company-task mappings fall in low-desire zones. Entry: What an economy is for is decided by votes, not forecasts.",
+  "themes": [
+   "econ-labor",
+   "econ-policy"
+  ],
+  "added": "2026-12-24",
+  "status": "ok",
+  "pdf_urls": [
+   "https://arxiv.org/pdf/2506.06576"
+  ],
+  "match": true,
+  "venue": "arXiv",
+  "file": "Shao-etal_2025_Future_Work_AI_Agents_Auditing_Automation.pdf",
+  "source_url": "https://arxiv.org/pdf/2506.06576"
+ },
+ {
+  "id": "url:https://conference.nber.org/conf_papers/f143989.pdf",
+  "title": "Steering Technological Progress",
+  "authors": [
+   "Anton Korinek",
+   "Joseph E. Stiglitz"
+  ],
+  "year": "2020",
+  "priority": "important",
+  "kind": "theory",
+  "oa_pdf": "https://conference.nber.org/conf_papers/f143989.pdf",
+  "note": "NBER conference draft, August 2020 (read in full; later NBER w34994). The optimal direction of technology depends on the planner's welfare weights on workers. Entry: What an economy is for is decided by votes, not forecasts.",
+  "themes": [
+   "econ-policy"
+  ],
+  "added": "2026-12-24",
+  "status": "ok",
+  "pdf_urls": [
+   "https://conference.nber.org/conf_papers/f143989.pdf"
+  ],
+  "match": true,
+  "file": "Korinek-Stiglitz_2020_Steering_Technological_Progress.pdf",
+  "source_url": "https://conference.nber.org/conf_papers/f143989.pdf"
+ },
+ {
+  "id": "doi:10.1145/2025113.2025119",
+  "title": "Don't touch my code! examining the effects of ownership on software quality",
+  "authors": [
+   "Christian Bird",
+   "Nachiappan Nagappan",
+   "Thomas Brendan Murphy",
+   "Harald C. Gall",
+   "Premkumar T. Devanbu"
+  ],
+  "year": "2011",
+  "priority": "important",
+  "kind": "empirical",
+  "oa_pdf": "https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/bird2011dtm.pdf",
+  "note": "Windows Vista and 7: binaries with more minor contributors have more pre- and post-release failures. Entry: Every artefact needs someone who can say why it is as it is.",
+  "themes": [
+   "verification"
+  ],
+  "added": "2026-12-24",
+  "status": "ok",
+  "pdf_urls": [
+   "https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/bird2011dtm.pdf"
+  ],
+  "oa": false,
+  "match": true,
+  "venue": "ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering (ESEC/FSE)",
+  "file": "Bird-etal_2011_Don_t_touch_my_code_examining.pdf",
+  "source_url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/bird2011dtm.pdf"
+ },
+ {
+  "id": "url:https://microsoft.com/en-us/research/wp-content/uploads/2015/05/MSR-2015-Source-Code-Ownership-IEEE_camera-ready.pdf",
+  "title": "Code ownership and software quality: a replication study",
+  "authors": [
+   "Michaela Greiler",
+   "Kim Herzig",
+   "Jacek Czerwonka"
+  ],
+  "year": "2015",
+  "priority": "important",
+  "kind": "empirical",
+  "oa_pdf": "https://microsoft.com/en-us/research/wp-content/uploads/2015/05/MSR-2015-Source-Code-Ownership-IEEE_camera-ready.pdf",
+  "venue": "MSR 2015",
+  "note": "Four Microsoft products: weakly owned files have on average 6 times more bugs. Entry: Every artefact needs someone who can say why it is as it is.",
+  "themes": [
+   "verification"
+  ],
+  "added": "2026-12-24",
+  "status": "ok",
+  "pdf_urls": [
+   "https://microsoft.com/en-us/research/wp-content/uploads/2015/05/MSR-2015-Source-Code-Ownership-IEEE_camera-ready.pdf"
+  ],
+  "match": true,
+  "file": "Greiler-etal_2015_Code_ownership_software_quality_replication_study.pdf",
+  "source_url": "https://microsoft.com/en-us/research/wp-content/uploads/2015/05/MSR-2015-Source-Code-Ownership-IEEE_camera-ready.pdf"
+ },
+ {
+  "id": "url:https://www.cs.mcgill.ca/~martin/papers/esecfse2021.pdf",
+  "title": "Turnover-induced knowledge loss in practice",
+  "authors": [
+   "Martin P. Robillard"
+  ],
+  "year": "2021",
+  "priority": "important",
+  "kind": "empirical",
+  "oa_pdf": "https://www.cs.mcgill.ca/~martin/papers/esecfse2021.pdf",
+  "venue": "ESEC/FSE 2021",
+  "note": "Interviews with 27 developers and managers at three companies on knowledge lost when people leave. Entry: Every artefact needs someone who can say why it is as it is.",
+  "themes": [
+   "verification"
+  ],
+  "added": "2026-12-24",
+  "status": "error SSLError",
+  "pdf_urls": [
+   "https://www.cs.mcgill.ca/~martin/papers/esecfse2021.pdf"
+  ],
+  "match": true
+ },
+ {
+  "id": "arxiv:2611.24216",
+  "title": "The Comprehension Gap in LLM-Assisted Software Development: An Experiment",
+  "authors": [
+   "Julian Oertel",
+   "Jil Klünder",
+   "Regina Hebig"
+  ],
+  "year": "2026",
+  "priority": "frontier",
+  "kind": "empirical",
+  "oa_pdf": "https://arxiv.org/pdf/2611.24216",
+  "note": "Crossover experiment, 35 participants: mutations found in 32.5 s in self-written code, 41.6 s in LLM-produced code, 87.2 s in unseen code. Entry: Every artefact needs someone who can say why it is as it is.",
+  "themes": [
+   "verification"
+  ],
+  "added": "2026-12-24",
+  "status": "ok",
+  "pdf_urls": [
+   "https://arxiv.org/pdf/2611.24216"
+  ],
+  "match": true,
+  "venue": "arXiv",
+  "file": "Oertel-etal_2026_Comprehension_Gap_LLM_Assisted_Software_Development.pdf",
+  "source_url": "https://arxiv.org/pdf/2611.24216"
+ },
+ {
+  "id": "doi:10.1057/gpp.2014.19",
+  "title": "Insurability of Cyber Risk: An Empirical Analysis",
+  "authors": [
+   "Christian Gottlob Biener",
+   "Martin Eling",
+   "Jan Hendrik Wirfs"
+  ],
+  "year": "2014",
+  "priority": "important",
+  "kind": "empirical",
+  "oa_pdf": "",
+  "note": "994 cyber losses against Berliner's criteria; interrelated losses, lack of data and information asymmetry hinder insurability; the state as insurer of last resort discussed. Read in the St. Gallen working-paper version No. 151. Entry: When many firms fail together, the public pays.",
+  "themes": [
+   "econ-policy"
+  ],
+  "added": "2026-12-24",
+  "status": "ok",
+  "pdf_urls": [
+   "https://ux-tauri.unisg.ch/RePEc/usg/sfwpfi/WPF-1503.pdf",
+   "https://www.alexandria.unisg.ch/238242/1/Insurability%20of%20Cyber%20Risk%20An%20Empirical%20Analysis.pdf"
+  ],
+  "oa": true,
+  "match": true,
+  "venue": "The Geneva Papers on Risk and Insurance - Issues and Practice",
+  "file": "Biener-etal_2014_Insurability_Cyber_Risk_Empirical_Analysis.pdf",
+  "source_url": "https://ux-tauri.unisg.ch/RePEc/usg/sfwpfi/WPF-1503.pdf"
+ },
+ {
+  "id": "url:https://www.gao.gov/products/gao-22-104256",
+  "title": "Cyber Insurance: Action Needed to Assess Potential Federal Response to Catastrophic Attacks",
+  "authors": [
+   "U.S. Government Accountability Office"
+  ],
+  "year": "2022",
+  "priority": "important",
+  "kind": "policy",
+  "oa_pdf": "https://www.gao.gov/assets/gao-22-104256.pdf",
+  "venue": "GAO-22-104256",
+  "note": "Private cyber cover and the terrorism backstop are both limited for systemic cyberattacks; insurers exclude war and infrastructure outages; GAO asks Treasury and CISA to assess a federal response. Entry: When many firms fail together, the public pays.",
+  "themes": [
+   "econ-policy"
+  ],
+  "added": "2026-12-24",
+  "status": "ok",
+  "pdf_urls": [
+   "https://www.gao.gov/assets/gao-22-104256.pdf"
+  ],
+  "match": true,
+  "file": "Office_2022_Cyber_Insurance_Action_Needed_Assess_Potential.pdf",
+  "source_url": "https://www.gao.gov/assets/gao-22-104256.pdf"
+ },
+ {
+  "id": "url:https://www.imf.org/-/media/files/publications/wp/2026/english/wpiea2026094-source-pdf.pdf",
+  "title": "Systemic Banking Crises Database: 1970-2025",
+  "authors": [
+   "Luc Laeven",
+   "Fabián Valencia"
+  ],
+  "year": "2026",
+  "priority": "important",
+  "kind": "empirical",
+  "oa_pdf": "https://www.imf.org/-/media/files/publications/wp/2026/english/wpiea2026094-source-pdf.pdf",
+  "venue": "IMF Working Paper WP/26/94",
+  "note": "Median gross direct fiscal cost of systemic banking crises 6.7% of GDP in high-income countries; 2023 SVB and Signature depositors fully protected. Entry: When many firms fail together, the public pays.",
+  "themes": [
+   "econ-policy"
+  ],
+  "added": "2026-12-24",
+  "status": "ok",
+  "pdf_urls": [
+   "https://www.imf.org/-/media/files/publications/wp/2026/english/wpiea2026094-source-pdf.pdf"
+  ],
+  "match": true,
+  "file": "Laeven-Valencia_2026_Systemic_Banking_Crises_Database_1970_2025.pdf",
+  "source_url": "https://www.imf.org/-/media/files/publications/wp/2026/english/wpiea2026094-source-pdf.pdf"
  }
 ]

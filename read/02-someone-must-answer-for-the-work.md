@@ -10,6 +10,7 @@ Contracts, liability and the law need someone who can be held to account and som
 **Entries**
 
 - [Someone must answer for harm](#someone-must-answer-for-harm)
+- [Every artefact needs someone who can say why it is as it is](#every-artefact-needs-someone-who-can-say-why-it-is-as-it-is)
 - [Someone must own the bet](#someone-must-own-the-bet)
 - [Licences reserve some decisions for qualified people](#licences-reserve-some-decisions-for-qualified-people)
 - [Unclear rules keep a person in the loop](#unclear-rules-keep-a-person-in-the-loop)
@@ -79,6 +80,49 @@ The distinction between strict liability and duties of reasonable care holds.
 
 </details>
 
+## Every artefact needs someone who can say why it is as it is
+
+*Source of the limit: structural.*
+
+Code, reports and models are relied on, changed and audited only if someone can be asked why they are as they are.
+Work without such an owner is harder to trust and more often wrong.
+As AI multiplies what is made, it multiplies the need for people who engaged with it closely enough to answer.
+This entry covers answering for the work before anything goes wrong, not liability after harm and not the cost of keeping the work running.
+
+**Example.** At Microsoft, in Office, Exchange, Office365 and Windows, files without a strong owner had on average six times as many bugs as files with one.
+The authors’ explanation is that code without a strong owner “might have no champion who will take responsibility to maintain and test” it ([Greiler et al., 2015](https://microsoft.com/en-us/research/wp-content/uploads/2015/05/MSR-2015-Source-Code-Ownership-IEEE_camera-ready.pdf)).
+An earlier study of Windows Vista and Windows 7 found the same: parts of the code with more minor contributors had more failures, both before and after release ([Bird et al., 2011](https://doi.org/10.1145/2025113.2025119)).
+
+**Tests: what would show the limit giving way**
+
+- **2.2a** · untested · checked 2026-12 — In a field study lasting at least six months, questions about code or reports made mainly by AI agents with no single human owner (“why is this so?”) are answered as quickly, and escalated as rarely, as questions about comparable work with a human owner.
+- **2.2b** · untested · checked 2026-12 — † In a blinded study with recorded design decisions as ground truth, reviewers judge an AI’s explanation of why an artefact is as it is to be accurate and sufficient at least as often as the explanation of its human author.
+- **2.2c** · not met · checked 2026-12 — People understand code they generated with an AI as well as code they wrote themselves, measured by how fast they find seeded errors in a controlled experiment. *Evidence:* In a crossover experiment with 35 participants, errors took 32.5 seconds each to find in self-written code, 41.6 seconds in code produced with a language model and 87.2 seconds in code never seen before ([Oertel et al., 2026](https://arxiv.org/abs/2611.24216)).
+
+**Research so far.** The software evidence predates AI and is consistent within Microsoft.
+In Windows Vista and Windows 7, adding the number of minor contributors to the usual predictors of size, complexity and churn markedly improved the prediction of failures ([Bird et al., 2011](https://doi.org/10.1145/2025113.2025119)).
+A replication across four further products confirmed that ownership goes with quality, while noting that a study of open-source projects did not replicate it ([Greiler et al., 2015](https://microsoft.com/en-us/research/wp-content/uploads/2015/05/MSR-2015-Source-Code-Ownership-IEEE_camera-ready.pdf)).
+Its authors add that when several engineers edit one file, “accountability can be unclear” ([Greiler et al., 2015](https://microsoft.com/en-us/research/wp-content/uploads/2015/05/MSR-2015-Source-Code-Ownership-IEEE_camera-ready.pdf)).
+
+The AI-specific evidence is early.
+People who prompted and reviewed AI code understood it less well than code they wrote, but far better than code nobody they could ask had looked at, and those who relied heavily on the AI chat while engaging little understood significantly less ([Oertel et al., 2026](https://arxiv.org/abs/2611.24216)).
+So the need is for someone who engaged with the work, not necessarily for a human writer.
+
+The law already demands an answer for some AI.
+For high-risk AI systems, the EU AI Act requires technical documentation of “the key design choices including the rationale and assumptions made”, to be kept for ten years, and gives affected people a right to “clear and meaningful explanations” of the system’s role in a decision ([European Parliament and Council of the European Union, 2024](https://eur-lex.europa.eu/eli/reg/2024/1689/oj)).
+
+How far from the criterion: untested for AI-made work in the field.
+The strongest counter is AI that records and explains its own reasoning; if its explanations prove accurate against recorded decisions, it could answer many of the questions now put to an owner.
+
+<details><summary>References (4)</summary>
+
+- Michaela Greiler, Kim Herzig, and Jacek Czerwonka. Code ownership and software quality: a replication study. MSR 2015, 2015. URL https://microsoft.com/en-us/research/wp-content/uploads/2015/05/MSR-2015-Source-Code-Ownership-IEEE\_camera-ready.pdf. https://microsoft.com/en-us/research/wp-content/uploads/2015/05/MSR-2015-Source-Code-Ownership-IEEE_camera-ready.pdf
+- Christian Bird et al. Don't touch my code! examining the effects of ownership on software quality. ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering (ESEC/FSE), 2011. doi:10.1145/2025113.2025119. https://doi.org/10.1145/2025113.2025119
+- Julian Oertel, Jil Klünder, and Regina Hebig. The Comprehension Gap in LLM-Assisted Software Development: An Experiment. arXiv:2611.24216, 2026. URL https://arxiv.org/abs/2611.24216. https://arxiv.org/abs/2611.24216
+- European Parliament and Council of the European Union. Regulation (EU) 2024/1689 (Artificial Intelligence Act). https://eur-lex.europa.eu/eli/reg/2024/1689/oj, 2024. https://eur-lex.europa.eu/eli/reg/2024/1689/oj
+
+</details>
+
 ## Someone must own the bet
 
 *Source of the limit: institutional.*
@@ -100,8 +144,8 @@ In 2026 a Delaware subcommittee released draft legislation allowing “AI Compan
 
 **Tests: what would show the limit giving way**
 
-- **2.2a** · not met · checked 2026-12 — A jurisdiction lets an AI system hold property, contract in its own name, bear liability without a human or corporate principal, or hold the residual claim on a firm. *Evidence:* No jurisdiction lets an AI hold property, contract in its own name or bear liability without a principal: at least four US states explicitly prohibit AI personhood ([Hoel and Aguirre, 2026](https://arxiv.org/abs/2612.00121)), by default AI systems are their makers’ property ([Salib and Goldstein, 2024](https://doi.org/10.2139/ssrn.4913167)), a US appeals court held that an AI cannot even be an author ([United States Court of Appeals for the District of Columbia Circuit, 2025](https://media.cadc.uscourts.gov/opinions/docs/2025/03/23-5233.pdf)), limited personhood exists only as a proposal ([Leibo et al., 2025](https://arxiv.org/abs/2510.26396)), and an algorithm controlling an American LLC still has the LLC as corporate principal ([LoPucki, 2018](https://journals.library.wustl.edu/lawreview/article/id/3143/)).
-- **2.2b** · untested · checked 2026-12 — AI agents bear losses at scale through capital posted in their own name, for example bonds or collateral, with no human or corporate owner behind them.
+- **2.3a** · not met · checked 2026-12 — A jurisdiction lets an AI system hold property, contract in its own name, bear liability without a human or corporate principal, or hold the residual claim on a firm. *Evidence:* No jurisdiction lets an AI hold property, contract in its own name or bear liability without a principal: at least four US states explicitly prohibit AI personhood ([Hoel and Aguirre, 2026](https://arxiv.org/abs/2612.00121)), by default AI systems are their makers’ property ([Salib and Goldstein, 2024](https://doi.org/10.2139/ssrn.4913167)), a US appeals court held that an AI cannot even be an author ([United States Court of Appeals for the District of Columbia Circuit, 2025](https://media.cadc.uscourts.gov/opinions/docs/2025/03/23-5233.pdf)), limited personhood exists only as a proposal ([Leibo et al., 2025](https://arxiv.org/abs/2510.26396)), and an algorithm controlling an American LLC still has the LLC as corporate principal ([LoPucki, 2018](https://journals.library.wustl.edu/lawreview/article/id/3143/)).
+- **2.3b** · untested · checked 2026-12 — AI agents bear losses at scale through capital posted in their own name, for example bonds or collateral, with no human or corporate owner behind them.
 
 **Research so far.** No jurisdiction found meets either criterion.
 Proposals for a pragmatic, limited personhood treat it as a bundle of obligations that makes an AI “addressable” ([Leibo et al., 2025](https://arxiv.org/abs/2510.26396)).
@@ -149,8 +193,8 @@ In Utah’s 2026 pilot of AI prescription renewals, two clinicians in most cases
 
 **Tests: what would show the limit giving way**
 
-- **2.3a** · met · checked 2026-12 — In a jurisdiction, a regulator accepts an AI system’s sign-off, with no named responsible person, for a licensed activity: diagnosis, legal advice, an audit opinion or driving for hire. *Evidence:* Robotaxis carry paying passengers with nobody behind the wheel ([Kusano et al., 2025](https://doi.org/10.1080/15389588.2025.2499887)), and their claims are handled under ordinary negligence law with no named approver ([Swiss Re, 2026](https://www.swissre.com/reinsurance/insights/waymo-safety.html)), which meets the criterion for driving for hire; the autonomous retinopathy device does not, being a prescription device “indicated for use by health care providers” ([U.S. Food and Drug Administration, 2018](https://www.accessdata.fda.gov/cdrh_docs/reviews/DEN180001.pdf)).
-- **2.3b** · partly met · checked 2026-12 — Rules that reserve decisions are changed in several sectors within a few years once evidence is strong. *Evidence:* Rules changed for driving for hire ([Kusano et al., 2025](https://doi.org/10.1080/15389588.2025.2499887); [UK Parliament, 2024](https://www.legislation.gov.uk/ukpga/2024/10)) and in part for one diagnostic task ([U.S. Food and Drug Administration, 2018](https://www.accessdata.fda.gov/cdrh_docs/reviews/DEN180001.pdf)), but breast screening kept both readers ([Eisemann et al., 2025](https://doi.org/10.1038/s41591-024-03408-6)) and Utah’s AI completed fewer than 600 of 2,317 renewal requests ([KUER, 2026](https://www.kuer.org/health/2026-10-22/utah-ai-prescription-pilot-doctronics)), so several sectors are not shown.
+- **2.4a** · met · checked 2026-12 — In a jurisdiction, a regulator accepts an AI system’s sign-off, with no named responsible person, for a licensed activity: diagnosis, legal advice, an audit opinion or driving for hire. *Evidence:* Robotaxis carry paying passengers with nobody behind the wheel ([Kusano et al., 2025](https://doi.org/10.1080/15389588.2025.2499887)), and their claims are handled under ordinary negligence law with no named approver ([Swiss Re, 2026](https://www.swissre.com/reinsurance/insights/waymo-safety.html)), which meets the criterion for driving for hire; the autonomous retinopathy device does not, being a prescription device “indicated for use by health care providers” ([U.S. Food and Drug Administration, 2018](https://www.accessdata.fda.gov/cdrh_docs/reviews/DEN180001.pdf)).
+- **2.4b** · partly met · checked 2026-12 — Rules that reserve decisions are changed in several sectors within a few years once evidence is strong. *Evidence:* Rules changed for driving for hire ([Kusano et al., 2025](https://doi.org/10.1080/15389588.2025.2499887); [UK Parliament, 2024](https://www.legislation.gov.uk/ukpga/2024/10)) and in part for one diagnostic task ([U.S. Food and Drug Administration, 2018](https://www.accessdata.fda.gov/cdrh_docs/reviews/DEN180001.pdf)), but breast screening kept both readers ([Eisemann et al., 2025](https://doi.org/10.1038/s41591-024-03408-6)) and Utah’s AI completed fewer than 600 of 2,317 renewal requests ([KUER, 2026](https://www.kuer.org/health/2026-10-22/utah-ai-prescription-pilot-doctronics)), so several sectors are not shown.
 
 **Research so far.** Driving for hire is the clearest case.
 Robotaxis carry passengers with nobody behind the wheel ([Kusano et al., 2025](https://doi.org/10.1080/15389588.2025.2499887)).
@@ -195,8 +239,8 @@ The study is correlational, and it measures fear of being sued, not unclear rule
 
 **Tests: what would show the limit giving way**
 
-- **2.4a** · not met · checked 2026-12 — In the main markets, the high-risk and liability rules for AI are in force, stable for several years and backed by harmonised standards. *Evidence:* The AI Act’s high-risk dates have moved twice: as adopted, most rules applied from 2 August 2026 ([European Parliament and Council of the European Union, 2024](https://eur-lex.europa.eu/eli/reg/2024/1689/oj)); the Commission proposed tying them to standards ([European Commission, 2025](https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:52025PC0836)); the institutions agreed fixed dates of 2 December 2027 and 2 August 2028 ([Gibson Dunn, 2026](https://www.gibsondunn.com/eu-ai-act-omnibus-agreement-postponed-high-risk-deadlines-and-other-key-changes/)), published on 24 July 2026, with the harmonised standards whose delay drove the change still missing ([Future of Privacy Forum, 2026](https://fpf.org/blog/the-ai-act-implementation-timeline-what-changes-under-the-ai-omnibus)). Only product liability became clearer, on 9 December 2026 ([European Parliament and Council of the European Union, 2024](https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202402853)).
-- **2.4b** · untested · checked 2026-12 — Firms drop defensive sign-offs as the rules become clear, and this is measured in staffing or process data.
+- **2.5a** · not met · checked 2026-12 — In the main markets, the high-risk and liability rules for AI are in force, stable for several years and backed by harmonised standards. *Evidence:* The AI Act’s high-risk dates have moved twice: as adopted, most rules applied from 2 August 2026 ([European Parliament and Council of the European Union, 2024](https://eur-lex.europa.eu/eli/reg/2024/1689/oj)); the Commission proposed tying them to standards ([European Commission, 2025](https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:52025PC0836)); the institutions agreed fixed dates of 2 December 2027 and 2 August 2028 ([Gibson Dunn, 2026](https://www.gibsondunn.com/eu-ai-act-omnibus-agreement-postponed-high-risk-deadlines-and-other-key-changes/)), published on 24 July 2026, with the harmonised standards whose delay drove the change still missing ([Future of Privacy Forum, 2026](https://fpf.org/blog/the-ai-act-implementation-timeline-what-changes-under-the-ai-omnibus)). Only product liability became clearer, on 9 December 2026 ([European Parliament and Council of the European Union, 2024](https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202402853)).
+- **2.5b** · untested · checked 2026-12 — Firms drop defensive sign-offs as the rules become clear, and this is measured in staffing or process data.
 
 **Research so far.** The AI Act’s dates have moved.
 As adopted, its first rules applied from February 2025, the rules for general-purpose models from August 2025, most rules from 2 August 2026 and the rest from August 2027 ([European Parliament and Council of the European Union, 2024](https://eur-lex.europa.eu/eli/reg/2024/1689/oj)).
@@ -243,8 +287,8 @@ Budgeted to save A\$4.772 billion, the scheme saved an estimated A\$406 million 
 
 **Tests: what would show the limit giving way**
 
-- **2.5a** · untested · checked 2026-12 — An automated public decision system with discretion runs at scale for several years. Appeals overturn its decisions no more often than human decisions, and courts uphold it on review.
-- **2.5b** · not met · checked 2026-12 — A jurisdiction’s administrative law accepts the automated exercise of a discretion granted by statute. *Evidence:* English law, as read in 2019, treats automating a statutory discretion as a risk of fettering or unlawful sub-delegation ([Cobbe, 2019](https://doi.org/10.1017/lst.2019.9)); the UK’s 2026 change narrows only the data-protection bar ([UK Parliament, 2025](https://www.legislation.gov.uk/ukpga/2025/18/section/80)), and the Australian bill allowing it was read only as introduced ([UTS Human Technology Institute, 2026](https://www.uts.edu.au/news/2026/06/the-ndis-bill-opens-the-door-to-another-robodebt-disaster)).
+- **2.6a** · untested · checked 2026-12 — An automated public decision system with discretion runs at scale for several years. Appeals overturn its decisions no more often than human decisions, and courts uphold it on review.
+- **2.6b** · not met · checked 2026-12 — A jurisdiction’s administrative law accepts the automated exercise of a discretion granted by statute. *Evidence:* English law, as read in 2019, treats automating a statutory discretion as a risk of fettering or unlawful sub-delegation ([Cobbe, 2019](https://doi.org/10.1017/lst.2019.9)); the UK’s 2026 change narrows only the data-protection bar ([UK Parliament, 2025](https://www.legislation.gov.uk/ukpga/2025/18/section/80)), and the Australian bill allowing it was read only as introduced ([UTS Human Technology Institute, 2026](https://www.uts.edu.au/news/2026/06/the-ndis-bill-opens-the-door-to-another-robodebt-disaster)).
 
 **Research so far.** Under English administrative law, automated decisions can be unlawful if they fetter a discretion, amount to unlawful sub-delegation or prevent the giving of reasons.
 In 2019 there was no clear understanding of how these duties apply to machine-learning systems, which apply one model to every case and so may fetter discretion ([Cobbe, 2019](https://doi.org/10.1017/lst.2019.9)).
@@ -273,6 +317,7 @@ Where duties of care or reserved decisions apply, a person is still required, ex
 Ownership and risk stay with people as a legal fact.
 So a firm, not a person, can be the one who answers, with people behind it as owners and principals (*Someone must own the bet*).
 This is where the atlas’s limits have given way: both of its met tests are in this chapter.
+Answering for the work before anything goes wrong is untested for AI-made work; so far people understand code they generated with AI less well than code they wrote.
 
 ## Where the ideas come from
 
@@ -281,6 +326,7 @@ The economics of liability for AI builds on the classic analysis of strict liabi
 Occupational licensing reserves a large share of work for qualified people ([Kleiner and Krueger, 2013](https://doi.org/10.1086/669060)), and professions defend their jurisdictions ([Abbott, 1988](https://doi.org/10.7208/chicago/9780226189666.001.0001)).
 
 Bearing uncertainty that cannot be measured is Knight’s account of profit and the entrepreneur ([Knight, 1921](https://www.econlib.org/library/Knight/knRUP.html)), developed into a theory of the firm as entrepreneurial judgement ([Foss and Klein, 2012](https://doi.org/10.1017/cbo9781139021173)); whether AI can take this role is debated ([Townsend et al., 2024](https://doi.org/10.5465/amr.2022.0237)), and AI ratings of business plans correlate 0.52 with those of experienced investors ([Csaszar et al., 2024](https://doi.org/10.1287/stsc.2024.0190)).
+In software, code without a clear owner has long been found to carry more defects ([Bird et al., 2011](https://doi.org/10.1145/2025113.2025119); [Greiler et al., 2015](https://microsoft.com/en-us/research/wp-content/uploads/2015/05/MSR-2015-Source-Code-Ownership-IEEE_camera-ready.pdf)).
 Ownership and residual control are the core of the property-rights theory of the firm ([Grossman and Hart, 1986](https://doi.org/10.1086/261404); [Hart and Moore, 1990](https://doi.org/10.1086/261729)).
 Proposals to give AI agents legal personality or rights exist ([Salib and Goldstein, 2024](https://doi.org/10.2139/ssrn.4913167); [Leibo et al., 2025](https://arxiv.org/abs/2510.26396)), as do arguments against them ([Hoel and Aguirre, 2026](https://arxiv.org/abs/2612.00121)) and analyses of how liability would attach to many copies of one agent ([Arbel et al., 2026](https://arxiv.org/abs/2603.10028)).
 
@@ -288,7 +334,7 @@ Answerability and legal reservation vary less, but they too differ by jurisdicti
 
 Public law often requires reasons, review and genuine discretion, which constrains automated decisions ([Cobbe, 2019](https://doi.org/10.1017/lst.2019.9)), and an automated welfare-debt scheme in Australia was found unlawful and unwound ([Royal Commission into the Robodebt Scheme, 2023](https://robodebt.royalcommission.gov.au/)).
 
-<details><summary>References (22)</summary>
+<details><summary>References (24)</summary>
 
 - Andreas Matthias. The responsibility gap: Ascribing responsibility for the actions of learning automata. Ethics and Information Technology, 2004. doi:10.1007/s10676-004-3422-1. https://doi.org/10.1007/s10676-004-3422-1
 - Steven Shavell. Strict Liability versus Negligence. The Journal of Legal Studies, 1980. doi:10.1086/467626. https://doi.org/10.1086/467626
@@ -300,6 +346,8 @@ Public law often requires reasons, review and genuine discretion, which constrai
 - Nicolai J. Foss and Peter G. Klein. Organizing Entrepreneurial Judgment: A New Approach to the Firm. Cambridge University Press eBooks, 2012. doi:10.1017/cbo9781139021173. https://doi.org/10.1017/cbo9781139021173
 - David Matthew Townsend et al. Are the Futures Computable? Knightian Uncertainty and Artificial Intelligence. Academy of Management Review, 2024. doi:10.5465/amr.2022.0237. https://doi.org/10.5465/amr.2022.0237
 - Felipe A. Csaszar, Harsh Ketkar, and Hyunjin Kim. Artificial Intelligence and Strategic Decision-Making: Evidence from Entrepreneurs and Investors. Strategy Science, 2024. doi:10.1287/stsc.2024.0190. https://doi.org/10.1287/stsc.2024.0190
+- Christian Bird et al. Don't touch my code! examining the effects of ownership on software quality. ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering (ESEC/FSE), 2011. doi:10.1145/2025113.2025119. https://doi.org/10.1145/2025113.2025119
+- Michaela Greiler, Kim Herzig, and Jacek Czerwonka. Code ownership and software quality: a replication study. MSR 2015, 2015. URL https://microsoft.com/en-us/research/wp-content/uploads/2015/05/MSR-2015-Source-Code-Ownership-IEEE\_camera-ready.pdf. https://microsoft.com/en-us/research/wp-content/uploads/2015/05/MSR-2015-Source-Code-Ownership-IEEE_camera-ready.pdf
 - Sanford J. Grossman and Oliver Hart. The Costs and Benefits of Ownership: A Theory of Vertical and Lateral Integration. Journal of Political Economy, 1986. doi:10.1086/261404. https://doi.org/10.1086/261404
 - Oliver Hart and John Moore. Property Rights and the Nature of the Firm. Journal of Political Economy, 1990. doi:10.1086/261729. https://doi.org/10.1086/261729
 - Peter Salib and Simon Goldstein. AI Rights for Human Safety. SSRN Electronic Journal, 2024. doi:10.2139/ssrn.4913167. https://doi.org/10.2139/ssrn.4913167

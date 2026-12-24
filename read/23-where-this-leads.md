@@ -8,9 +8,9 @@ That second part is where the atlas and those models disagree.
 The entries do not show that this role is large, well paid or safe for any given job.
 
 The record is uneven, and the tests say where.
-Of all 235 tests, 6 are met, 27 met in part, 91 not met and 111 untested, as of December 2026.
-Of the 212 that test the reasons, 89 are not met: 13 concern limits at the edge of the work, 42 limits inside it, and 34 limits around it, which mostly delay automation or warn. 76 of the 212 are thresholds of present capability, and many may be met one by one as models improve; each one met weakens the entry it belongs to.
-The 48 tests that are not met and do not depend on capability, and the 69 untested tests that are not capability thresholds either, are where the question will be decided.
+Of all 246 tests, 6 are met, 27 met in part, 94 not met and 119 untested, as of December 2026.
+Of the 223 that test the reasons, 92 are not met: 16 concern limits at the edge of the work, 42 limits inside it, and 34 limits around it, which mostly delay automation or warn. 79 of the 223 are thresholds of present capability, and many may be met one by one as models improve; each one met weakens the entry it belongs to.
+The 50 tests that are not met and do not depend on capability, and the 75 untested tests that are not capability thresholds either, are where the question will be decided.
 
 Most of them will not be decided by AI developers.
 If the limits hold, the scarce input in a firm becomes the people who check, approve and answer for AI output, and the time they have; how far a firm can automate then depends on that capacity more than on the model.

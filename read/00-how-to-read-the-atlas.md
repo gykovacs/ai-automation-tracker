@@ -8,9 +8,9 @@ The criteria are meant to be measurable, and the text says where a test is met o
 **Two chapters are counted apart.** The 15 tests of Chapter [22](22-will-capability-itself-stall.md) concern capability itself, not a limit: there a met test means capability continues.
 The 8 tests of Chapter [21](21-what-being-needed-is-worth.md) concern claims about pay: there a met test means the claim is wrong.
 
-**The tally.** Of the 235 tests, 212 test the reasons.
-Of these, 3 are met, 23 met in part, 89 not met and 97 untested.
-Of the 89 not met, 13 concern limits at the edge of the work, 42 limits inside it, and 34 limits around it, which mostly delay automation or warn.
+**The tally.** Of the 246 tests, 223 test the reasons.
+Of these, 3 are met, 23 met in part, 92 not met and 105 untested.
+Of the 92 not met, 16 concern limits at the edge of the work, 42 limits inside it, and 34 limits around it, which mostly delay automation or warn.
 
 **The source of a limit.** Each entry names the source of its limit.
 A *structural* limit follows from the situation itself and holds at any level of capability.
@@ -25,14 +25,23 @@ Some warn that automation will go ahead, but badly.
 **The dagger.** An entry whose title is marked † rests partly on present capability: its consequence is the same, but it would weaken as capability improves.
 A † inside an entry’s text marks the part that rests on present capability.
 A test marked † is a threshold of present capability: a better model could meet it on its own, with no change in law, markets or behaviour.
-Of the 212 tests of the reasons, 76 are of this kind, among them 41 of the 89 that are not met.
-A capability test that is not met says that the limit holds today, not that it will hold; the 48 tests that are not met and are not capability thresholds are the stronger evidence.
+Of the 223 tests of the reasons, 79 are of this kind, among them 42 of the 92 that are not met.
+A capability test that is not met says that the limit holds today, not that it will hold; the 50 tests that are not met and are not capability thresholds are the stronger evidence.
 Eleven entries whose source is given as structural, and whose title carries no †, have only capability thresholds among their tests, among them *Verification needs an independent anchor*; for these the structural claim is argued here, not yet tested.
 
 **Two cautions.** Many thresholds are set near perfection and without a human baseline; where people would fail them too, “not met” says only that AI has not cleared a high bar.
 Two tests in Chapter [6](06-decisions-no-data-can-settle.md) have no human baseline at all, and say so.
 And a human input that remains can be fixed, such as a policy set once, or grow with activity, such as a person per case.
 Only the second keeps people inside the work, and where the answer to a reason is a policy set once, it tells against that reason, not for it.
+
+**Six questions, six levels.** Figure 3 reads the same entries a second way.
+Its rows ask six questions of any work: why it is done, what is known, how it gets done, whether it is done and stays done, who answers for it and has to agree, and whether it is worth it.
+Its columns say where a need binds: the work itself, the person, the organization, the market, the economy or society.
+Each entry sits in one cell and carries a trend: a need that grows as AI does more, one that stays fixed, or one that falls as AI gets better.
+Two cells are empty on purpose.
+Where a firm should compete is a choice, but the evidence that data cannot make it is mixed, so it stays inside the entries on shared models and on visions.
+And the skills to repair old systems nobody runs by hand are real, but no study yet shows them growing scarce across the economy, so they stay inside the entry on old systems.
+The placements are a reading of each entry, not a test result.
 
 **Weight.** The reasons differ in weight.
 Chapter [19](19-how-the-reasons-act-together.md) ranks them as load-bearing, real but bounded, or delaying and warning; the ranking follows the evidence only in part, and is open to dispute.

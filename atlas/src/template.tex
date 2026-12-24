@@ -38,6 +38,10 @@
 \definecolor{stuntl}{HTML}{A3AAB6}
 \colorlet{testrule}{stnot}
 \colorlet{hexline}{ink!35}
+% the trend of an entry in Figure 3: one blue ramp, darkest for needs that grow with AI
+\definecolor{trgrows}{HTML}{0E3D7E}
+\definecolor{trfixed}{HTML}{257DE0}
+\definecolor{trfalls}{HTML}{84B9F3}
 \colorlet{dotc}{white}
 \color{ink}
 \setlist{itemsep=2pt,topsep=4pt}
@@ -125,7 +129,16 @@
   {\noindent\fontsize{22}{26}\selectfont Where the \tally{all} tests stand\par}\vspace{8pt}
   \atlas@standfirst{One square per test, a row per chapter, sorted by status. A square with a dot is a
   threshold of present capability (\dag): a better model could meet it on its own.}
-  \noindent\adjustbox{max width=\textwidth, max totalheight=.74\textheight}{\fig{testledger}}\par}
+  \noindent\adjustbox{max width=\textwidth, max totalheight=.74\textheight}{\fig{testledger}}\par
+  \clearpage
+  \thispagestyle{plain}\noindent\kicker{Figure 3\quad Six questions, six levels}\par\vspace{4pt}
+  {\noindent\fontsize{22}{26}\selectfont What each need asks, and where it binds\par}\vspace{8pt}
+  {\noindent\begin{minipage}{\textwidth}\sffamily\small\color{soft}Another way to read the same entries. Each row is a
+  question any work must answer, each column the level at which the need binds, from the task itself to society, and
+  each hexagon one of the \fig{axes@needs} needs. Its shade says whether the need should grow as AI does more, stay
+  fixed, or fall as AI gets better; a dark outline marks an entry that carries weight in the argument. Two cells are
+  empty on purpose (see How to read the atlas). The hypotheses, consequences and bets sit outside the grid.\end{minipage}\par}\vspace{14pt}
+  \noindent\adjustbox{max width=\textwidth, max totalheight=.76\textheight}{\fig{axesgrid}}\par}
 % \partring{ring} comes before a part's heading: the group of questions the part belongs to. A new ring
 % also gets a line of its own in the contents.
 \def\atlas@ring{}\def\atlas@lastring{}

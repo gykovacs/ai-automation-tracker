@@ -46,6 +46,38 @@
  },
  {
   "chapter": "Purpose comes from people",
+  "aspect": "Only the person who wants the work can say when it is done",
+  "index": 1,
+  "test_start": "On a benchmark of open-ended tasks where each requester reco",
+  "status": "untested",
+  "reason": "No benchmark holds back requesters' own acceptance rules. In annotated agent traces, failing to recognise when to end and ending too early together make up 18.6% of failures (Cemri et al., p. 2).",
+  "keys": [
+   "cemri2025multi"
+  ]
+ },
+ {
+  "chapter": "Purpose comes from people",
+  "aspect": "Only the person who wants the work can say when it is done",
+  "index": 2,
+  "test_start": "Models meet at least 90\\% of the requirements a prompt leave",
+  "status": "not met",
+  "reason": "Models guessed unspecified requirements in 41.1% of cases (Yang et al., abstract and p. 5), far below the 90% bar.",
+  "keys": [
+   "yang2025prompts"
+  ],
+  "why_tex": "Models met unstated requirements by default in 41.1\\% of cases, well for formatting and poorly for conditional requirements, and unstated requirements were about twice as likely to regress when the model or prompt changed \\citep{yang2025prompts}."
+ },
+ {
+  "chapter": "Purpose comes from people",
+  "aspect": "Only the person who wants the work can say when it is done",
+  "index": 3,
+  "test_start": "In field data from deployed coding or document agents, reque",
+  "status": "untested",
+  "reason": "No vendor or independent study reports first-pass acceptance and revision rounds by task length.",
+  "keys": []
+ },
+ {
+  "chapter": "Purpose comes from people",
   "aspect": "Many principals must be weighed, and no data say how",
   "index": 1,
   "test_start": "AI-drafted compromises on contested firm or public decisions",
@@ -63,6 +95,27 @@
   "status": "untested",
   "reason": "No survey experiment compares the perceived legitimacy of AI-set and human-set stakeholder weightings among the losing parties.",
   "keys": []
+ },
+ {
+  "chapter": "Purpose comes from people",
+  "aspect": "What an economy is for is decided by votes, not forecasts",
+  "index": 1,
+  "test_start": "In a jurisdiction that sets its automation and redistributio",
+  "status": "untested",
+  "reason": "No jurisdiction has set such policy from a forecast; no legislative record shows disagreement over who gains ending once forecasts were shared.",
+  "keys": []
+ },
+ {
+  "chapter": "Purpose comes from people",
+  "aspect": "What an economy is for is decided by votes, not forecasts",
+  "index": 2,
+  "test_start": "Without policy, private AI investment comes to follow what w",
+  "status": "not met",
+  "reason": "41.0% of start-up–task links fell in the zones of low worker desire (Shao et al., pp. 2–3), against a bar of 15%.",
+  "keys": [
+   "shao2025future"
+  ],
+  "why_tex": "In the 2025 audit, 41.0\\% of Y Combinator company--task links fell in the low-priority or ``red light'' zones, where workers' desire for automation is low \\citep{shao2025future}."
  },
  {
   "chapter": "Purpose comes from people",
@@ -173,6 +226,36 @@
    "swissre2026how",
    "columbia2024moffatt"
   ]
+ },
+ {
+  "chapter": "Someone must answer for the work and own it",
+  "aspect": "Every artefact needs someone who can say why it is as it is",
+  "index": 1,
+  "test_start": "In a field study lasting at least six months, questions abou",
+  "status": "untested",
+  "reason": "No study compares time-to-answer or escalations for owned and unowned AI-made work.",
+  "keys": []
+ },
+ {
+  "chapter": "Someone must answer for the work and own it",
+  "aspect": "Every artefact needs someone who can say why it is as it is",
+  "index": 2,
+  "test_start": "In a blinded study with recorded design decisions as ground ",
+  "status": "untested",
+  "reason": "No study checks an AI's account of design rationale against recorded decisions.",
+  "keys": []
+ },
+ {
+  "chapter": "Someone must answer for the work and own it",
+  "aspect": "Every artefact needs someone who can say why it is as it is",
+  "index": 3,
+  "test_start": "People understand code they generated with an AI as well as ",
+  "status": "not met",
+  "reason": "Errors were found significantly faster in self-written than in AI-produced code (p = 0.043); the study is small (Oertel et al., Section IV.A).",
+  "keys": [
+   "oertel2026comprehension"
+  ],
+  "why_tex": "In a crossover experiment with 35 participants, errors took 32.5 seconds each to find in self-written code, 41.6 seconds in code produced with a language model and 87.2 seconds in code never seen before \\citep{oertel2026comprehension}."
  },
  {
   "chapter": "Someone must answer for the work and own it",
@@ -1933,6 +2016,15 @@
   "why_tex": "Over 80\\% of firms report no productivity effect over three years, with realised gains of about 0.24--0.29\\% and an expected 1.4\\% \\citep{yotzov2026firm}; the best causal estimate, from more than 12,000 firms, is a 4\\% rise in labour productivity, not TFP, close to the 5\\% bar but below it \\citep{aldasoro2026ai}; in the euro area there is no clear gain outside technology sectors \\citep{ferrando2026adoption}."
  },
  {
+  "chapter": "AI is not free",
+  "aspect": "Adoption costs come first, the gains later",
+  "index": 3,
+  "test_start": "The statistics see AI's gains as they happen: a national sta",
+  "status": "untested",
+  "reason": "No statistical office yet capitalises AI-related intangible investment, so the size of the revisions is unknown.",
+  "keys": []
+ },
+ {
   "chapter": "Demand is finite",
   "aspect": "People have only so much time to choose",
   "index": 1,
@@ -2190,14 +2282,15 @@
   "index": 3,
   "test_start": "Public contributions to knowledge platforms stabilise while ",
   "status": "not met",
-  "reason": "Stack Overflow posts fell about 25% against comparison platforms within six months of ChatGPT (Rio-Chanona et al., pp. 1, 4); ChatGPT sped up a decline already under way (Helic and Santos, p. 1); weekly posts kept falling, more slowly, from 60,000 in May 2022 to 30,000 in May 2024 (Rio-Chanona et al., p. 7). On Wikipedia, popular new articles similar to ChatGPT output lost views, with weaker, not statistically significant signs of fewer edits (Lyu et al., pp. 1--2), but aggregate engagement across twelve editions did not fall in the first period studied (Reeves et al., p. 1).",
+  "reason": "Stack Overflow posts fell about 25% against comparison platforms within six months of ChatGPT (Rio-Chanona et al., pp. 1, 4); ChatGPT sped up a decline already under way (Helic and Santos, p. 1); weekly posts kept falling, more slowly, from 60,000 in May 2022 to 30,000 in May 2024 (Rio-Chanona et al., p. 7). On Wikipedia, popular new articles similar to ChatGPT output lost views, with weaker, not statistically significant signs of fewer edits (Lyu et al., pp. 1--2), but aggregate engagement across twelve editions did not fall in the first period studied (Reeves et al., p. 1), and Reddit's developer communities showed no detectable decline (Burtch et al., Results).",
   "keys": [
    "riochanona2024large",
    "helic2025stack",
    "lyu2025wikipedia",
-   "reeves2024exploring"
+   "reeves2024exploring",
+   "burtch2024consequences"
   ],
-  "why_tex": "Stack Overflow activity fell by about a quarter against comparison platforms within six months of ChatGPT, and weekly posts kept falling, from about 60,000 in May 2022 to 30,000 in May 2024 \\citep{riochanona2024large}; ChatGPT sped up a decline already under way \\citep{helic2025stack}; popular new Wikipedia articles close to ChatGPT output lost views, with weaker, not significant signs of fewer edits \\citep{lyu2025wikipedia}. Against this, Wikipedia's aggregate engagement did not fall, though it grew less \\citep{reeves2024exploring}."
+  "why_tex": "Stack Overflow activity fell by about a quarter against comparison platforms within six months of ChatGPT, and weekly posts kept falling, from about 60,000 in May 2022 to 30,000 in May 2024 \\citep{riochanona2024large}; ChatGPT sped up a decline already under way \\citep{helic2025stack}; popular new Wikipedia articles close to ChatGPT output lost views, with weaker, not significant signs of fewer edits \\citep{lyu2025wikipedia}. Against this, Wikipedia's aggregate engagement did not fall, though it grew less \\citep{reeves2024exploring}, and Reddit's developer communities showed no decline \\citep{burtch2024consequences}."
  },
  {
   "chapter": "Human work is AI's raw material",
@@ -2282,6 +2375,26 @@
    "journal2026arising"
   ],
   "why_tex": "Affirmative cover exists, such as a Lloyd's coverholder's policies since April 2025 that pay when an AI system underperforms \\citep{armilla2025armilla}, but no public product covers aggregation across many insureds \\citep{leung2026insurability}; generative-AI exclusions for general liability have been available since January 2026 \\citep{journal2026arising}, and insurers have begun to exclude AI risks from standard cover \\citep{journal2026insurer}."
+ },
+ {
+  "chapter": "Shared models make everyone alike",
+  "aspect": "When many firms fail together, the public pays",
+  "index": 1,
+  "test_start": "By 2030 private capital takes on the risk of many firms fail",
+  "status": "untested",
+  "reason": "No such placement exists. Coding the market in 2026, Leung et al. found no public-private solution and predicted private caps and exclusions, not a government programme (Leung et al., p. 11).",
+  "keys": [
+   "leung2026insurability"
+  ]
+ },
+ {
+  "chapter": "Shared models make everyone alike",
+  "aspect": "When many firms fail together, the public pays",
+  "index": 2,
+  "test_start": "A correlated AI failure causing losses of at least \\$1 billi",
+  "status": "untested",
+  "reason": "No AI failure has yet caused correlated losses on this scale.",
+  "keys": []
  },
  {
   "chapter": "Shared models make everyone alike",

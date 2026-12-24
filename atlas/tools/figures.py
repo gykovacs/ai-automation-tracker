@@ -8,6 +8,7 @@ statuses, sources and weights. The preamble reads fig/figures.tex if it exists a
   \\atlasmap              full-page map: every entry a hexagon, striped by the status of its tests
   \\testledger            every test as one square, a row per chapter, grouped by part
   \\coverart              a band of all entries as hexagons, for the title page
+  \\axesgrid              every entry by question (row) and level (column), coloured by trend (src/axes.yaml)
   \\partfig@<I..VII>      the ledger rows of one part, for its opening page
   \\chapfig@<n>           one row per entry of chapter n, one square per test
   \\entryglyph@<n>.<k>    the striped hexagon of entry k of chapter n, for its heading
@@ -24,6 +25,7 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import site_data  # noqa: E402
+import axes  # noqa: E402
 
 OUT = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'fig', 'figures.tex')
 STK = ['met', 'partly met', 'not met', 'untested']
@@ -286,6 +288,78 @@ def cover(doc):
     return '\n'.join(out)
 
 
+TRFILL = {'grows': 'trgrows', 'fixed': 'trfixed', 'falls': 'trfalls'}
+TRTEXT = {'grows': 'white', 'fixed': 'white', 'falls': 'trgrows'}
+TRGLYPH = {'grows': '$\\uparrow$', 'fixed': '$\\rightarrow$', 'falls': '$\\downarrow$'}
+
+
+def axes_grid(doc):
+    """The six questions as rows and the six levels as columns; each entry a hexagon coloured by its trend."""
+    E = [e for e in axes.load(doc) if e['type'] == 'need']
+    r, labw, colw, top = .26, 3.55, 2.2, 0
+    hw = math.sqrt(3) * r
+    width = labw + colw * len(axes.LEVELS)
+    out = ['\\begin{tikzpicture}[x=1cm, y=1cm]']
+    # column heads: a circle that grows with scope, the level's name and a gloss
+    for k, (lid, name, gloss) in enumerate(axes.LEVELS):
+        cx = labw + colw * (k + .5)
+        out.append(f'\\draw[soft, line width=.5pt] ({f(cx)},{f(top - .32)}) circle ({f(.06 + .032 * k)});')
+        out.append(f'\\node[anchor=north, inner sep=0pt, align=center, text width={f(colw)}cm, font=\\sffamily] at ({f(cx)},{f(top - .62)}) '
+                   f'{{{{\\bfseries\\fontsize{{7.6}}{{9}}\\selectfont\\color{{ink}}{nohyph(tex(name))}}}\\\\[1pt]{{\\fontsize{{6.5}}{{7.5}}\\selectfont\\color{{soft}}{nohyph(tex(gloss))}}}}};')
+    y = top - 2.35
+    order = {'grows': 0, 'fixed': 1, 'falls': 2}
+    for qid, label, sub, ring in axes.ROWS:
+        cells = {lid: sorted([e for e in E if e['q6'] == qid and e['level6'] == lid], key=lambda e: (order[e['trend']], e['n']))
+                 for lid, _, _ in axes.LEVELS}
+        def rows_of(n):
+            if n <= 4:
+                return [n] if n else []
+            per = math.ceil(n / 2)
+            return [per, n - per]
+        hmax = max([2 * r + 1.5 * r * (len(rows_of(len(v))) - 1) for v in cells.values()] + [0])
+        bh = max(hmax + .6, 2.05)
+        out.append(f'\\path[fill=tint, rounded corners=4pt] (0,{f(y)}) rectangle ({f(width)},{f(y - bh)});')
+        out.append(f'\\node[anchor=north west, inner sep=0pt, text width={f(labw - .4)}cm, align=flush left] at (.25,{f(y - .22)}) '
+                   f'{{{{\\sffamily\\bfseries\\fontsize{{5.5}}{{7}}\\selectfont\\color{{soft}}\\MakeUppercase{{{tex(ring)}}}}}\\\\[1pt]'
+                   f'{{\\rmfamily\\fontsize{{15}}{{17}}\\selectfont\\color{{ink}}{tex(label)}}}\\\\[2pt]'
+                   f'{{\\rmfamily\\fontsize{{8}}{{9.5}}\\selectfont\\color{{soft}}{nohyph(tex(sub))}}}}};')
+        cy0 = y - bh / 2
+        for k, (lid, _, _) in enumerate(axes.LEVELS):
+            items = cells[lid]
+            if not items:
+                continue
+            rr = rows_of(len(items))
+            h = 2 * r + 1.5 * r * (len(rr) - 1)
+            cx = labw + colw * (k + .5)
+            i = 0
+            for ri, m in enumerate(rr):
+                yy = cy0 + h / 2 - r - 1.5 * r * ri
+                x0 = cx - hw * (m - 1) / 2 + ((hw / 4 if ri else -hw / 4) if len(rr) > 1 else 0)  # offset rows interlock
+                for j in range(m):
+                    e = items[i]; i += 1
+                    xx = x0 + hw * j
+                    lb = e.get('weight') == 'Load-bearing'
+                    out.append(f'\\path[fill={TRFILL[e["trend"]]}, draw={"ink" if lb else "paper"}, line width={".7" if lb else ".5"}pt, '
+                               f'line join=round] {hexpath(xx, yy, r * .97)};')
+                    out.append(f'\\node[inner sep=0pt, text={TRTEXT[e["trend"]]}, font=\\sffamily\\fontsize{{7}}{{7}}\\selectfont] '
+                               f'at ({f(xx)},{f(yy - .01)}) {{{TRGLYPH[e["trend"]]}}};')
+        y -= bh + .14
+    # the key
+    y -= .2
+    x = labw
+    for t, label in (('grows', 'grows with AI activity'), ('fixed', 'fixed'), ('falls', 'falls as capability improves')):
+        n = sum(e['trend'] == t for e in E)
+        out.append(f'\\path[fill={TRFILL[t]}, draw=paper, line width=.5pt] {hexpath(x, y - .02, r * .97)};')
+        out.append(f'\\node[inner sep=0pt, text={TRTEXT[t]}, font=\\sffamily\\fontsize{{6}}{{6}}\\selectfont] at ({f(x)},{f(y - .03)}) {{{TRGLYPH[t]}}};')
+        out.append(f'\\node[anchor=west, inner sep=0pt, font=\\sffamily\\scriptsize, text=ink] at ({f(x + .32)},{f(y - .02)}) '
+                   f'{{\\textbf{{{n}}} {label}}};')
+        x += {'grows': 3.7, 'fixed': 1.9, 'falls': 4.4}[t]
+    out.append(f'\\path[fill=trfixed, draw=ink, line width=.7pt] {hexpath(x, y - .02, r * .97)};')
+    out.append(f'\\node[anchor=west, inner sep=0pt, font=\\sffamily\\scriptsize, text=ink] at ({f(x + .32)},{f(y - .02)}) {{dark outline: load-bearing}};')
+    out.append('\\end{tikzpicture}')
+    return '\n'.join(out)
+
+
 def main():
     doc, _, _ = site_data.build_doc(with_pdfs=False)
     chs = [c for c in doc['chapters'] if c['kind'] == 'chapter']
@@ -297,6 +371,11 @@ def main():
     define('atlasmap', atlas_map(doc))
     define('testledger', test_ledger(doc))
     define('coverart', cover(doc))
+    define('axesgrid', axes_grid(doc))
+    needs = [e for e in axes.load(doc) if e['type'] == 'need']
+    define('axes@needs', str(len(needs)))
+    for t in ('grows', 'fixed', 'falls'):
+        define(f'axes@{t}', str(sum(e['trend'] == t for e in needs)))
     for p in doc['parts']:
         define(f'partfig@{p["id"]}', part_fig(doc, p['id']))
     for c in chs:

@@ -8,6 +8,32 @@
 #
 # To find status changes since a commit or tag: python3 tools/updates.py --since <ref>
 
+- date: 2026-12-24
+  kind: Structure
+  text: >-
+    A second way to read the atlas: Figure 3 of the PDF and the site's Grid place every entry by
+    six questions (why, what, how, done, who, worth it) and six levels, from the task itself to
+    society, and mark whether each need should grow as AI does more, stay fixed, or fall as AI
+    gets better.
+
+- date: 2026-12-24
+  kind: New entry
+  text: >-
+    Four new entries fill gaps found by placing every entry by question and level:
+    [[only-the-person-who-wants-the-work-can-say-when-it-is-done]],
+    [[what-an-economy-is-for-is-decided-by-votes-not-forecasts]],
+    [[every-artefact-needs-someone-who-can-say-why-it-is-as-it-is]] and
+    [[when-many-firms-fail-together-the-public-pays]]. Of their ten tests, three are not met and
+    seven are untested.
+
+- date: 2026-12-24
+  kind: New evidence
+  text: >-
+    [[adoption-costs-come-first-the-gains-later]] adds that the statistics lag the gains, with a
+    new untested test on measuring them as they happen, and
+    [[ai-needs-the-human-work-it-displaces]] adds a counter-case: Reddit's developer communities
+    did not decline as Stack Overflow did. No test changes status.
+
 - date: 2026-12-23
   kind: Structure
   text: >-

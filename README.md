@@ -21,19 +21,19 @@
 > This atlas argues that full automation by AI could fall short, for reasons that are easy to miss, and it says,
 > for every one of them, **what would prove it wrong**.
 
-It is an **atlas and a tracker**. Each of its **96 entries** names one limit on handing work to AI, gives real
+It is an **atlas and a tracker**. Each of its **100 entries** names one limit on handing work to AI, gives real
 cases, sets out the **tests** that would show the limit giving way, and reports the **research so far**, including
-the strongest evidence against it. Each of the **235 tests** carries its status as research stands, and the atlas is
+the strongest evidence against it. Each of the **246 tests** carries its status as research stands, and the atlas is
 meant to change as the evidence does.
 
 <!-- updates:start (written by atlas/tools/updates.py from atlas/src/updates.yaml) -->
 ### Latest updates
 
-- **23 December 2026** · Structure. The site gains Signals: news about AI and work, read and filed under the nine questions, and where it fits under an entry or a test, marked as pointing to a limit giving way or holding. Signals never change a test’s status, and the PDF leaves them out.
-- **23 December 2026** · New source. Clark and Brennan’s account of communication (1991), in which people minimise the effort of both sides together, explains in *Cheap output stops signalling quality* (Chapter 8) why cheap writing moves the cost to readers, and a 2025 survey of US desk workers puts a first number on it: about two hours lost to each piece of AI-generated “workslop” received. No test changes status.
-- **23 December 2026** · New evidence. A UK research network that had AI triage its grant proposals had people review them again after a backlash, and two-thirds of the proposals it finally recommended were ones the AI had discarded. It is a new example in *Verification needs an independent anchor* (Chapter 8) and new research in *A decision about a person’s rights needs a person* (Chapter 3). No test changes status.
+- **24 December 2026** · Structure. A second way to read the atlas: Figure 3 of the PDF and the site’s Grid place every entry by six questions (why, what, how, done, who, worth it) and six levels, from the task itself to society, and mark whether each need should grow as AI does more, stay fixed, or fall as AI gets better.
+- **24 December 2026** · New entry. Four new entries fill gaps found by placing every entry by question and level: *Only the person who wants the work can say when it is done* (Chapter 1), *What an economy is for is decided by votes, not forecasts* (Chapter 1), *Every artefact needs someone who can say why it is as it is* (Chapter 2) and *When many firms fail together, the public pays* (Chapter 16). Of their ten tests, three are not met and seven are untested.
+- **24 December 2026** · New evidence. *Adoption costs come first, the gains later* (Chapter 12) adds that the statistics lag the gains, with a new untested test on measuring them as they happen, and *AI needs the human work it displaces* (Chapter 15) adds a counter-case: Reddit’s developer communities did not decline as Stack Overflow did. No test changes status.
 
-All 7 updates are listed [on the site](https://gykovacs.github.io/ai-automation-tracker/) and at the front of the [PDF](site/pdf/someone-has-to-check.pdf).
+All 10 updates are listed [on the site](https://gykovacs.github.io/ai-automation-tracker/) and at the front of the [PDF](site/pdf/someone-has-to-check.pdf).
 <!-- updates:end -->
 
 ## Contents
@@ -47,12 +47,14 @@ Every citation links to the work itself.
 **[How to read the atlas](read/00-how-to-read-the-atlas.md)**
 
 <details>
-<summary><b>Part I. Who decides what it&#x27;s for?</b> · 1 chapter, 6 entries</summary>
+<summary><b>Part I. Who decides what it&#x27;s for?</b> · 1 chapter, 8 entries</summary>
 
 - [1. Purpose comes from people](read/01-purpose-comes-from-people.md)
   - [Deciding which problem to solve](read/01-purpose-comes-from-people.md#deciding-which-problem-to-solve)
   - [Requests rest on shared ground the AI lacks](read/01-purpose-comes-from-people.md#requests-rest-on-shared-ground-the-ai-lacks)
+  - [Only the person who wants the work can say when it is done](read/01-purpose-comes-from-people.md#only-the-person-who-wants-the-work-can-say-when-it-is-done)
   - [Many principals must be weighed, and no data say how](read/01-purpose-comes-from-people.md#many-principals-must-be-weighed-and-no-data-say-how)
+  - [What an economy is for is decided by votes, not forecasts](read/01-purpose-comes-from-people.md#what-an-economy-is-for-is-decided-by-votes-not-forecasts)
   - [Morals come from outside the model](read/01-purpose-comes-from-people.md#morals-come-from-outside-the-model)
   - [Some cases nobody has decided](read/01-purpose-comes-from-people.md#some-cases-nobody-has-decided)
   - [What people want changes, and only they can say so](read/01-purpose-comes-from-people.md#what-people-want-changes-and-only-they-can-say-so)
@@ -60,10 +62,11 @@ Every citation links to the work itself.
 </details>
 
 <details>
-<summary><b>Part II. Who answers for it?</b> · 1 chapter, 5 entries</summary>
+<summary><b>Part II. Who answers for it?</b> · 1 chapter, 6 entries</summary>
 
 - [2. Someone must answer for the work and own it](read/02-someone-must-answer-for-the-work.md)
   - [Someone must answer for harm](read/02-someone-must-answer-for-the-work.md#someone-must-answer-for-harm)
+  - [Every artefact needs someone who can say why it is as it is](read/02-someone-must-answer-for-the-work.md#every-artefact-needs-someone-who-can-say-why-it-is-as-it-is)
   - [Someone must own the bet](read/02-someone-must-answer-for-the-work.md#someone-must-own-the-bet)
   - [Licences reserve some decisions for qualified people](read/02-someone-must-answer-for-the-work.md#licences-reserve-some-decisions-for-qualified-people)
   - [Unclear rules keep a person in the loop](read/02-someone-must-answer-for-the-work.md#unclear-rules-keep-a-person-in-the-loop)
@@ -165,7 +168,7 @@ Every citation links to the work itself.
 </details>
 
 <details>
-<summary><b>Part VIII. What happens when everyone does it?</b> · 4 chapters, 12 entries</summary>
+<summary><b>Part VIII. What happens when everyone does it?</b> · 4 chapters, 13 entries</summary>
 
 - [14. Competition pushes automation too far, too fast](read/14-competition-pushes-automation-too-far-too.md)
   - [Automating firms pass costs to other firms](read/14-competition-pushes-automation-too-far-too.md#automating-firms-pass-costs-to-other-firms)
@@ -179,6 +182,7 @@ Every citation links to the work itself.
 - [16. Shared models make everyone alike](read/16-shared-models-make-everyone-alike.md)
   - [Models lean towards the typical†](read/16-shared-models-make-everyone-alike.md#models-lean-towards-the-typical)
   - [Shared models fail together](read/16-shared-models-make-everyone-alike.md#shared-models-fail-together)
+  - [When many firms fail together, the public pays](read/16-shared-models-make-everyone-alike.md#when-many-firms-fail-together-the-public-pays)
   - [An economy on shared models needs variety from people, or a person to choose](read/16-shared-models-make-everyone-alike.md#an-economy-on-shared-models-needs-variety-from-people-or-a-person-to-choose)
 - [17. Dependence on a few providers needs a fallback](read/17-dependence-on-a-few-providers-needs.md)
   - [The providers’ business may not last](read/17-dependence-on-a-few-providers-needs.md#the-providers-business-may-not-last)
@@ -260,7 +264,7 @@ people, what being needed is worth, and whether capability itself will stall.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/tests-dark.svg">
-  <img src="docs/tests-light.svg" alt="Every test as one square, a row per chapter, coloured by status: 6 met, 27 partly met, 91 not met, 111 untested" width="100%">
+  <img src="docs/tests-light.svg" alt="Every test as one square, a row per chapter, coloured by status: 6 met, 27 partly met, 94 not met, 119 untested" width="100%">
 </picture>
 
 **Met always means the limit gives way**, so every met test counts *against* the atlas. Most of the tests that would
@@ -301,7 +305,7 @@ budget in 17.5% of resamples.
 
 On the [website](https://gykovacs.github.io/ai-automation-tracker/) every hexagon opens its entry. Recolour the map by
 the status of the tests, by the source of each limit (structural, institutional, market, capability) or by its weight
-in the argument; regroup it; search it; or go straight to the [list of all 235 tests](https://gykovacs.github.io/ai-automation-tracker/#tests).
+in the argument; regroup it; search it; or go straight to the [list of all 246 tests](https://gykovacs.github.io/ai-automation-tracker/#tests).
 
 ## Help improve it
 
@@ -326,7 +330,7 @@ The studies that would settle the most open tests are collected in the [research
 ## How it is built
 
 ```
-atlas/src/entries/    96 entries, one Markdown file each: statement, examples, tests with status and evidence, research so far
+atlas/src/entries/    100 entries, one Markdown file each: statement, examples, tests with status and evidence, research so far
 atlas/src/            chapters, parts, introduction and outline.yaml, which puts the entries in order
 atlas/tools/          build.py turns the sources into LaTeX and the PDF; site_data.py into the website's data
 read/                 the atlas as GitHub Markdown, one file per chapter, generated (start at Contents above)
@@ -348,11 +352,12 @@ python3 tools/to_markdown.py --read    # → read/ and the Contents of this READ
 python3 tools/readme_assets.py         # the images in this README, from the PDF's figures
 python3 tools/updates.py               # the latest updates in this README, from src/updates.yaml
 python3 tools/signals.py               # news filed against the atlas (../signals/) → site/signals.json
+python3 tools/axes.py                  # the six questions × six levels grid (src/axes.yaml) → site/axes-draft.json
 ```
 
 ## About
 
-By **Gyorgy Kovacs** ([gyuriofkovacs@gmail.com](mailto:gyuriofkovacs@gmail.com)). Draft of 23 December 2026; the
+By **Gyorgy Kovacs** ([gyuriofkovacs@gmail.com](mailto:gyuriofkovacs@gmail.com)). Draft of 24 December 2026; the
 evidence is as it stood in December 2026. The atlas was researched and drafted with the help of Claude, an AI model
 made by Anthropic; Anthropic is one of the providers the atlas discusses, and its claims were treated with the same
 scepticism as the others'.
@@ -362,7 +367,7 @@ scepticism as the others'.
   author = {Kovacs, Gyorgy},
   title  = {Someone Has to Check: An Atlas of the Limits of Full Automation by AI},
   year   = {2026},
-  note   = {Draft of 23 December 2026},
+  note   = {Draft of 24 December 2026},
   url    = {https://gykovacs.github.io/ai-automation-tracker/}
 }
 ```

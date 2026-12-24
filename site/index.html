@@ -333,6 +333,122 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-betw
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 @media print{header.top,.mapsec,footer{display:none}}
+
+.ax-wrap{overflow-x:auto;margin:18px 0 8px;border-top:2px solid var(--ink)}
+table.ax{border-collapse:collapse;width:100%;min-width:980px;table-layout:fixed;font-size:13.5px}
+table.ax th,table.ax td{border-bottom:1px solid var(--line);vertical-align:top;text-align:left;padding:10px 8px}
+table.ax td+td,table.ax th+th{border-left:1px solid var(--line)}
+table.ax thead th{font:600 14px/1.25 var(--sans);padding-top:14px}
+table.ax thead th small{display:block;font-weight:400;color:var(--faint);font-size:12.5px;margin-top:2px}
+table.ax col.qh{width:15.5em}
+table.ax tr.ring th{background:var(--paper2);font:600 12px/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--soft);padding:9px 8px}
+table.ax tbody th{font:500 15px/1.3 var(--serif)}
+table.ax tbody th .mix{display:block;font:12.5px/1.4 var(--sans);color:var(--faint);margin-top:4px;letter-spacing:.02em}
+.ax-e{display:flex;gap:6px;align-items:baseline;text-decoration:none;color:var(--ink);line-height:1.3;padding:3px 4px;margin:0 -4px 2px;border-radius:4px}
+.ax-e:hover{background:var(--paper2)}
+.ax-e .ar{flex:none;width:1.1em;text-align:center;font:700 16px/1.1 var(--sans)}
+.ax-e.lb{font-weight:600}
+.t-falls .ar{color:var(--soft)}.t-fixed .ar{color:var(--faint);font-weight:400!important}.t-grows .ar{color:var(--ink)}
+.ax.compact .ax-e .tt{display:none}.ax.compact .ax-e{display:inline-flex;margin:0 2px 2px 0}
+.ax-dim .ax-e:not(.on){opacity:.18}
+.ax-key{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:6px}
+.ax-key button{font:14px var(--sans);border:1.5px solid var(--line);background:none;color:var(--ink);border-radius:999px;padding:6px 14px;cursor:pointer}
+.ax-key button[aria-pressed=true]{border-color:var(--ink);background:var(--paper2)}
+.ax-key .ar{font-weight:700;margin-right:4px}
+.ax-key .sp{flex:1}
+.ax-out{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:34px}
+.ax-out h3{font:600 15px var(--sans);margin:0 0 4px}.ax-out p.g{color:var(--faint);font-size:13.5px;margin:0 0 10px}
+.ax-out a{display:block;color:var(--ink);text-decoration:none;padding:6px 0;border-top:1px solid var(--line);font-size:14.5px}
+.ax-out a small{display:block;color:var(--soft);font-size:13px;line-height:1.4}
+.ax-e.cand{border:1.5px dashed var(--unl);font-style:italic;color:var(--soft);margin:2px -4px 4px;padding:3px 6px}
+.ax-e.cand:hover{border-color:var(--ink);color:var(--ink)}
+#axcard{position:fixed;z-index:30;max-width:340px;background:var(--card);border:1px solid var(--line);box-shadow:var(--shadow);border-radius:10px;padding:14px 16px;font-size:14px;line-height:1.45;display:none}
+#axcard b{display:block;font:600 15px/1.3 var(--serif);margin-bottom:6px}#axcard .m{color:var(--faint);font-size:12.5px;margin-top:8px}
+table.axt{width:100%;border-collapse:collapse;font-size:14px;margin-top:18px}table.axt th,table.axt td{border-bottom:1px solid var(--line);padding:6px;text-align:left}
+@media (max-width:800px){.ax-out{grid-template-columns:1fr}}
+
+:root{--tg:light-dark(#0e3d7e,#b6d5f8);--tf:light-dark(#257de0,#519ced);--tl:light-dark(#84b9f3,#1757ac)}
+.tr-grows{--t:var(--tg);--tt:light-dark(#fff,#0b2447)}.tr-fixed{--t:var(--tf);--tt:light-dark(#fff,#0b2447)}.tr-falls{--t:var(--tl);--tt:light-dark(#0e3d7e,#e6f0fd)}
+.g6pg h1{font-size:clamp(34px,5vw,54px);margin-bottom:14px}
+.g6sum{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:26px;align-items:center;margin:26px 0 22px}
+.g6sum p{margin:0;font:500 18px/1.45 var(--serif);color:var(--ink)}
+.g6bar{display:flex;gap:2px;height:8px;border-radius:4px;overflow:hidden;margin-top:10px;background:var(--paper2)}
+.g6bar span{background:var(--t)}
+.g6bar.big{height:46px;border-radius:8px;margin:0}
+.g6bar.big span{display:flex;align-items:center;padding:0 12px;color:var(--tt);font-size:13.5px;white-space:nowrap;overflow:hidden}.g6bar.big b{font-size:19px;margin-right:6px}
+.ax-key{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:8px 0 18px}
+.ax-key button{font:14px var(--sans);border:1.5px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:6px 14px 6px 8px;cursor:pointer;display:inline-flex;align-items:center;gap:8px}
+.ax-key button#axtb{padding-left:14px}
+.ax-key button[aria-pressed=true]{border-color:var(--ink);box-shadow:0 0 0 1px var(--ink)}
+.ax-key i,.g6e i{font-style:normal;flex:none;width:20px;height:20px;border-radius:50%;display:inline-grid;place-items:center;font:700 12.5px/1 var(--sans);background:var(--t);color:var(--tt)}
+.ax-key i.cand,.g6e.cand i{background:none;border:1.5px dashed var(--soft);color:var(--soft)}
+.ax-key .sp{flex:1}
+.g6wrap{overflow-x:visible;width:min(1600px,calc(100vw - 40px));position:relative;left:50%;transform:translateX(-50%);padding-bottom:6px}
+.g6{display:grid;grid-template-columns:minmax(175px,.95fr) repeat(6,minmax(150px,1fr));min-width:1150px;gap:6px}
+.g6c{border-radius:12px;padding:12px}
+.g6corner{display:flex;flex-direction:column;justify-content:flex-end;font:600 12px var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--faint);gap:4px}
+.g6h{display:flex;flex-direction:column;gap:2px;padding-bottom:10px;border-bottom:2px solid var(--ink);border-radius:0}
+.g6h b{font:600 14.5px/1.2 var(--sans)}.g6h small{color:var(--faint);font-size:12.5px;line-height:1.3}
+.g6dot{display:block;width:calc(8px + var(--k) * 4px);height:calc(8px + var(--k) * 4px);border-radius:50%;border:2px solid var(--ink);margin-bottom:8px;opacity:calc(.35 + var(--k) * .13)}
+.g6q{background:var(--paper2);display:flex;flex-direction:column;gap:3px}
+.g6q b{font:600 30px/1 var(--serif);letter-spacing:-.01em}
+.g6q small{font:15px/1.35 var(--serif);color:var(--soft)}
+.g6q em{font-style:normal;color:var(--faint);font-size:12.5px;margin-top:4px}
+.g6ring{font:600 10.5px var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--faint);margin-bottom:6px}
+.g6c.g6cell{padding:8px;}.g6cell{background:color-mix(in srgb,var(--tl) calc(var(--n) * 6%),var(--card));border:1px solid var(--line);display:flex;flex-direction:column;gap:5px;min-height:70px}
+.g6cell.empty{background:repeating-linear-gradient(135deg,transparent 0 7px,var(--paper2) 7px 8px);border-style:dashed}
+.g6e{display:flex;gap:7px;align-items:flex-start;text-decoration:none;color:var(--ink);font-size:13px;line-height:1.28;padding:5px 7px 5px 5px;border-radius:8px;background:var(--card);border:1px solid var(--line);transition:transform .12s,box-shadow .12s}
+.g6e:hover,.g6e:focus-visible{transform:translateY(-1px);box-shadow:var(--shadow);border-color:var(--soft)}
+.g6e i{margin-top:-1px}
+.g6e.lb span:first-of-type{font-weight:650}
+.g6e.cand{border:1.5px dashed var(--unl);background:transparent;color:var(--soft);font-style:italic}
+.ax-dim .g6e[data-n]:not(.on){opacity:.15}
+.g6tot{background:none;padding-top:4px}.g6tot em{font-style:normal;color:var(--faint);font-size:12.5px;display:block;margin-top:4px}
+.g6empty{color:var(--soft);font-size:14px;line-height:1.55;max-width:860px;margin:18px 0 0}
+.g6empty b{color:var(--ink);font-weight:600}
+.g6note{color:var(--soft);font-size:14px;margin:16px 0 0;display:flex;align-items:center;flex-wrap:wrap}
+.g6h2{font:600 24px var(--serif);margin:46px 0 0}
+#axcard{position:fixed;z-index:30;max-width:340px;background:var(--card);border:1px solid var(--line);box-shadow:var(--shadow);border-radius:12px;padding:14px 16px;font-size:14px;line-height:1.45;display:none;pointer-events:none}
+#axcard b{display:block;font:600 16px/1.3 var(--serif);margin-bottom:6px}#axcard .m{color:var(--faint);font-size:12.5px;margin-top:10px;display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+#axcard .m i{font-style:normal;width:18px;height:18px;border-radius:50%;display:inline-grid;place-items:center;font:700 11.5px var(--sans);background:var(--t);color:var(--tt)}
+@media (max-width:800px){.g6sum{grid-template-columns:1fr}}
+
+.g6mapw{margin-top:10px}
+/* column heads that stay in view under the site's top bar while the rows scroll past */
+.g6stick{position:sticky;top:var(--hdr,64px);z-index:4;background:color-mix(in srgb,var(--paper) 90%,transparent);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.g6mhead{display:grid;align-items:end;padding:8px 0 10px;border-bottom:1px solid var(--line);margin-bottom:6px}
+.g6mhead div{display:flex;flex-direction:column;align-items:center;text-align:center;gap:1px}
+.g6mhead svg{display:block;margin-bottom:4px}.g6mhead b{font:600 15px/1.2 var(--sans);color:var(--ink)}.g6mhead small{font:12.5px/1.3 var(--sans);color:var(--soft)}
+.g6h,.g6corner{position:sticky;top:var(--hdr,64px);z-index:4;background:var(--paper);align-self:stretch;justify-content:flex-end}
+@media (max-width:1199px){.g6wrap{overflow-x:auto}.g6stick,.g6h,.g6corner{position:static}}
+svg.g6map{display:block;width:100%;min-width:1100px;height:auto;font-family:var(--sans)}
+.g6mc{fill:none;stroke:var(--ink);stroke-width:2}
+.g6ml{font:600 14.5px var(--sans);fill:var(--ink)}
+.g6band{fill:var(--paper2);opacity:.55}.g6band.alt{opacity:1}
+.g6mq{font:600 30px var(--serif);fill:var(--ink)}
+.g6ms{font:14px var(--serif);fill:var(--soft)}
+.g6mr{font:600 10.5px var(--sans);letter-spacing:.14em;text-transform:uppercase;fill:var(--faint)}
+.hx polygon{fill:var(--t);stroke:var(--card);stroke-width:1.5;transition:transform .15s}
+.hx text{fill:var(--tt);font:700 13px var(--sans);pointer-events:none}
+.hx.lb polygon{stroke:var(--ink);stroke-width:2}
+.hx.cand polygon{fill:var(--card);stroke:var(--soft);stroke-width:1.4;stroke-dasharray:3 2.5}.hx.cand text{fill:var(--soft)}
+.hx:hover polygon,.hx:focus-visible polygon{stroke:var(--ink);stroke-width:2.6}
+.hx:focus{outline:none}
+.ax-dim .hx:not(.on){opacity:.15}
+
+.g6sum .g6bar.big{height:40px}
+.g6leg{display:flex;flex-wrap:wrap;gap:6px 22px;margin-top:10px;font-size:14px;color:var(--soft)}
+.g6leg span{display:inline-flex;align-items:center;gap:7px}.g6leg b{color:var(--ink);font-size:16px}
+.g6lb{display:inline-flex;align-items:center;gap:7px;font-size:13.5px;color:var(--soft);margin-left:6px}
+.hxi{flex:none;overflow:visible}
+.hxi polygon{fill:var(--t);stroke:none}.hxi text{fill:var(--tt);font:700 11px var(--sans)}
+.hxi.cand polygon{fill:none;stroke:var(--soft);stroke-width:1.3;stroke-dasharray:2.6 2}.hxi.cand text{fill:var(--soft)}
+.hxi.lb polygon{stroke:var(--ink);stroke-width:1.8}
+.ax-key button{padding:5px 14px 5px 7px}
+.g6e .hxi{margin-top:-2px}
+.g6mg{font:12.5px var(--sans);fill:var(--faint)}
+.hx polygon{transform-box:fill-box;transform-origin:center}
+.hx:hover polygon,.hx:focus-visible polygon{transform:scale(1.14)}
 </style>
 </head>
 <body>
@@ -344,7 +460,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-betw
 </defs></svg>
 <header class="top"><div class="wrap">
 <a class="brand" href="#home" aria-label="AI Automation Tracker, home"><svg width="26" height="28" viewBox="-13 -14 26 28" aria-hidden="true"><path d="M0-13 11.3-6.5V6.5L0 13-11.3 6.5V-6.5Z" fill="var(--nm)"/><path d="M0-13 11.3-6.5V6.5L0 13Z" fill="var(--met)"/><path d="M0-6 5.2-3V3L0 6-5.2 3V-3Z" fill="var(--paper)"/></svg><span class="bn" id="sitename">AI Automation Tracker</span></a>
-<nav class="main" aria-label="Main"><a href="#home" id="n-home">Home</a><a href="#map" id="n-map">Map</a><a href="#list" id="n-list">Entries</a><a href="#tests" id="n-tests">Tests</a><a href="#signals" id="n-signals">Signals</a><a href="#introduction" id="n-read">Read</a></nav>
+<nav class="main" aria-label="Main"><a href="#home" id="n-home">Home</a><a href="#map" id="n-map">Map</a><a href="#axes" id="n-axes">Grid</a><a href="#list" id="n-list">Entries</a><a href="#tests" id="n-tests">Tests</a><a href="#signals" id="n-signals">Signals</a><a href="#introduction" id="n-read">Read</a></nav>
 <button id="theme" type="button" aria-label="Colour theme: automatic"></button>
 </div></header>
 <div class="ann" id="ann" hidden><div class="wrap"><span>This tracker is meant to be improved. Know a study that settles a test, or think a status is wrong?</span> <a href="#help">Help improve it →</a><button type="button" id="annx" aria-label="Hide this notice">×</button></div></div>
@@ -970,20 +1086,109 @@ function gcCount(path, title, event, tries = 0) {
   if (tries < 20) setTimeout(() => gcCount(path, title, event, tries + 1), 500);
 }
 
+let AX = null;
+const G6Q = [
+  ['why', 'Why?', 'Why are we doing this, and who decides?', 'At the edge'],
+  ['what', 'What?', 'What do we actually know?', 'Inside the work'],
+  ['how', 'How?', 'How does it get done, and who’s steering?', 'Inside the work'],
+  ['done', 'Done?', 'Is it done, and does it stay done?', 'Inside the work'],
+  ['who', 'Who?', 'Who answers for it, and who has to agree?', 'At the edge'],
+  ['worth', 'Worth it?', 'Is it worth it, and for whom?', 'Around the work']];
+const G6L = [['work', 'The work', 'the task itself'], ['person', 'The person', 'time, skill, trust'], ['org', 'The organization', 'the firm and its processes'],
+  ['market', 'The market', 'rivals, buyers, suppliers'], ['economy', 'The economy', 'jobs, prices, the tax base'], ['society', 'Society', 'law, the state, the public']];
+const AXT = {grows: ['↑', 'Grows with AI', 'more or better AI makes the need larger'], fixed: ['→', 'Fixed', 'better AI does not remove it'], falls: ['↓', 'Falls with capability', 'better AI should remove it']};
+const AXW = {'Load-bearing': 'load-bearing', 'Real but bounded': 'real but bounded', 'Delaying or warning': 'delaying or warning'};
+const hexIco = (t, cand, g) => `<svg class="hxi tr-${t}${cand ? ' cand' : ''}" width="22" height="22" viewBox="-11 -11 22 22" aria-hidden="true"><polygon points="${[0, 1, 2, 3, 4, 5].map(k => { const a = Math.PI / 180 * (60 * k - 30); return (10 * Math.cos(a)).toFixed(2) + ',' + (10 * Math.sin(a)).toFixed(2); }).join(' ')}"/><text y="4" text-anchor="middle">${g || AXT[t][0]}</text></svg>`;
+async function axesView() {
+  if (!AX) { const r = await fetch('axes-draft.json', {cache: 'no-cache'}); AX = await r.json(); }
+  if (VIEW !== 'axes') return;
+  const E = AX.entries, needs = E.filter(e => e.type === 'need'), cands = E.filter(e => e.type === 'candidate'), all = needs.concat(cands);
+  const tc = xs => Object.keys(AXT).map(t => [t, xs.filter(e => e.trend === t).length]);
+  const bar = (xs, big) => `<div class="g6bar${big ? ' big' : ''}" role="img" aria-label="${tc(xs).map(([t, k]) => `${k} ${AXT[t][1].toLowerCase()}`).join(', ')}">${tc(xs).filter(x => x[1]).map(([t, k]) => `<span class="tr-${t}" style="flex:${k}">${big ? `<b>${k}</b>` : ''}</span>`).join('')}</div>`;
+  const chip = e => `<a class="g6e tr-${e.trend}${e.weight === 'Load-bearing' ? ' lb' : ''}${e.type === 'candidate' ? ' cand' : ''}" data-t="${e.trend}" data-n="${e.n}" ${e.href ? `href="${e.href}"` : 'href="#axes" role="button"'}>${hexIco(e.trend, e.type === 'candidate')}<span>${esc(e.title)}</span><span class="vh"> (${AXT[e.trend][1]}${e.type === 'candidate' ? ', idea for a new entry' : ''})</span></a>`;
+  const head = `<div class="g6c g6corner"><span>Question</span><span class="g6scope">Level →</span></div>` + G6L.map(([, n, g], k) => `<div class="g6c g6h"><span class="g6dot" style="--k:${k}" aria-hidden="true"></span><b>${n}</b><small>${g}</small></div>`).join('');
+  const rows = G6Q.map(([id, q, sub, ring]) => { const xs = needs.filter(e => e.q6 === id);
+    return `<div class="g6c g6q"><span class="g6ring">${ring}</span><b>${q}</b><small>${sub}</small>${bar(xs)}<em>${xs.length} entries</em></div>` +
+      G6L.map(([lv]) => { const ys = all.filter(e => e.q6 === id && e.level6 === lv); return `<div class="g6c g6cell${ys.length ? '' : ' empty'}" style="--n:${Math.min(ys.filter(e => e.type === 'need').length, 8)}">${ys.map(chip).join('')}</div>`; }).join(''); }).join('');
+  const foot = `<div class="g6c g6q g6tot"><b style="font-size:16px">All levels</b></div>` + G6L.map(([lv]) => { const xs = needs.filter(e => e.level6 === lv); return `<div class="g6c g6tot">${bar(xs)}<em>${xs.length} entries</em></div>`; }).join('');
+  const HR = 17, SQ = Math.sqrt(3), CW = 178, RH = 142, LW = 210, TH = 8;
+  const place = n => { const per = n <= 4 ? n : n <= 8 ? Math.ceil(n / 2) : 4, rows = Math.ceil(n / per), w = HR * SQ, out = [];
+    for (let i = 0; i < n; i++) { const r = Math.floor(i / per), inRow = Math.min(per, n - r * per), c = i % per;
+      out.push([(c - (inRow - 1) / 2) * w + (rows > 1 && r % 2 ? w / 4 : rows > 1 ? -w / 4 : 0), (r - (rows - 1) / 2) * HR * 1.5]); } return out; };
+  const hexp = (cx, cy, r) => [0, 1, 2, 3, 4, 5].map(k => { const t = Math.PI / 180 * (60 * k - 30); return `${(cx + r * Math.cos(t)).toFixed(1)},${(cy + r * Math.sin(t)).toFixed(1)}`; }).join(' ');
+  const ord = {grows: 0, fixed: 1, falls: 2};
+  const W = LW + CW * 6, H = TH + RH * 6 + 10;
+  let svg = `<svg class="g6map" viewBox="0 0 ${W} ${H}" role="img" aria-labelledby="g6mt"><title id="g6mt">Each entry as a hexagon, by question and level, shaded by trend</title>`;
+  // the column heads are HTML, not SVG, so they can stay in view while the rows scroll past
+  const mhead = `<div class="g6stick g6mhead" style="grid-template-columns:${LW}fr repeat(6,${CW}fr)" aria-hidden="true"><span></span>${G6L.map(([, n, g], k) => `<div><svg width="26" height="26" viewBox="-13 -13 26 26"><circle r="${4 + k * 1.6}" class="g6mc" style="opacity:${.35 + k * .13}"/></svg><b>${n}</b><small>${g}</small></div>`).join('')}</div>`;
+  G6Q.forEach(([id, q, sub, ring], i) => {
+    const y0 = TH + RH * i, cy = y0 + RH / 2;
+    svg += `<rect x="0" y="${y0 + 3}" width="${W}" height="${RH - 6}" rx="14" class="g6band${i % 2 ? ' alt' : ''}"/>`;
+    svg += `<text x="20" y="${cy - 14}" class="g6mr">${ring}</text><text x="20" y="${cy + 16}" class="g6mq">${q}</text><text x="20" y="${cy + 38}" class="g6ms">${esc(sub.length > 30 ? sub.split(',')[0] + ',' : sub)}</text>${sub.length > 30 ? `<text x="20" y="${cy + 56}" class="g6ms">${esc(sub.split(',').slice(1).join(',').trim())}</text>` : ''}`;
+    G6L.forEach(([lv], k) => {
+      const cx = LW + CW * k + CW / 2;
+      const ys = all.filter(e => e.q6 === id && e.level6 === lv).sort((a, b) => (a.type === 'candidate') - (b.type === 'candidate') || ord[a.trend] - ord[b.trend]);
+      const ps = place(ys.length);
+      ys.forEach((e, m) => { const [dx, dy] = ps[m];
+        svg += `<a class="hx tr-${e.trend}${e.type === 'candidate' ? ' cand' : ''}${e.weight === 'Load-bearing' ? ' lb' : ''}" data-n="${e.n}" data-t="${e.trend}" href="${e.href || '#axes'}" aria-label="${esc(e.title + ' (' + AXT[e.trend][1] + (e.type === 'candidate' ? ', idea' : '') + ')')}"><polygon points="${hexp(cx + dx, cy + dy, HR - 1.2)}"/><text x="${(cx + dx).toFixed(1)}" y="${(cy + dy + 4.5).toFixed(1)}" text-anchor="middle">${AXT[e.trend][0]}</text></a>`; });
+    });
+  });
+  svg += `</svg>`;
+  const out = (ty, h, g) => `<div><h3>${h}</h3><p class="g">${g}</p>${E.filter(e => e.type === ty).map(e => `<a href="${e.href}">${esc(e.n + ' ' + e.title)}<small>${esc(e.summary.slice(0, 120))}…</small></a>`).join('')}</div>`;
+  document.documentElement.style.setProperty('--hdr', document.querySelector('header.top').offsetHeight + 'px');
+  app.innerHTML = `<div class="wrap"><section class="pg g6pg">
+    <div class="kick">Another view of the atlas · Figure 3 of the PDF</div>
+    <h1>Six questions any work must answer</h1>
+    <p class="intro">Before work can run without people, someone has to say why it is done, know what is true, steer how it gets done, confirm it is done, answer for it, and judge whether it was worth it. Each entry of the atlas is one thing the work still needs from people, placed by its <b>question</b> and by the <b>level</b> where it binds, from the task itself to society. Its arrow says whether better AI should remove the need.</p>
+    <div class="g6sum"><div>${bar(needs, true)}<div class="g6leg">${tc(needs).map(([t, k]) => `<span>${hexIco(t)}<b>${k}</b> ${{grows: 'grow with AI', fixed: 'are fixed', falls: 'fall with capability'}[t]}</span>`).join('')}</div></div><p>Of the atlas’s ${needs.length} needs, only ${needs.filter(e => e.trend === 'falls').length} should fall as AI gets better. ${needs.filter(e => e.trend === 'grows').length} grow as AI does more.</p></div>
+    <div class="ax-key" role="group" aria-label="Pick out one trend">${Object.entries(AXT).map(([t, [ar, n, g]]) => `<button type="button" data-t="${t}" aria-pressed="false" title="${esc(g)}">${hexIco(t)}${n}</button>`).join('')}
+      <button type="button" data-t="cand" aria-pressed="false">${hexIco('fixed', true, '+')}Ideas for new entries · ${cands.length}</button><span class="g6lb">${hexIco('fixed').replace('class="hxi', 'class="hxi lb')}Dark outline: load-bearing</span>
+      <span class="sp"></span><button type="button" id="axtb" aria-pressed="false">Show as a table</button></div>
+    <div class="g6wrap g6mapw" id="axm">${mhead}${svg}</div>
+    <p class="g6empty"><b>Two cells are empty on purpose.</b> <i>Why? × The market</i>: where a firm should compete is a choice, but the evidence that data cannot make it is mixed, so it stays inside the entries on shared models and on visions as bets. <i>Done? × The economy</i>: the skills to repair old systems that nobody runs by hand any more are real, but no study yet shows them growing scarce across the economy, so they stay inside the entry on old systems that must keep running.</p>
+    <h2 class="g6h2" style="margin-top:34px">Every entry, cell by cell</h2>
+    <div class="g6wrap" id="axg" style="margin-top:14px"><div class="g6">${head}${rows}${foot}</div></div>
+    <div id="axlist" hidden></div>
+    <p class="g6note">Dashed entries are ideas for empty or thin cells: candidates to research, not part of the atlas. Bold entries are load-bearing for the argument. Point at any entry to read it.</p>
+    <h2 class="g6h2">Outside the grid</h2>
+    <div class="ax-out">${out('hypothesis', 'The frame', 'The atlas’s hypotheses about how the needs combine. They sit above the grid, not in it.')}${out('consequence', 'Consequences', 'What follows for jobs and pay if the needs hold.')}${out('bet', 'Capability bets', 'Where the case rests on what models cannot yet do.')}</div>
+  </section></div>`;
+  const card = document.body.appendChild(Object.assign(document.createElement('div'), {id: 'axcard'})); CLEAN.push(() => card.remove());
+  const show = a => { const e = E.find(x => x.n === a.dataset.n); if (!e) return;
+    card.innerHTML = `<b>${esc(e.title)}</b>${esc(e.summary)}<div class="m"><i class="tr-${e.trend}">${AXT[e.trend][0]}</i> ${AXT[e.trend][1]} · ${G6Q.find(q => q[0] === e.q6)[1]} · ${G6L.find(l => l[0] === e.level6)[1]}${e.type === 'candidate' ? '<br>Idea for a new entry, ' + esc(e.evidence) : (e.weight ? ' · ' + esc(AXW[e.weight] || e.weight) : '') + ' · entry ' + e.n}</div>`;
+    card.style.display = 'block'; const b = a.getBoundingClientRect(), w = card.offsetWidth, h = card.offsetHeight;
+    card.style.left = (b.right + 12 + w < innerWidth ? b.right + 12 : Math.max(12, b.left - w - 12)) + 'px'; card.style.top = Math.max(12, Math.min(b.top - 6, innerHeight - h - 12)) + 'px'; };
+  const hide = () => card.style.display = 'none';
+  document.querySelectorAll('.g6e[data-n], .hx[data-n]').forEach(a => { a.addEventListener('mouseenter', () => show(a)); a.addEventListener('focus', () => show(a)); a.addEventListener('mouseleave', hide); a.addEventListener('blur', hide);
+    if (a.classList.contains('cand')) a.addEventListener('click', ev => { ev.preventDefault(); show(a); }); });
+  let sel = null;
+  document.querySelectorAll('.ax-key button[data-t]').forEach(b => b.addEventListener('click', () => {
+    sel = sel === b.dataset.t ? null : b.dataset.t;
+    document.querySelectorAll('.ax-key button[data-t]').forEach(x => x.setAttribute('aria-pressed', String(x.dataset.t === sel)));
+    $('axg').classList.toggle('ax-dim', !!sel); $('axm').classList.toggle('ax-dim', !!sel);
+    document.querySelectorAll('.g6e[data-n], .hx[data-n]').forEach(x => x.classList.toggle('on', sel === 'cand' ? x.classList.contains('cand') : x.dataset.t === sel));
+  }));
+  $('axtb').addEventListener('click', e => {
+    const on = e.currentTarget.getAttribute('aria-pressed') !== 'true'; e.currentTarget.setAttribute('aria-pressed', String(on));
+    $('axg').hidden = on; $('axlist').hidden = !on;
+    if (on && !$('axlist').innerHTML) $('axlist').innerHTML = `<table class="axt"><thead><tr><th>Entry</th><th>Question</th><th>Level</th><th>Trend</th><th>Weight</th></tr></thead><tbody>${all.map(e => `<tr><td>${e.href ? `<a href="${e.href}">${esc(e.n + ' ' + e.title)}</a>` : esc(e.title) + ' <small>(idea)</small>'}</td><td>${G6Q.find(q => q[0] === e.q6)[1]}</td><td>${G6L.find(l => l[0] === e.level6)[1]}</td><td>${AXT[e.trend][0]} ${AXT[e.trend][1]}</td><td>${esc(e.weight || '')}</td></tr>`).join('')}</tbody></table>`;
+  });
+}
+
 function route() {
   if (!D) return;
   let h = decodeURIComponent(location.hash.slice(1)) || 'home';
   if (h === 'grid' || h === 'network') { history.replaceState(null, '', '#map'); h = 'map'; }
   const [slug, sub] = h.split('/'), c = D.chapters.find(x => x.slug === slug);
-  const key = c ? 'ch:' + slug : slug === 'signals' ? 'signals:' + (sub || '') : (['map', 'list', 'tests'].includes(h) ? h : 'home');
+  const key = c ? 'ch:' + slug : slug === 'signals' ? 'signals:' + (sub || '') : (['map', 'list', 'tests', 'axes'].includes(h) ? h : 'home');
   pop.style.display = 'none';
   if (key !== VIEW) {
     CLEAN.forEach(f => f()); CLEAN = []; EXPORT = null; VIEW = key;
     document.querySelectorAll('nav.main a').forEach(a => a.removeAttribute('aria-current'));
     const sg = key.startsWith('signals:');
-    $(sg ? 'n-signals' : {home: 'n-home', map: 'n-map', list: 'n-list', tests: 'n-tests'}[key] || 'n-read').setAttribute('aria-current', 'page');
-    if (c) chapterView(c); else if (sg) signalsView(sub || ''); else ({home: homeView, map: mapView, list: listView, tests: testsView}[key])();
-    document.title = c ? `${chName(c)} · ${D.site}` : sg ? `Signals · ${D.site}` : key === 'home' ? `${D.site}: ${D.title}` : `${{map: 'Map', list: 'Entries', tests: 'Tests'}[key]} · ${D.site}`;
+    $(sg ? 'n-signals' : {home: 'n-home', map: 'n-map', axes: 'n-axes', list: 'n-list', tests: 'n-tests'}[key] || 'n-read').setAttribute('aria-current', 'page');
+    if (c) chapterView(c); else if (sg) signalsView(sub || ''); else ({home: homeView, map: mapView, list: listView, tests: testsView, axes: axesView}[key])();
+    document.title = c ? `${chName(c)} · ${D.site}` : sg ? `Signals · ${D.site}` : key === 'home' ? `${D.site}: ${D.title}` : `${{map: 'Map', list: 'Entries', tests: 'Tests', axes: 'Six questions, six levels'}[key]} · ${D.site}`;
     const cur = document.querySelector('.side a.cur'); if (cur) { const sd = cur.closest('.side'); sd.scrollTop = cur.offsetTop - sd.clientHeight / 3; }
   }
   if (c) document.querySelectorAll('.side a.sub').forEach(a => a.classList.toggle('cur', a.getAttribute('href') === '#' + h));

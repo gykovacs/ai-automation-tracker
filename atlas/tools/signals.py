@@ -55,6 +55,8 @@ def main():
     doc, chapters, entries, tests = atlas_index()
     out, problems, seen = [], [], set()
     for path in sorted(glob.glob(os.path.join(SIGDIR, '*.yaml'))):
+        if os.path.basename(path) == 'sources.yaml':  # the list of sources, not signals
+            continue
         for k, s in enumerate(yaml.safe_load(open(path, encoding='utf-8')) or [], 1):
             where = f'{os.path.basename(path)} #{k}'
             bad = lambda m: problems.append(f'{where}: {m}')
