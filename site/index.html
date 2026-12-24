@@ -955,7 +955,7 @@ function homeView() {
   <p style="margin-top:20px"><a href="#introduction">Start with the introduction</a> · <a href="#list">all ${A.length} entries in a list</a> · <a href="#tests">all ${nt} tests</a></p></section>
   </div>`;
   (async () => { if (!AX) { const r = await fetch('axes-draft.json', {cache: 'no-cache'}); AX = await r.json(); } if (VIEW !== 'home' || !$('homemap')) return;
-    const [mh, sv] = gridSvg(AX.entries.filter(e => e.type === 'need'), 'status'); $('homemap').innerHTML = `<div class="g6wrap g6mapw">${mh}${sv}</div>`; })();
+    const [mh, sv] = gridSvg(AX.entries.filter(e => e.type === 'need'), 'status'); $('homemap').innerHTML = `<div class="ax-key" style="margin:0 0 6px">${statusKey(AX.entries.filter(e => e.type === 'need'))}</div><div class="g6wrap g6mapw">${mh}${sv}</div>`; bindAxCard(AX.entries); })();
 }
 
 function mapView() {
@@ -1108,6 +1108,19 @@ const G6L = [['work', 'The work', 'the task itself'], ['person', 'The person', '
 const AXT = {grows: ['↑', 'Grows with AI', 'more or better AI makes the need larger'], fixed: ['→', 'Fixed', 'better AI does not remove it'], falls: ['↓', 'Falls with capability', 'better AI should remove it']};
 const AXW = {'Load-bearing': 'load-bearing', 'Real but bounded': 'real but bounded', 'Delaying or warning': 'delaying or warning'};
 const hexIco = (t, cand, g) => `<svg class="hxi tr-${t}${cand ? ' cand' : ''}" width="22" height="22" viewBox="-11 -11 22 22" aria-hidden="true"><polygon points="${[0, 1, 2, 3, 4, 5].map(k => { const a = Math.PI / 180 * (60 * k - 30); return (10 * Math.cos(a)).toFixed(2) + ',' + (10 * Math.sin(a)).toFixed(2); }).join(' ')}"/><text y="4" text-anchor="middle">${g || AXT[t][0]}</text></svg>`;
+function bindAxCard(E) {
+  const old = document.getElementById('axcard'); if (old) old.remove();
+  const card = document.body.appendChild(Object.assign(document.createElement('div'), {id: 'axcard'})); CLEAN.push(() => card.remove());
+  const show = a => { const e = E.find(x => x.n === a.dataset.n); if (!e) return;
+    card.innerHTML = `<b>${esc(e.title)}</b>${esc(e.summary)}<div class="m"><i class="tr-${e.trend}">${AXT[e.trend][0]}</i> ${AXT[e.trend][1]} · ${G6Q.find(q => q[0] === e.q6)[1]} · ${G6L.find(l => l[0] === e.level6)[1]}${e.type === 'candidate' ? '<br>Idea for a new entry, ' + esc(e.evidence) : (e.weight ? ' · ' + esc(AXW[e.weight] || e.weight) : '') + ' · entry ' + e.n + '<br>Tests: ' + stLabel(e.status)}</div>`;
+    card.style.display = 'block'; const b = a.getBoundingClientRect(), w = card.offsetWidth, h = card.offsetHeight;
+    card.style.left = (b.right + 12 + w < innerWidth ? b.right + 12 : Math.max(12, b.left - w - 12)) + 'px'; card.style.top = Math.max(12, Math.min(b.top - 6, innerHeight - h - 12)) + 'px'; };
+  const hide = () => card.style.display = 'none';
+  document.querySelectorAll('.g6e[data-n], .hx[data-n]').forEach(a => { a.addEventListener('mouseenter', () => show(a)); a.addEventListener('focus', () => show(a)); a.addEventListener('mouseleave', hide); a.addEventListener('blur', hide);
+    if (a.classList.contains('cand')) a.addEventListener('click', ev => { ev.preventDefault(); show(a); }); });
+  addEventListener('scroll', hide, {passive: true}); CLEAN.push(() => removeEventListener('scroll', hide));
+}
+const statusKey = needs => { const st = needs.flatMap(e => e.status); return `<span class="g6sl g6slh">The ${st.length} tests of these ${needs.length} needs:</span>` + STK.map(k => `<span class="g6sl"><svg width="16" height="18" viewBox="-8 -9 16 18" aria-hidden="true"><path d="${hexD(0, 0, 8)}" class="f-${SCL[k]}"/></svg><b>${st.filter(t => t === k).length}</b> ${esc(SLAB[k])}</span>`).join(''); };
 let AXMODE = 'trend';
 // the grid as an SVG with HTML column heads; mode 'trend' shades by trend, 'status' splits each hexagon by its tests
 const stLabel = st => STK.map(k => [k, st.filter(t => t === k).length]).filter(x => x[1]).map(([k, c]) => `${c} ${k}`).join(', ') || 'no tests';
@@ -1165,7 +1178,7 @@ async function axesView() {
     <p class="intro">Before work can run without people, someone has to say why it is done, know what is true, steer how it gets done, confirm it is done, answer for it, and judge whether it was worth it. Each entry of the atlas is one thing the work still needs from people, placed by its <b>question</b> and by the <b>level</b> where it binds, from the task itself to society. Its arrow says whether better AI should remove the need.</p>
     <div class="g6sum"><div>${bar(needs, true)}<div class="g6leg">${tc(needs).map(([t, k]) => `<span>${hexIco(t)}<b>${k}</b> ${{grows: 'grow with AI', fixed: 'are fixed', falls: 'fall with capability'}[t]}</span>`).join('')}</div></div><p>Of the atlas’s ${needs.length} needs, only ${needs.filter(e => e.trend === 'falls').length} should fall as AI gets better. ${needs.filter(e => e.trend === 'grows').length} grow as AI does more.</p></div>
     <div class="ax-mode" role="group" aria-label="Colour the grid by"><span>Colour by</span>${[['trend', 'Trend'], ['status', 'Test status']].map(([m, l]) => `<button type="button" data-m="${m}" aria-pressed="${AXMODE === m}">${l}</button>`).join('')}</div>
-    ${AXMODE === 'status' ? `<div class="ax-key">${(() => { const st = needs.flatMap(e => e.status); return STK.map(k => `<span class="g6sl"><svg width="16" height="18" viewBox="-8 -9 16 18" aria-hidden="true"><path d="${hexD(0, 0, 8)}" class="f-${SCL[k]}"/></svg><b>${st.filter(t => t === k).length}</b> ${esc(SLAB[k])}</span>`).join(''); })()}<span class="g6lb">${hexIco('fixed').replace('class="hxi', 'class="hxi lb')}Dark outline: load-bearing</span><span class="sp"></span><button type="button" id="axtb" aria-pressed="false">Show as a table</button></div>` : `<div class="ax-key" role="group" aria-label="Pick out one trend">${Object.entries(AXT).map(([t, [ar, n, g]]) => `<button type="button" data-t="${t}" aria-pressed="false" title="${esc(g)}">${hexIco(t)}${n}</button>`).join('')}
+    ${AXMODE === 'status' ? `<div class="ax-key">${statusKey(needs)}<span class="g6lb">${hexIco('fixed').replace('class="hxi', 'class="hxi lb')}Dark outline: load-bearing</span><span class="sp"></span><button type="button" id="axtb" aria-pressed="false">Show as a table</button></div>` : `<div class="ax-key" role="group" aria-label="Pick out one trend">${Object.entries(AXT).map(([t, [ar, n, g]]) => `<button type="button" data-t="${t}" aria-pressed="false" title="${esc(g)}">${hexIco(t)}${n}</button>`).join('')}
       <button type="button" data-t="cand" aria-pressed="false">${hexIco('fixed', true, '+')}Ideas for new entries · ${cands.length}</button><span class="g6lb">${hexIco('fixed').replace('class="hxi', 'class="hxi lb')}Dark outline: load-bearing</span>
       <span class="sp"></span><button type="button" id="axtb" aria-pressed="false">Show as a table</button></div>`}
     <div class="g6wrap g6mapw" id="axm">${mhead}${svg}</div>
@@ -1177,21 +1190,14 @@ async function axesView() {
     <h2 class="g6h2">Outside the grid</h2>
     <div class="ax-out">${out('hypothesis', 'The frame', 'The atlas’s hypotheses about how the needs combine. They sit above the grid, not in it.')}${out('consequence', 'Consequences', 'What follows for jobs and pay if the needs hold.')}${out('bet', 'Capability bets', 'Where the case rests on what models cannot yet do.')}</div>
   </section></div>`;
-  const card = document.body.appendChild(Object.assign(document.createElement('div'), {id: 'axcard'})); CLEAN.push(() => card.remove());
-  const show = a => { const e = E.find(x => x.n === a.dataset.n); if (!e) return;
-    card.innerHTML = `<b>${esc(e.title)}</b>${esc(e.summary)}<div class="m"><i class="tr-${e.trend}">${AXT[e.trend][0]}</i> ${AXT[e.trend][1]} · ${G6Q.find(q => q[0] === e.q6)[1]} · ${G6L.find(l => l[0] === e.level6)[1]}${e.type === 'candidate' ? '<br>Idea for a new entry, ' + esc(e.evidence) : (e.weight ? ' · ' + esc(AXW[e.weight] || e.weight) : '') + ' · entry ' + e.n + '<br>Tests: ' + stLabel(e.status)}</div>`;
-    card.style.display = 'block'; const b = a.getBoundingClientRect(), w = card.offsetWidth, h = card.offsetHeight;
-    card.style.left = (b.right + 12 + w < innerWidth ? b.right + 12 : Math.max(12, b.left - w - 12)) + 'px'; card.style.top = Math.max(12, Math.min(b.top - 6, innerHeight - h - 12)) + 'px'; };
-  const hide = () => card.style.display = 'none';
-  document.querySelectorAll('.g6e[data-n], .hx[data-n]').forEach(a => { a.addEventListener('mouseenter', () => show(a)); a.addEventListener('focus', () => show(a)); a.addEventListener('mouseleave', hide); a.addEventListener('blur', hide);
-    if (a.classList.contains('cand')) a.addEventListener('click', ev => { ev.preventDefault(); show(a); }); });
+  bindAxCard(E);
   document.querySelectorAll('.ax-mode button').forEach(b => b.addEventListener('click', () => { if (AXMODE === b.dataset.m) return; AXMODE = b.dataset.m; const y = scrollY; axesView().then(() => scrollTo(0, y)); }));
   let sel = null;
   document.querySelectorAll('.ax-key button[data-t]').forEach(b => b.addEventListener('click', () => {
     sel = sel === b.dataset.t ? null : b.dataset.t;
     document.querySelectorAll('.ax-key button[data-t]').forEach(x => x.setAttribute('aria-pressed', String(x.dataset.t === sel)));
     $('axg').classList.toggle('ax-dim', !!sel); $('axm').classList.toggle('ax-dim', !!sel);
-    document.querySelectorAll('.g6e[data-n], .hx[data-n]').forEach(x => x.classList.toggle('on', sel === 'cand' ? x.classList.contains('cand') : x.dataset.t === sel));
+    document.querySelectorAll('.g6e[data-n], .hx[data-n]').forEach(x => x.classList.toggle('on', sel === 'cand' ? x.classList.contains('cand') : x.dataset.t === sel && !x.classList.contains('cand')));
   }));
   $('axtb').addEventListener('click', e => {
     const on = e.currentTarget.getAttribute('aria-pressed') !== 'true'; e.currentTarget.setAttribute('aria-pressed', String(on));
