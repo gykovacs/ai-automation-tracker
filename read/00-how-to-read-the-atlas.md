@@ -10,10 +10,10 @@ The criteria are meant to be measurable, and the text says where a test is met o
 
 **One chapter is counted apart.** The tests of Chapter [25](25-will-capability-or-its-funding-stall.md) concern capability itself, or the business that pays for it, not the work: there a met test means capability, or its supply, continues.
 
-**The tally.** Of the 276 tests, 237 test the limits: the entries that say people stay or are needed more, and the hypotheses about how the limits combine.
-Of these, 7 are met, 27 met in part, 87 not met and 116 untested.
-Of the 87 not met, 13 concern limits at the edge of the work, 56 limits inside it, and 18 limits around it, which mostly delay automation or warn.
-The six entries that say AI takes over have 19 tests: 3 met, 1 met in part, 8 not met and 7 untested.
+**The tally.** Of the 287 tests, 244 test the limits: the entries that say people stay or are needed more, and the hypotheses about how the limits combine.
+Of these, 7 are met, 28 met in part, 91 not met and 118 untested.
+Of the 91 not met, 15 concern limits at the edge of the work, 60 limits inside it, and 16 limits around it, which mostly delay automation or warn.
+The seven entries that say AI takes over have 23 tests: 4 met, 1 met in part, 9 not met and 9 untested.
 The 20 tests of the bets are counted apart.
 
 **The source of a limit.** Each entry names the source of its limit.
@@ -29,7 +29,7 @@ Some warn that automation will go ahead, but badly.
 **The dagger.** An entry whose title is marked † rests partly on present capability: its consequence is the same, but it would weaken as capability improves.
 A † inside an entry’s text marks the part that rests on present capability.
 A test marked † is a threshold of present capability: a better model could meet it on its own, with no change in law, markets or behaviour.
-Of the 237 tests of the limits, 79 are of this kind, among them 40 of the 87 that are not met.
+Of the 244 tests of the limits, 79 are of this kind, among them 40 of the 91 that are not met.
 A capability test that is not met says that the limit holds today, not that it will hold; the 47 tests of the limits that are not met and are not capability thresholds are the stronger evidence.
 Eleven entries whose source is given as structural, and whose title carries no †, have only capability thresholds among their tests, among them *Every check must end in something outside the AI*; for these the structural claim is argued here, not yet tested.
 
@@ -44,11 +44,10 @@ Its columns say where a limit binds: the work itself, the person, the organizati
 And each entry carries a trend for the need for people: one that grows as AI does more, one that stays fixed, or one that falls, as AI gets better or takes the work over.
 Beneath each entry, one small square per test shows where its tests stand.
 Figure 2 shows all the tests, a row per chapter.
-Four cells are empty.
-Why? at the level of the market is empty by design: a market has no purpose of its own, and its direction is the sum of what buyers want and what firms choose, which sit in the same row under the person and the organization.
-Done? at the level of the economy is empty because the evidence does not support an entry: the published work, read in December 2026, shows the output to be checked outgrowing the checkers only in scientific publishing, and there the number of reviews kept pace while their depth fell.
-Done? at the level of the person is empty because what a single checker can manage, how alert and how trusting a person stays, sits under How?, and the competition for the few people who check is one of the hypotheses of Part VII.
-Who? at the level of the economy is empty because, at that level, the one who answers is the state, whose entries sit under society, and losses that fall on the public are counted under Worth it?.
+Every cell holds at least one entry.
+Where published work does not yet support a claim, the grid names an open question instead: the claim that would sit in the cell, the study that would settle it and the data it would need.
+The atlas adds no evidence of its own to them; they are targets for research, and an entry once published work supports them.
+There are 5 so far: *The person who signs carries the blame* (Who? at the level of the person); *Insurers decide what can be automated* (Who? at the level of the market); *Agents break when the tools they use change* (Done? at the level of the work); *Shared infrastructure rests on unpaid upkeep* (Done? at the level of society); *Checking AI becomes an industry of its own* (Done? at the level of the economy).
 The levels and trends are a reading of each entry, not a test result.
 
 **Weight.** The limits differ in weight.

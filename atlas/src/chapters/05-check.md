@@ -18,13 +18,17 @@ Output must be checked, and a check is only as good as what it rests on. Where c
 
 {{entry cheap-output-stops-signalling-quality}}
 
+{{entry people-rarely-check-what-ai-tells-them}}
+
 {{entry when-faking-is-cheap-presence-becomes-proof}}
 
 {{entry capability-claims-come-from-those-who-need-them-believed}}
 
+{{entry across-the-economy-judging-work-keeps-gaining-on-producing-work}}
+
 ## Where the chapter stands
 
-Where answers can be checked formally, AI is close to checking AI, and that part of the chapter is shrinking. Where they cannot, errors grow more correlated with capability, rare failures take years of evidence to rule out, models do not know reliably when they are wrong, and cheap output erodes the signals people used. Of those tests, one is met in part; the others are not met or not yet run. Signals of identity erode too: cheap fakes are moving trust about identity to channels that are hard to fake, and how much human verification work this adds has not been measured. Frontier capability claims, where outside graders exist, have mostly held in direction, often for a costlier or unreleased version; for a firm, the claim that counts is the one it has tested on its own work.
+Where answers can be checked formally, AI is close to checking AI, and that part of the chapter is shrinking. Where they cannot, errors grow more correlated with capability, rare failures take years of evidence to rule out, models do not know reliably when they are wrong, and cheap output erodes the signals people used. Of those tests, one is met in part; the others are not met or not yet run. People who get answers from AI rarely check them: when the AI is wrong they end up less accurate than people with no help, and they follow its sources less often than they follow ordinary search results; showing doubt in the answer brings some checking back. Across the economy, occupations that judge work have kept gaining on those that produce it, a trend older than generative AI, and nobody counts the people paid to check AI output. Signals of identity erode too: cheap fakes are moving trust about identity to channels that are hard to fake, and how much human verification work this adds has not been measured. Frontier capability claims, where outside graders exist, have mostly held in direction, often for a costlier or unreleased version; for a firm, the claim that counts is the one it has tested on its own work.
 
 ## Where the ideas come from
 

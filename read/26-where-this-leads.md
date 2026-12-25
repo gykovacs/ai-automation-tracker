@@ -8,10 +8,10 @@ That second part is where the atlas and those models disagree.
 The entries do not show that this role is large, well paid or safe for any given job.
 
 The record is uneven, and the tests say where.
-Of all 276 tests, 13 are met, 30 met in part, 99 not met and 134 untested, as of December 2026.
-Of the 237 that test the limits, 87 are not met: 13 concern limits at the edge of the work, 56 limits inside it, and 18 limits around it, which mostly delay automation or warn. 79 of the 237 are thresholds of present capability, and many may be met one by one as models improve; each one met weakens the entry it belongs to.
-The 47 tests that are not met and do not depend on capability, and the 84 untested tests that are not capability thresholds either, are where the question will be decided.
-The six entries that say AI takes over have 19 tests: 3 are met, 1 met in part, 8 not met and 7 untested, so the atlas records AI taking over whole tasks and bought-in work, but not yet whole jobs.
+Of all 287 tests, 14 are met, 31 met in part, 104 not met and 138 untested, as of December 2026.
+Of the 244 that test the limits, 91 are not met: 15 concern limits at the edge of the work, 60 limits inside it, and 16 limits around it, which mostly delay automation or warn. 79 of the 244 are thresholds of present capability, and many may be met one by one as models improve; each one met weakens the entry it belongs to.
+The 51 tests that are not met and do not depend on capability, and the 86 untested tests that are not capability thresholds either, are where the question will be decided.
+The seven entries that say AI takes over have 23 tests: 4 are met, 1 met in part, 9 not met and 9 untested, so the atlas records AI taking over whole tasks and bought-in work, but not yet whole jobs.
 
 Most of them will not be decided by AI developers.
 If the limits hold, the scarce input in a firm becomes the people who check, approve and answer for AI output, and the time they have; how far a firm can automate then depends on that capacity more than on the model.

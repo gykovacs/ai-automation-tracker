@@ -1,5 +1,5 @@
 {
-"snapshots": 10,
+"snapshots": 11,
 "from": "2026-12-21",
 "tests": [
 {
@@ -119,6 +119,34 @@
 "index": 2,
 "status": "untested",
 "since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "When AI agents shop for people, what the agents prefer shapes what gets sold",
+"index": 1,
+"status": "met",
+"since": "2026-12-25",
+"changes": []
+},
+{
+"aspect": "When AI agents shop for people, what the agents prefer shapes what gets sold",
+"index": 2,
+"status": "not met",
+"since": "2026-12-25",
+"changes": []
+},
+{
+"aspect": "When AI agents shop for people, what the agents prefer shapes what gets sold",
+"index": 3,
+"status": "untested",
+"since": "2026-12-25",
+"changes": []
+},
+{
+"aspect": "When AI agents shop for people, what the agents prefer shapes what gets sold",
+"index": 4,
+"status": "untested",
+"since": "2026-12-25",
 "changes": []
 },
 {
@@ -927,6 +955,34 @@
 "changes": []
 },
 {
+"aspect": "People rarely check what AI tells them",
+"index": 1,
+"status": "not met",
+"since": "2026-12-25",
+"changes": []
+},
+{
+"aspect": "People rarely check what AI tells them",
+"index": 2,
+"status": "not met",
+"since": "2026-12-25",
+"changes": []
+},
+{
+"aspect": "People rarely check what AI tells them",
+"index": 3,
+"status": "partly met",
+"since": "2026-12-25",
+"changes": []
+},
+{
+"aspect": "People rarely check what AI tells them",
+"index": 4,
+"status": "untested",
+"since": "2026-12-25",
+"changes": []
+},
+{
 "aspect": "When faking is cheap, presence becomes proof",
 "index": 1,
 "status": "not met",
@@ -973,6 +1029,27 @@
 "index": 3,
 "status": "untested",
 "since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "Across the economy, judging work keeps gaining on producing work",
+"index": 1,
+"status": "not met",
+"since": "2026-12-25",
+"changes": []
+},
+{
+"aspect": "Across the economy, judging work keeps gaining on producing work",
+"index": 2,
+"status": "untested",
+"since": "2026-12-25",
+"changes": []
+},
+{
+"aspect": "Across the economy, judging work keeps gaining on producing work",
+"index": 3,
+"status": "not met",
+"since": "2026-12-25",
 "changes": []
 },
 {
@@ -1126,6 +1203,34 @@
 "aspect": "Firms swap bought-in labour for AI before their own staff",
 "index": 4,
 "status": "untested",
+"since": "2026-12-25",
+"changes": []
+},
+{
+"aspect": "Local job losses, small effects on the whole economy so far",
+"index": 1,
+"status": "met",
+"since": "2026-12-25",
+"changes": []
+},
+{
+"aspect": "Local job losses, small effects on the whole economy so far",
+"index": 2,
+"status": "partly met",
+"since": "2026-12-25",
+"changes": []
+},
+{
+"aspect": "Local job losses, small effects on the whole economy so far",
+"index": 3,
+"status": "not met",
+"since": "2026-12-25",
+"changes": []
+},
+{
+"aspect": "Local job losses, small effects on the whole economy so far",
+"index": 4,
+"status": "not met",
 "since": "2026-12-25",
 "changes": []
 },
@@ -1791,34 +1896,6 @@
 "aspect": "Employers advertise more pay for AI skills, but not for using AI tools",
 "index": 4,
 "status": "met",
-"since": "2026-12-25",
-"changes": []
-},
-{
-"aspect": "Local job losses, small effects on the whole economy so far",
-"index": 1,
-"status": "met",
-"since": "2026-12-25",
-"changes": []
-},
-{
-"aspect": "Local job losses, small effects on the whole economy so far",
-"index": 2,
-"status": "partly met",
-"since": "2026-12-25",
-"changes": []
-},
-{
-"aspect": "Local job losses, small effects on the whole economy so far",
-"index": 3,
-"status": "not met",
-"since": "2026-12-25",
-"changes": []
-},
-{
-"aspect": "Local job losses, small effects on the whole economy so far",
-"index": 4,
-"status": "not met",
 "since": "2026-12-25",
 "changes": []
 },

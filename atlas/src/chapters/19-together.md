@@ -39,22 +39,22 @@ If the load-bearing limits failed, the rest would delay a takeover but not preve
 \toprule
 Part & met & in part & not met & untested & total \\
 \midrule
-Why? & 0 & 0 & 4 & 13 & 17 \\
+Why? & 1 & 0 & 5 & 15 & 21 \\
 What? & 0 & 3 & 19 & 22 & 44 \\
 How? & 1 & 9 & 29 & 13 & 52 \\
-Done? & 1 & 4 & 12 & 17 & 34 \\
-Who? & 5 & 5 & 13 & 21 & 44 \\
-Worth it? & 3 & 6 & 18 & 30 & 57 \\
+Done? & 1 & 5 & 16 & 19 & 41 \\
+Who? & 6 & 6 & 15 & 21 & 48 \\
+Worth it? & 2 & 5 & 16 & 30 & 53 \\
 Taken together & 0 & 1 & 0 & 7 & 8 \\
 What the grid shows & 3 & 2 & 4 & 11 & 20 \\
 \midrule
-All tests & 13 & 30 & 99 & 134 & 276 \\
+All tests & 14 & 31 & 104 & 138 & 287 \\
 \bottomrule
 \end{tabular}
 \caption{Status of the tests by part, December 2026. A met test means the way is open for AI: it counts against
-the entries that say people stay, and for the six entries that say AI takes over, whose 19 tests stand at 3 met,
-1 met in part, 8 not met and 7 untested. The tests of What the grid shows are the bets, where a met test means that
-capability, or the business that pays for it, continues. Of the 237 tests of the limits, 79 (marked \dag\ in the text)
+the entries that say people stay, and for the seven entries that say AI takes over, whose 23 tests stand at 4 met,
+1 met in part, 9 not met and 9 untested. The tests of What the grid shows are the bets, where a met test means that
+capability, or the business that pays for it, continues. Of the 244 tests of the limits, 79 (marked \dag\ in the text)
 are thresholds of present capability: 40 of those not met, 7 of those met in part and 32 of those untested. A test is
 untested until the period it names has ended.}
 \label{t:status}

@@ -72,10 +72,13 @@ def load(doc=None):
                 e.update(type='need', q6=p.get('question'), level6=p.get('level'), trend=p.get('trend'))
             out.append(e)
     bad += [f'{k}: placed but not in the atlas' for k in place if k not in seen]
-    for i, d in enumerate(ax.get('ideas') or [], 1):
-        out.append({'n': f'C{i}', 'title': d['title'], 'summary': d.get('summary', ''), 'href': '', 'type': 'candidate',
+    for i, d in enumerate(ax.get('open') or [], 1):
+        for k in ('title', 'question', 'level', 'trend', 'ask', 'study', 'data'):
+            if not d.get(k):
+                bad.append(f'open question {i}: no {k}')
+        out.append({'n': f'Q{i}', 'title': d['title'], 'summary': d.get('ask', ''), 'href': '', 'type': 'candidate',
                     'q6': d['question'], 'level6': d['level'], 'trend': d['trend'], 'weight': None,
-                    'evidence': d.get('evidence', '')})
+                    'study': d.get('study', ''), 'data': d.get('data', ''), 'nearest': d.get('nearest', '')})
     if bad:
         sys.exit('axes.yaml: ' + '; '.join(bad))
     return out
@@ -89,7 +92,7 @@ def main():
     empty = [f'{r[1]} × {l[1]}' for r in ROWS for l in LEVELS
              if not any(e['q6'] == r[0] and e['level6'] == l[0] for e in needs)]
     print(f'{OUT}: {len(needs)} limits ({", ".join(f"{sum(e["trend"] == t for e in needs)} {t}" for t in TRENDS)}), '
-          f'{sum(e["type"] == "candidate" for e in E)} ideas; cells without an entry: {", ".join(empty) or "none"}')
+          f'{sum(e["type"] == "candidate" for e in E)} open questions; cells without an entry: {", ".join(empty) or "none"}')
 
 
 if __name__ == '__main__':

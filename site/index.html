@@ -878,7 +878,7 @@ function indPanel() {
       <div class="indv"><b>${esc(ival(z.value, it.unit))}</b><span>${esc(iwhen(z.date))}${z.label ? ' · ' + esc(z.label) : ''}</span></div>
       ${spark(it)}<div class="indf">from ${esc(ival(a.value, it.unit))} in ${esc(iwhen(a.date))} · <a href="${esc(it.url)}" rel="noopener">${esc(it.publisher)}</a></div></div>`; };
   return `<div class="wrap"><section class="sec" aria-labelledby="ih"><div class="kick">Indicators</div><h2 id="ih">How fast the change runs</h2>
-    <p class="intro">Published series, each the publisher's own numbers, placed in the cell of the grid it measures. Point at a dot for its value. Capability and price move fast; use by firms and by workers moves slowly.</p>
+    <p class="intro">Published series, each the publisher's own numbers, placed in the cell of the grid it measures. Point at a dot for its value. Capability moves fast; use by firms and by workers moves slowly.</p>
     <div class="inds">${IND.map(card).join('')}</div></section></div>`;
 }
 
@@ -1157,7 +1157,7 @@ function bindAxCard(E) {
   const old = document.getElementById('axcard'); if (old) old.remove();
   const card = document.body.appendChild(Object.assign(document.createElement('div'), {id: 'axcard'})); CLEAN.push(() => card.remove());
   const show = a => { const e = E.find(x => x.n === a.dataset.n); if (!e) return;
-    card.innerHTML = `<b>${esc(e.title)}</b>${esc(e.summary)}<div class="m"><i class="tr-${e.trend}">${AXT[e.trend][0]}</i> ${AXT[e.trend][1]} · ${G6Q.find(q => q[0] === e.q6)[1]} · ${G6L.find(l => l[0] === e.level6)[1]}${e.type === 'candidate' ? '<br>Idea for a new entry, ' + esc(e.evidence) : (e.weight ? ' · ' + esc(AXW[e.weight] || e.weight) : '') + ' · entry ' + e.n + '<br>Tests: ' + stLabel(e.status)}</div>`;
+    card.innerHTML = `<b>${esc(e.title)}</b>${esc(e.summary)}<div class="m"><i class="tr-${e.trend}">${AXT[e.trend][0]}</i> ${AXT[e.trend][1]} · ${G6Q.find(q => q[0] === e.q6)[1]} · ${G6L.find(l => l[0] === e.level6)[1]}${e.type === 'candidate' ? '<br><b>Open question.</b> Study that would settle it: ' + esc(e.study) + '<br>Data: ' + esc(e.data) + (e.nearest ? '<br>Nearest work: ' + esc(e.nearest) : '') : (e.weight ? ' · ' + esc(AXW[e.weight] || e.weight) : '') + ' · entry ' + e.n + '<br>Tests: ' + stLabel(e.status)}</div>`;
     card.style.display = 'block'; const b = a.getBoundingClientRect(), w = card.offsetWidth, h = card.offsetHeight;
     card.style.left = (b.right + 12 + w < innerWidth ? b.right + 12 : Math.max(12, b.left - w - 12)) + 'px'; card.style.top = Math.max(12, Math.min(b.top - 6, innerHeight - h - 12)) + 'px'; };
   const hide = () => card.style.display = 'none';
@@ -1174,7 +1174,7 @@ function cardGrid(all, needs, compact) {
   const bar = xs => `<div class="g6bar" role="img" aria-label="${tc(xs).map(([t, k]) => `${k} ${AXT[t][1].toLowerCase()}`).join(', ')}">${tc(xs).filter(x => x[1]).map(([t, k]) => `<span class="tr-${t}" style="flex:${k}"></span>`).join('')}</div>`;
   const ord = {grows: 0, fixed: 1, falls: 2};
   const chip = e => { const cand = e.type === 'candidate', lb = e.weight === 'Load-bearing';
-    return `<a class="g6e tr-${e.trend}${lb ? ' lb' : ''}${cand ? ' cand' : ''}" data-t="${e.trend}" data-n="${e.n}" ${e.href ? `href="${e.href}"` : 'href="#axes" role="button"'}>${hexIco(e.trend, cand)}<span class="tx"><span>${cand ? '' : `<span class="n">${e.n}</span>`}<span class="tl">${esc(e.title)}${e.dag ? ' †' : ''}${e.ai ? ' <span class="aitag" title="Claims that AI takes the work over">AI takes over</span>' : ''}</span></span>${cand ? '' : sqs(e.status)}</span><span class="vh"> (${AXT[e.trend][1]}${cand ? ', idea for a new entry' : ', tests: ' + stLabel(e.status)})</span></a>`; };
+    return `<a class="g6e tr-${e.trend}${lb ? ' lb' : ''}${cand ? ' cand' : ''}" data-t="${e.trend}" data-n="${e.n}" ${e.href ? `href="${e.href}"` : 'href="#axes" role="button"'}>${hexIco(e.trend, cand, cand ? '?' : '')}<span class="tx"><span>${cand ? '' : `<span class="n">${e.n}</span>`}<span class="tl">${esc(e.title)}${e.dag ? ' †' : ''}${e.ai ? ' <span class="aitag" title="Claims that AI takes the work over">AI takes over</span>' : ''}</span></span>${cand ? '' : sqs(e.status)}</span><span class="vh"> (${AXT[e.trend][1]}${cand ? ', idea for a new entry' : ', tests: ' + stLabel(e.status)})</span></a>`; };
   const head = `<div class="g6c g6corner"><span>Question</span><span class="g6scope">Level →</span></div>` + G6L.map(([, n, g], k) => `<div class="g6c g6h"><span class="g6dot" style="--k:${k}" aria-hidden="true"></span><b>${n}</b><small>${g}</small></div>`).join('');
   const rows = G6Q.map(([id, q, sub, ring]) => { const xs = needs.filter(e => e.q6 === id);
     return `<div class="g6c g6q"><span class="g6ring">${ring}</span><b>${q}</b><small>${sub}</small>${bar(xs)}<em>${xs.length} entries</em></div>` +
@@ -1183,7 +1183,7 @@ function cardGrid(all, needs, compact) {
   const foot = `<div class="g6c g6q g6tot"><b style="font-size:16px">All levels</b></div>` + G6L.map(([lv]) => { const xs = needs.filter(e => e.level6 === lv); return `<div class="g6c g6tot">${bar(xs)}<em>${xs.length} entries</em></div>`; }).join('');
   return `<div class="g6${compact ? ' compact' : ''}">${head}${rows}${foot}</div>`;
 }
-const EMPTYNOTE = '<p class="g6empty"><b>Four cells are empty.</b> <i>Why? × The market</i> is empty by design: a market has no purpose of its own. Its direction is the sum of what buyers want and what firms choose, and both already sit in the same row, under the person and the organization. <i>Done? × The economy</i> is empty because the evidence does not support an entry: the published work, read in December 2026, shows the output to be checked outgrowing the checkers only in scientific publishing, and there the number of reviews kept pace while their depth fell. <i>Done? × The person</i> is empty because what a single checker can manage, and how alert and trusting a person stays, sits under How?; the competition for the few people who check is one of the hypotheses below the grid. <i>Who? × The economy</i> is empty because, at that level, the one who answers is the state, whose entries sit under society; losses that fall on the public are counted under Worth it?.</p>';
+const EMPTYNOTE = '<p class="g6empty"><b>Every cell holds at least one entry.</b> Dashed cards marked ? are <i>open questions</i>: claims no published work yet supports. Each names the study that would settle it and the data it would need; point at one to read it. They are targets for research, not evidence, and become entries once published work supports them. Know a study? Send it.</p>';
 async function axesView() {
   if (!AX) { const r = await fetch('axes-draft.json', {cache: 'no-cache'}); AX = await r.json(); }
   if (VIEW !== 'axes') return;
@@ -1198,13 +1198,13 @@ async function axesView() {
     <p class="intro">Any work has to say why it is done, know what is true, get done, be confirmed as done, be done and answered for by someone, and be worth it. Each entry of the atlas is one claim about how AI changes that, placed by its <b>question</b> and by the <b>level</b> where it binds, from the task itself to society. Its badge says whether the need for people grows, stays or falls, entries marked <b>AI takes over</b> record where it already falls, and the squares beneath show where its tests stand.</p>
     <div class="g6sum"><div>${big}<div class="g6leg">${tc(needs).map(([t, k]) => `<span>${hexIco(t)}<b>${k}</b> ${{grows: 'need people more as AI does more', fixed: 'keep the need fixed', falls: 'need people less'}[t]}</span>`).join('')}</div></div><p>Of the ${needs.length} entries on the grid, ${needs.filter(e => e.trend === 'falls').length} say the need for people falls, ${needs.filter(e => e.ai).length} of them because AI already takes the work over. ${needs.filter(e => e.trend === 'grows').length} say it grows as AI does more.</p></div>
     <div class="ax-key" role="group" aria-label="Pick out one trend">${Object.entries(AXT).map(([t, [ar, n, g]]) => `<button type="button" data-t="${t}" aria-pressed="false" title="${esc(g)}">${hexIco(t)}${n}</button>`).join('')}
-      <button type="button" data-t="cand" aria-pressed="false">${hexIco('fixed', true, '+')}Ideas for new entries · ${cands.length}</button>
+      <button type="button" data-t="cand" aria-pressed="false">${hexIco('fixed', true, '?')}Open questions · ${cands.length}</button>
       <span class="sp"></span><button type="button" id="axtb" aria-pressed="false">Show as a table</button></div>
     <div class="ax-key">${statusKey(needs)}<span class="g6lb"><b style="color:var(--ink)">Bold</b>: load-bearing</span></div>
     <div class="g6wrap" id="axg" style="margin-top:6px">${cardGrid(all, needs, false)}</div>
     <div id="axlist" hidden></div>
     ${EMPTYNOTE}
-    <p class="g6note">Dashed entries are ideas for new entries: candidates to research, not part of the atlas. Point at any entry to read it.</p>
+    <p class="g6note">Dashed cards are open questions: claims the atlas would hold if published work supported them, with the study that would settle each. They are not evidence. Know a study that settles one? <a href="#help">Send it</a>. Point at any card to read it.</p>
     <h2 class="g6h2">Outside the grid</h2>
     <div class="ax-out">${out('hypothesis', 'The frame', 'The atlas’s hypotheses about how the limits combine. They sit above the grid, not in it.')}${out('bet', 'Capability bets', 'Where the case rests on what models cannot yet do.')}</div>
   </section></div>`;

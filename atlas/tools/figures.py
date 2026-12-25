@@ -269,7 +269,8 @@ def chap_fig(c):
             x = labw + k * .62
             out += squares([(st, cap)], x, y, .2, 0, sort=False)
             out.append(f'\\node[anchor=base west, inner sep=0pt, font=\\sffamily\\scriptsize, text=soft] at ({f(x + .27)},{f(y + .03)}) {{{"abcdefgh"[k]}}};')
-        y -= .46
+        lines = 1 + max(0, len(a['title']) - 4) // 52   # titles wrap after about 52 to 56 characters in this width
+        y -= .46 + (lines - 1) * .34
     out.append('\\end{tikzpicture}')
     return '\n'.join(out)
 

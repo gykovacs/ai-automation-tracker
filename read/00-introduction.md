@@ -14,7 +14,7 @@ If the complexity of tasks is bounded, artificial general intelligence automates
 The evidence seems to agree.
 Frontier models win or tie against industry experts on a large share of professional deliverables ([Patwardhan et al., 2025](https://arxiv.org/abs/2510.04374)).
 The length of software tasks agents complete half the time doubled about every seven months from 2019, and in 2026 about every 3.6 months, to about 40 hours ([Kwa et al., 2025](https://arxiv.org/abs/2503.14499); [Kinniment et al., 2026](https://metr.org/blog/2026-11-20-q4-2026-capability-update/)).
-On real paid freelance projects, the share that agents completed in full rose from 2.5% to 41.25% for the best model on the December 2026 leaderboard ([Mazeika et al., 2025](https://arxiv.org/abs/2510.26787); [Scale AI, 2026](https://labs.scale.com/leaderboard/rli)).
+On real paid freelance projects, the share that agents completed in full rose from 2.5% to 52.92% for the best model on the leaderboard in December 2026 ([Mazeika et al., 2025](https://arxiv.org/abs/2510.26787); [Scale AI, 2026](https://labs.scale.com/leaderboard/rli)).
 A machine-checked proof of the Riemann hypothesis was found with Claude ([Alpöge, 2026](https://alpo.ge/remark.pdf)).
 This atlas does not rest on a ceiling for capability, and its main reasons do not depend on one.
 

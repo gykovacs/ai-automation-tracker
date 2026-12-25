@@ -14,8 +14,6 @@ The limits in this atlas say where people stay needed. They do not say that peop
 
 {{entry employers-advertise-more-pay-for-ai-skills-but-not-for-using-ai-tools}}
 
-{{entry local-job-losses-small-effects-on-the-whole-economy-so-far}}
-
 ## Where the chapter stands
 
 Being needed and being well paid are different claims, and the atlas supports only the first directly. The pay of the roles that remain is unmeasured. Theory gives reasons on both sides: wages capped at compute cost where compute can replicate the work, rising value for a bottleneck that cannot be copied, and a falling labour share that need not mean falling wages. The evidence on the size of the human pool is the most worrying in this atlas: displacement has outrun new work for three decades, and entry jobs in exposed occupations are shrinking.

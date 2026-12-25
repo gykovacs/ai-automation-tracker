@@ -17,8 +17,10 @@ Cheap AI output weakens all three, so the check falls back on something outside 
 - [AI does not reliably know when it is wrong†](#ai-does-not-reliably-know-when-it-is-wrong)
 - [Reliability falls with length and repetition†](#reliability-falls-with-length-and-repetition)
 - [Cheap output stops signalling quality](#cheap-output-stops-signalling-quality)
+- [People rarely check what AI tells them](#people-rarely-check-what-ai-tells-them)
 - [When faking is cheap, presence becomes proof](#when-faking-is-cheap-presence-becomes-proof)
 - [Capability claims come from those who need them believed](#capability-claims-come-from-those-who-need-them-believed)
+- [Across the economy, judging work keeps gaining on producing work](#across-the-economy-judging-work-keeps-gaining-on-producing-work)
 
 ## Every check must end in something outside the AI
 
@@ -373,6 +375,51 @@ Liability, reputation and close reading remain the substitutes, and all take peo
 
 </details>
 
+## People rarely check what AI tells them
+
+*Source of the limit: structural.*
+
+More and more people get their answers from AI, and most of them take the answer as given.
+When Google shows an AI summary, users click through to any result about half as often as when it does not, and almost never to the summary’s own sources ([Chapekis, Pew Research Center](https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/)).
+In experiments, people who read an AI answer decided as fast as they could and accepted it when it was wrong, and ended up less accurate than people with no help ([Si et al., 2024](https://arxiv.org/abs/2310.12558)) or with ordinary web search ([Spatharioti et al., 2023](https://arxiv.org/abs/2307.03744)).
+Since AI answers are still sometimes wrong, the checking that individuals no longer do falls to someone else: the AI’s makers, the publishers of the sources, or tools that flag doubtful answers.
+So as individuals check less, the need for someone to check grows.
+Signs of doubt in the answer itself, such as flagging uncertain figures, bring some of the checking back.
+
+**Example.** In March 2025 Pew Research Center tracked the browsing of 900 US adults across 68,879 Google searches, 12,593 of which showed an AI summary.
+On pages with a summary, users clicked a traditional result on 8% of visits, against 15% on pages without one; they clicked a link inside the summary on 1% of visits; and they ended their browsing session after 26% of summary pages, against 16% of the others (sections “How we did this” and findings) ([Chapekis, Pew Research Center](https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/)).
+
+What that means when the AI is wrong shows in a randomised experiment on buying a car.
+Participants compared SUVs by cargo space against length, using either ordinary web search or an AI search tool, which on the last comparison gave the cargo space with the seats up instead of down.
+On that task 93% of those using ordinary search chose correctly, against 47% of those using the AI.
+Of the 30 AI users who asked a single question, 23 got the wrong answer and accepted it; no participant asked again after seeing an implausibly small figure, and the AI users rated the results as reliable as the others did (pp. 9–10) ([Spatharioti et al., 2023](https://arxiv.org/abs/2307.03744)).
+
+**Tests: what would show the way open for AI**
+
+- **11.7a** · not met · checked 2026-12 — When an AI answer is wrong, people who read it are at least as accurate as people given no AI help. *Evidence:* Checking claims with a wrong ChatGPT explanation, people were right 35% of the time, against 49% with no help and 54% with retrieved passages, and they spent as long on wrong explanations as on right ones (Si et al., pp. 5–6); on the car task, 47% of AI users chose correctly against 93% with ordinary search (Spatharioti et al., p. 9).
+- **11.7b** · not met · checked 2026-12 — In field data, people follow the sources of AI answers at least as often as they follow results when no AI answer is shown. *Evidence:* Clicks on any result fell from 15% to 8% of visits when a summary was shown, and clicks on the summary’s sources were 1% ([Chapekis, Pew Research Center](https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/)). In surveys in six countries, 33% of those who saw AI search answers said they always or often clicked the links, and 28% rarely or never (pp. 32–33) ([Simon et al., 2025](https://doi.org/10.60625/risj-5bjv-yt69)). Those who trust the answers click more (46%) than those who distrust them (20%), so clicks may be for more detail rather than checking (p. 35).
+- **11.7c** · partly met · checked 2026-12 — A way of presenting AI answers keeps people’s accuracy at or above their accuracy without AI both when the AI is wrong and when it is right. *Evidence:* Showing arguments for and against a claim kept accuracy above no help in both cases (56% against 49% when the plain explanation was wrong, 73% against 61% when it was right) but not above reading the passages, and cost accuracy when the AI was right (73% against 87%) (Si et al., pp. 5–7). Flagging low-confidence figures raised accuracy on the error task from 26% to 53–58%, with no no-AI group in that experiment (Spatharioti et al., p. 12). Laboratory only, crowdworkers, short tasks.
+- **11.7d** · untested · checked 2026-12 — In everyday use, answers people accept without checking are wrong no more often than the sources they would otherwise have read.
+
+**Research so far.** The shift is fast.
+In six countries surveyed in June and July 2025, about 2,000 people each, 54% had seen an AI answer to a search in the past week, more than had used any AI tool themselves (34%), and 50% of those who had seen one said they trusted these answers, against about 20% who distrusted them (pp. 6, 12, 31, 33–34) ([Simon et al., 2025](https://doi.org/10.60625/risj-5bjv-yt69)).
+Respondents’ reasons were speed, convenience and the belief that the AI “knows” more because it draws on so much; many said they check answers on health or politics against other sources (p. 36), but this is what people say, not what they were seen to do.
+In the laboratory, people read an AI explanation in about 1.0 minute per claim against 2.5 minutes for the source passages, and in their own words trusted it because it “looks convincing” or because they knew nothing of the topic (pp. 5–6) ([Si et al., 2024](https://arxiv.org/abs/2310.12558)).
+Showing both the explanation and the sources did not help: people were no more accurate than with the sources alone (pp. 7–8).
+
+Against the claim: on routine tasks, where the AI was right, people with AI were as accurate as those with ordinary search and twice as fast (95.3% against 92.3%, 1.6 against 3.4 minutes), so not checking costs nothing when the answer is right (pp. 7, 9) ([Spatharioti et al., 2023](https://arxiv.org/abs/2307.03744)).
+Cues of doubt bring checking back: with low-confidence figures flagged, people asked follow-up questions and more than doubled their accuracy on the error task (p. 12).
+The open question is how often everyday AI answers are wrong where it matters, which none of these studies measures.
+
+<details><summary>References (4)</summary>
+
+- Chapekis (Pew Research Center). Google users are less likely to click on links when an AI summary appears in the results. https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/, 2025. URL https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/. https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/
+- Chenglei Si et al. Large Language Models Help Humans Verify Truthfulness – Except When They Are Convincingly Wrong. arXiv:2310.12558, 2024. URL https://arxiv.org/abs/2310.12558. https://arxiv.org/abs/2310.12558
+- Sofia Eleni Spatharioti et al. Comparing Traditional and LLM-based Search for Consumer Choice: A Randomized Experiment. arXiv:2307.03744, 2023. URL https://arxiv.org/abs/2307.03744. https://arxiv.org/abs/2307.03744
+- Felix M. Simon, Rasmus Kleis Nielsen, and Richard Fletcher. Generative AI and news report 2025. Oxford University Research Archive (ORA) (University of Oxford), 2025. doi:10.60625/risj-5bjv-yt69. https://doi.org/10.60625/risj-5bjv-yt69
+
+</details>
+
 ## When faking is cheap, presence becomes proof
 
 *Source of the limit: structural.*
@@ -390,9 +437,9 @@ The firm’s first lesson was better vetting, “making sure that they are physi
 
 **Tests: what would show the way open for AI**
 
-- **11.7a** · not met · checked 2026-12 — Content provenance survives the main distribution platforms and is checked by default, so that a signed video call or recording can be trusted without a call-back. *Evidence:* A 2026 review by Microsoft, a founder of the main standard, finds that provenance records can be stripped and that high-confidence validation needs secure capture hardware, so signed media cannot yet be trusted by default ([Young et al., 2026](https://arxiv.org/abs/2602.18681)).
-- **11.7b** · untested · checked 2026-12 — Privacy-preserving personhood or identity credentials are issued at scale with a single offline step and then verified automatically, and fraud losses from impersonation fall.
-- **11.7c** · untested · checked 2026-12 — Firms and banks drop call-back and in-person requirements for high-value instructions without a rise in losses.
+- **11.8a** · not met · checked 2026-12 — Content provenance survives the main distribution platforms and is checked by default, so that a signed video call or recording can be trusted without a call-back. *Evidence:* A 2026 review by Microsoft, a founder of the main standard, finds that provenance records can be stripped and that high-confidence validation needs secure capture hardware, so signed media cannot yet be trusted by default ([Young et al., 2026](https://arxiv.org/abs/2602.18681)).
+- **11.8b** · untested · checked 2026-12 — Privacy-preserving personhood or identity credentials are issued at scale with a single offline step and then verified automatically, and fraud losses from impersonation fall.
+- **11.8c** · untested · checked 2026-12 — Firms and banks drop call-back and in-person requirements for high-value instructions without a rise in losses.
 
 **Research so far.** Proposals for personhood credentials, which let a person prove they are real without revealing who they are, rest on an offline step at issuance, such as appearing in person, because CAPTCHAs no longer stop capable AI ([Adler et al., 2024](https://arxiv.org/abs/2408.07892)).
 A 2026 review by Microsoft, a founder of the main provenance standard, finds that provenance records can be stripped, that authentic media can be made to look synthetic, and that high-confidence validation needs secure hardware in the capturing device ([Young et al., 2026](https://arxiv.org/abs/2602.18681)).
@@ -431,9 +478,9 @@ On Chatbot Arena, a public leaderboard, providers could test variants privately 
 
 **Tests: what would show the way open for AI**
 
-- **11.8a** · partly met · checked 2026-12 — For the headline results of a provider’s launch, an evaluator that takes no money from the provider reproduces the score, within its stated margin, on held-out tasks, with the model and settings that are sold. *Evidence:* Partly met: an independent evaluator reproduced sold models’ scores, but only on a public benchmark, not on held-out tasks. ARC Prize verified an o3 preview at 75.7% and 87.5% on ARC-AGI-1 ([Chollet, 2024](https://arcprize.org/blog/oai-o3-pub-breakthrough)), but the o3 sold scored 41% and 53% ([ARC Prize Foundation, 2025a](https://arcprize.org/blog/analyzing-o3-with-arc-agi)); Google’s unreleased model scored 35 of 42 olympiad points ([Google DeepMind, 2025](https://deepmind.google/blog/advanced-version-of-gemini-with-deep-think-officially-achieves-gold-medal-standard-at-the-international-mathematical-olympiad/)), the sold variation only bronze level ([Google, 2025](https://blog.google/products/gemini/gemini-2-5-deep-think/)), and Google commissioned its one outside test ([Burnham, 2025](https://epoch.ai/blog/deep-think-math)). ARC Prize, which takes xAI and Google donations, verifies sold models ([ARC Prize Foundation, 2025b](https://arcprize.org/blog/arc-prize-2025-results-analysis); [Kamradt, 2025](https://arcprize.org/blog/arc-prize-verified-program)); Epoch’s re-runs matched eight sold models’ self-reports, but on a public benchmark ([Lee and Edelman, 2025](https://epoch.ai/data-insights/self-reported-gpqa)).
-- **11.8b** · not met · checked 2026-12 — Providers report, with each published score, how many variants and settings were tried and whether the scored model is the one sold. *Evidence:* No provider reports how many variants were tried: Meta tested 27 private variants before Llama 4 ([Singh et al., 2025](https://arxiv.org/abs/2504.20879)), the o3 scored in December 2024 is not the o3 sold ([ARC Prize Foundation, 2025a](https://arcprize.org/blog/analyzing-o3-with-arc-agi)), and the sold Deep Think is “a variation” of the olympiad model ([Google, 2025](https://blog.google/products/gemini/gemini-2-5-deep-think/)). Anthropic disclosed that its 79.4%, against 72.5% by default, came from parallel attempts filtered by its own scoring model, but not the number of variants tried ([Anthropic, 2025](https://www.anthropic.com/news/claude-4)).
-- **11.8c** · untested · checked 2026-12 — A public record of the providers’ dated forecasts of capability and adoption shows at least half of them met by their date.
+- **11.9a** · partly met · checked 2026-12 — For the headline results of a provider’s launch, an evaluator that takes no money from the provider reproduces the score, within its stated margin, on held-out tasks, with the model and settings that are sold. *Evidence:* Partly met: an independent evaluator reproduced sold models’ scores, but only on a public benchmark, not on held-out tasks. ARC Prize verified an o3 preview at 75.7% and 87.5% on ARC-AGI-1 ([Chollet, 2024](https://arcprize.org/blog/oai-o3-pub-breakthrough)), but the o3 sold scored 41% and 53% ([ARC Prize Foundation, 2025a](https://arcprize.org/blog/analyzing-o3-with-arc-agi)); Google’s unreleased model scored 35 of 42 olympiad points ([Google DeepMind, 2025](https://deepmind.google/blog/advanced-version-of-gemini-with-deep-think-officially-achieves-gold-medal-standard-at-the-international-mathematical-olympiad/)), the sold variation only bronze level ([Google, 2025](https://blog.google/products/gemini/gemini-2-5-deep-think/)), and Google commissioned its one outside test ([Burnham, 2025](https://epoch.ai/blog/deep-think-math)). ARC Prize, which takes xAI and Google donations, verifies sold models ([ARC Prize Foundation, 2025b](https://arcprize.org/blog/arc-prize-2025-results-analysis); [Kamradt, 2025](https://arcprize.org/blog/arc-prize-verified-program)); Epoch’s re-runs matched eight sold models’ self-reports, but on a public benchmark ([Lee and Edelman, 2025](https://epoch.ai/data-insights/self-reported-gpqa)).
+- **11.9b** · not met · checked 2026-12 — Providers report, with each published score, how many variants and settings were tried and whether the scored model is the one sold. *Evidence:* No provider reports how many variants were tried: Meta tested 27 private variants before Llama 4 ([Singh et al., 2025](https://arxiv.org/abs/2504.20879)), the o3 scored in December 2024 is not the o3 sold ([ARC Prize Foundation, 2025a](https://arcprize.org/blog/analyzing-o3-with-arc-agi)), and the sold Deep Think is “a variation” of the olympiad model ([Google, 2025](https://blog.google/products/gemini/gemini-2-5-deep-think/)). Anthropic disclosed that its 79.4%, against 72.5% by default, came from parallel attempts filtered by its own scoring model, but not the number of variants tried ([Anthropic, 2025](https://www.anthropic.com/news/claude-4)).
+- **11.9c** · untested · checked 2026-12 — A public record of the providers’ dated forecasts of capability and adoption shows at least half of them met by their date.
 
 **Research so far.** The case for overstatement.
 The audit of the arena in the example also estimated that Google and OpenAI had received 19.2% and 20.4% of all the arena’s data; most of its authors work at Cohere, a competing provider ([Singh et al., 2025](https://arxiv.org/abs/2504.20879)).
@@ -503,11 +550,53 @@ The strongest counter is that independent checks have so far confirmed the direc
 
 </details>
 
+## Across the economy, judging work keeps gaining on producing work
+
+*Source of the limit: market.*
+
+Across the US economy, occupations whose tasks are mostly judging output (reviewing, auditing, diagnosing, approving) have grown faster than occupations whose tasks are mostly producing it, and generative AI has not reversed this so far ([Gan, 2026](https://arxiv.org/abs/2607.20807)).
+If AI makes a first draft cheap while someone must still certify, answer for and pass judgement on the result, the work that is left for people moves from producing to checking, and checking takes a larger share of jobs.
+The pattern is older than generative AI.
+It runs mainly between broad groups of occupations, such as health, education and management against office support, and so far it shows no sign of speeding up after 2022 ([Gan, 2026](https://arxiv.org/abs/2607.20807)).
+A paid workforce that checks AI output itself (raters, annotators, red-teamers, auditors) exists, but no published series counts it, so whether checking AI is becoming an industry of its own cannot yet be measured ([Wagner et al., 2026](https://data-workers.org/policy-iloconvention/)).
+This entry covers the split between judging and producing work across the economy, not checking inside one firm or one task.
+
+**Example.** Scoring all 19,265 task statements in the US O\*NET database as producing ("execution") or judging ("evaluation"), and linking them to national employment statistics for 323 white-collar occupation groups, Gan finds that employment grew more slowly in execution-heavy occupations in every window since 2012.
+The annualised slopes are –0.088 in 2012–2016, –0.136 in 2016–2019, –0.103 in 2019–2022 and –0.136 in 2022–2025, and equality across the four windows is not rejected (p = 0.21), so the gradient predates generative AI and shows no break after it (pp. 15–16).
+Over 2019–2025, O\*NET’s own ratings of evaluation activities predicted employment growth more strongly still: +0.104 per standard deviation (t = 4.9), against an execution coefficient of –0.376 (p. 15).
+The author reads this as "evaluation-heavy occupations grew over 2019–2025" (p. 15), and notes that rising demand for health, education, management and regulated professional services is another description of the same fact (p. 19).
+
+**Tests: what would show the way open for AI**
+
+- **11.10a** · not met · checked 2026-12 — Since 2022, employment in occupations whose work is mainly judging output falls relative to occupations whose work is mainly producing it. *Evidence:* The opposite holds. Execution-heavy white-collar occupations grew more slowly in 2022–2025 (annualised slope –0.136) as in every window since 2012, with no detected break (pp. 4, 16); the O\*NET evaluation-activity composite predicts higher 2019–2025 growth (p. 15). The design can reject only large changes in slope (minimum detectable difference about 0.089 a year, p. 16), and with family fixed effects the execution coefficient falls from about –0.70 to –0.14 and loses significance (p. 18) ([Gan, 2026](https://arxiv.org/abs/2607.20807)).
+- **11.10b** · untested · checked 2026-12 — The paid workforce employed to check AI output (raters, annotators, red-teamers, auditors) stops growing or shrinks as AI judges take over the checking.
+- **11.10c** · not met · checked 2026-12 — In sectors that adopted AI earlier, occupations whose work is mainly judging lose ground relative to the same occupations in other sectors. *Evidence:* Comparing the same occupation across industries, execution-heavy occupations, not evaluation-heavy ones, shrank faster in 2022–2025 in sectors with more 2017 AI use (b = –0.50, p = 0.011), but the 2016–2019 estimate is similar (–0.60, p = 0.235), the gradient turns positive once software adoption enters, and no gradient appears across industries within a sector (pp. 20–21). The author concludes the design "does not attribute any part of the execution gradient to AI adoption" (p. 21) ([Gan, 2026](https://arxiv.org/abs/2607.20807)).
+
+**Research so far.** The mechanism has a simple form.
+If some share of judging work stays human because certification, liability and ownership of judgement cannot be fully delegated, cheaper AI execution cuts human labour most where work is mostly execution (pp. 5–6); and if cheaper execution raises the number of outputs to check while checking capacity is fixed, the share that can be checked falls unless the check can be mechanised (p. 7) ([Gan, 2026](https://arxiv.org/abs/2607.20807)).
+Data work for AI covers producing, cleaning, labelling and annotating data, content moderation, and verifying outputs to optimise or retrain systems (pp. 8, 11), and the authors of a policy report on it argue that this work "is structurally necessary to artificial intelligence" (p. 12) ([Wagner et al., 2026](https://data-workers.org/policy-iloconvention/)).
+Neither source counts how many people check AI output or how that number has moved.
+
+The evidence against is strong in three places.
+First, the judging-producing gradient is not an AI effect: it is present from 2012, lies largely between occupational families, and adds little beyond O\*NET’s existing evaluation ratings (raising the R-squared by only 0.006 to 0.011, pp. 3, 15) ([Gan, 2026](https://arxiv.org/abs/2607.20807)).
+Second, exposure to language models does show a change: its employment gradient is significantly steeper in 2022–2025 than in the pandemic window (–0.089 against –0.035 a year, p = 0.009, p. 17), and post-2022 employment fell most, by 11.5%, in occupations both high in execution and high in observed AI use (p. 21), so AI may be cutting producing work before it adds judging work ([Gan, 2026](https://arxiv.org/abs/2607.20807)).
+Third, execution-heavy occupations had higher relative wage growth over 2019–2025 (+0.102, pp. 22–23), which does not fit a simple story of falling demand for producing work ([Gan, 2026](https://arxiv.org/abs/2607.20807)).
+The model also predicts that if judgement is learnt by doing execution, the supply of judges falls only after a cohort lag, and that prediction remains untested (pp. 1, 27) ([Gan, 2026](https://arxiv.org/abs/2607.20807)).
+
+<details><summary>References (2)</summary>
+
+- Li Gan. Execution and Evaluation: Task Content, Labor Demand, and the Evaluator Pipeline. arXiv:2607.20807, 2026. URL https://arxiv.org/abs/2607.20807. https://arxiv.org/abs/2607.20807
+- Salim Wagner et al. Data Work in the ILO Platform Labor Convention. DAIR Institute policy report, 2026. URL https://data-workers.org/policy-iloconvention/. https://data-workers.org/policy-iloconvention/
+
+</details>
+
 ## Where the chapter stands
 
 Where answers can be checked formally, AI is close to checking AI, and that part of the chapter is shrinking.
 Where they cannot, errors grow more correlated with capability, rare failures take years of evidence to rule out, models do not know reliably when they are wrong, and cheap output erodes the signals people used.
 Of those tests, one is met in part; the others are not met or not yet run.
+People who get answers from AI rarely check them: when the AI is wrong they end up less accurate than people with no help, and they follow its sources less often than they follow ordinary search results; showing doubt in the answer brings some checking back.
+Across the economy, occupations that judge work have kept gaining on those that produce it, a trend older than generative AI, and nobody counts the people paid to check AI output.
 Signals of identity erode too: cheap fakes are moving trust about identity to channels that are hard to fake, and how much human verification work this adds has not been measured.
 Frontier capability claims, where outside graders exist, have mostly held in direction, often for a costlier or unreleased version; for a firm, the claim that counts is the one it has tested on its own work.
 

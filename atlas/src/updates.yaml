@@ -9,6 +9,15 @@
 # To find status changes since a commit or tag: python3 tools/updates.py --since <ref>
 
 - date: 2026-12-25
+  kind: New entry
+  text: >-
+    Three new entries fill cells of the grid that were empty:
+    [[when-agents-shop-what-they-prefer-shapes-what-sells]],
+    [[people-rarely-check-what-ai-tells-them]] and
+    [[across-the-economy-judging-work-keeps-gaining-on-producing-work]].
+    [[local-job-losses-small-effects-on-the-whole-economy-so-far]] moves to Who? (Chapter 13). Where no
+    published work fills a cell, the grid now names the open question and the study that would settle it.
+- date: 2026-12-25
   kind: Structure
   text: >-
     The atlas is no longer only about the limits of full automation. It is now "An Atlas of How AI
@@ -32,7 +41,7 @@
 - date: 2026-12-25
   kind: Design
   text: >-
-    Indicators: nine published series of how fast AI changes work, from firms' use of AI to the
+    Indicators: six published series of how fast AI changes work, each running into 2026, from firms' use of AI to the
     length of task AI completes and job postings that mention AI, in Chapter 24 and on the home page.
     On the site, every test now shows its status history.
 - date: 2026-12-25

@@ -12,7 +12,7 @@ The clearest takeover so far is of whole, self-contained tasks and of the people
 
 ## How fast the change runs
 
-The series below are the publishers' own. Use of AI by firms has risen steadily but from a low base: in the US the share of firms using AI to produce goods or services rose from 3.7% in September 2023 to 10% in September 2025, and on the wider question asked since November 2025, of AI in any business function, from 17.3% to 24.7% in November 2026 [@census2026business]; in the EU the share of enterprises with ten or more staff using AI rose from 7.65% in 2021 to 19.95% in 2025, partly because the list of technologies grew [@eurostat2026artificial]. The length of task that frontier AI completes half the time grew from minutes to about 40 hours [@kinniment2026ai], and the share of paid remote projects that agents complete at professional quality from 2.5% to 15.8% within a year [@mazeika2025remote; @safety2026significant]. The price of reaching a fixed level of capability fell by a factor of about 300 in under two years [@cottier2025llm]. The share of US job postings that mention AI rose from 1.7% in 2019 to 8.1% in November 2026 [@indeed2026ai]. And on one provider's own service, the share of conversations in which the AI does the task rather than helps with it stayed near 45% [@handa2025which; @appel2025anthropic]; that series is Anthropic's, about its own product. Capability and price move fast; use by firms and by workers moves slowly.
+The series below are the publishers' own, and each runs into 2026. Use of AI by firms has risen steadily but from a low base. In the US the share of firms using AI in any business function rose from 17.3% in November 2025 to 24.7% in November 2026 [@census2026business], and the share of businesses on one payments platform with a monthly payment for an AI product or service from 24.5% in July 2023 to 57.8% in November 2026 [@ramp2026ai]; that sample leans to firms that already buy software, so its level runs far above the survey's, but both rise at about the same pace. In the EU the share of enterprises with ten or more staff using AI rose from 7.65% in 2021 to 19.95% in 2025, the latest annual round, partly because the list of technologies grew [@eurostat2026artificial]. The length of task that frontier AI completes half the time grew from minutes to about 40 hours by September 2026 [@kinniment2026ai], and the share of paid remote projects that agents complete at professional quality from 2.5% in October 2025 to 52.92% for the best model on the December 2026 leaderboard [@mazeika2025remote; @safety2026significant; @ai2026remote]. The share of US job postings that mention AI rose from 1.7% in 2019 to 8.1% in November 2026 [@indeed2026ai]. Capability moves fast; use by firms and by workers moves slowly.
 
 ```latex
 % indicators:start
@@ -22,14 +22,11 @@ The series below are the publishers' own. Use of AI by firms has risen steadily 
 \toprule
 Indicator & First & Latest & Publisher \\
 \midrule
-US firms using AI in production & 3.7\%, Sep 2023 & 10\%, Sep 2025 & US Census \\
 US firms using AI in any function & 17.3\%, Nov 2025 & 24.7\%, Nov 2026 & US Census \\
+US businesses paying for AI & 24.5\%, Jul 2023 & 57.8\%, Nov 2026 & Ramp \\
 EU firms using AI (10+ staff) & 7.65\%, 2021 & 19.95\%, 2025 & Eurostat \\
-AI task length, METR TH1.1 & 0.05 min, Feb 2019 & 1,045 min, Apr 2026 & METR \\
 AI task length, METR TH1.1 + TH2 & 7.11 min, May 2024 & 2,416 min, Sep 2026 & METR \\
-Paid remote projects AI completes & 2.5\%, Oct 2025 & 15.8\%, Jul 2026 & CAIS, Scale AI \\
-Price at GPT-4 level, \$/M tokens & \$37.5, Mar 2023 & \$0.12, Dec 2024 & Epoch AI \\
-Claude.ai chats that automate & 43\%, Jan 2025 & 45\%, Nov 2025 & Anthropic \\
+Paid remote projects AI completes & 2.5\%, Oct 2025 & 52.92\%, Dec 2026 & CAIS, Scale AI \\
 US job postings mentioning AI & 1.72\%, Jan 2019 & 8.08\%, Nov 2026 & Indeed \\
 \bottomrule
 \end{tabular}

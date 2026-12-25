@@ -63786,5 +63786,160 @@
   "file": "Hoffmann-etal_2025_Generative_AI_Nature_Work_MIT_IDE.pdf",
   "source_url": "https://ide.mit.edu/wp-content/uploads/2025/08/GenAI-and-the-nature-of-work-Version-2.pdf",
   "bibkey": "hoffmann2025generative"
+ },
+ {
+  "id": "url:https://ramp.com/data/ai-index",
+  "title": "Ramp AI Index: share of US businesses paying for AI products and services",
+  "authors": [
+   "Ramp Economics Lab"
+  ],
+  "year": "2026",
+  "venue": "Ramp",
+  "priority": "important",
+  "kind": "data",
+  "oa_pdf": null,
+  "note": "Monthly share of US businesses on Ramp (85,000+) with an observed card, invoice or ACH payment for an AI product or service; from July 2023. Lead economist Ara Kharazian. A sample of Ramp customers, not of all firms.",
+  "themes": [
+   "econ-strategic"
+  ],
+  "added": "2026-12-25",
+  "status": "no-oa-url",
+  "pdf_urls": [],
+  "match": true,
+  "bibkey": "ramp2026ai"
+ },
+ {
+  "id": "arxiv:2311.09735",
+  "title": "GEO: Generative Engine Optimization",
+  "authors": [
+   "Pranjal Aggarwal",
+   "Vishvak Murahari",
+   "Tanmay Rajpurohit",
+   "Ashwin Kalyan",
+   "Karthik Narasimhan",
+   "Ameet Deshpande"
+  ],
+  "year": "2024",
+  "venue": "arXiv",
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Rewriting web pages raises their visibility in AI-written answers by up to 40%; helps low-ranked pages most.",
+  "themes": [
+   "econ-agents"
+  ],
+  "added": "2026-12-25",
+  "status": "ok-user-supplied",
+  "pdf_urls": [
+   "https://arxiv.org/pdf/2311.09735"
+  ],
+  "match": true,
+  "bibkey": "aggarwal2024geo",
+  "file": "Aggarwal-etal_2024_GEO_Generative_Engine_Optimization.pdf"
+ },
+ {
+  "id": "arxiv:2307.03744",
+  "title": "Comparing Traditional and LLM-based Search for Consumer Choice: A Randomized Experiment",
+  "authors": [
+   "Sofia Eleni Spatharioti",
+   "David M. Rothschild",
+   "Daniel G. Goldstein",
+   "Jake M. Hofman"
+  ],
+  "year": "2023",
+  "venue": "arXiv",
+  "priority": "important",
+  "kind": "empirical",
+  "note": "Car task where the AI erred: 47% correct with AI search vs 93% with ordinary search; flagging low-confidence figures raised accuracy from 26% to 53-58%.",
+  "themes": [
+   "verification"
+  ],
+  "added": "2026-12-25",
+  "status": "ok-user-supplied",
+  "pdf_urls": [
+   "https://arxiv.org/pdf/2307.03744"
+  ],
+  "match": true,
+  "bibkey": "spatharioti2023comparing",
+  "file": "Spatharioti-etal_2023_Comparing_Traditional_LLM_Search.pdf"
+ },
+ {
+  "id": "arxiv:2310.12558",
+  "title": "Large Language Models Help Humans Verify Truthfulness -- Except When They Are Convincingly Wrong",
+  "authors": [
+   "Chenglei Si",
+   "Navita Goyal",
+   "Sherry Tongshuang Wu",
+   "Chen Zhao",
+   "Shi Feng",
+   "Hal Daumé",
+   "Jordan Boyd-Graber"
+  ],
+  "year": "2024",
+  "venue": "arXiv",
+  "priority": "important",
+  "kind": "empirical",
+  "note": "With a wrong ChatGPT explanation people were right 35% of the time vs 49% with no help and 54% with retrieved passages.",
+  "themes": [
+   "verification"
+  ],
+  "added": "2026-12-25",
+  "status": "ok-user-supplied",
+  "pdf_urls": [
+   "https://arxiv.org/pdf/2310.12558"
+  ],
+  "match": true,
+  "bibkey": "si2024large",
+  "file": "Si-etal_2024_LLMs_Help_Humans_Verify_Truthfulness.pdf"
+ },
+ {
+  "id": "doi:10.60625/risj-5bjv-yt69",
+  "title": "Generative AI and news report 2025",
+  "authors": [
+   "Felix M. Simon",
+   "Nielsen, Rasmus Kleis",
+   "Richard Fletcher"
+  ],
+  "year": "2025",
+  "venue": "Oxford University Research Archive (ORA) (University of Oxford)",
+  "priority": "important",
+  "kind": "survey",
+  "note": "Six-country survey, June-July 2025: 54% saw an AI search answer in the past week; 33% always or often click its links.",
+  "themes": [
+   "verification"
+  ],
+  "added": "2026-12-25",
+  "status": "ok-user-supplied",
+  "pdf_urls": [
+   "https://ora.ox.ac.uk/objects/uuid:6ac16418-fe70-4fc5-99a1-b3296c82deab/files/r37720f749"
+  ],
+  "oa": true,
+  "match": true,
+  "bibkey": "simon2025generative",
+  "file": "Simon-etal_2025_Generative_AI_and_News_Report.pdf"
+ },
+ {
+  "id": "url:https://data-workers.org/policy-iloconvention/",
+  "title": "Data Work in the ILO Platform Labor Convention",
+  "authors": [
+   "Salim Wagner",
+   "Miceli",
+   "Kinyua",
+   "Dinika",
+   "Hanna"
+  ],
+  "year": "2026",
+  "venue": "DAIR Institute policy report",
+  "priority": "important",
+  "kind": "policy",
+  "note": "Policy report, not peer reviewed. Defines data work including output verification; no count or time series of the workforce.",
+  "themes": [
+   "econ-labor"
+  ],
+  "added": "2026-12-25",
+  "status": "ok-user-supplied",
+  "pdf_urls": [],
+  "match": true,
+  "bibkey": "salimwagner2026data",
+  "file": "SalimWagner-etal_2026_Data_Work_ILO_Platform_Convention.pdf"
  }
 ]

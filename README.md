@@ -20,19 +20,19 @@
 > This atlas maps how AI changes work, one claim at a time: **where AI takes the work over, where people stay,
 > and where AI makes people more needed**, and for every claim it says **what would prove it wrong**.
 
-It is an **atlas and a tracker**. Each of its **111 entries** makes one claim about how AI changes work, gives real
+It is an **atlas and a tracker**. Each of its **114 entries** makes one claim about how AI changes work, gives real
 cases, sets out the **tests** that would show the way open for AI, and reports the **research so far**, including
-the strongest evidence against it. Each of the **276 tests** carries its status as research stands, and the atlas is
+the strongest evidence against it. Each of the **287 tests** carries its status as research stands, and the atlas is
 meant to change as the evidence does.
 
 <!-- updates:start (written by atlas/tools/updates.py from atlas/src/updates.yaml) -->
 ### Latest updates
 
+- **25 December 2026** · New entry. Three new entries fill cells of the grid that were empty: *When AI agents shop for people, what the agents prefer shapes what gets sold* (Chapter 1), *People rarely check what AI tells them* (Chapter 11) and *Across the economy, judging work keeps gaining on producing work* (Chapter 11). *Local job losses, small effects on the whole economy so far* (Chapter 13) moves to Who? (Chapter 13). Where no published work fills a cell, the grid now names the open question and the study that would settle it.
 - **25 December 2026** · Structure. The atlas is no longer only about the limits of full automation. It is now "An Atlas of How AI Changes Work": each entry makes a claim about how AI changes work, and a met test always means the way is open for AI, counting against an entry that says people stay and for one marked "AI takes over". Who? now also asks who does the work. "What being needed is worth" moves into Part VI, the redesign entry into a new chapter on how work is reorganised, and Part VIII becomes "What the grid shows". Chapter numbers and test ids have changed.
-- **25 December 2026** · New entry. Eight new entries, in three new chapters and in "What being needed is worth": *AI takes over tasks within jobs, rarely whole jobs* (Chapter 6), *Where AI does the whole task, fewer people are hired to do it* (Chapter 13), *Firms swap bought-in labour for AI before their own staff* (Chapter 13), *Coordination work shrinks where AI lets people work alone* (Chapter 10), *Adoption is uneven: large firms and a few functions first* (Chapter 10), *Leaning on AI raises output but drains confidence and motivation* (Chapter 10), *Employers advertise more pay for AI skills, but not for using AI tools* (Chapter 22) and *Local job losses, small effects on the whole economy so far* (Chapter 22).
-- **25 December 2026** · Design. Indicators: nine published series of how fast AI changes work, from firms’ use of AI to the length of task AI completes and job postings that mention AI, in Chapter 24 and on the home page. On the site, every test now shows its status history.
+- **25 December 2026** · New entry. Eight new entries, in three new chapters and in "What being needed is worth": *AI takes over tasks within jobs, rarely whole jobs* (Chapter 6), *Where AI does the whole task, fewer people are hired to do it* (Chapter 13), *Firms swap bought-in labour for AI before their own staff* (Chapter 13), *Coordination work shrinks where AI lets people work alone* (Chapter 10), *Adoption is uneven: large firms and a few functions first* (Chapter 10), *Leaning on AI raises output but drains confidence and motivation* (Chapter 10), *Employers advertise more pay for AI skills, but not for using AI tools* (Chapter 22) and *Local job losses, small effects on the whole economy so far* (Chapter 13).
 
-All 19 updates are listed [on the site](https://gykovacs.github.io/ai-automation-tracker/) and at the front of the [PDF](site/pdf/someone-has-to-check.pdf).
+All 20 updates are listed [on the site](https://gykovacs.github.io/ai-automation-tracker/) and at the front of the [PDF](site/pdf/someone-has-to-check.pdf).
 <!-- updates:end -->
 
 ## Contents
@@ -46,7 +46,7 @@ Every citation links to the work itself.
 **[How to read the atlas](read/00-how-to-read-the-atlas.md)**
 
 <details>
-<summary><b>Part I. Why?</b> · 1 chapter, 8 entries</summary>
+<summary><b>Part I. Why?</b> · 1 chapter, 9 entries</summary>
 
 - [1. Purpose comes from people](read/01-purpose-comes-from-people.md)
   - [Which problem to solve is a person’s choice](read/01-purpose-comes-from-people.md#which-problem-to-solve-is-a-persons-choice)
@@ -57,6 +57,7 @@ Every citation links to the work itself.
   - [Moral limits come from people, not from the model](read/01-purpose-comes-from-people.md#moral-limits-come-from-people-not-from-the-model)
   - [Some cases no one has decided yet, and someone must](read/01-purpose-comes-from-people.md#some-cases-no-one-has-decided-yet-and-someone-must)
   - [What people want changes, and only they can say so](read/01-purpose-comes-from-people.md#what-people-want-changes-and-only-they-can-say-so)
+  - [When AI agents shop for people, what the agents prefer shapes what gets sold](read/01-purpose-comes-from-people.md#when-ai-agents-shop-for-people-what-the-agents-prefer-shapes-what-gets-sold)
 
 </details>
 
@@ -120,7 +121,7 @@ Every citation links to the work itself.
 </details>
 
 <details>
-<summary><b>Part IV. Done?</b> · 2 chapters, 14 entries</summary>
+<summary><b>Part IV. Done?</b> · 2 chapters, 16 entries</summary>
 
 - [11. Trust must be earned outside the AI](read/11-trust-must-be-earned-outside-the.md)
   - [Every check must end in something outside the AI](read/11-trust-must-be-earned-outside-the.md#every-check-must-end-in-something-outside-the-ai)
@@ -129,8 +130,10 @@ Every citation links to the work itself.
   - [AI does not reliably know when it is wrong†](read/11-trust-must-be-earned-outside-the.md#ai-does-not-reliably-know-when-it-is-wrong)
   - [Reliability falls with length and repetition†](read/11-trust-must-be-earned-outside-the.md#reliability-falls-with-length-and-repetition)
   - [Cheap output stops signalling quality](read/11-trust-must-be-earned-outside-the.md#cheap-output-stops-signalling-quality)
+  - [People rarely check what AI tells them](read/11-trust-must-be-earned-outside-the.md#people-rarely-check-what-ai-tells-them)
   - [When faking is cheap, presence becomes proof](read/11-trust-must-be-earned-outside-the.md#when-faking-is-cheap-presence-becomes-proof)
   - [Capability claims come from those who need them believed](read/11-trust-must-be-earned-outside-the.md#capability-claims-come-from-those-who-need-them-believed)
+  - [Across the economy, judging work keeps gaining on producing work](read/11-trust-must-be-earned-outside-the.md#across-the-economy-judging-work-keeps-gaining-on-producing-work)
 - [12. Systems must be kept working](read/12-systems-must-be-kept-working.md)
   - [Automating the written process stops the unwritten adjustments](read/12-systems-must-be-kept-working.md#automating-the-written-process-stops-the-unwritten-adjustments)
   - [Each handover between layers loses information](read/12-systems-must-be-kept-working.md#each-handover-between-layers-loses-information)
@@ -142,11 +145,12 @@ Every citation links to the work itself.
 </details>
 
 <details>
-<summary><b>Part V. Who?</b> · 4 chapters, 17 entries</summary>
+<summary><b>Part V. Who?</b> · 4 chapters, 18 entries</summary>
 
 - [13. Who does the work](read/13-who-does-the-work.md)
   - [Where AI does the whole task, fewer people are hired to do it](read/13-who-does-the-work.md#where-ai-does-the-whole-task-fewer-people-are-hired-to-do-it)
   - [Firms swap bought-in labour for AI before their own staff](read/13-who-does-the-work.md#firms-swap-bought-in-labour-for-ai-before-their-own-staff)
+  - [Local job losses, small effects on the whole economy so far](read/13-who-does-the-work.md#local-job-losses-small-effects-on-the-whole-economy-so-far)
 - [14. Accountability stays with people](read/14-accountability-stays-with-people.md)
   - [Someone must answer for harm](read/14-accountability-stays-with-people.md#someone-must-answer-for-harm)
   - [Everything made needs someone who can explain why it is so](read/14-accountability-stays-with-people.md#everything-made-needs-someone-who-can-explain-why-it-is-so)
@@ -169,7 +173,7 @@ Every citation links to the work itself.
 </details>
 
 <details>
-<summary><b>Part VI. Worth it?</b> · 6 chapters, 22 entries</summary>
+<summary><b>Part VI. Worth it?</b> · 6 chapters, 21 entries</summary>
 
 - [17. AI is not free](read/17-ai-is-not-free.md)
   - [AI itself is costly†](read/17-ai-is-not-free.md#ai-itself-is-costly)
@@ -198,7 +202,6 @@ Every citation links to the work itself.
   - [A bottleneck that cannot be copied gains value as the rest gets cheaper](read/22-what-being-needed-is-worth.md#a-bottleneck-that-cannot-be-copied-gains-value-as-the-rest-gets-cheaper)
   - [Few people may be needed, and the gains may be unequal](read/22-what-being-needed-is-worth.md#few-people-may-be-needed-and-the-gains-may-be-unequal)
   - [Employers advertise more pay for AI skills, but not for using AI tools](read/22-what-being-needed-is-worth.md#employers-advertise-more-pay-for-ai-skills-but-not-for-using-ai-tools)
-  - [Local job losses, small effects on the whole economy so far](read/22-what-being-needed-is-worth.md#local-job-losses-small-effects-on-the-whole-economy-so-far)
 
 </details>
 
@@ -248,7 +251,7 @@ about the daily work turns; and worth it lies around it, with what AI costs and 
 | **VI** | **Worth it?** *Is it worth it, and for whom?* | the real cost of AI, finite demand, competition that pushes too far, variety across shared models, a fallback |
 
 Two further parts take the hypotheses together and read the grid as a whole: where AI takes over and what remains
-for people, nine published indicators of how fast the change runs, and whether capability or its funding will stall.
+for people, six published indicators of how fast the change runs, and whether capability or its funding will stall.
 
 Each entry also binds at a **level**, from the work itself to the person, the organization, the market, the economy
 and society, and has a **trend** for the need for people: it grows with AI activity, stays fixed, or falls, where AI takes the work over or will as capability improves.
@@ -264,7 +267,7 @@ and society, and has a **trend** for the need for people: it grows with AI activ
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/tests-dark.svg">
-  <img src="docs/tests-light.svg" alt="Every test as one square, a row per chapter, coloured by status: 13 met, 30 partly met, 99 not met, 134 untested" width="100%">
+  <img src="docs/tests-light.svg" alt="Every test as one square, a row per chapter, coloured by status: 14 met, 31 partly met, 104 not met, 138 untested" width="100%">
 </picture>
 
 **Met always means the limit gives way**, so every met test counts *against* the atlas. Most of the tests that would
@@ -298,7 +301,7 @@ budget in 17.5% of resamples.
 
 On the [website](https://gykovacs.github.io/ai-automation-tracker/#axes) every card opens its entry. Show the
 trend or the status of the tests, pick out one trend, or go straight to the
-[list of all 276 tests](https://gykovacs.github.io/ai-automation-tracker/#tests).
+[list of all 287 tests](https://gykovacs.github.io/ai-automation-tracker/#tests).
 
 ## Help improve it
 
@@ -323,7 +326,7 @@ The studies that would settle the most open tests are collected in the [research
 ## How it is built
 
 ```
-atlas/src/entries/    111 entries, one Markdown file each: statement, examples, tests with status and evidence, research so far
+atlas/src/entries/    114 entries, one Markdown file each: statement, examples, tests with status and evidence, research so far
 atlas/src/            chapters, parts, introduction and outline.yaml, which puts the entries in order
 atlas/tools/          build.py turns the sources into LaTeX and the PDF; site_data.py into the website's data
 read/                 the atlas as GitHub Markdown, one file per chapter, generated (start at Contents above)

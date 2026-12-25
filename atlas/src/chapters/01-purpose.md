@@ -22,9 +22,11 @@ Every piece of work serves someone's purpose. The purpose, the weights between c
 
 {{entry what-people-want-changes-and-only-they-can-say-so}}
 
+{{entry when-agents-shop-what-they-prefer-shapes-what-sells}}
+
 ## Where the chapter stands
 
-None of the tests is met, and most have not been run. Agents recover much of the missing detail when they can ask, but they rarely ask unprompted. Whether AI chooses problems that prove valuable is tested with the bets on untried options (Chapter [[ch:nodata]]). Nor do they detect from behaviour alone a preference that changes during a long interaction, and the cost of keeping specifications current as wants change has not been measured. Models meet requirements a prompt leaves unstated in fewer than half of cases, and no benchmark yet holds back a requester's own rule for when a task is finished. For the economy as a whole, no forecast has replaced a political choice of weights, and start-ups' investment does not follow what workers want automated. The measured gaps concern asking, eliciting and following preferences, which better models may close. The gaps that concern acceptance, standing and conflicting principals, which capability does not supply by itself, have not been measured.
+Of the tests on what people want, none is met, and most have not been run. The one met test is of a takeover: shopping agents now make simple choices on a buyer's behalf almost without error, in laboratory stores, though they do not buy as the people they stand in for would. Agents recover much of the missing detail when they can ask, but they rarely ask unprompted. Whether AI chooses problems that prove valuable is tested with the bets on untried options (Chapter [[ch:nodata]]). Nor do they detect from behaviour alone a preference that changes during a long interaction, and the cost of keeping specifications current as wants change has not been measured. Models meet requirements a prompt leaves unstated in fewer than half of cases, and no benchmark yet holds back a requester's own rule for when a task is finished. For the economy as a whole, no forecast has replaced a political choice of weights, and start-ups' investment does not follow what workers want automated. The measured gaps concern asking, eliciting and following preferences, which better models may close. The gaps that concern acceptance, standing and conflicting principals, which capability does not supply by itself, have not been measured.
 
 ## Where the ideas come from
 

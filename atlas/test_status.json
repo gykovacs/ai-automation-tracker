@@ -189,6 +189,52 @@
   "keys": []
  },
  {
+  "chapter": "Purpose comes from people",
+  "aspect": "When AI agents shop for people, what the agents prefer shapes what gets sold",
+  "index": 1,
+  "test_start": "On simple choices with one correct answer (within a budget, ",
+  "status": "met",
+  "reason": "",
+  "keys": [
+   "allouah2025is"
+  ],
+  "why_tex": "Claude Opus 4.5, GPT-5.1 and Gemini 3 Pro Preview almost never erred: on price tests at most 4.3\\% (Opus 4.5, 1\\% discount) and otherwise 1.8\\% or less, on rating tests at most 1.7\\%, and on instruction tests 0\\% except a 4.0\\% colour error for Opus 4.5 (Allouah et al., p. 13, Tables 7--9, pp. 43--44). Older models failed far more often (GPT-4o 71.7\\% on a +0.1 rating difference). Met in a mock store only."
+ },
+ {
+  "chapter": "Purpose comes from people",
+  "aspect": "When AI agents shop for people, what the agents prefer shapes what gets sold",
+  "index": 2,
+  "test_start": "Agents buying on people's behalf produce the same demand as ",
+  "status": "not met",
+  "reason": "",
+  "keys": [
+   "reusens2026agentic",
+   "allouah2025is"
+  ],
+  "why_tex": "Agents standing in for 2,058 respondents on 40 grocery products bought more at every price: the area under the demand curve was 1.48 for GPT-4o-mini and 1.44 for a mixed market of five models and settings, against 0.87 for the people (Reusens et al., pp. 8, 10, 15). In a mock store agents concentrated demand on a few ``modal'' products, more so in the newer models (Allouah et al., pp. 13--15)."
+ },
+ {
+  "chapter": "Purpose comes from people",
+  "aspect": "When AI agents shop for people, what the agents prefer shapes what gets sold",
+  "index": 3,
+  "test_start": "AI agents complete at least 10\\% of online retail transactio",
+  "status": "untested",
+  "reason": "No published count of the orders agents place was read in full; the figures in circulation come from consultancies' and payment firms' web pages without a stated method.",
+  "keys": []
+ },
+ {
+  "chapter": "Purpose comes from people",
+  "aspect": "When AI agents shop for people, what the agents prefer shapes what gets sold",
+  "index": 4,
+  "test_start": "Sellers in real marketplaces rewrite listings for AI agents,",
+  "status": "untested",
+  "reason": "Only laboratory evidence: a single AI-written title change raised a focal product's share significantly in 33% of category-model pairs, by up to 80.4 percentage points, and lowered it in a few (Allouah et al., pp. 5–6, 22–24); rewriting pages raised visibility in AI answers by up to 40%, and up to 37% on Perplexity (Aggarwal et al., pp. 1–2, 8–9). No study measures listing changes or agent sales in a live market.",
+  "keys": [
+   "allouah2025is",
+   "aggarwal2024geo"
+  ]
+ },
+ {
   "chapter": "The world keeps moving",
   "aspect": "Using AI changes the world it learned from",
   "index": 1,
@@ -1581,6 +1627,57 @@
  },
  {
   "chapter": "Trust must be earned outside the AI",
+  "aspect": "People rarely check what AI tells them",
+  "index": 1,
+  "test_start": "When an AI answer is wrong, people who read it are at least ",
+  "status": "not met",
+  "reason": "",
+  "keys": [
+   "si2024large",
+   "spatharioti2023comparing"
+  ],
+  "why_tex": "Checking claims with a wrong ChatGPT explanation, people were right 35\\% of the time, against 49\\% with no help and 54\\% with retrieved passages, and they spent as long on wrong explanations as on right ones (Si et al., pp. 5--6); on the car task, 47\\% of AI users chose correctly against 93\\% with ordinary search (Spatharioti et al., p. 9)."
+ },
+ {
+  "chapter": "Trust must be earned outside the AI",
+  "aspect": "People rarely check what AI tells them",
+  "index": 2,
+  "test_start": "In field data, people follow the sources of AI answers at le",
+  "status": "not met",
+  "reason": "",
+  "keys": [
+   "center2025google",
+   "simon2025generative"
+  ],
+  "why_tex": "Clicks on any result fell from 15\\% to 8\\% of visits when a summary was shown, and clicks on the summary's sources were 1\\% \\citep{center2025google}. In surveys in six countries, 33\\% of those who saw AI search answers said they always or often clicked the links, and 28\\% rarely or never (pp. 32--33) \\citep{simon2025generative}. Those who trust the answers click more (46\\%) than those who distrust them (20\\%), so clicks may be for more detail rather than checking (p. 35)."
+ },
+ {
+  "chapter": "Trust must be earned outside the AI",
+  "aspect": "People rarely check what AI tells them",
+  "index": 3,
+  "test_start": "A way of presenting AI answers keeps people's accuracy at or",
+  "status": "partly met",
+  "reason": "",
+  "keys": [
+   "si2024large",
+   "spatharioti2023comparing"
+  ],
+  "why_tex": "Showing arguments for and against a claim kept accuracy above no help in both cases (56\\% against 49\\% when the plain explanation was wrong, 73\\% against 61\\% when it was right) but not above reading the passages, and cost accuracy when the AI was right (73\\% against 87\\%) (Si et al., pp. 5--7). Flagging low-confidence figures raised accuracy on the error task from 26\\% to 53--58\\%, with no no-AI group in that experiment (Spatharioti et al., p. 12). Laboratory only, crowdworkers, short tasks."
+ },
+ {
+  "chapter": "Trust must be earned outside the AI",
+  "aspect": "People rarely check what AI tells them",
+  "index": 4,
+  "test_start": "In everyday use, answers people accept without checking are ",
+  "status": "untested",
+  "reason": "No study read here measures the error rate of the AI answers that people accepted in the field against the sources they skipped; the experiments plant errors by design.",
+  "keys": [
+   "center2025google",
+   "spatharioti2023comparing"
+  ]
+ },
+ {
+  "chapter": "Trust must be earned outside the AI",
   "aspect": "When faking is cheap, presence becomes proof",
   "index": 1,
   "test_start": "Content provenance survives the main distribution platforms ",
@@ -1657,6 +1754,41 @@
    "relations2025ceo",
    "daniotti2026who"
   ]
+ },
+ {
+  "chapter": "Trust must be earned outside the AI",
+  "aspect": "Across the economy, judging work keeps gaining on producing work",
+  "index": 1,
+  "test_start": "Since 2022, employment in occupations whose work is mainly j",
+  "status": "not met",
+  "reason": "",
+  "keys": [
+   "gan2026execution"
+  ],
+  "why_tex": "The opposite holds. Execution-heavy white-collar occupations grew more slowly in 2022--2025 (annualised slope --0.136) as in every window since 2012, with no detected break (pp. 4, 16); the O*NET evaluation-activity composite predicts higher 2019--2025 growth (p. 15). The design can reject only large changes in slope (minimum detectable difference about 0.089 a year, p. 16), and with family fixed effects the execution coefficient falls from about --0.70 to --0.14 and loses significance (p. 18) \\citep{gan2026execution}."
+ },
+ {
+  "chapter": "Trust must be earned outside the AI",
+  "aspect": "Across the economy, judging work keeps gaining on producing work",
+  "index": 2,
+  "test_start": "The paid workforce employed to check AI output (raters, anno",
+  "status": "untested",
+  "reason": "No official occupation code or published time series counts this workforce. Data work is outsourced through platforms and hidden by secrecy and non-disclosure agreements, which makes counting hard; the only published share is a rough one, that about 25% of traffic on online labour platforms is data work, read off World Bank task categories that also include work unrelated to AI (Salim Wagner et al., p. 12).",
+  "keys": [
+   "salimwagner2026data"
+  ]
+ },
+ {
+  "chapter": "Trust must be earned outside the AI",
+  "aspect": "Across the economy, judging work keeps gaining on producing work",
+  "index": 3,
+  "test_start": "In sectors that adopted AI earlier, occupations whose work i",
+  "status": "not met",
+  "reason": "",
+  "keys": [
+   "gan2026execution"
+  ],
+  "why_tex": "Comparing the same occupation across industries, execution-heavy occupations, not evaluation-heavy ones, shrank faster in 2022--2025 in sectors with more 2017 AI use (b = --0.50, p = 0.011), but the 2016--2019 estimate is similar (--0.60, p = 0.235), the gradient turns positive once software adoption enters, and no gradient appears across industries within a sector (pp. 20--21). The author concludes the design \"does not attribute any part of the execution gradient to AI adoption\" (p. 21) \\citep{gan2026execution}."
  },
  {
   "chapter": "Systems must be kept working",
@@ -1921,6 +2053,56 @@
    "kharazian2026new",
    "stevens2026payrolls"
   ]
+ },
+ {
+  "chapter": "Who does the work",
+  "aspect": "Local job losses, small effects on the whole economy so far",
+  "index": 1,
+  "test_start": "Regions where more firms adopt AI lose employment relative t",
+  "status": "met",
+  "reason": "",
+  "keys": [
+   "huang2024labor",
+   "huang2025labor"
+  ],
+  "why_tex": "Across 722 US commuting zones in 2010--2021, one standard deviation more AI exposure lowered the employment-to-population ratio by 0.976 points, instrumented with EU adoption and 1990 industry shares, with no effect on 1980--2010 trends (pp. 14--15); losses fell on manufacturing and low-skill services (p. 18), middle-skill and non-STEM work (p. 19), and the young and those over 46 (p. 21) \\citep{huang2024labor}. The period predates generative AI."
+ },
+ {
+  "chapter": "Who does the work",
+  "aspect": "Local job losses, small effects on the whole economy so far",
+  "index": 2,
+  "test_start": "Adding up across regions, more AI adoption lowers national e",
+  "status": "partly met",
+  "reason": "",
+  "keys": [
+   "huang2025labor"
+  ],
+  "why_tex": "In a calibrated multi-region model, one more adopting firm per thousand changes the national employment-to-population ratio by --0.20 to +0.15 points: negative when AI saves little on costs, positive when it saves more, since higher income and lower prices raise demand for work AI cannot do (pp. 5, 35). The sign turns on a parameter the author says needs better measurement (p. 38) \\citep{huang2025labor}."
+ },
+ {
+  "chapter": "Who does the work",
+  "aspect": "Local job losses, small effects on the whole economy so far",
+  "index": 3,
+  "test_start": "Since the release of ChatGPT, the share of US workers in the",
+  "status": "not met",
+  "reason": "",
+  "keys": [
+   "gimbel2025evaluating",
+   "meng2026much"
+  ],
+  "why_tex": "In the CPS through mid-2025, the shares of workers in the lowest, middle and highest exposure groups stayed at about 29\\%, 46\\% and 18\\% (p. 10 of 28); the occupational mix changed only about 1 point faster than in the internet era, and the shift began in 2021, before ChatGPT (p. 4 of 28) \\citep{gimbel2025evaluating}. The null rules out little: under proportional AI hours, the re-estimated comparison still allows a response of up to 0.39 per unit of AI time, above the 0.36 at which every saved hour becomes an hour of lost employment (pp. 2, 4) \\citep{meng2026much}."
+ },
+ {
+  "chapter": "Who does the work",
+  "aspect": "Local job losses, small effects on the whole economy so far",
+  "index": 4,
+  "test_start": "Workers who use AI, or workplaces that adopt it more widely,",
+  "status": "not met",
+  "reason": "",
+  "keys": [
+   "humlum2025large"
+  ],
+  "why_tex": "In Danish matched employer-employee data for 25,000 workers in 11 exposed occupations through June 2024, adopters' earnings and hours did not change, with confidence intervals ruling out average effects larger than 1\\% and occupation effects generally larger than 6\\% (pp. 3, 18--19); workplaces with more adoption did not differ in employment or wage bill, ruling out standardised effects larger than 1\\% (pp. 26--27) \\citep{humlum2025large}."
  },
  {
   "chapter": "Accountability stays with people",
@@ -2422,7 +2604,7 @@
    "mazeika2025remote",
    "ai2026remote"
   ],
-  "why_tex": "The compute is not the obstacle: on real freelance projects a run cost \\$2.34 on average against a \\$632.6 mean project price, and the best agent's deliverables were accepted 41.25\\% of the time on the December 2026 leaderboard \\citep{mazeika2025remote,ai2026remote}. The review needed to find the accepted ones is not measured, so the test is open."
+  "why_tex": "The compute is not the obstacle: on real freelance projects a run cost \\$2.34 on average against a \\$632.6 mean project price, and the best agent's deliverables were accepted 52.92\\% of the time on the December 2026 leaderboard \\citep{mazeika2025remote,ai2026remote}. The review needed to find the accepted ones is not measured, so the test is open."
  },
  {
   "chapter": "AI is not free",
@@ -3058,56 +3240,6 @@
    "rinz2026recent"
   ],
   "why_tex": "Per standard deviation of exposure to language models, posted wages were 3.2\\% higher by 2026Q2 (Rinz, p. 6). In the Current Population Survey, wages of new hires rose about 1\\% (not significant), and wages of workers who stayed in their jobs fell 0.9\\% (significant) (p. 7). The rise in posted wages is, if anything, clearer in ads that do not mention AI (p. 6)."
- },
- {
-  "chapter": "What being needed is worth",
-  "aspect": "Local job losses, small effects on the whole economy so far",
-  "index": 1,
-  "test_start": "Regions where more firms adopt AI lose employment relative t",
-  "status": "met",
-  "reason": "",
-  "keys": [
-   "huang2024labor",
-   "huang2025labor"
-  ],
-  "why_tex": "Across 722 US commuting zones in 2010--2021, one standard deviation more AI exposure lowered the employment-to-population ratio by 0.976 points, instrumented with EU adoption and 1990 industry shares, with no effect on 1980--2010 trends (pp. 14--15); losses fell on manufacturing and low-skill services (p. 18), middle-skill and non-STEM work (p. 19), and the young and those over 46 (p. 21) \\citep{huang2024labor}. The period predates generative AI."
- },
- {
-  "chapter": "What being needed is worth",
-  "aspect": "Local job losses, small effects on the whole economy so far",
-  "index": 2,
-  "test_start": "Adding up across regions, more AI adoption lowers national e",
-  "status": "partly met",
-  "reason": "",
-  "keys": [
-   "huang2025labor"
-  ],
-  "why_tex": "In a calibrated multi-region model, one more adopting firm per thousand changes the national employment-to-population ratio by --0.20 to +0.15 points: negative when AI saves little on costs, positive when it saves more, since higher income and lower prices raise demand for work AI cannot do (pp. 5, 35). The sign turns on a parameter the author says needs better measurement (p. 38) \\citep{huang2025labor}."
- },
- {
-  "chapter": "What being needed is worth",
-  "aspect": "Local job losses, small effects on the whole economy so far",
-  "index": 3,
-  "test_start": "Since the release of ChatGPT, the share of US workers in the",
-  "status": "not met",
-  "reason": "",
-  "keys": [
-   "gimbel2025evaluating",
-   "meng2026much"
-  ],
-  "why_tex": "In the CPS through mid-2025, the shares of workers in the lowest, middle and highest exposure groups stayed at about 29\\%, 46\\% and 18\\% (p. 10 of 28); the occupational mix changed only about 1 point faster than in the internet era, and the shift began in 2021, before ChatGPT (p. 4 of 28) \\citep{gimbel2025evaluating}. The null rules out little: under proportional AI hours, the re-estimated comparison still allows a response of up to 0.39 per unit of AI time, above the 0.36 at which every saved hour becomes an hour of lost employment (pp. 2, 4) \\citep{meng2026much}."
- },
- {
-  "chapter": "What being needed is worth",
-  "aspect": "Local job losses, small effects on the whole economy so far",
-  "index": 4,
-  "test_start": "Workers who use AI, or workplaces that adopt it more widely,",
-  "status": "not met",
-  "reason": "",
-  "keys": [
-   "humlum2025large"
-  ],
-  "why_tex": "In Danish matched employer-employee data for 25,000 workers in 11 exposed occupations through June 2024, adopters' earnings and hours did not change, with confidence intervals ruling out average effects larger than 1\\% and occupation effects generally larger than 6\\% (pp. 3, 18--19); workplaces with more adoption did not differ in employment or wage bill, ruling out standardised effects larger than 1\\% (pp. 26--27) \\citep{humlum2025large}."
  },
  {
   "chapter": "How the limits act together",

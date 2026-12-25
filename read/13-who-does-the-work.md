@@ -13,6 +13,7 @@ Firms cut freelancers and contractors before their own staff, and occupations wh
 
 - [Where AI does the whole task, fewer people are hired to do it](#where-ai-does-the-whole-task-fewer-people-are-hired-to-do-it)
 - [Firms swap bought-in labour for AI before their own staff](#firms-swap-bought-in-labour-for-ai-before-their-own-staff)
+- [Local job losses, small effects on the whole economy so far](#local-job-losses-small-effects-on-the-whole-economy-so-far)
 
 ## Where AI does the whole task, fewer people are hired to do it
 
@@ -99,13 +100,60 @@ So far the evidence fits a sequence in which outside contracts go first and in-h
 
 </details>
 
+## Local job losses, small effects on the whole economy so far
+
+*Source of the limit: market.*
+
+Where firms adopt AI, local employment can fall, but so far the losses do not add up to a fall in work across the economy.
+Places full of adopting firms lose jobs relative to other places, mostly in manufacturing, low-skill services and middle-skill work, yet the same estimates, carried through a model of the whole economy, give an aggregate effect that may be positive or negative ([Huang, 2024](https://doi.org/10.5089/9798400288555.001); [Huang, 2025](https://yh2056.github.io/jmp/AI_Labor_Region.pdf)).
+Since chatbots arrived, the share of US workers in the most exposed occupations has not moved ([Gimbel et al., 2025](https://budgetlab.yale.edu/research/evaluating-impact-ai-labor-market-current-state-affairs)), and in Danish registers the workers and workplaces that use chatbots have not lost earnings or hours ([Humlum and Vestergaard, 2025](https://doi.org/10.2139/ssrn.5219933)).
+The economy-wide need for people has held, so far.
+That is a weak finding: AI still fills only a few percent of working hours, and the null results are too imprecise to rule out large displacement per hour of AI use ([Meng and Chen, 2026](https://arxiv.org/abs/2603.09209)).
+This entry covers employment and earnings across the economy, not whether AI pays for one firm or one worker.
+
+**Example.** Across 722 US commuting zones in 2010–2021, before generative AI, one standard deviation more exposure to AI-adopting firms (machine learning, machine vision, language processing, voice recognition and guided vehicles) lowered the local employment-to-population ratio by 0.976 points, and a zone at the 75th percentile of exposure lost 1.25 points more than one at the 25th (pp. 1–2, 6, 14–15) ([Huang, 2024](https://doi.org/10.5089/9798400288555.001)).
+Average wages fell 2.34% per standard deviation (p. 17) ([Huang, 2025](https://yh2056.github.io/jmp/AI_Labor_Region.pdf)).
+These are relative effects: whatever lifts all regions alike, such as higher national income, drops out of the comparison.
+Carried into a general-equilibrium model calibrated to the regional estimates, one more AI-adopting firm in every thousand changes the national employment-to-population ratio by between –0.20 and +0.15 points and the average wage by between –0.8% and +1.0%, depending on how much AI cuts costs, while output rises 2.3–5.5%; at the baseline cost saving of 27%, employment rises 0.14 points (pp. 4–5, 34–35) ([Huang, 2025](https://yh2056.github.io/jmp/AI_Labor_Region.pdf)).
+
+**Tests: what would show the way open for AI**
+
+- **13.3a** · met · checked 2026-12 — Regions where more firms adopt AI lose employment relative to regions where fewer do. *Evidence:* Across 722 US commuting zones in 2010–2021, one standard deviation more AI exposure lowered the employment-to-population ratio by 0.976 points, instrumented with EU adoption and 1990 industry shares, with no effect on 1980–2010 trends (pp. 14–15); losses fell on manufacturing and low-skill services (p. 18), middle-skill and non-STEM work (p. 19), and the young and those over 46 (p. 21) ([Huang, 2024](https://doi.org/10.5089/9798400288555.001)). The period predates generative AI.
+- **13.3b** · partly met · checked 2026-12 — Adding up across regions, more AI adoption lowers national employment. *Evidence:* In a calibrated multi-region model, one more adopting firm per thousand changes the national employment-to-population ratio by –0.20 to +0.15 points: negative when AI saves little on costs, positive when it saves more, since higher income and lower prices raise demand for work AI cannot do (pp. 5, 35). The sign turns on a parameter the author says needs better measurement (p. 38) ([Huang, 2025](https://yh2056.github.io/jmp/AI_Labor_Region.pdf)).
+- **13.3c** · not met · checked 2026-12 — Since the release of ChatGPT, the share of US workers in the occupations most exposed to AI falls relative to the least exposed. *Evidence:* In the CPS through mid-2025, the shares of workers in the lowest, middle and highest exposure groups stayed at about 29%, 46% and 18% (p. 10 of 28); the occupational mix changed only about 1 point faster than in the internet era, and the shift began in 2021, before ChatGPT (p. 4 of 28) ([Gimbel et al., 2025](https://budgetlab.yale.edu/research/evaluating-impact-ai-labor-market-current-state-affairs)). The null rules out little: under proportional AI hours, the re-estimated comparison still allows a response of up to 0.39 per unit of AI time, above the 0.36 at which every saved hour becomes an hour of lost employment (pp. 2, 4) ([Meng and Chen, 2026](https://arxiv.org/abs/2603.09209)).
+- **13.3d** · not met · checked 2026-12 — Workers who use AI, or workplaces that adopt it more widely, lose earnings or recorded hours relative to comparable workers and workplaces. *Evidence:* In Danish matched employer-employee data for 25,000 workers in 11 exposed occupations through June 2024, adopters’ earnings and hours did not change, with confidence intervals ruling out average effects larger than 1% and occupation effects generally larger than 6% (pp. 3, 18–19); workplaces with more adoption did not differ in employment or wage bill, ruling out standardised effects larger than 1% (pp. 26–27) ([Humlum and Vestergaard, 2025](https://doi.org/10.2139/ssrn.5219933)).
+
+**Research so far.** The regional and the national pictures differ because they measure different things.
+Exposure to AI-adopting firms predicts relative job losses with the same pattern as earlier waves of routine-biased technology, robots and import competition, falling on middle-skill workers and men more than women (pp. 2, 17–21) ([Huang, 2024](https://doi.org/10.5089/9798400288555.001)).
+But the regional estimate cannot see the income and price effects that reach every region, and once these are modelled the national effect can go either way (pp. 4–5) ([Huang, 2025](https://yh2056.github.io/jmp/AI_Labor_Region.pdf)).
+Both studies end in 2021, before generative AI.
+For the period since, the broad US data show stability: the jobs of unemployed workers had 25–35% of their tasks exposed to AI, with no upward trend and no difference by length of unemployment (p. 11 of 28) ([Gimbel et al., 2025](https://budgetlab.yale.edu/research/evaluating-impact-ai-labor-market-current-state-affairs)).
+In Denmark, users reported saving 2.8% of their hours, and only 3–7% of the time saved reached their earnings (pp. 12, 21) ([Humlum and Vestergaard, 2025](https://doi.org/10.2139/ssrn.5219933)).
+
+The strongest evidence against the claim is that the nulls are weak.
+Employed US adults spent 4.1–6.3% of their work hours using generative AI between late 2024 and mid-2026 and report saving 1.4–2.2% of their hours (pp. 1, 3).
+At that intensity, neither main re-estimate of the US employment comparisons excludes the case in which all saved time turns into lost employment, and the standard errors would have to fall by 51–64% to reach it (pp. 3–5) ([Meng and Chen, 2026](https://arxiv.org/abs/2603.09209)).
+A small aggregate effect so far may be the effect of small use, not evidence that people stay needed as use grows.
+The third and fourth tests are not met on current data and should be re-run as AI’s share of working hours rises.
+
+<details><summary>References (5)</summary>
+
+- Yueling Huang. The Labor Market Impact of Artificial Intelligence: Evidence from US Regions. IMF Working Paper, 2024. doi:10.5089/9798400288555.001. https://doi.org/10.5089/9798400288555.001
+- Huang. The Labor Market Impact of Artificial Intelligence: Local vs. Aggregate Effect. https://yh2056.github.io/jmp/AI\_Labor\_Region.pdf, 2025. URL https://yh2056.github.io/jmp/AI\_Labor\_Region.pdf. https://yh2056.github.io/jmp/AI_Labor_Region.pdf
+- Gimbel et al. Evaluating the Impact of AI on the Labor Market: Current State of Affairs. https://budgetlab.yale.edu/research/evaluating-impact-ai-labor-market-current-state-affairs, 2025. https://budgetlab.yale.edu/research/evaluating-impact-ai-labor-market-current-state-affairs
+- Anders Humlum and Emilie Vestergaard. Large Language Models, Small Labor Market Effects. SSRN Electronic Journal, 2025. doi:10.2139/ssrn.5219933. https://doi.org/10.2139/ssrn.5219933
+- Shuchen Meng and Xupeng Chen. How Much Labour Displacement Do the Null Results on Generative AI Rule Out? arXiv:2603.09209, 2026. URL https://arxiv.org/abs/2603.09209. https://arxiv.org/abs/2603.09209
+
+</details>
+
 ## Where the chapter stands
 
 This is where the atlas records AI taking over most clearly.
 Translation employment grew more slowly where machine translation spread, freelance writing and translation postings fell after ChatGPT, and firms that relied on bought-in labour cut that spending as their AI spending rose.
-All three tests are met.
+The three tests of those entries are met.
 The limits of the takeover are clear too: translator employment still grew in absolute terms, the work that needs nuance held up, firms that adopt AI intensively have grown their own headcount, and few firms report that AI cut their employment.
 AI so far takes the work of the people a firm buys in, and slows hiring into the exposed occupations, more than it removes the people already employed.
+Across the whole economy, the effects on employment and earnings are still small.
 
 ## Where the ideas come from
 

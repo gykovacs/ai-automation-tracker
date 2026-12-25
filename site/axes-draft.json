@@ -147,6 +147,26 @@
    "trend": "fixed"
   },
   {
+   "n": "1.9",
+   "id": "when-agents-shop-what-they-prefer-shapes-what-sells",
+   "title": "When AI agents shop for people, what the agents prefer shapes what gets sold",
+   "summary": "When an AI agent picks the product, the seller has to win over the agent, not the person. In controlled stores, shopping agents now pass simple tests of reason almost without error, but they pile demand onto a few products, favour some screen positions over others, and react strongly to small…",
+   "href": "#chapter-1/a9",
+   "weight": "Load-bearing",
+   "dag": false,
+   "ai": true,
+   "status": [
+    "met",
+    "not met",
+    "untested",
+    "untested"
+   ],
+   "type": "need",
+   "q6": "why",
+   "level6": "market",
+   "trend": "falls"
+  },
+  {
    "n": "2.1",
    "id": "ai-moves-the-target",
    "title": "Using AI changes the world it learned from",
@@ -963,10 +983,30 @@
   },
   {
    "n": "11.7",
+   "id": "people-rarely-check-what-ai-tells-them",
+   "title": "People rarely check what AI tells them",
+   "summary": "More and more people get their answers from AI, and most of them take the answer as given.",
+   "href": "#chapter-11/a7",
+   "weight": "Load-bearing",
+   "dag": false,
+   "ai": false,
+   "status": [
+    "not met",
+    "not met",
+    "partly met",
+    "untested"
+   ],
+   "type": "need",
+   "q6": "done",
+   "level6": "person",
+   "trend": "grows"
+  },
+  {
+   "n": "11.8",
    "id": "when-faking-is-cheap-presence-becomes-proof",
    "title": "When faking is cheap, presence becomes proof",
    "summary": "As AI makes voices, faces and video calls cheap to fake, seeing and hearing someone online no longer proves who they are.",
-   "href": "#chapter-11/a7",
+   "href": "#chapter-11/a8",
    "weight": "Load-bearing",
    "dag": false,
    "ai": false,
@@ -981,11 +1021,11 @@
    "trend": "grows"
   },
   {
-   "n": "11.8",
+   "n": "11.9",
    "id": "capability-claims-come-from-those-who-need-them-believed",
    "title": "Capability claims come from those who need them believed",
    "summary": "A provider’s financing, customers and valuation rest on what buyers and investors expect its models to do, so the provider chooses which results to show: the benchmark, the setting, the version, the best of several tries, the demonstration that worked.",
-   "href": "#chapter-11/a8",
+   "href": "#chapter-11/a9",
    "weight": "Load-bearing",
    "dag": false,
    "ai": false,
@@ -997,6 +1037,25 @@
    "type": "need",
    "q6": "done",
    "level6": "market",
+   "trend": "fixed"
+  },
+  {
+   "n": "11.10",
+   "id": "across-the-economy-judging-work-keeps-gaining-on-producing-work",
+   "title": "Across the economy, judging work keeps gaining on producing work",
+   "summary": "Across the US economy, occupations whose tasks are mostly judging output (reviewing, auditing, diagnosing, approving) have grown faster than occupations whose tasks are mostly producing it, and generative AI has not reversed this so far (Gan, 2026).",
+   "href": "#chapter-11/a10",
+   "weight": "Load-bearing",
+   "dag": false,
+   "ai": false,
+   "status": [
+    "not met",
+    "untested",
+    "not met"
+   ],
+   "type": "need",
+   "q6": "done",
+   "level6": "economy",
    "trend": "fixed"
   },
   {
@@ -1147,6 +1206,26 @@
    "q6": "who",
    "level6": "org",
    "trend": "falls"
+  },
+  {
+   "n": "13.3",
+   "id": "local-job-losses-small-effects-on-the-whole-economy-so-far",
+   "title": "Local job losses, small effects on the whole economy so far",
+   "summary": "Where firms adopt AI, local employment can fall, but so far the losses do not add up to a fall in work across the economy.",
+   "href": "#chapter-13/a3",
+   "weight": "Counted apart",
+   "dag": false,
+   "ai": false,
+   "status": [
+    "met",
+    "partly met",
+    "not met",
+    "not met"
+   ],
+   "type": "need",
+   "q6": "who",
+   "level6": "economy",
+   "trend": "fixed"
   },
   {
    "n": "14.1",
@@ -1814,26 +1893,6 @@
    "trend": "grows"
   },
   {
-   "n": "22.5",
-   "id": "local-job-losses-small-effects-on-the-whole-economy-so-far",
-   "title": "Local job losses, small effects on the whole economy so far",
-   "summary": "Where firms adopt AI, local employment can fall, but so far the losses do not add up to a fall in work across the economy.",
-   "href": "#chapter-22/a5",
-   "weight": "Counted apart",
-   "dag": false,
-   "ai": false,
-   "status": [
-    "met",
-    "partly met",
-    "not met",
-    "not met"
-   ],
-   "type": "need",
-   "q6": "worth",
-   "level6": "economy",
-   "trend": "fixed"
-  },
-  {
    "n": "23.1",
    "id": "all-the-hurdles-must-be-cleared-at-once",
    "title": "Full automation must overcome every limit at once",
@@ -2054,76 +2113,74 @@
    "trend": null
   },
   {
-   "n": "C1",
+   "n": "Q1",
    "title": "The person who signs carries the blame",
-   "summary": "When a system and a person share a decision, the blame for failure tends to land on the person, even when they had little real control: the ‘moral crumple zone’.",
+   "summary": "When a person and an AI system share a decision that fails, does the blame fall on the person, even where they had little control?",
    "href": "",
    "type": "candidate",
    "q6": "who",
    "level6": "person",
    "trend": "grows",
    "weight": null,
-   "evidence": "known work: Elish 2019"
+   "study": "Compare the blame courts, regulators and employers assign to operators in incidents with and without AI assistance, and test it in vignette experiments.",
+   "data": "Court and disciplinary decisions, and incident records in aviation, medicine and driving.",
+   "nearest": "The argument of the 'moral crumple zone' (Elish, 2019), which describes the pattern but does not measure it."
   },
   {
-   "n": "C2",
+   "n": "Q2",
    "title": "Insurers decide what can be automated",
-   "summary": "Cover for AI-driven work is priced and conditioned by insurers, who may require human oversight or exclude AI losses, and so set the terms of automation.",
+   "summary": "Do insurers' terms for AI-related cover require a person to oversee the work, or exclude losses where none did?",
    "href": "",
    "type": "candidate",
    "q6": "who",
    "level6": "market",
    "trend": "fixed",
    "weight": null,
-   "evidence": "to research"
+   "study": "Code the wordings of policies that cover AI-related losses for oversight conditions and exclusions, and follow them over time.",
+   "data": "Policy filings with insurance regulators and market bulletins.",
+   "nearest": "Reports that insurers write affirmative AI cover, which do not code its conditions."
   },
   {
-   "n": "C3",
-   "title": "The entry rung disappears",
-   "summary": "When AI does the junior tasks across a whole labour market, fewer people get the first jobs where future experts are made.",
-   "href": "",
-   "type": "candidate",
-   "q6": "worth",
-   "level6": "person",
-   "trend": "grows",
-   "weight": null,
-   "evidence": "known work: early-career employment studies, 2025"
-  },
-  {
-   "n": "C4",
+   "n": "Q3",
    "title": "Agents break when the tools they use change",
-   "summary": "An agent works through websites, forms and interfaces that change without notice. Each change can silently break a task that worked yesterday.",
+   "summary": "How often does an agent task that worked fail later because a website or interface it uses has changed?",
    "href": "",
    "type": "candidate",
    "q6": "done",
    "level6": "work",
    "trend": "grows",
    "weight": null,
-   "evidence": "to research"
+   "study": "Re-run a fixed suite of agent tasks against live sites every month, and attribute each new failure to a change in the site or in the agent.",
+   "data": "Live web-agent tasks run on a schedule, with snapshots of the sites.",
+   "nearest": "Benchmarks of web agents, which run against frozen copies of sites."
   },
   {
-   "n": "C5",
-   "title": "People disengage from work that is no longer theirs",
-   "summary": "When work shrinks to supervising AI, it loses meaning, and with it the care and attention that keep systems running.",
-   "href": "",
-   "type": "candidate",
-   "q6": "done",
-   "level6": "person",
-   "trend": "grows",
-   "weight": null,
-   "evidence": "known work: meaningful-work studies"
-  },
-  {
-   "n": "C6",
+   "n": "Q4",
    "title": "Shared infrastructure rests on unpaid upkeep",
-   "summary": "Much of the software AI builds on is maintained by volunteers, and AI-generated contributions, reports and scraping add to their load.",
+   "summary": "Do AI-generated contributions, reports and scraping raise the load on the volunteers who maintain shared software?",
    "href": "",
    "type": "candidate",
    "q6": "done",
    "level6": "society",
    "trend": "grows",
    "weight": null,
-   "evidence": "to research"
+   "study": "Measure, before and after AI coding tools spread, the volume of reports and contributions that maintainers of widely used open-source projects must triage, and the time they spend.",
+   "data": "Issue trackers and pull-request histories of widely used projects, and maintainers' time-use surveys.",
+   "nearest": "Maintainers' public accounts of AI-generated bug reports, which are anecdotes."
+  },
+  {
+   "n": "Q5",
+   "title": "Checking AI becomes an industry of its own",
+   "summary": "Does the paid workforce that checks AI output (raters, annotators, red-teamers, evaluators, auditors) grow as AI output grows, or shrink as AI judges replace it?",
+   "href": "",
+   "type": "candidate",
+   "q6": "done",
+   "level6": "economy",
+   "trend": "grows",
+   "weight": null,
+   "study": "Count workers and hours in AI evaluation and data work by year from 2020, from platform records or job postings with a fixed classification of AI training and evaluation roles, set against a measure of AI output.",
+   "data": "Online Labour Index vacancies by task category; job postings for titles such as AI trainer, AI evaluator and data annotator; vendors' contractor records, now private. No occupation code exists for these roles.",
+   "nearest": "Gan (2026) on judging against producing occupations, which counts checking work in general, not the checking of AI; the DAIR report on data work (2026), which gives no time series."
   }
  ]
 }
