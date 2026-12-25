@@ -1,4 +1,4 @@
-# 6. The person in the loop is a fragile check
+# 7. The person in the loop is a fragile check
 
 *Part III. How?*
 
@@ -32,9 +32,9 @@ In June 1995 the cruise ship *Royal Majesty*, with 1,509 people on board, ran ag
 About 52 minutes after it left Bermuda the GPS antenna cable had come loose and the receiver had fallen back to dead reckoning, and for more than 34 hours none of the officers noticed.
 The NTSB named as probable cause the officers’ “overreliance on the automated features” of the bridge system, and concluded that because the GPS had been reliable for three and a half years they may have thought cross-checking it against a second position source unnecessary ([National Transportation Safety Board, 1997](https://www.ntsb.gov/investigations/AccidentReports/Reports/MAR9701.pdf)).
 
-**Tests: what would show the limit giving way**
+**Tests: what would show the way open for AI**
 
-- **6.1a** · untested · checked 2026-12 — In a deployed oversight set-up, overseers still detect at least 90% of planted errors after twelve months, while the AI’s own accuracy rises. The study reports the human time this takes.
+- **7.1a** · untested · checked 2026-12 — In a deployed oversight set-up, overseers still detect at least 90% of planted errors after twelve months, while the AI’s own accuracy rises. The study reports the human time this takes.
 
 **Research so far.** The field record shows the effect.
 In the 2018 Tempe crash, the NTSB named the lack of adequate measures against automation complacency as a contributing factor ([National Transportation Safety Board, 2019](https://www.ntsb.gov/investigations/AccidentReports/Reports/HAR1903.pdf)).
@@ -77,10 +77,10 @@ The same timing shows outside the cockpit.
 In a randomised field experiment on Alibaba’s Taobao in August 2024, 302 of 647 customer-service workers supervised an AI agent and took over the chats it handed back.
 When a monitor handed a chat back for a technical failure, early in the chat, service quality held; when it handed one back because the customer had grown frustrated, usually late, ratings fell by 0.93 points and the workers put in less effort ([Wang et al., 2026](https://arxiv.org/abs/2605.14830)).
 
-**Tests: what would show the limit giving way**
+**Tests: what would show the way open for AI**
 
-- **6.2a** · partly met · checked 2026-12 — The hand-back is removed by design: within a defined domain the system needs no human fallback at all, and it meets safety criteria for rare failures there. *Evidence:* Waymo’s rider-only service needs no human fallback inside its area, which removes the hand-back, but its safety record so far meets the criteria for injury crashes, not fatal ones ([Kusano et al., 2025](https://doi.org/10.1080/15389588.2025.2499887)).
-- **6.2b** · partly met · checked 2026-12 — Where hand-backs remain, the quality of human handling after a sudden hand-back equals that of people who were in control all along, measured in a field setting with time pressure. *Evidence:* In Alibaba’s field experiment, people taking over after technical failures kept service quality, but after late escalations with frustrated customers ratings fell by 0.93 points and effort dropped, so only early, technical hand-backs meet the criterion ([Wang et al., 2026](https://arxiv.org/abs/2605.14830)).
+- **7.2a** · partly met · checked 2026-12 — The hand-back is removed by design: within a defined domain the system needs no human fallback at all, and it meets safety criteria for rare failures there. *Evidence:* Waymo’s rider-only service needs no human fallback inside its area, which removes the hand-back, but its safety record so far meets the criteria for injury crashes, not fatal ones ([Kusano et al., 2025](https://doi.org/10.1080/15389588.2025.2499887)).
+- **7.2b** · partly met · checked 2026-12 — Where hand-backs remain, the quality of human handling after a sudden hand-back equals that of people who were in control all along, measured in a field setting with time pressure. *Evidence:* In Alibaba’s field experiment, people taking over after technical failures kept service quality, but after late escalations with frustrated customers ratings fell by 0.93 points and effort dropped, so only early, technical hand-backs meet the criterion ([Wang et al., 2026](https://arxiv.org/abs/2605.14830)).
 
 **Research so far.** The first route is real.
 Waymo’s rider-only service runs with nobody behind the wheel ([Kusano et al., 2025](https://doi.org/10.1080/15389588.2025.2499887)), so inside its area there is no hand-back to fail.
@@ -115,10 +115,10 @@ At Three Mile Island in 1979 the control room had no direct reading of the cooli
 Believing there was too much water, they shut off the emergency pumps the automatic system had started, and over a third of the core melted.
 Headlines blamed “human error”, and the presidential commission wrote that, “except for human failures”, the accident would have been a minor incident ([Elish, 2019](https://doi.org/10.17351/ests2019.260)).
 
-**Tests: what would show the limit giving way**
+**Tests: what would show the way open for AI**
 
-- **6.3a** · not met · checked 2026-12 — Field studies of deployed human oversight show that overseers overturn most of the AI’s wrong decisions while overturning few correct ones, so the person adds accuracy rather than a signature. *Evidence:* A review of 41 oversight policies finds that people generally cannot perform the oversight asked of them and that their overrides are typically wrong; this is a close proxy, not a field study at scale, and some screening staff did correct errors ([Green, 2022](https://doi.org/10.1016/j.clsr.2022.105681)).
-- **6.3b** · not met · checked 2026-12 — Courts and regulators assign blame by actual control (time, information, authority), and decline to blame operators who lacked it. *Evidence:* After Tempe, prosecutors found no basis for charging Uber while the operator’s case went to criminal review ([Polk, 2019](https://s3.documentcloud.org/documents/5759641/UberCrashYavapaiRuling03052019.pdf)), though the NTSB named Uber’s ineffective oversight a contributing factor ([National Transportation Safety Board, 2019](https://www.ntsb.gov/investigations/AccidentReports/Reports/HAR1903.pdf)); oversight policies shift accountability to relatively powerless frontline operators ([Green, 2022](https://doi.org/10.1016/j.clsr.2022.105681)); in aviation the pilot in command is the final authority, as courts have consistently upheld ([Elish, 2019](https://doi.org/10.17351/ests2019.260)); and Britain’s Act tying blame to control (ss. 34–36, 47) is not yet in force (s. 99) ([UK Parliament, 2024](https://www.legislation.gov.uk/ukpga/2024/10)).
+- **7.3a** · not met · checked 2026-12 — Field studies of deployed human oversight show that overseers overturn most of the AI’s wrong decisions while overturning few correct ones, so the person adds accuracy rather than a signature. *Evidence:* A review of 41 oversight policies finds that people generally cannot perform the oversight asked of them and that their overrides are typically wrong; this is a close proxy, not a field study at scale, and some screening staff did correct errors ([Green, 2022](https://doi.org/10.1016/j.clsr.2022.105681)).
+- **7.3b** · not met · checked 2026-12 — Courts and regulators assign blame by actual control (time, information, authority), and decline to blame operators who lacked it. *Evidence:* After Tempe, prosecutors found no basis for charging Uber while the operator’s case went to criminal review ([Polk, 2019](https://s3.documentcloud.org/documents/5759641/UberCrashYavapaiRuling03052019.pdf)), though the NTSB named Uber’s ineffective oversight a contributing factor ([National Transportation Safety Board, 2019](https://www.ntsb.gov/investigations/AccidentReports/Reports/HAR1903.pdf)); oversight policies shift accountability to relatively powerless frontline operators ([Green, 2022](https://doi.org/10.1016/j.clsr.2022.105681)); in aviation the pilot in command is the final authority, as courts have consistently upheld ([Elish, 2019](https://doi.org/10.17351/ests2019.260)); and Britain’s Act tying blame to control (ss. 34–36, 47) is not yet in force (s. 99) ([UK Parliament, 2024](https://www.legislation.gov.uk/ukpga/2024/10)).
 
 **Research so far.** A review of 41 policies requiring human oversight of government algorithms, set against the research on how people use algorithms, found that people generally cannot perform the oversight asked of them, and that the policies legitimise flawed tools as a result ([Green, 2022](https://doi.org/10.1016/j.clsr.2022.105681)).
 The Tempe crash fits the moral crumple zone ([Elish, 2019](https://doi.org/10.17351/ests2019.260)).
@@ -158,11 +158,11 @@ In a preregistered trial with 52 mostly professional programmers, those who lear
 So do pupils.
 In a field experiment with nearly 1,000 high-school students in Turkey, access to GPT-4 raised practice grades by 48%, but once access was removed those students scored 17% lower than the control group; a tutor with guardrails largely avoided the harm ([Bastani et al., 2025](https://doi.org/10.1073/pnas.2422633122)).
 
-**Tests: what would show the limit giving way**
+**Tests: what would show the way open for AI**
 
-- **6.4a** · untested · checked 2026-12 — In a randomised trial, juniors trained with AI reach the unaided performance of an earlier cohort trained without it. The test is a fixed exam taken without AI: an audit, a code review or a diagnosis. The cohorts should be within 5% of each other, or within 0.2 standard deviations.
-- **6.4b** · untested · checked 2026-12 — In clinical field data, practitioners’ unaided detection rates (for example the adenoma detection rate in colonoscopy) stay level after two or more years of routine AI assistance.
-- **6.4c** · untested · checked 2026-12 — People who use AI passively, accepting what it produces, catch errors in AI output no less often than people who draft first and then refine with AI. The test uses errors seeded into the AI output.
+- **7.4a** · untested · checked 2026-12 — In a randomised trial, juniors trained with AI reach the unaided performance of an earlier cohort trained without it. The test is a fixed exam taken without AI: an audit, a code review or a diagnosis. The cohorts should be within 5% of each other, or within 0.2 standard deviations.
+- **7.4b** · untested · checked 2026-12 — In clinical field data, practitioners’ unaided detection rates (for example the adenoma detection rate in colonoscopy) stay level after two or more years of routine AI assistance.
+- **7.4c** · untested · checked 2026-12 — People who use AI passively, accepting what it produces, catch errors in AI output no less often than people who draft first and then refine with AI. The test uses errors seeded into the AI output.
 
 **Research so far.** Deskilling is now measured, not only argued.
 In the programming trial in the example, the loss covered conceptual understanding, code reading and debugging, the skills needed to check AI output.
@@ -172,11 +172,6 @@ The endoscopy study in the example is observational, a before-and-after comparis
 A prospective trial in Norway with 13 endoscopists and 5,013 colonoscopies found no deskilling once the AI was removed: the share of colonoscopies in which the less experienced doctors found a polyp of 5 mm or more went from 31.9% before exposure to 36.3% after (odds ratio 1.03, 95% interval 0.79 to 1.34), with no change for the experienced; its authors note that it measured detection after removal rather than alongside AI use, as the Polish study did, and that it may be underpowered ([Pedersen et al., 2026](https://doi.org/10.1055/a-2858-7084)).
 Doctors trained with AI from the start may even do better without it: in a retrospective comparison of three such trainees with three trained conventionally, in 6,000 patients, the AI-trained group’s later unaided adenoma detection rate was 35.5% against 30.3% ([Orzeszko et al., 2025](https://doi.org/10.1007/s00464-025-11890-3)).
 Both are single-centre observational studies, and the second has only six doctors.
-
-Passive use also drains motivation.
-In a preregistered experiment, copying AI output lowered self-efficacy, ownership and meaning.
-The losses in efficacy and meaning persisted when people returned to manual work, while drafting first and refining with AI preserved them ([Lee et al., 2026](https://doi.org/10.1038/s41598-026-42312-6)).
-Four experiments with 3,562 participants found that AI raised immediate performance, but the gain did not carry over to solo work, and intrinsic motivation fell more after moving from AI to solo work than when people worked alone throughout ([Wu et al., 2025](https://doi.org/10.1038/s41598-025-98385-2)).
 
 The pipeline is shrinking.
 Firms hire fewer young workers into AI-exposed occupations, so fewer future checkers learn the work ([Brynjolfsson et al., 2025](https://digitaleconomy.stanford.edu/publications/canaries-in-the-coal-mine)).
@@ -189,7 +184,7 @@ The strongest counter-evidence is that the loss depends on how AI is used: engag
 And AI tutoring designed for learning beat active learning in class ([Kestin et al., 2025](https://doi.org/10.1038/s41598-025-97652-6)).
 So deskilling depends largely on how AI is used, which firms can design against, though at a cost in speed.
 
-<details><summary>References (11)</summary>
+<details><summary>References (10)</summary>
 
 - Krzysztof Budzyń et al. Endoscopist deskilling risk after exposure to artificial intelligence in colonoscopy: a multicentre, observational study. The Lancet. Gastroenterology & hepatology, 2025. doi:10.1016/S2468-1253(25)00133-5. https://doi.org/10.1016/S2468-1253(25)00133-5
 - Judy Hanwen Shen and Alex Tamkin. How AI Impacts Skill Formation. arXiv:2601.20245, 2026. URL https://arxiv.org/abs/2601.20245. https://arxiv.org/abs/2601.20245
@@ -197,10 +192,9 @@ So deskilling depends largely on how AI is used, which firms can design against,
 - Nataliya Kosmyna et al. Your Brain on ChatGPT: Accumulation of Cognitive Debt when Using an AI Assistant for Essay Writing Task. arXiv:2506.08872, 2025. URL https://arxiv.org/abs/2506.08872. https://arxiv.org/abs/2506.08872
 - Tom Andre Pedersen et al. Learning and deskilling effects of artificial intelligence in colonoscopy among endoscopists with different levels of experience: a pragmatic, prospective trial. Endoscopy, 2026. doi:10.1055/a-2858-7084. https://doi.org/10.1055/a-2858-7084
 - Zofia Orzeszko et al. The implementation of computer-aided detection in an initial endoscopy training improves the quality measures of trainees' future colonoscopies: a retrospective cohort study. Surgical Endoscopy, 2025. doi:10.1007/s00464-025-11890-3. https://doi.org/10.1007/s00464-025-11890-3
-- Elena Hayoung Lee et al. Relying on AI at work reduces self-efficacy, ownership, and meaning while active collaboration mitigates the effects. Scientific Reports, 2026. doi:10.1038/s41598-026-42312-6. https://doi.org/10.1038/s41598-026-42312-6
-- Suqing Wu et al. Human-generative AI collaboration enhances task performance but undermines human's intrinsic motivation. Scientific Reports, 2025. doi:10.1038/s41598-025-98385-2. https://doi.org/10.1038/s41598-025-98385-2
 - Brynjolfsson, Chandar, and Chen. Canaries in the Coal Mine? Six Facts about the Recent Employment Effects of Artificial Intelligence. https://digitaleconomy.stanford.edu/publications/canaries-in-the-coal-mine, 2025. https://digitaleconomy.stanford.edu/publications/canaries-in-the-coal-mine
 - Wilmers et al. How employment is changing at Anthropic. https://www.anthropic.com/research/employment-at-anthropic, 2026. https://www.anthropic.com/research/employment-at-anthropic
+- Elena Hayoung Lee et al. Relying on AI at work reduces self-efficacy, ownership, and meaning while active collaboration mitigates the effects. Scientific Reports, 2026. doi:10.1038/s41598-026-42312-6. https://doi.org/10.1038/s41598-026-42312-6
 - Greg Kestin et al. AI tutoring outperforms in-class active learning: an RCT introducing a novel research-based design in an authentic educational setting. Scientific Reports, 2025. doi:10.1038/s41598-025-97652-6. https://doi.org/10.1038/s41598-025-97652-6
 
 </details>
@@ -209,7 +203,7 @@ So deskilling depends largely on how AI is used, which firms can design against,
 
 The mechanisms are documented: over-trust in good automation, hand-backs at the worst moment, oversight reduced to a button, and skills that erode with passive use.
 Their cost, the human time for active checking and for practice, has not been measured.
-How many agents one person can steer, a separate limit, is taken up with the other bottlenecks (Chapter [8](08-the-slowest-part-sets-the-pace.md)).
+How many agents one person can steer, a separate limit, is taken up with the other bottlenecks (Chapter [9](09-the-slowest-part-sets-the-pace.md)).
 
 ## Where the ideas come from
 
@@ -254,4 +248,4 @@ Early-career workers bear the adjustment: firms hire fewer juniors rather than d
 
 ---
 
-[← 5. Human work is AI's raw material](05-human-work-is-ai-s-raw.md) · [Contents](../README.md#contents) · [7. Agents must be watched →](07-agents-must-be-watched.md)
+[← 6. What AI takes over](06-what-ai-takes-over.md) · [Contents](../README.md#contents) · [8. Agents must be watched →](08-agents-must-be-watched.md)

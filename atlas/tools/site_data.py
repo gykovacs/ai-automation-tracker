@@ -172,7 +172,7 @@ def inline(s, refs, labels, used):
     s = s.replace('\\noindent', '').replace('\\ ', ' ')
     s = s.replace('\\testsdone', '')
     s = re.sub(r'\\tests\[([^\]]*)\]\s*', r'<strong>Tests: what would show \1.</strong> ', s)
-    s = re.sub(r'\\tests\b\s*', '<strong>Tests: what would show the limit giving way.</strong> ', s)
+    s = re.sub(r'\\tests\b\s*', '<strong>Tests: what would show the way open for AI.</strong> ', s)
     s = re.sub(r'\\example\b\s*', '<strong>Example.</strong> ', s)
     s = re.sub(r'\\evidence\b\s*', '<strong>Research so far.</strong> ', s)
     for _ in range(3):
@@ -212,8 +212,8 @@ def raw_items(text):
 def aspect(title, text, refs, labels):
     """Split an aspect into claim, example, tests and evidence."""
     used = []
-    src = re.search(r'\\limitsource\{([^}]*)\}', text)
-    text = re.sub(r'\\limitsource\{[^}]*\}', '', text, count=1)
+    src = re.search(r'\\limitsource(?:\[(\w+)\])?\{([^}]*)\}', text)
+    text = re.sub(r'\\limitsource(?:\[\w+\])?\{[^}]*\}', '', text, count=1)
     marks = {k: text.find('\\' + k) for k in ('example', 'tests', 'evidence')}
     order = sorted((v, k) for k, v in marks.items() if v >= 0)
     seg = {'claim': text[:order[0][0]] if order else text}
@@ -232,7 +232,7 @@ def aspect(title, text, refs, labels):
         out['status'] = [STATUS.sub(r'\1', re.match(r'\s*(\\status\{[^}]*\})?', t).group(0)).strip() or 'not yet assessed'
                          for t in raw_items(seg['tests'])]
         out['tests'] = tests
-        out['tests_head'] = 'Tests: what would show ' + seg.get('tests_head', 'the limit giving way')
+        out['tests_head'] = 'Tests: what would show ' + seg.get('tests_head', 'the way open for AI')
         r = rest.replace('\\testsdone', '').strip()
         if r.startswith('(') and r.endswith(')') and '\n\n' not in r:
             out['tests_qual'] = inline(r[1:-1], refs, labels, used)
@@ -243,7 +243,8 @@ def aspect(title, text, refs, labels):
     out['refs'] = list(dict.fromkeys(used))
     out['dag'] = '†' in out['title']
     if src:
-        out['source'] = src.group(1)
+        out['source'] = src.group(2)
+        out['ai'] = src.group(1) == 'ai'
     out['cap'] = [t.lstrip().startswith('†') for t in out.get('tests', [])]
     out['_rawtitle'] = title
     out['summary'] = summary(out['claim'])
@@ -482,7 +483,7 @@ def build_doc(with_pdfs=True):
     skip = re.compile(r'^\\(clearpage|setcounter|tableofcontents|refsontrue|addcontentsline|label|partring)\b')
     ring = ''
     tex = '\n'.join(lines)
-    doc = {'site': SITE_NAME, 'repo': REPO_URL, 'title': 'Someone Has to Check', 'subtitle': 'An Atlas of the Limits of Full Automation by AI',
+    doc = {'site': SITE_NAME, 'repo': REPO_URL, 'title': 'Someone Has to Check', 'subtitle': 'An Atlas of How AI Changes Work',
            'date': '20 December 2026', 'abstract': [], 'chapters': [], 'parts': []}
     doc.update(head_fields(tex))
     offs, o = [], len('\n'.join(lines[:abstract_end + 1])) + 1

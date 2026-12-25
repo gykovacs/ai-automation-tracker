@@ -1,4 +1,4 @@
-# 13. People prefer people
+# 16. People prefer people
 
 *Part V. Who?*
 
@@ -26,11 +26,11 @@ By its founder’s account, recipients rated the machine-assisted replies higher
 Poetry shows both halves of the claim.
 Non-expert readers identified AI poems, written in the style of well-known poets, at below chance (46.6% accuracy on 16,340 judgements) and rated them higher; but participants rated poems lower when told an AI wrote them ([Porter and Édouard Machery, 2024](https://doi.org/10.1038/s41598-024-76900-1)).
 
-**Tests: what would show the limit giving way**
+**Tests: what would show the way open for AI**
 
-- **13.1a** · partly met · checked 2026-12 — In incentivised markets with truthful disclosure, AI-made goods in care, art, teaching and companionship earn the same willingness to pay as human-made goods of equal blind-rated quality. The human-label premium falls below 5%. *Evidence:* In two incentivised markets disclosure barely moved prices: the AI games’ premium held (6.8 against 6.0 cents) ([Conlon and Schwardmann, 2026](https://arxiv.org/abs/2610.18921)), and an AI label changed a short story’s price by 0.2 cents (1.1%) ([Abel and Johnson, 2025](https://www.iza.org/publications/dp/17646)); but both are entertainment, labels lowered ratings of paintings ([Bellaiche et al., 2023](https://doi.org/10.1186/s41235-023-00499-6)) and of supportive replies ([Rubin et al., 2025](https://doi.org/10.1038/s41562-025-02247-w)), and paid care, teaching and companionship are untested.
-- **13.1b** · untested · checked 2026-12 — In a randomised trial with disclosure, AI support matches human support on validated outcomes (loneliness, depression scales) over six months or more, and long-run use does not crowd out human contact.
-- **13.1c** · partly met · checked 2026-12 — Blind and labelled ratings converge: knowing that an AI wrote a piece no longer lowers its ratings. *Evidence:* Labels did not lower ratings of ad copy, where the bias was favouritism for humans ([Zhang and Gosline, 2023](https://doi.org/10.1017/jdm.2023.37)), or of games ([Conlon and Schwardmann, 2026](https://arxiv.org/abs/2610.18921)), and AI replies were judged more compassionate than expert humans’ even when labelled ([Ovsyannikova et al., 2025](https://doi.org/10.1038/s44271-024-00182-6)); they did lower ratings of emotional-support replies across nine studies with 6,282 participants ([Rubin et al., 2025](https://doi.org/10.1038/s41562-025-02247-w)), of a short story by 0.28 standard deviations ([Abel and Johnson, 2025](https://www.iza.org/publications/dp/17646)), and of poems ([Porter and Édouard Machery, 2024](https://doi.org/10.1038/s41598-024-76900-1)) and paintings ([Bellaiche et al., 2023](https://doi.org/10.1186/s41235-023-00499-6)).
+- **16.1a** · partly met · checked 2026-12 — In incentivised markets with truthful disclosure, AI-made goods in care, art, teaching and companionship earn the same willingness to pay as human-made goods of equal blind-rated quality. The human-label premium falls below 5%. *Evidence:* In two incentivised markets disclosure barely moved prices: the AI games’ premium held (6.8 against 6.0 cents) ([Conlon and Schwardmann, 2026](https://arxiv.org/abs/2610.18921)), and an AI label changed a short story’s price by 0.2 cents (1.1%) ([Abel and Johnson, 2025](https://www.iza.org/publications/dp/17646)); but both are entertainment, labels lowered ratings of paintings ([Bellaiche et al., 2023](https://doi.org/10.1186/s41235-023-00499-6)) and of supportive replies ([Rubin et al., 2025](https://doi.org/10.1038/s41562-025-02247-w)), and paid care, teaching and companionship are untested.
+- **16.1b** · untested · checked 2026-12 — In a randomised trial with disclosure, AI support matches human support on validated outcomes (loneliness, depression scales) over six months or more, and long-run use does not crowd out human contact.
+- **16.1c** · partly met · checked 2026-12 — Blind and labelled ratings converge: knowing that an AI wrote a piece no longer lowers its ratings. *Evidence:* Labels did not lower ratings of ad copy, where the bias was favouritism for humans ([Zhang and Gosline, 2023](https://doi.org/10.1017/jdm.2023.37)), or of games ([Conlon and Schwardmann, 2026](https://arxiv.org/abs/2610.18921)), and AI replies were judged more compassionate than expert humans’ even when labelled ([Ovsyannikova et al., 2025](https://doi.org/10.1038/s44271-024-00182-6)); they did lower ratings of emotional-support replies across nine studies with 6,282 participants ([Rubin et al., 2025](https://doi.org/10.1038/s41562-025-02247-w)), of a short story by 0.28 standard deviations ([Abel and Johnson, 2025](https://www.iza.org/publications/dp/17646)), and of poems ([Porter and Édouard Machery, 2024](https://doi.org/10.1038/s41598-024-76900-1)) and paintings ([Bellaiche et al., 2023](https://doi.org/10.1186/s41235-023-00499-6)).
 
 **Research so far.** The evidence splits on one line: what people get blind, and what they value once they know the source.
 Blind, AI often wins, as with the poems in the example ([Porter and Édouard Machery, 2024](https://doi.org/10.1038/s41598-024-76900-1)).
@@ -86,11 +86,11 @@ The robotaxi did err, and, by the investigators’ account, the firm’s incompl
 In March 2026 around 100 Baidu robotaxis stopped on the streets of Wuhan, stranding some passengers; regulators called for a review, stopped firms adding vehicles and suspended new licences ([Semafor, 2026](https://www.semafor.com/article/04/29/2026/china-slows-robotaxi-rollout-after-system-failure)).
 Baidu then reported that its ride volume was “temporarily affected by operational adjustments in certain domestic cities due to regulatory considerations”, with about a million driverless rides in the quarter and operations beginning to resume in August ([Baidu, 2026](https://www.webull.com/news/15426688205497344)).
 
-**Tests: what would show the limit giving way**
+**Tests: what would show the way open for AI**
 
-- **13.2a** · not met · checked 2026-12 — In incentivised experiments, people who see an AI and a person make the same error choose them equally often afterwards. *Evidence:* After seeing it err, people chose an algorithm less often than a human forecaster who made 15–29% more error ([Dietvorst et al., 2015](https://doi.org/10.1037/xge0000033)); only in hypothetical, unincentivised scenarios, with the algorithm framed as the usual decision-maker, did the gap shrink or reverse (30.7% against 7.2%) ([Tariq et al., 2025](https://doi.org/10.1017/jdm.2025.8)).
-- **13.2b** · untested · checked 2026-12 — The adoption of a widely deployed AI service does not fall measurably after a single well-publicised error, for example in rides, downloads or contract renewals in the months after an incident.
-- **13.2c** · untested · checked 2026-12 — Regulators and courts treat an AI’s error like the same error by a qualified person, without extra sanctions or suspensions.
+- **16.2a** · not met · checked 2026-12 — In incentivised experiments, people who see an AI and a person make the same error choose them equally often afterwards. *Evidence:* After seeing it err, people chose an algorithm less often than a human forecaster who made 15–29% more error ([Dietvorst et al., 2015](https://doi.org/10.1037/xge0000033)); only in hypothetical, unincentivised scenarios, with the algorithm framed as the usual decision-maker, did the gap shrink or reverse (30.7% against 7.2%) ([Tariq et al., 2025](https://doi.org/10.1017/jdm.2025.8)).
+- **16.2b** · untested · checked 2026-12 — The adoption of a widely deployed AI service does not fall measurably after a single well-publicised error, for example in rides, downloads or contract renewals in the months after an incident.
+- **16.2c** · untested · checked 2026-12 — Regulators and courts treat an AI’s error like the same error by a qualified person, without extra sanctions or suspensions.
 
 **Research so far.** The lab evidence is replicated: after seeing it err, participants chose an algorithm less often than an inferior human forecaster, although the humans made 15–29% more error than the model in one task ([Dietvorst et al., 2015](https://doi.org/10.1037/xge0000033)).
 Against the entry, people often prefer algorithmic advice before they have seen it err ([Logg et al., 2019](https://doi.org/10.1016/j.obhdp.2018.12.005)).
@@ -140,11 +140,11 @@ The plan held: Chrysler repaid the guaranteed loans seven years early ([Al Jazee
 Authority attaches to a person in experiments too.
 Across four experiments with 1,701 participants, the last of them incentivised, employees followed unethical instructions less from an AI supervisor than from a human one; the authors find only initial support for lower perceived mind as the reason ([Lanz et al., 2023](https://doi.org/10.1007/s10551-023-05393-1)).
 
-**Tests: what would show the limit giving way**
+**Tests: what would show the way open for AI**
 
-- **13.3a** · untested · checked 2026-12 — In an incentivised field or lab experiment, a plan presented and owned by an AI (with a disclosed stake, for example escrowed funds the AI’s operator loses) draws commitment no lower than the same plan presented by a named person. Commitment is measured by investment, sign-up or effort, and the gap must be within 5%.
-- **13.3b** · untested · checked 2026-12 — Employees follow lawful instructions from an AI supervisor as reliably as from a human supervisor, measured by compliance and effort over weeks.
-- **13.3c** · untested · checked 2026-12 — Investors fund ventures pitched and run by AI agents on terms within 10% of comparable human-led ventures.
+- **16.3a** · untested · checked 2026-12 — In an incentivised field or lab experiment, a plan presented and owned by an AI (with a disclosed stake, for example escrowed funds the AI’s operator loses) draws commitment no lower than the same plan presented by a named person. Commitment is measured by investment, sign-up or effort, and the gap must be within 5%.
+- **16.3b** · untested · checked 2026-12 — Employees follow lawful instructions from an AI supervisor as reliably as from a human supervisor, measured by compliance and effort over weeks.
+- **16.3c** · untested · checked 2026-12 — Investors fund ventures pitched and run by AI agents on terms within 10% of comparable human-led ventures.
 
 **Research so far.** Persuasion is not where humans keep an edge.
 GPT-4 Turbo dialogues cut conspiracy belief by about 20% among 2,190 believers, and the effect lasted two months ([Costello et al., 2024](https://doi.org/10.1126/science.adq1814)).
@@ -237,4 +237,4 @@ The asymmetry is known from experiments and surveys; how large a margin the mark
 
 ---
 
-[← 12. Those affected set the limits](12-those-affected-set-the-limits.md) · [Contents](../README.md#contents) · [14. AI is not free →](14-ai-is-not-free.md)
+[← 15. Those affected set the limits](15-those-affected-set-the-limits.md) · [Contents](../README.md#contents) · [17. AI is not free →](17-ai-is-not-free.md)

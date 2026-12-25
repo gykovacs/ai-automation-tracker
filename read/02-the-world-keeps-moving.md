@@ -32,7 +32,7 @@ Markets show the same loop: when rival German fuel stations both adopted pricing
 Google Flu Trends, built to predict the flu figures of the US Centers for Disease Control and Prevention from search queries, overestimated flu prevalence in 100 of 108 weeks from August 2011, and in February 2013 was predicting more than double the share of doctor visits for influenza-like illness that the Centers reported ([Lazer et al., 2014](https://doi.org/10.1126/science.1248506)).
 Lazer and colleagues judge it likely that part of the error came from Google’s own changes to search: from 2011 it suggested further search terms, and from 2012 it offered possible diagnoses for symptoms such as fever and cough, so the service changed the searches its model had been fitted to.
 
-**Tests: what would show the limit giving way**
+**Tests: what would show the way open for AI**
 
 - **2.1a** · untested · checked 2026-12 — A deployed predictive or pricing system that changes the behaviour it predicts keeps its accuracy and its intended objective over several retraining cycles, without people restating the objective, in a field setting with measured feedback (performative stability reached in practice, not only in theory).
 - **2.1b** · untested · checked 2026-12 — When AI creates options that customers have never seen, it predicts their adoption before launch with error no larger than for familiar options.
@@ -74,7 +74,7 @@ It missed two-thirds of the patients who developed sepsis while raising alerts i
 Chest X-ray models for pneumonia did significantly worse at a hospital system they had not been trained on in three of five comparisons; one trained on two systems scored an AUC (0.5 for guessing, 1 for a perfect ranking) of 0.931 on its own test data and 0.815 at a third.
 Part of what they had learnt was local: a network could tell which system an X-ray came from in more than 99.9% of cases, and pneumonia was far more common in one system’s images than in the other’s (34.2% against 1.2%), so where an image was taken helped predict its label ([Zech et al., 2018](https://doi.org/10.1371/journal.pmed.1002683)).
 
-**Tests: what would show the limit giving way**
+**Tests: what would show the way open for AI**
 
 - **2.2a** · untested · checked 2026-12 — † On distribution-shift benchmarks across sites, such as WILDS (hospitals, cameras, regions) and Wild-Time (years), general models deployed without local tuning lose no more than 2 points between in-distribution and out-of-distribution data, and they flag the cases where they fail.
 - **2.2b** · not met · checked 2026-12 — † In multi-site external validation of a clinical or industrial model, performance at new sites, without local retraining, stays within the confidence interval of the development site for at least two years. *Evidence:* Without local retraining, the Epic Sepsis Model missed two-thirds of sepsis cases at Michigan Medicine while alerting on 18% of stays ([Wong et al., 2021](https://doi.org/10.1001/jamainternmed.2021.2626)), and chest X-ray models did significantly worse at another hospital in 3 of 5 comparisons ([Zech et al., 2018](https://doi.org/10.1371/journal.pmed.1002683)); on the WILDS benchmark, a tumour classifier fell from 93.2% in distribution to 70.3% at an unseen hospital ([Koh et al., 2020](https://arxiv.org/abs/2012.07421)).
@@ -128,7 +128,7 @@ The 2026 Continual Learning Exam measures the same gap at scale.
 More than 50 industry experts wrote 120 tasks across 89 professional roles, each a ladder of five levels linked by what the earlier levels required, and an agent must pass each level to unlock the next.
 The best system (Claude Code with Opus 5) cleared 47.67% of levels, even with feedback after a failure and one more try, and completed all five levels in only 23.3% of tasks ([Zhao et al., 2026](https://arxiv.org/abs/2610.33956)).
 
-**Tests: what would show the limit giving way**
+**Tests: what would show the way open for AI**
 
 - **2.3a** · not met · checked 2026-12 — † On continual-learning benchmarks in stateful professional environments, such as CL-Bench and CLE, agents clear at least 90% of the levels of realistic professional tasks, gain at least as much from experience as a human newcomer to the role does over the same number of episodes, and retain what they learned without forgetting. *Evidence:* On CLE the best system (Claude Code with Opus 5) cleared 47.67% of levels, about half the 90% required, and completed all five levels in only 23.3% of tasks ([Zhao et al., 2026](https://arxiv.org/abs/2610.33956)); on CL-Bench the best system captured only 25.4% of the possible improvement over its stateless baseline ([Asawa et al., 2026](https://arxiv.org/abs/2606.05661)). Neither reports a human-newcomer baseline for the rate part.
 - **2.3b** · untested · checked 2026-12 — † A deployed assistant’s error rate on a firm’s recurring tasks falls over months of use, with no human editing of its instructions or memory, at the rate a new hire’s falls.

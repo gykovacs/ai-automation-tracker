@@ -2,7 +2,7 @@
 id: the-pool-can-be-small-and-its-gains-unequal
 title: Few people may be needed, and the gains may be unequal
 source: institutional
-tests_heading: the claim wrong
+claim: ai
 ---
 The limits keep people inside the work, but one person can answer for a great deal of it. Span of control can grow: one remote assistant for every 15–20 driverless cars [@cnbc2023cruise], six agent hours per human hour at Anthropic, whose model helped draft this atlas [@wilmers2026employment]. If the human role is to steer, judge and answer, the number of people needed may be far smaller than the number employed now, and the gains may go to those who own the systems and to those already expert, while the entry jobs that train the next experts thin out. History offers comfort and a warning. New work has repeatedly replaced the old, but recently it has not kept pace with displacement. Whether it does again depends on choices of policy and firms, not only on technology.
 
@@ -14,11 +14,11 @@ The entry jobs are already thinning. In US payroll data, employment of 22- to 25
 
 ## Tests
 
-1. **untested** In task-content decompositions for years after 2022, reinstatement from new tasks matches or exceeds displacement.
+1. **untested** In task-content decompositions for years after 2022, displacement by automation exceeds reinstatement from new tasks.
    - Basis: No task-content decomposition covers the years after 2022.
    - Sources: @acemoglu2019automation
-2. **untested** Employment of young workers in AI-exposed occupations recovers to its pre-2022 trend relative to less exposed occupations within five years.
-   - Basis: Window not yet closed (five years from 2022); through June 2026 the gap had widened to 19% (Brynjolfsson et al., pp. 1, 3), so recovery looks unlikely.
+2. **untested** Employment of young workers in AI-exposed occupations stays below its pre-2022 trend, relative to less exposed occupations, five years after 2022.
+   - Basis: Window not yet closed (five years from 2022); through June 2026 the gap had widened to 19% (Brynjolfsson et al., pp. 1, 3), so the gap looks likely to persist.
    - Sources: @brynjolfsson2025canariesb
 ## Research so far
 

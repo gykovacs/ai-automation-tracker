@@ -8,9 +8,10 @@ That second part is where the atlas and those models disagree.
 The entries do not show that this role is large, well paid or safe for any given job.
 
 The record is uneven, and the tests say where.
-Of all 245 tests, 6 are met, 26 met in part, 82 not met and 131 untested, as of December 2026.
-Of the 218 that test the limits, 78 are not met: 13 concern limits at the edge of the work, 50 limits inside it, and 15 limits around it, which mostly delay automation or warn. 79 of the 218 are thresholds of present capability, and many may be met one by one as models improve; each one met weakens the entry it belongs to.
-The 38 tests that are not met and do not depend on capability, and the 81 untested tests that are not capability thresholds either, are where the question will be decided.
+Of all 276 tests, 13 are met, 30 met in part, 99 not met and 134 untested, as of December 2026.
+Of the 237 that test the limits, 87 are not met: 13 concern limits at the edge of the work, 56 limits inside it, and 18 limits around it, which mostly delay automation or warn. 79 of the 237 are thresholds of present capability, and many may be met one by one as models improve; each one met weakens the entry it belongs to.
+The 47 tests that are not met and do not depend on capability, and the 84 untested tests that are not capability thresholds either, are where the question will be decided.
+The six entries that say AI takes over have 19 tests: 3 are met, 1 met in part, 8 not met and 7 untested, so the atlas records AI taking over whole tasks and bought-in work, but not yet whole jobs.
 
 Most of them will not be decided by AI developers.
 If the limits hold, the scarce input in a firm becomes the people who check, approve and answer for AI output, and the time they have; how far a firm can automate then depends on that capacity more than on the model.
@@ -23,4 +24,4 @@ A status that changes, with the evidence for it, matters more than any argument 
 
 ---
 
-[← 22. Will capability or its funding stall?](22-will-capability-or-its-funding-stall.md) · [Contents](../README.md#contents) · [Coda: what work gives beyond pay →](24-what-work-gives-beyond-pay.md)
+[← 25. Will capability or its funding stall?](25-will-capability-or-its-funding-stall.md) · [Contents](../README.md#contents) · [Coda: what work gives beyond pay →](27-what-work-gives-beyond-pay.md)

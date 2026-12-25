@@ -354,7 +354,7 @@ def axes_grid(doc, mode='trend'):
     # the key
     y -= .2
     x = labw
-    for t, label in (('grows', 'grows with AI activity'), ('fixed', 'fixed'), ('falls', 'falls as capability improves')):
+    for t, label in (('grows', 'grows with AI activity'), ('fixed', 'fixed'), ('falls', 'falls: AI takes over, or will')):
         n = sum(e['trend'] == t for e in E)
         out.append(f'\\path[fill={TRFILL[t]}, draw=paper, line width=.5pt] {hexpath(x, y - .02, r * .97)};')
         out.append(f'\\node[inner sep=0pt, text={TRTEXT[t]}, font=\\sffamily\\fontsize{{6}}{{6}}\\selectfont] at ({f(x)},{f(y - .03)}) {{{TRGLYPH[t]}}};')
@@ -413,7 +413,7 @@ GRIDMACROS = r'''% The grid as a table (tools/figures.py, grid_table): six quest
 \newcommand{\gridkey}{{\noindent\sffamily\fontsize{6.6}{8}\selectfont\color{soft}%
   \gbadge{trgrows}{trgtext}{$\uparrow$}\,grows with AI activity\quad
   \gbadge{trfixed}{trftext}{$\rightarrow$}\,fixed\quad
-  \gbadge{trfalls}{trltext}{$\downarrow$}\,falls as AI improves\qquad
+  \gbadge{trfalls}{trltext}{$\downarrow$}\,falls: AI takes over, or will\qquad
   \gsq{stmet}met\quad\gsq{stpart}partly met\quad\gsq{stnot}not met\quad\gsq{stunt}untested,
   one square per test\qquad{\color{ink}\bfseries bold}: load-bearing\quad\dag: rests partly on present capability\par}}
 '''

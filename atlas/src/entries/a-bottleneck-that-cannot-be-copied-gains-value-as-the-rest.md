@@ -2,7 +2,6 @@
 id: a-bottleneck-that-cannot-be-copied-gains-value-as-the-rest
 title: A bottleneck that cannot be copied gains value as the rest gets cheaper
 source: structural
-tests_heading: the claim wrong
 ---
 When the rest of the work becomes cheap, the part that cannot be made cheaper takes a rising share of what is spent. This is Baumol's cost disease [@baumol1967macroeconomics], and it applies to the limits in this atlas: if checking, answering and deciding stay human while producing becomes nearly free, spending flows towards them. A small share of essential human tasks is enough to set the pace of the whole economy [@jones2026past]. Whether the bottleneck's value reaches the people who staff it depends on how many can do it. If the scarce skill is common, its pay is competed down even as its share of the work rises; if it is rare and takes years to build, it earns a premium. When every firm can buy the same AI, firms compete for the same few people who can decide, steer agents and answer for the result, and their price rises. That price is a cost of automation and a reward for the skills that remain human. The value may also go to owners rather than workers. This entry covers the pay and share of spending of the bottleneck, not how it sets the pace of a process.
 

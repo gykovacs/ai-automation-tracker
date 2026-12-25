@@ -1,5 +1,5 @@
 ---
 kind: part
-title: Part VIII. What follows
+title: Part VIII. What the grid shows
 ---
-This part draws the consequences: where AI can take over and what remains for people, what being needed is worth, and the bets on capability that would change the picture.
+This part reads the grid as a whole: where AI takes over and what remains for people, the measured series that show how fast that is changing, and the bets on capability, or on the business that pays for it, that would change the picture.

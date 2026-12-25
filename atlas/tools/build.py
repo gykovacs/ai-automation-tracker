@@ -52,7 +52,9 @@ def aspect_tex(aid, front, body, ctx, records, chapter_title):
     if front.get('source'):
         if front['source'] not in ('structural', 'institutional', 'market', 'capability'):
             ctx.problems.append(f'{aid}: unknown source "{front["source"]}"')
-        stmt = '\\limitsource{%s}' % front['source'] + stmt
+        if front.get('claim') not in (None, 'ai', 'people'):
+            ctx.problems.append(f'{aid}: unknown claim "{front["claim"]}"')
+        stmt = '\\limitsource%s{%s}' % ('[ai]' if front.get('claim') == 'ai' else '', front['source']) + stmt
     out.append(stmt)
     if 'Example' in secs:
         out.append('\\example ' + blocks2tex(secs['Example'], ctx))

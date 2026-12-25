@@ -1,10 +1,43 @@
 ---
 kind: chapter
-title: Where AI can take over, and what remains for people
+title: What the grid shows
 labels:
 - ch:takeover
 ---
-The atlas began with the premise that work is a fixed set of tasks and capability the only variable. The limits replace that premise with a list of conditions. Where all of them hold, the takeover view is right; read the other way round, they say what remains for people.
+Read as a whole, the grid shows where AI takes the work over, where people stay and where they are needed more. The arrows say which way the need for people moves; the tests say how far the evidence has gone.
+
+## Where AI takes over now
+
+The clearest takeover so far is of whole, self-contained tasks and of the people a firm buys in rather than employs. Translator employment grew more slowly where machine translation spread, freelance writing and translation postings fell after ChatGPT, and firms that relied on bought-in labour cut that spending as their AI spending rose (Chapter [[ch:whodoes]]). Inside jobs, AI takes over tasks rather than whole jobs (Chapter [[ch:tasks]]), and people given AI spend less time coordinating where they can work alone (Chapter [[ch:reorg]]). Driving for hire is the one domain where several limits gave way together, and it took about a decade. Elsewhere the effects are local more than national so far, and the limits of the other chapters hold.
+
+## How fast the change runs
+
+The series below are the publishers' own. Use of AI by firms has risen steadily but from a low base: in the US the share of firms using AI to produce goods or services rose from 3.7% in September 2023 to 10% in September 2025, and on the wider question asked since November 2025, of AI in any business function, from 17.3% to 24.7% in November 2026 [@census2026business]; in the EU the share of enterprises with ten or more staff using AI rose from 7.65% in 2021 to 19.95% in 2025, partly because the list of technologies grew [@eurostat2026artificial]. The length of task that frontier AI completes half the time grew from minutes to about 40 hours [@kinniment2026ai], and the share of paid remote projects that agents complete at professional quality from 2.5% to 15.8% within a year [@mazeika2025remote; @safety2026significant]. The price of reaching a fixed level of capability fell by a factor of about 300 in under two years [@cottier2025llm]. The share of US job postings that mention AI rose from 1.7% in 2019 to 8.1% in November 2026 [@indeed2026ai]. And on one provider's own service, the share of conversations in which the AI does the task rather than helps with it stayed near 45% [@handa2025which; @appel2025anthropic]; that series is Anthropic's, about its own product. Capability and price move fast; use by firms and by workers moves slowly.
+
+```latex
+% indicators:start
+\begin{table}[h]
+\centering\small
+\begin{tabular}{llll}
+\toprule
+Indicator & First & Latest & Publisher \\
+\midrule
+US firms using AI in production & 3.7\%, Sep 2023 & 10\%, Sep 2025 & US Census \\
+US firms using AI in any function & 17.3\%, Nov 2025 & 24.7\%, Nov 2026 & US Census \\
+EU firms using AI (10+ staff) & 7.65\%, 2021 & 19.95\%, 2025 & Eurostat \\
+AI task length, METR TH1.1 & 0.05 min, Feb 2019 & 1,045 min, Apr 2026 & METR \\
+AI task length, METR TH1.1 + TH2 & 7.11 min, May 2024 & 2,416 min, Sep 2026 & METR \\
+Paid remote projects AI completes & 2.5\%, Oct 2025 & 15.8\%, Jul 2026 & CAIS, Scale AI \\
+Price at GPT-4 level, \$/M tokens & \$37.5, Mar 2023 & \$0.12, Dec 2024 & Epoch AI \\
+Claude.ai chats that automate & 43\%, Jan 2025 & 45\%, Nov 2025 & Anthropic \\
+US job postings mentioning AI & 1.72\%, Jan 2019 & 8.08\%, Nov 2026 & Indeed \\
+\bottomrule
+\end{tabular}
+\caption{Indicators: published series of how fast AI changes work, with the first and the latest value each publisher reports. The site draws every point and names the cell of the grid each series measures.}
+\label{t:indicators}
+\end{table}
+% indicators:end
+```
 
 ## Where AI can take over
 

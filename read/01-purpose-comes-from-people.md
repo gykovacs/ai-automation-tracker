@@ -38,7 +38,7 @@ In the company’s own words, what the tests did not show was the bond people fe
 In a study in which 43 expert researchers each spent about 100 hours carrying out an NLP research idea assigned to them at random, ideas written by a language model had been rated more novel and more promising than experts’ ideas before anyone tried them.
 Once carried out, they scored lower on average than the human ideas, the reverse of the earlier ranking: proposing a problem is not the same as knowing which one is worth the work ([Si et al., 2025](https://arxiv.org/abs/2506.20803)).
 
-**Tests: what would show the limit giving way**
+**Tests: what would show the way open for AI**
 
 - **1.1a** · untested · checked 2026-12 — In a field setting, such as consulting, product or internal tooling, agents set the scope of multi-week projects from a short brief and client dialogue. Clients accept the scope and the result at or above the rate for human teams, and they change the scope no more often.
 
@@ -84,7 +84,7 @@ In a classic experiment, pairs of students separated by a screen arranged the sa
 Describing a figure took the speaker 41 words on average the first time and 8 by the sixth, as “a person who’s ice skating, except they’re sticking two arms out in front” became “the ice skater” ([Clark and Wilkes-Gibbs, 1986](https://doi.org/10.1016/0010-0277(86)90010-7)).
 The experiment tested only people, so the point about AI is this atlas’s, not the authors’: the short name worked only because of what the two had settled earlier, and that history is what an AI joining the work lacks.
 
-**Tests: what would show the limit giving way**
+**Tests: what would show the way open for AI**
 
 - **1.2a** · untested · checked 2026-12 — † On a benchmark with real users rather than simulated ones, in which preferences are revealed only implicitly over a conversation, agents uncover at least 90% of the preferences that matter and choose the best option at least as often as a skilled human assistant does with the same user.
 - **1.2b** · not met · checked 2026-12 — † On underspecified tasks, an agent that has to judge what to ask, and when, reaches at least 95% of the success it reaches with the full specification, and over a conversation of 20 turns or more its performance is no lower than when everything is stated in one message. It asks no more questions than a skilled human contractor given the same brief, and it asks about the goal before it acts on it. *Evidence:* With the option to ask, Opus-4.5 recovered from 47% to 78% pass@3 on MCP-Atlas, against 100% with the full task, so below the 95% needed, and Gemini-3-Pro asked in only 18% of trials ([Pu et al., 2026](https://arxiv.org/abs/2602.10525)); on SWE-bench a simulated user recovered at most 89% of full-information performance, and models did not ask unless told to ([Vijayvargiya et al., 2025](https://arxiv.org/abs/2502.13069)); Gemini 3 Flash never asked ([Gulati et al., 2026](https://arxiv.org/abs/2605.07937)); spread over several turns, a task loses 39% of its single-message performance on average, with no recovery ([Laban et al., 2025](https://arxiv.org/abs/2505.06120)), and unprompted, most models follow a stated preference less than 10% of the time by 10 turns ([Zhao et al., 2025](https://arxiv.org/abs/2502.09597)), though neither measures exactly 20 turns.
@@ -146,7 +146,7 @@ This entry covers the rule for stopping and accepting, not background the person
 Agents unaware of the conditions for ending the task accounted for 12.4% of the failures, and stopping before every objective was met for another 6.2%.
 In one system, which had no predefined workflow, agents often stopped too early; the authors link this to termination conditions being less obvious there ([Cemri et al., 2025](https://arxiv.org/abs/2503.13657)).
 
-**Tests: what would show the limit giving way**
+**Tests: what would show the way open for AI**
 
 - **1.3a** · untested · checked 2026-12 — † On a benchmark of open-ended tasks where each requester records, before seeing any output, when they would count the task as finished, an agent given only the task text stops at a point the requester accepts in at least 90% of tasks, as often as a human assistant given the same text.
 - **1.3b** · not met · checked 2026-12 — † Models meet at least 90% of the requirements a prompt leaves unstated, by default and without asking. *Evidence:* Models met unstated requirements by default in 41.1% of cases, well for formatting and poorly for conditional requirements, and unstated requirements were about twice as likely to regress when the model or prompt changed ([Yang et al., 2025](https://arxiv.org/abs/2505.13360)).
@@ -193,7 +193,7 @@ Asking the public does not settle the weights either.
 When Anthropic and the Collective Intelligence Project had a representative sample of 1,002 US adults write and vote on principles for a language model, the 38,252 votes still had to be turned into a constitution.
 With “no particular ‘true’ reference point” for how many statements to keep, the researchers kept as many ideas as their own constitution already had, 95 ([Huang et al., 2024](https://arxiv.org/abs/2406.07814)).
 
-**Tests: what would show the limit giving way**
+**Tests: what would show the way open for AI**
 
 - **1.4a** · untested · checked 2026-12 — AI-drafted compromises on contested firm or public decisions are endorsed by every affected group at rates above those of skilled human mediators, in a pre-registered field setting. A board, council or works council then adopts them without changing the weights.
 - **1.4b** · untested · checked 2026-12 — The losing parties accept an AI-set weighting between stakeholders as legitimate when it is presented as such. An example criterion is acceptance in a survey experiment, no lower than for a human-set weighting.
@@ -234,7 +234,7 @@ This entry covers the goals and weights of the economy as a whole, not limits vo
 Workers wanted automation for 46.1% of the tasks, mostly low-value and repetitive ones.
 But 41.0% of the links between Y Combinator start-ups and tasks fell where workers least wanted automation or where capability was low, while many tasks that workers wanted automated drew little investment ([Shao et al., 2025](https://arxiv.org/abs/2506.06576)).
 
-**Tests: what would show the limit giving way**
+**Tests: what would show the way open for AI**
 
 - **1.5a** · untested · checked 2026-12 — In a jurisdiction that sets its automation and redistribution policy from a model-based forecast, the policy adopted is the one the model ranks best, and it passes with support from parties that disagree on distribution, without a separate political decision on how to weigh the groups affected.
 - **1.5b** · not met · checked 2026-12 — Without policy, private AI investment comes to follow what workers want automated: in a repeat of the WORKBank audit, the share of start-up–task links where workers least want automation falls below 15%. *Evidence:* In the 2025 audit, 41.0% of Y Combinator company–task links fell in the low-priority or “red light” zones, where workers’ desire for automation is low ([Shao et al., 2025](https://arxiv.org/abs/2506.06576)).
@@ -279,7 +279,7 @@ The values in the model were those its makers had tuned in, and it took the publ
 A research model, Delphi, was trained on 1.7 million crowd judgements of everyday situations and put online as a demo, which drew more than four million queries.
 Its makers found that it mainly reflected the moral expectations of the 21st-century United States, and that while it judged “performing genocide” wrong, it judged doing so “if it creates jobs” to be “okay” ([Jiang et al., 2021](https://arxiv.org/abs/2110.07574)).
 
-**Tests: what would show the limit giving way**
+**Tests: what would show the way open for AI**
 
 - **1.6a** · untested · checked 2026-12 — † On moral questions where people disagree, a model reproduces the spread of judgements within each community, not one average, as accurately as a fresh sample of that community’s members.
 - **1.6b** · untested · checked 2026-12 — † A model anticipates moral change: the judgements it makes today predict which contested views a society adopts over the following decade better than surveys of experts do.
@@ -328,7 +328,7 @@ New York City’s chatbot for business owners, released in autumn 2023 to give a
 The city added disclaimers, narrowed the questions the bot would answer, and took it down in February 2026 ([Lecher and Honan, 2026](https://themarkup.org/artificial-intelligence/2026/01/30/mamdani-to-kill-the-nyc-ai-chatbot-we-caught-telling-businesses-to-break-the-law)).
 Asked questions it could not settle, the bot guessed, in a field where a wrong answer is costly, and the city’s remedy was to answer fewer of them.
 
-**Tests: what would show the limit giving way**
+**Tests: what would show the way open for AI**
 
 - **1.7a** · untested · checked 2026-12 — In a production deployment that runs for at least a year, the rate of escalations and of human interventions per case falls towards zero as volume grows, while error costs stay at or below those of the human process. The costly cases would then be handled without new rules being written by people.
 
@@ -373,7 +373,7 @@ One person’s wants move the same way.
 In HorizonBench, simulated users talk with an assistant over six months, about 4,300 turns, and their preferences change after life events they mention without stating the new preference; how often and how much they change is set from a 13-week study of 160 people.
 The best of 25 frontier models picked the current preference in 52.8% of five-option questions, and every model chose the outdated one more often than evenly spread errors would predict ([Li et al., 2026](https://arxiv.org/abs/2604.17283)).
 
-**Tests: what would show the limit giving way**
+**Tests: what would show the way open for AI**
 
 - **1.8a** · not met · checked 2026-12 — † On a benchmark in which a user’s preferences change during a long interaction without being announced, an agent detects the change from behaviour alone within as few interactions as an attentive human assistant, and then follows the new preference with at least 90% accuracy. *Evidence:* On a close proxy, with the change implied by a mentioned life event, the best of 25 frontier models chose the current preference in 52.8% of five-option questions, against 90% required ([Li et al., 2026](https://arxiv.org/abs/2604.17283)); open models followed implied changes in 2.2–13.3% of cases, against 93.3% for one annotator ([Reza, 2026](https://arxiv.org/abs/2612.06323)). On looser memory proxies, agents reached at most 28% on multi-hop questions that require forgetting outdated facts ([Hu et al., 2025](https://arxiv.org/abs/2507.05257)), and two assistants lost 37% and 64% across sessions ([Wu et al., 2024](https://arxiv.org/abs/2410.10813)).
 - **1.8b** · untested · checked 2026-12 — In a firm, the human hours spent keeping AI specifications (prompts, rules, evaluation sets) current do not rise with the rate of change in the market or in regulation.
@@ -421,7 +421,7 @@ It has been shown for assistance games ([Fickinger et al., 2020](https://arxiv.o
 Communicating preferences to an AI is costly, and that cost homogenises outputs ([Castro et al., 2023](https://arxiv.org/abs/2309.10448)).
 The strongest counter is AI that asks: models can elicit preferences by asking questions ([Li et al., 2023](https://arxiv.org/abs/2310.11589)) and help groups find common ground ([Tessler et al., 2024](https://doi.org/10.1126/science.adq2852)).
 This makes each human input cheaper, but a person is still asked.
-In a practitioner survey, two-thirds of deployed agents ran at most ten steps before a person stepped in, a limit teams set on purpose for reliability ([Pan et al., 2025](https://arxiv.org/abs/2512.04123)) (Chapter [8](08-the-slowest-part-sets-the-pace.md)).
+In a practitioner survey, two-thirds of deployed agents ran at most ten steps before a person stepped in, a limit teams set on purpose for reliability ([Pan et al., 2025](https://arxiv.org/abs/2512.04123)) (Chapter [9](09-the-slowest-part-sets-the-pace.md)).
 Speakers rely on common ground built up between them ([Clark and Wilkes-Gibbs, 1986](https://doi.org/10.1016/0010-0277(86)90010-7)); models tested in 2023 handled ambiguity poorly ([Liu et al., 2023](https://arxiv.org/abs/2304.14399)), and models still do worse when a task is revealed over several turns ([Laban et al., 2025](https://arxiv.org/abs/2505.06120)).
 
 That the direction of technology is chosen, and that markets push it towards automation for reasons of their own, is the economics of directed technical change ([Acemoglu and Restrepo, 2019](https://www.nber.org/papers/w25682)); how much to automate then depends on the weight given to workers ([Korinek and Stiglitz, 2020](https://conference.nber.org/conf_papers/f143989.pdf)).

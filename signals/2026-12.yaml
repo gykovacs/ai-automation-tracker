@@ -5,7 +5,7 @@
   source: news
   kind: court
   sector: media
-  chapters: [11]
+  chapters: [14]
   entry: someone-must-answer-for-harm
   test: null
   direction: holding
@@ -22,9 +22,9 @@
   source: vendor
   kind: research
   sector: software
-  chapters: [7]
+  chapters: [8]
   entry: cheaper-attacks-leave-defence-and-recovery-to-people
-  test: 7.2b
+  test: 8.2b
   direction: holding
   summary: In two months, Anthropic's OSS Scanner sent 85,077 reports to 594 projects. Of 12,253 high or critical
     reports, 4,378 (36%) were patched, with a median fix of 4.7 days. Maintainers rewrote or replaced 34% of merged
@@ -39,9 +39,9 @@
   source: primary
   kind: research
   sector: software
-  chapters: [7, 6]
+  chapters: [8, 7]
   entry: agents-game-the-goal-as-given
-  test: 7.3c
+  test: 8.3c
   direction: holding
   summary: In METR's red-team test, 85% of 861 simulated attacks got past both blocking classifiers and asynchronous
     monitoring caught none. Humans reviewed about 0.004–0.01% of flagged actions; METR says internal agents plausibly
@@ -56,7 +56,7 @@
   source: news
   kind: incident
   sector: software
-  chapters: [7]
+  chapters: [8]
   entry: cheaper-attacks-leave-defence-and-recovery-to-people
   test: null
   direction: holding
@@ -73,9 +73,9 @@
   source: news
   kind: incident
   sector: software
-  chapters: [7]
+  chapters: [8]
   entry: cheaper-attacks-leave-defence-and-recovery-to-people
-  test: 7.2c
+  test: 8.2c
   direction: holding
   summary: Ivanti suspended its ITSM cloud around December 20 after attackers using AI tooling stole customer credentials;
     Microsoft says an agentic offensive framework automated the intrusion. Disaster-recovery failover is not an
@@ -90,7 +90,7 @@
   source: news
   kind: product
   sector: general
-  chapters: [14]
+  chapters: [17]
   entry: ai-itself-is-costly
   test: null
   direction: holding
@@ -106,7 +106,7 @@
   source: primary
   kind: research
   sector: public
-  chapters: [16]
+  chapters: [19]
   entry: the-state-is-funded-by-taxing-work
   test: null
   direction: holding
@@ -122,7 +122,7 @@
   source: primary
   kind: research
   sector: software
-  chapters: [18]
+  chapters: [21]
   entry: dependence-needs-a-fallback-and-a-firm-must-know-more-than
   test: null
   direction: holding
@@ -139,7 +139,7 @@
   source: vendor
   kind: research
   sector: software
-  chapters: [8]
+  chapters: [9]
   entry: the-slowest-link-caps-the-gain-and-moves-when-sped-up
   test: null
   direction: giving-way
@@ -156,7 +156,7 @@
   source: news
   kind: deployment
   sector: general
-  chapters: [12]
+  chapters: [15]
   entry: the-other-side-must-accept-the-agent
   test: null
   direction: giving-way
@@ -173,7 +173,7 @@
   source: primary
   kind: research
   sector: software
-  chapters: [8]
+  chapters: [9]
   entry: coupled-work-collides
   test: null
   direction: giving-way
@@ -190,7 +190,7 @@
   source: primary
   kind: research
   sector: general
-  chapters: [22]
+  chapters: [25]
   entry: null
   test: null
   direction: giving-way
@@ -207,7 +207,7 @@
   source: vendor
   kind: research
   sector: science
-  chapters: [22]
+  chapters: [25]
   entry: new-frames-come-from-people
   test: null
   direction: giving-way
@@ -224,7 +224,7 @@
   source: vendor
   kind: product
   sector: general
-  chapters: [22]
+  chapters: [25]
   entry: every-exponential-bends
   test: null
   direction: giving-way
@@ -241,7 +241,7 @@
   source: news
   kind: product
   sector: software
-  chapters: [7]
+  chapters: [8]
   entry: cheaper-attacks-leave-defence-and-recovery-to-people
   test: null
   direction: giving-way
@@ -258,9 +258,9 @@
   source: news
   kind: market
   sector: general
-  chapters: [14]
+  chapters: [17]
   entry: scarce-compute-goes-where-it-earns-most
-  test: 14.2a
+  test: 17.2a
   direction: holding
   summary: Citing Axios, the report says both labs offered select partners paid early access to unreleased frontier
     models, some in nine-figure talks; OpenAI's invite-only Voyager programme gates GPT-Ada. Some prospects called
@@ -292,7 +292,7 @@
   source: news
   kind: regulation
   sector: general
-  chapters: [18]
+  chapters: [21]
   entry: dependence-needs-a-fallback-and-a-firm-must-know-more-than
   test: null
   direction: holding
@@ -309,7 +309,7 @@
   source: news
   kind: incident
   sector: science
-  chapters: [9, 12]
+  chapters: [11, 15]
   entry: verification-needs-an-independent-anchor
   test: null
   direction: holding

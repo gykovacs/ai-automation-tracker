@@ -58552,9 +58552,10 @@
    "econ-practice"
   ],
   "added": "2026-12-20",
-  "status": "no-oa-url",
+  "status": "ok-user-supplied",
   "pdf_urls": [],
-  "match": true
+  "match": true,
+  "file": "Kharazian-etal_2026_New_Look_AI_Impact_Jobs.pdf"
  },
  {
   "id": "url:https://digitaleconomy.stanford.edu/app/uploads/2026/11/Does-AI-Change-Labor-Demand.pdf",
@@ -63693,5 +63694,97 @@
   "venue": "arXiv",
   "file": "Hanson-etal_2023_strain_scientific_publishing.pdf",
   "source_url": "https://arxiv.org/pdf/2309.15884"
+ },
+ {
+  "id": "url:https://www.census.gov/hfp/btos/downloads/National.xlsx",
+  "title": "Business Trends and Outlook Survey (BTOS): data downloads, AI use",
+  "authors": [
+   "US Census Bureau"
+  ],
+  "year": "2026",
+  "venue": "US Census Bureau",
+  "priority": "important",
+  "kind": "data",
+  "oa_pdf": null,
+  "note": "Biweekly share of US firms using AI; question reworded on 17 Nov 2025 from 'producing goods or services' to 'any business function'.",
+  "themes": [
+   "econ-strategic"
+  ],
+  "added": "2026-12-25",
+  "status": "no-oa-url",
+  "pdf_urls": [],
+  "match": true,
+  "bibkey": "census2026business"
+ },
+ {
+  "id": "url:https://ec.europa.eu/eurostat/databrowser/view/isoc_eb_ai/default/table",
+  "title": "Artificial intelligence by size class of enterprise (isoc_eb_ai)",
+  "authors": [
+   "Eurostat"
+  ],
+  "year": "2026",
+  "venue": "Eurostat",
+  "priority": "important",
+  "kind": "data",
+  "oa_pdf": null,
+  "note": "Share of EU enterprises with 10+ employed using at least one AI technology, 2021-2025; the 2025 list adds generating pictures, video or sound.",
+  "themes": [
+   "econ-strategic"
+  ],
+  "added": "2026-12-25",
+  "status": "no-oa-url",
+  "pdf_urls": [],
+  "match": true,
+  "bibkey": "eurostat2026artificial"
+ },
+ {
+  "id": "url:https://github.com/hiring-lab/ai-tracker",
+  "title": "AI tracker: share of US job postings mentioning AI",
+  "authors": [
+   "Indeed Hiring Lab"
+  ],
+  "year": "2026",
+  "venue": "Indeed Hiring Lab",
+  "priority": "important",
+  "kind": "data",
+  "oa_pdf": null,
+  "note": "Share of Indeed US postings mentioning AI terms, 7-day trailing average, from 2019.",
+  "themes": [
+   "econ-strategic"
+  ],
+  "added": "2026-12-25",
+  "status": "no-oa-url",
+  "pdf_urls": [],
+  "match": true,
+  "bibkey": "indeed2026ai"
+ },
+ {
+  "id": "url:https://ide.mit.edu/wp-content/uploads/2025/08/GenAI-and-the-nature-of-work-Version-2.pdf",
+  "title": "Generative AI and the Nature of Work (MIT IDE Research Brief 2025, Vol. 2)",
+  "authors": [
+   "Hoffmann",
+   "Boysel",
+   "Nagle",
+   "Peng",
+   "Xu"
+  ],
+  "year": "2025",
+  "venue": "MIT Initiative on the Digital Economy, Research Brief",
+  "priority": "important",
+  "kind": "empirical",
+  "oa_pdf": "https://ide.mit.edu/wp-content/uploads/2025/08/GenAI-and-the-nature-of-work-Version-2.pdf",
+  "note": "Copilot access shifts developers from project management to coding: coding share +5.4%, project management -10% (pp. 2-3).",
+  "themes": [
+   "econ-strategic"
+  ],
+  "added": "2026-12-25",
+  "status": "ok",
+  "pdf_urls": [
+   "https://ide.mit.edu/wp-content/uploads/2025/08/GenAI-and-the-nature-of-work-Version-2.pdf"
+  ],
+  "match": true,
+  "file": "Hoffmann-etal_2025_Generative_AI_Nature_Work_MIT_IDE.pdf",
+  "source_url": "https://ide.mit.edu/wp-content/uploads/2025/08/GenAI-and-the-nature-of-work-Version-2.pdf",
+  "bibkey": "hoffmann2025generative"
  }
 ]

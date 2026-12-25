@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use or cite this atlas, please cite it as below."
-title: "Someone Has to Check: An Atlas of the Limits of Full Automation by AI"
+title: "Someone Has to Check: An Atlas of How AI Changes Work"
 type: dataset
 authors:
   - family-names: Kovacs
@@ -17,7 +17,7 @@ keywords:
   - AI governance
 preferred-citation:
   type: report
-  title: "Someone Has to Check: An Atlas of the Limits of Full Automation by AI"
+  title: "Someone Has to Check: An Atlas of How AI Changes Work"
   authors:
     - family-names: Kovacs
       given-names: Gyorgy

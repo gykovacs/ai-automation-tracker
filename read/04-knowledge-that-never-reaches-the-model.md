@@ -33,7 +33,7 @@ In hip replacements at one US university hospital, even experienced surgeons too
 Where the repetitions are recorded, they can be passed on, and the gain goes to whoever holds the record.
 At a large software firm’s customer support, an assistant fine-tuned on the conversations of the firm’s top agents, including how they calmed tense customers and asked clarifying questions, raised the issues resolved per hour by 15% on average and by about 30% for less skilled and less experienced agents; with it, agents of two months did as well as agents of more than six months without it ([Brynjolfsson et al., 2025](https://doi.org/10.1093/qje/qjae044)).
 
-**Tests: what would show the limit giving way**
+**Tests: what would show the way open for AI**
 
 - **4.1a** · untested · checked 2026-12 — An autonomous system performs a niche procedure in vivo (on a living patient or in the field), for example surgery or field repair, after learning from its own repetitions. Complication or failure rates match those of experienced specialists across the full mix of real cases, including the rare exceptions.
 
@@ -70,7 +70,7 @@ Whether communities also drift away from AI’s style on purpose, which would ke
 **Example.** In 2017 a Palestinian construction worker posted a photo of himself by a bulldozer captioned, in colloquial Arabic, “good morning”.
 Facebook’s machine translation rendered it “hurt them” in English and “attack them” in Hebrew, and Israeli police arrested and questioned him for hours; no Arabic-speaking officer had read the post ([Hern, 2017](https://www.theguardian.com/technology/2017/oct/24/facebook-palestine-israel-translates-good-morning-attack-them-arrest)).
 
-**Tests: what would show the limit giving way**
+**Tests: what would show the way open for AI**
 
 - **4.2a** · not met · checked 2026-12 — † On dialect, low-resource language and culturally specific benchmarks, such as VALUE, EnDive and Global-MMLU’s culturally sensitive subset, the gap between the best model’s scores on standard and on non-standard or low-resource varieties falls below 2 points. *Evidence:* Gaps exceed 2 points: Claude 3.5 Sonnet scored 88.45% on standard and 67.18% on Jamaican English Winograd items ([Gupta et al., 2025](https://arxiv.org/abs/2504.07100)); GPT-4o scored 0.832 against 0.716 on AAVE ([Lin et al., 2024](https://arxiv.org/abs/2410.11005)), and the VALUE benchmark documents dialect gaps ([Ziems et al., 2022](https://arxiv.org/abs/2204.03031)).
 - **4.2b** · not met · checked 2026-12 — † When rewriting workplace text, models preserve dialect and cultural markers at the rate human editors do, with an identity erasure rate near zero. *Evidence:* When professionalising Indian, Singaporean and Nigerian English, models erased 10.26% of cultural markers on average (3.5–20.5% by model), far from near zero; no human-editor rate has been reported ([Navneet et al., 2026](https://arxiv.org/abs/2602.22145)).
@@ -110,7 +110,7 @@ Where the meaning is all in the text, this limit does not apply.
 
 **Example.** When GPT-4o translated songs from animated films into Spanish, French, Korean and Japanese, it missed the syllable count of the original on 68–94% of lines even when it was given the counts, against 35–61% for the professional dubbed versions ([Cho et al., 2025](https://arxiv.org/abs/2505.18614)).
 
-**Tests: what would show the limit giving way**
+**Tests: what would show the way open for AI**
 
 - **4.3a** · not met · checked 2026-12 — † On phonology benchmarks such as syllable counting and rhyme generation, text models reach the accuracy of people, on rare words as well as common ones. *Evidence:* The best model counted syllables correctly 55.3% of the time against 90.0% for people, and GPT-4 found rhymes for 69.1% of common and 46.1% of rare words against 86.4% and 60.4%; these are early-2024 models ([Suvarna et al., 2024](https://arxiv.org/abs/2404.02456)).
 - **4.3b** · untested · checked 2026-12 — † In blind tests with professional singers or lyricists, lyrics that models write or translate to fit a given melody, including in languages with fixed initial stress such as Hungarian, are judged as singable as professional work.
@@ -168,7 +168,7 @@ Writing about a practice does not hand it over either.
 More than 300 books and thousands of articles have been written about Toyota, yet for years many car makers had great difficulty imitating its practices.
 Gibbons and Henderson trace such failures to practices that cannot be specified in advance, such as asking line workers to become “active problem solvers” without being able to say which problems they will find or how to solve them ([Gibbons and Henderson, 2011](https://doi.org/10.1287/orsc.1110.0715)).
 
-**Tests: what would show the limit giving way**
+**Tests: what would show the way open for AI**
 
 - **4.4a** · untested · checked 2026-12 — † AI-led interviews capture the tacit knowledge of experts so well that an AI using the transcripts performs the experts’ task, such as supplier choice or troubleshooting, as well as the experts. The interviews should take less expert time than writing the knowledge down.
 - **4.4b** · untested · checked 2026-12 — In live meetings and negotiations, multimodal agents read tone, pauses and mood well enough that human participants rate their reading as accurate as a skilled human participant’s, and they build trust at a comparable rate. Trust could be measured by repeat business or agreement rates.
@@ -208,7 +208,7 @@ Under an agreement from September 2015, the Royal Free London NHS Foundation Tru
 In 2017 the Information Commissioner found that patients would not reasonably have expected their data to go to a third party to test a new app, that processing so many records was not necessary and proportionate, and that the processing did not fully comply with data protection law, and asked the trust to sign an undertaking ([Information Commissioner's Office, 2017](https://ico.org.uk/media/action-weve-taken/undertakings/2014353/undertaking-cover-letter-revised-04072017-to-first-person.pdf)).
 Data the trust held for patients’ care could reach an outside developer only on terms the law allowed, and the trust had to answer for them.
 
-**Tests: what would show the limit giving way**
+**Tests: what would show the way open for AI**
 
 - **4.5a** · not met · checked 2026-12 — † Models trained with formal privacy guarantees, such as differential privacy (a bound on how much any one record can change the model; a smaller *ε* is stricter) with *ε* *≤* 2, or federated across firms, perform within 2 points of non-private models of the same size and vintage on standard and domain benchmarks. *Evidence:* VaultGemma (*ε ≤ 2*) scored 11.24 against 39.75 for the non-private Gemma3 1B on TriviaQA and 26.45 against 38.31 on ARC-C, gaps of about 12–29 points against the 2 allowed ([Sinha et al., 2025](https://arxiv.org/abs/2510.15001)).
 - **4.5b** · untested · checked 2026-12 — In regulated sectors, AI tasks that need confidential data run from start to finish with no insider who prepares the data, adapts the model or answers for its use, and regulators accept them.
@@ -247,7 +247,7 @@ Giving it more than 20 documents hardly helped ([Liu et al., 2023](https://arxiv
 Choosing by relevance is harder than choosing by size.
 The leading retriever on a standard benchmark scored 59.0 there but 18.3 on real questions from sites such as StackExchange, where the useful documents were those an expert answer had cited and could be found only by reasoning about what the question needed, not by matching its words ([Su et al., 2024](https://arxiv.org/abs/2407.12883)).
 
-**Tests: what would show the limit giving way**
+**Tests: what would show the way open for AI**
 
 - **4.6a** · not met · checked 2026-12 — † Size: on non-literal long-context tests such as NoLiMa, models keep at least 90% of their short-context score at 128,000 tokens and more, and their effective context equals the claimed one. *Evidence:* On NoLiMa, GPT-4o fell from 99.3% to 69.7% already at 32,000 tokens, about 70% of its short-context score against the 90% required ([Modarressi et al., 2025](https://arxiv.org/abs/2502.05167)); of models claiming at least 32,000 tokens, only half held up at that length ([Hsieh et al., 2024](https://arxiv.org/abs/2404.06654)); and a 2026 benchmark of 46 models still found effective context shorter than claimed, though its top model was nearly length-insensitive on natural documents ([Chen et al., 2026](https://arxiv.org/abs/2601.02872)).
 - **4.6b** · not met · checked 2026-12 — † Relevance: on reasoning-intensive retrieval, where relevance depends on the need and not on surface similarity, retrievers reach the scores they reach on ordinary retrieval (about 0.6 nDCG@10, a standard score from 0 to 1 for the quality of the top ten results). Context compacted for one question still serves the questions that come later, better than random deletion. *Evidence:* On BRIGHT the leading retriever scored 18.3 nDCG@10 against 59.0 on a standard benchmark ([Su et al., 2024](https://arxiv.org/abs/2407.12883)), and the best 2026 pipeline reached 46.8, still short of about 0.6 ([Sun et al., 2025](https://arxiv.org/abs/2508.07995)); compacted context served later questions no better than random deletion on text corpora ([Yao et al., 2026](https://arxiv.org/abs/2610.27301)).

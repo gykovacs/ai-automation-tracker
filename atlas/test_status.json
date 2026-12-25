@@ -677,6 +677,54 @@
   "why_tex": "Untested: no appellate court has yet ruled on generative training, and licence prices are unmeasured. No appellate court has held generative training non-infringing: the only US appellate ruling, on non-generative ROSS, rejected fair use \\citep{circuit2026thomson}; in the EU, Hamburg's court held dataset building lawful without deciding on training \\citep{hamburg2025kneschke}, and an Advocate General proposed the training questions be declared inadmissible \\citep{union2026opinion}. Two trial courts found training on books fair use, below appellate level \\citep{office2025bartz,office2025kadrey}. Licence prices are unmeasured; Anthropic's \\$1.5 billion settlement paid for pirated acquisition \\citep{web2026anthropic}."
  },
  {
+  "chapter": "What AI takes over",
+  "aspect": "AI takes over tasks within jobs, rarely whole jobs",
+  "index": 1,
+  "test_start": "Among firms that use AI to do tasks employees used to do, mo",
+  "status": "not met",
+  "reason": "",
+  "keys": [
+   "bonney2026microstructure"
+  ],
+  "why_tex": "In the US Census BTOS AI supplement (November 2025 to January 2026), about 10\\% of AI-using firms used AI to do tasks previously done by employees, against 44\\% that used it to support employees' tasks (p. 28). Of the firms replacing tasks, 71\\% replaced a small number and 7\\% a large number, up from 2.5\\% in early 2024 (pp. 3, 30--31). Only 2.0\\% of AI-using firms reported that AI had cut their employment (p. 33)."
+ },
+ {
+  "chapter": "What AI takes over",
+  "aspect": "AI takes over tasks within jobs, rarely whole jobs",
+  "index": 2,
+  "test_start": "AI agents complete at least half of whole, real freelance pr",
+  "status": "not met",
+  "reason": "",
+  "keys": [
+   "mazeika2025remote",
+   "safety2026significant"
+  ],
+  "why_tex": "Best automation rate 2.5\\% at release in October 2025 (Mazeika et al., p. 10), 15.8\\% in July 2026 (Center for AI Safety, p. 1). The benchmark leaves out work that needs client interaction or a team (Mazeika et al., p. 12)."
+ },
+ {
+  "chapter": "What AI takes over",
+  "aspect": "AI takes over tasks within jobs, rarely whole jobs",
+  "index": 3,
+  "test_start": "AI experts judge that AI agents can do most tasks on their o",
+  "status": "not met",
+  "reason": "",
+  "keys": [
+   "shao2025future"
+  ],
+  "why_tex": "Experts rated 16 of 104 occupations as predominantly H1 (the agent handles the task entirely), among them computer programmers, proofreaders and travel agents; in many occupations both expert and worker ratings peak at H3, equal partnership (pp. 12--13). These are capability judgements, not measured deployment."
+ },
+ {
+  "chapter": "What AI takes over",
+  "aspect": "AI takes over tasks within jobs, rarely whole jobs",
+  "index": 4,
+  "test_start": "In matched employer--employee data, workers in occupations w",
+  "status": "untested",
+  "reason": "No panel yet links measured AI task coverage to job exits over five years; the survey evidence above is firm-reported and covers six months.",
+  "keys": [
+   "bonney2026microstructure"
+  ]
+ },
+ {
   "chapter": "The person in the loop is a fragile check",
   "aspect": "Trusting a reliable AI weakens the watch",
   "index": 1,
@@ -1185,6 +1233,164 @@
   "why_tex": "The 4.66 million robots in service are narrow industrial ones \\citep{robotics2025world}; almost 6,900 humanoids were sold in 2025, many for testing and pilots \\citep{robotics2026world}, far short of a million general-purpose units. Amazon's more than a million robots mostly have limited autonomy, and household robots are two to ten times slower than people \\citep{riviere2026where}; a leading general-purpose model was tested in only three homes \\citep{intelligence2025vision}."
  },
  {
+  "chapter": "AI changes how work is organised",
+  "aspect": "Work can be redesigned around a limit, but not around all of them",
+  "index": 1,
+  "test_start": "In firm panels, firms that reorganise whole processes around",
+  "status": "untested",
+  "reason": "No firm panel measures whole-process human hours after AI redesign.",
+  "keys": [
+   "brynjolfsson2020productivity"
+  ]
+ },
+ {
+  "chapter": "AI changes how work is organised",
+  "aspect": "Work can be redesigned around a limit, but not around all of them",
+  "index": 2,
+  "test_start": "Redesigned processes run without a person for the limits tha",
+  "status": "partly met",
+  "reason": "Met in part, for driving for hire: under the UK Automated Vehicles Act 2024 an authorised self-driving entity, a firm, answers for the driving, and US robotaxis carry passengers with no named person approving each ride. Elsewhere it is not met: the EU AI Act requires oversight of high-risk systems by natural persons (Art. 14), and no court or regulator accepts a process with no answerable party at all.",
+  "keys": [
+   "parliament2024automated",
+   "parliament2024regulation",
+   "kuer2026utah"
+  ],
+  "why_tex": "Met in part, for driving for hire: in Britain an authorised self-driving entity, a firm, answers for the driving \\citep{parliament2024automated}; elsewhere the EU AI Act requires oversight of high-risk systems by natural persons \\citep{parliament2024regulation}; and in Utah's prescription pilot two clinicians usually review each renewal, and fewer than 600 of 2,317 requests were completed by AI \\citep{kuer2026utah}."
+ },
+ {
+  "chapter": "AI changes how work is organised",
+  "aspect": "Coordination work shrinks where AI lets people work alone",
+  "index": 1,
+  "test_start": "When individuals get AI, the time they spend coordinating wi",
+  "status": "partly met",
+  "reason": "",
+  "keys": [
+   "hoffmann2025generative",
+   "dillon2025shifting"
+  ],
+  "why_tex": "Met where the work can be done alone: in a natural experiment with 187,489 open-source developers over July 2022 to July 2024, Copilot access cut top developers' project-management share of activity by 10\\% and raised coding by 5.4\\%, and they relied less on help from others (pp. 2--3) \\citep{hoffmann2025generative}. Partly where colleagues are involved: email time fell 12\\% but meeting time did not change (p. 8) \\citep{dillon2025shifting}."
+ },
+ {
+  "chapter": "AI changes how work is organised",
+  "aspect": "Coordination work shrinks where AI lets people work alone",
+  "index": 2,
+  "test_start": "Firms that adopt AI intensively employ fewer managers within",
+  "status": "not met",
+  "reason": "",
+  "keys": [
+   "kharazian2026new"
+  ],
+  "why_tex": "High-intensity adopters' manager-plus headcount rose by 0.065 log points (about 6.7\\%) over 24 months (p. 25). Their manager share of headcount fell 1.52 percentage points, while low-intensity adopters' rose 0.66 points (pp. 26, 28)."
+ },
+ {
+  "chapter": "AI changes how work is organised",
+  "aspect": "Coordination work shrinks where AI lets people work alone",
+  "index": 3,
+  "test_start": "When whole teams, not single members, are given AI, the time",
+  "status": "untested",
+  "reason": "The experiment assigned licences to individuals; even its \"high saturation\" teams had only 39% of coworkers with access, and team effects could not be told apart from zero (p. 14).",
+  "keys": [
+   "dillon2025shifting"
+  ]
+ },
+ {
+  "chapter": "AI changes how work is organised",
+  "aspect": "Adoption is uneven: large firms and a few functions first",
+  "index": 1,
+  "test_start": "In official enterprise statistics, the percentage-point gap ",
+  "status": "not met",
+  "reason": "",
+  "keys": [
+   "eurostat2026artificial"
+  ],
+  "why_tex": "EU-27, enterprises using at least one AI technology: 250+ employees 28.4\\% (2021) to 55.0\\% (2025); 10--49 employees 6.1\\% to 17.0\\%. The gap widened from 22.3 to 38.0 points, although small firms' rate rose faster in relative terms."
+ },
+ {
+  "chapter": "AI changes how work is organised",
+  "aspect": "Adoption is uneven: large firms and a few functions first",
+  "index": 2,
+  "test_start": "Most firms that use AI use it across most of their business ",
+  "status": "not met",
+  "reason": "",
+  "keys": [
+   "bonney2026microstructure"
+  ],
+  "why_tex": "57\\% of US firms using AI in a business function use it in one to three of 15 functions; about 1\\% use it in all 15; comprehensive adopters are 4\\% of users (pp. 3, 22--23, 26)."
+ },
+ {
+  "chapter": "AI changes how work is organised",
+  "aspect": "Adoption is uneven: large firms and a few functions first",
+  "index": 3,
+  "test_start": "A majority of firms describe their use of AI as significant.",
+  "status": "not met",
+  "reason": "",
+  "keys": [
+   "ferrando2026adoption"
+  ],
+  "why_tex": "In the euro area survey of about 6,000 firms (December 2025), 7\\% report significant use, a share similar across size classes (7--8\\%), against about 70\\% reporting any use (pp. 3, 7)."
+ },
+ {
+  "chapter": "AI changes how work is organised",
+  "aspect": "Adoption is uneven: large firms and a few functions first",
+  "index": 4,
+  "test_start": "AI use in sectors with physical output, such as construction",
+  "status": "not met",
+  "reason": "",
+  "keys": [
+   "kharazian2026new",
+   "lindenlaub2026beyond"
+  ],
+  "why_tex": "Sustained paid AI adoption by December 2025 among about 21,500 US firms: Information 53.7\\%, construction 15.1\\%, accommodation and food 11.5\\% (p. 18) \\citep{kharazian2026new}. German workers using AI at least sometimes in 2024: information and communication 72.3\\%, primary industries and utilities 24.9\\% (p. 13) \\citep{lindenlaub2026beyond}."
+ },
+ {
+  "chapter": "AI changes how work is organised",
+  "aspect": "Leaning on AI raises output but drains confidence and motivation",
+  "index": 1,
+  "test_start": "People who copy AI output into their work report no less con",
+  "status": "not met",
+  "reason": "",
+  "keys": [
+   "lee2026relying"
+  ],
+  "why_tex": "Right after the task, copying lowered all three (Lee et al., p. 3). Confidence and meaning stayed lower after a later task done by hand, while ownership recovered (pp. 3, 6). In a survey of 270 working adults, passive reliance on AI correlated with lower confidence (r = --0.45) and ownership (r = --0.22) (p. 6)."
+ },
+ {
+  "chapter": "AI changes how work is organised",
+  "aspect": "Leaning on AI raises output but drains confidence and motivation",
+  "index": 2,
+  "test_start": "After working with AI, people's intrinsic motivation in a la",
+  "status": "not met",
+  "reason": "",
+  "keys": [
+   "wu2025human"
+  ],
+  "why_tex": "The extra fall was significant in three of four experiments: Study 1, 5.08 to 4.39 against 4.86 to 4.62 (F = 8.41, p = .004, Wu et al., p. 7); Study 3 (F = 5.05, p = .025, p. 13); Study 4 (a fall of 0.41 against 0.20, F = 5.45, p = .020, p. 19). It was not significant in Study 2 (F = 1.47, p = .225, p. 9)."
+ },
+ {
+  "chapter": "AI changes how work is organised",
+  "aspect": "Leaning on AI raises output but drains confidence and motivation",
+  "index": 3,
+  "test_start": "People who keep working with AI across tasks stay as motivat",
+  "status": "partly met",
+  "reason": "",
+  "keys": [
+   "wu2025human"
+  ],
+  "why_tex": "With AI in both tasks, motivation went from 5.16 to 4.88. Working alone throughout, it went from 4.99 to 4.79 (Wu et al., p. 19). Boredom rose less for those who stayed with AI than for those who moved from AI to solo work (F = 4.85, p = .028, p. 22). But those who switched from solo work to AI lost more motivation (0.60 against 0.20, F = 17.36, p < .001) and much more sense of control (1.01 against 0.15) than those who stayed solo (pp. 17, 19). No direct test compares AI-throughout with solo-throughout."
+ },
+ {
+  "chapter": "AI changes how work is organised",
+  "aspect": "Leaning on AI raises output but drains confidence and motivation",
+  "index": 4,
+  "test_start": "In surveys of working adults, heavier passive reliance on AI",
+  "status": "met",
+  "reason": "",
+  "keys": [
+   "lee2026relying"
+  ],
+  "why_tex": "In 270 US and UK working adults, passive reliance was not related to meaningful work (r = 0.05, p = .392), nor was active collaboration (r = 0.01) (Lee et al., pp. 6, 9, 12). The survey is correlational, and one sample."
+ },
+ {
   "chapter": "Trust must be earned outside the AI",
   "aspect": "Every check must end in something outside the AI",
   "index": 1,
@@ -1618,6 +1824,102 @@
   "keys": [
    "chincholikar2026version",
    "casey2026your"
+  ]
+ },
+ {
+  "chapter": "Who does the work",
+  "aspect": "Where AI does the whole task, fewer people are hired to do it",
+  "index": 1,
+  "test_start": "Where machine translation spreads faster, translator employm",
+  "status": "met",
+  "reason": "",
+  "keys": [
+   "llanosparedes2025lost"
+  ],
+  "why_tex": "A 1 percentage point rise in Google Translate use cut translator employment growth by 0.71 percentage points over 2010--2023 (pp. 3, 20); placebo occupations (editors, technical writers, desktop publishers) were not affected (pp. 4, 17)."
+ },
+ {
+  "chapter": "Who does the work",
+  "aspect": "Where AI does the whole task, fewer people are hired to do it",
+  "index": 2,
+  "test_start": "After a general-purpose language model is released, demand f",
+  "status": "met",
+  "reason": "",
+  "keys": [
+   "teutloff2025winners"
+  ],
+  "why_tex": "Postings in substitutable clusters fell 24\\% relative to unaffected clusters after ChatGPT; Western European translation fell 23\\% (pp. 10, 12). Placebo dates and randomisation inference leave the result unchanged (pp. 12--14)."
+ },
+ {
+  "chapter": "Who does the work",
+  "aspect": "Where AI does the whole task, fewer people are hired to do it",
+  "index": 3,
+  "test_start": "Employment in the exposed occupation falls in absolute numbe",
+  "status": "not met",
+  "reason": "",
+  "keys": [
+   "llanosparedes2025lost"
+  ],
+  "why_tex": "US translator and interpreter employment still grew about 3\\% over 2010--2023 (p. 15), and the industry's revenue grew from \\$33.5 billion in 2012 to \\$37 billion in 2021 (p. 2)."
+ },
+ {
+  "chapter": "Who does the work",
+  "aspect": "Where AI does the whole task, fewer people are hired to do it",
+  "index": 4,
+  "test_start": "Demand also falls for the parts of the work that need nuance",
+  "status": "not met",
+  "reason": "",
+  "keys": [
+   "teutloff2025winners"
+  ],
+  "why_tex": "Spanish localisation and translation, fiction writing, editing and explainer-video scripts showed no significant fall after ChatGPT (p. 12)."
+ },
+ {
+  "chapter": "Who does the work",
+  "aspect": "Firms swap bought-in labour for AI before their own staff",
+  "index": 1,
+  "test_start": "Firms that relied most on bought-in labour before a major AI",
+  "status": "met",
+  "reason": "",
+  "keys": [
+   "stevens2026payrolls"
+  ],
+  "why_tex": "Difference-in-differences on Ramp spending, Q3 2021 to Q3 2025: most exposed firms spent 15\\% less on labour marketplaces than the least exposed (p. 11); \\$0.03 (most exposed) to \\$0.30 (next quartile) more AI spending per \\$1 less marketplace spending (pp. 13--14). The most exposed firms show a pre-trend in late 2021 (p. 11)."
+ },
+ {
+  "chapter": "Who does the work",
+  "aspect": "Firms swap bought-in labour for AI before their own staff",
+  "index": 2,
+  "test_start": "Firms that adopt AI intensively cut their own headcount with",
+  "status": "not met",
+  "reason": "",
+  "keys": [
+   "kharazian2026new"
+  ],
+  "why_tex": "Across 21,559 US firms, high-intensity adopters grew headcount 10.2\\% and entry-level headcount 12.0\\% over the 24 months after adoption; low-intensity adopters showed no significant change (pp. 6, 24--26). High-intensity estimates have 3 of 11 pre-periods flagged (p. 24), and gains are significant only in the Information sector (p. 30)."
+ },
+ {
+  "chapter": "Who does the work",
+  "aspect": "Firms swap bought-in labour for AI before their own staff",
+  "index": 3,
+  "test_start": "In a representative business survey, at least one in ten AI-",
+  "status": "not met",
+  "reason": "",
+  "keys": [
+   "bonney2026microstructure"
+  ],
+  "why_tex": "In the US Census BTOS AI supplement (November 2025 to January 2026), 2.0\\% of AI-using firms reported an AI-driven fall in employment and 2.3\\% a rise; 95.7\\% reported no change (p. 33)."
+ },
+ {
+  "chapter": "Who does the work",
+  "aspect": "Firms swap bought-in labour for AI before their own staff",
+  "index": 4,
+  "test_start": "Payroll per unit of output falls at AI-adopting firms relati",
+  "status": "untested",
+  "reason": "Both studies observe spending and headcount, not output (Stevens, pp. 4–5; Kharazian et al., pp. 11, 14), and Kharazian et al. leave the mechanism behind the headcount gains open (p. 34).",
+  "keys": [
+   "kharazian2026new",
+   "stevens2026payrolls"
   ]
  },
  {
@@ -2443,7 +2745,7 @@
   "index": 2,
   "test_start": "A platform sorts a flood of AI output automatically, without",
   "status": "partly met",
-  "reason": "On Kuaishou's local-life channel the recommender gave AI-made videos less exposure (median difference −59, p. 7) while overall engagement did not fall (elasticities 0.026 and 0.025, not significant, p. 32), but AI videos were identified from the platform's own tool metadata, not detected, and the study is observational, on one channel, with platform co-authors (shi2026scale). Pixiv's AI flag rests on self-report, checked by a detector and by user reports (kim2026does, pp. 7–8).",
+  "reason": "On Kuaishou's local-life channel the recommender gave AI-made videos less exposure (median difference –59, p. 7) while overall engagement did not fall (elasticities 0.026 and 0.025, not significant, p. 32), but AI videos were identified from the platform's own tool metadata, not detected, and the study is observational, on one channel, with platform co-authors (shi2026scale). Pixiv's AI flag rests on self-report, checked by a detector and by user reports (kim2026does, pp. 7–8).",
   "keys": [
    "shi2026scale",
    "kim2026does"
@@ -2635,6 +2937,179 @@
   ]
  },
  {
+  "chapter": "What being needed is worth",
+  "aspect": "Being needed is not being well paid",
+  "index": 1,
+  "test_start": "In occupations where AI performs most tasks, the wages of th",
+  "status": "untested",
+  "reason": "AI-intensive occupations are too recent for five-year wage panels. Nearest proxy (LLM exposure, not AI doing most tasks): through 2026Q2, posted wages +3.2% per SD of exposure, but wages of continuously employed workers -0.9%, significant (Rinz 2026, pp. 7-8).",
+  "keys": [
+   "rinz2026recent"
+  ]
+ },
+ {
+  "chapter": "What being needed is worth",
+  "aspect": "Being needed is not being well paid",
+  "index": 2,
+  "test_start": "Total wage income in AI-intensive industries falls in real t",
+  "status": "untested",
+  "reason": "No study measures wage income in AI-intensive industries against their labour share.",
+  "keys": [
+   "autor2026resolving"
+  ]
+ },
+ {
+  "chapter": "What being needed is worth",
+  "aspect": "A bottleneck that cannot be copied gains value as the rest gets cheaper",
+  "index": 1,
+  "test_start": "The share of spending on human review, approval and oversigh",
+  "status": "untested",
+  "reason": "Time shifts towards oversight in one firm, but no study measures spending shares.",
+  "keys": [
+   "wilmers2026employment"
+  ]
+ },
+ {
+  "chapter": "What being needed is worth",
+  "aspect": "A bottleneck that cannot be copied gains value as the rest gets cheaper",
+  "index": 2,
+  "test_start": "The wage premium for roles that judge, approve or answer for",
+  "status": "untested",
+  "reason": "No study measures the pay of oversight roles.",
+  "keys": []
+ },
+ {
+  "chapter": "What being needed is worth",
+  "aspect": "A bottleneck that cannot be copied gains value as the rest gets cheaper",
+  "index": 3,
+  "test_start": "Wage premia for people who direct agents and answer for resu",
+  "status": "untested",
+  "reason": "A premium for directing agents specifically has not been measured. The nearest proxy, wage premia for AI skills in ten million US vacancies, rose after 2022.",
+  "keys": [
+   "castaneda2025pay"
+  ]
+ },
+ {
+  "chapter": "What being needed is worth",
+  "aspect": "Few people may be needed, and the gains may be unequal",
+  "index": 1,
+  "test_start": "In task-content decompositions for years after 2022, displac",
+  "status": "untested",
+  "reason": "No task-content decomposition covers the years after 2022.",
+  "keys": [
+   "acemoglu2019automation"
+  ]
+ },
+ {
+  "chapter": "What being needed is worth",
+  "aspect": "Few people may be needed, and the gains may be unequal",
+  "index": 2,
+  "test_start": "Employment of young workers in AI-exposed occupations stays ",
+  "status": "untested",
+  "reason": "Window not yet closed (five years from 2022); through June 2026 the gap had widened to 19% (Brynjolfsson et al., pp. 1, 3), so the gap looks likely to persist.",
+  "keys": [
+   "brynjolfsson2025canariesb"
+  ]
+ },
+ {
+  "chapter": "What being needed is worth",
+  "aspect": "Employers advertise more pay for AI skills, but not for using AI tools",
+  "index": 1,
+  "test_start": "In job ads compared within industry, education, experience, ",
+  "status": "not met",
+  "reason": "",
+  "keys": [
+   "castaneda2025pay"
+  ],
+  "why_tex": "The adjusted premium rose to almost 30\\% by 2025 (Castaneda et al., pp. 20--21). The authors call these associations descriptive, not causal (p. 34), and salary is posted in only about 36\\% of ads (p. 15)."
+ },
+ {
+  "chapter": "What being needed is worth",
+  "aspect": "Employers advertise more pay for AI skills, but not for using AI tools",
+  "index": 2,
+  "test_start": "Within the same job title at the same employer, ads that men",
+  "status": "partly met",
+  "reason": "",
+  "keys": [
+   "rinz2026recent"
+  ],
+  "why_tex": "The ad-level AI premium is 0.606 log points with month fixed effects only, 0.294 with education and experience, 0.053 with job-title fixed effects, and 0.026 with title and employer fixed effects (Rinz, Fig. A5, p. 18). The premium is small but not reported as zero."
+ },
+ {
+  "chapter": "What being needed is worth",
+  "aspect": "Employers advertise more pay for AI skills, but not for using AI tools",
+  "index": 3,
+  "test_start": "Workers who use AI chatbots at work earn no more than compar",
+  "status": "met",
+  "reason": "",
+  "keys": [
+   "humlum2025large"
+  ],
+  "why_tex": "In linked survey and register data for 25,000 Danish workers, chatbot adoption had no measurable effect on earnings or hours, with confidence intervals ruling out effects above about 1\\% (Humlum and Vestergaard, pp. 3, 7, 18--20). Only 3--7\\% of the time saved passes through to earnings, and 7\\% where employers encourage use (pp. 21--22)."
+ },
+ {
+  "chapter": "What being needed is worth",
+  "aspect": "Employers advertise more pay for AI skills, but not for using AI tools",
+  "index": 4,
+  "test_start": "In occupations where employers ask more for AI, the pay of w",
+  "status": "met",
+  "reason": "",
+  "keys": [
+   "rinz2026recent"
+  ],
+  "why_tex": "Per standard deviation of exposure to language models, posted wages were 3.2\\% higher by 2026Q2 (Rinz, p. 6). In the Current Population Survey, wages of new hires rose about 1\\% (not significant), and wages of workers who stayed in their jobs fell 0.9\\% (significant) (p. 7). The rise in posted wages is, if anything, clearer in ads that do not mention AI (p. 6)."
+ },
+ {
+  "chapter": "What being needed is worth",
+  "aspect": "Local job losses, small effects on the whole economy so far",
+  "index": 1,
+  "test_start": "Regions where more firms adopt AI lose employment relative t",
+  "status": "met",
+  "reason": "",
+  "keys": [
+   "huang2024labor",
+   "huang2025labor"
+  ],
+  "why_tex": "Across 722 US commuting zones in 2010--2021, one standard deviation more AI exposure lowered the employment-to-population ratio by 0.976 points, instrumented with EU adoption and 1990 industry shares, with no effect on 1980--2010 trends (pp. 14--15); losses fell on manufacturing and low-skill services (p. 18), middle-skill and non-STEM work (p. 19), and the young and those over 46 (p. 21) \\citep{huang2024labor}. The period predates generative AI."
+ },
+ {
+  "chapter": "What being needed is worth",
+  "aspect": "Local job losses, small effects on the whole economy so far",
+  "index": 2,
+  "test_start": "Adding up across regions, more AI adoption lowers national e",
+  "status": "partly met",
+  "reason": "",
+  "keys": [
+   "huang2025labor"
+  ],
+  "why_tex": "In a calibrated multi-region model, one more adopting firm per thousand changes the national employment-to-population ratio by --0.20 to +0.15 points: negative when AI saves little on costs, positive when it saves more, since higher income and lower prices raise demand for work AI cannot do (pp. 5, 35). The sign turns on a parameter the author says needs better measurement (p. 38) \\citep{huang2025labor}."
+ },
+ {
+  "chapter": "What being needed is worth",
+  "aspect": "Local job losses, small effects on the whole economy so far",
+  "index": 3,
+  "test_start": "Since the release of ChatGPT, the share of US workers in the",
+  "status": "not met",
+  "reason": "",
+  "keys": [
+   "gimbel2025evaluating",
+   "meng2026much"
+  ],
+  "why_tex": "In the CPS through mid-2025, the shares of workers in the lowest, middle and highest exposure groups stayed at about 29\\%, 46\\% and 18\\% (p. 10 of 28); the occupational mix changed only about 1 point faster than in the internet era, and the shift began in 2021, before ChatGPT (p. 4 of 28) \\citep{gimbel2025evaluating}. The null rules out little: under proportional AI hours, the re-estimated comparison still allows a response of up to 0.39 per unit of AI time, above the 0.36 at which every saved hour becomes an hour of lost employment (pp. 2, 4) \\citep{meng2026much}."
+ },
+ {
+  "chapter": "What being needed is worth",
+  "aspect": "Local job losses, small effects on the whole economy so far",
+  "index": 4,
+  "test_start": "Workers who use AI, or workplaces that adopt it more widely,",
+  "status": "not met",
+  "reason": "",
+  "keys": [
+   "humlum2025large"
+  ],
+  "why_tex": "In Danish matched employer-employee data for 25,000 workers in 11 exposed occupations through June 2024, adopters' earnings and hours did not change, with confidence intervals ruling out average effects larger than 1\\% and occupation effects generally larger than 6\\% (pp. 3, 18--19); workplaces with more adoption did not differ in employment or wage bill, ruling out standardised effects larger than 1\\% (pp. 26--27) \\citep{humlum2025large}."
+ },
+ {
   "chapter": "How the limits act together",
   "aspect": "Full automation must overcome every limit at once",
   "index": 1,
@@ -2644,31 +3119,6 @@
   "keys": [
    "kremer1993o"
   ]
- },
- {
-  "chapter": "How the limits act together",
-  "aspect": "Work can be redesigned around a limit, but not around all of them",
-  "index": 1,
-  "test_start": "In firm panels, firms that reorganise whole processes around",
-  "status": "untested",
-  "reason": "No firm panel measures whole-process human hours after AI redesign.",
-  "keys": [
-   "brynjolfsson2020productivity"
-  ]
- },
- {
-  "chapter": "How the limits act together",
-  "aspect": "Work can be redesigned around a limit, but not around all of them",
-  "index": 2,
-  "test_start": "Redesigned processes run without a person for the limits tha",
-  "status": "partly met",
-  "reason": "Met in part, for driving for hire: under the UK Automated Vehicles Act 2024 an authorised self-driving entity, a firm, answers for the driving, and US robotaxis carry passengers with no named person approving each ride. Elsewhere it is not met: the EU AI Act requires oversight of high-risk systems by natural persons (Art. 14), and no court or regulator accepts a process with no answerable party at all.",
-  "keys": [
-   "parliament2024automated",
-   "parliament2024regulation",
-   "kuer2026utah"
-  ],
-  "why_tex": "Met in part, for driving for hire: in Britain an authorised self-driving entity, a firm, answers for the driving \\citep{parliament2024automated}; elsewhere the EU AI Act requires oversight of high-risk systems by natural persons \\citep{parliament2024regulation}; and in Utah's prescription pilot two clinicians usually review each renewal, and fewer than 600 of 2,317 requests were completed by AI \\citep{kuer2026utah}."
  },
  {
   "chapter": "How the limits act together",
@@ -2749,81 +3199,6 @@
   "reason": "No record sets harm per incident against reach. Abraham et al. 2026 (pp. 1-2, 9, 32-33): AIID is media-based with no exposure denominator; for California AVs with DMV miles, exposure-adjusted rate trends down (beta -0.023 per million miles per month, p=0.274) while counts are flat; severity-weighted series beta +0.011/month, p=0.078, but the severity field (NatSec impact) does not code known fatal crashes as severe and 96% of incidents are negligible or minor. A proxy, so untested.",
   "keys": [
    "abraham2026ai"
-  ]
- },
- {
-  "chapter": "What being needed is worth",
-  "aspect": "Being needed is not being well paid",
-  "index": 1,
-  "test_start": "In occupations where AI performs most tasks, the wages of th",
-  "status": "untested",
-  "reason": "AI-intensive occupations are too recent for five-year wage panels. Nearest proxy (LLM exposure, not AI doing most tasks): through 2026Q2, posted wages +3.2% per SD of exposure, but wages of continuously employed workers -0.9%, significant (Rinz 2026, pp. 7-8).",
-  "keys": [
-   "rinz2026recent"
-  ]
- },
- {
-  "chapter": "What being needed is worth",
-  "aspect": "Being needed is not being well paid",
-  "index": 2,
-  "test_start": "Total wage income in AI-intensive industries rises in real t",
-  "status": "untested",
-  "reason": "No study measures wage income in AI-intensive industries against their labour share.",
-  "keys": [
-   "autor2026resolving"
-  ]
- },
- {
-  "chapter": "What being needed is worth",
-  "aspect": "A bottleneck that cannot be copied gains value as the rest gets cheaper",
-  "index": 1,
-  "test_start": "The share of spending on human review, approval and oversigh",
-  "status": "untested",
-  "reason": "Time shifts towards oversight in one firm, but no study measures spending shares.",
-  "keys": [
-   "wilmers2026employment"
-  ]
- },
- {
-  "chapter": "What being needed is worth",
-  "aspect": "A bottleneck that cannot be copied gains value as the rest gets cheaper",
-  "index": 2,
-  "test_start": "The wage premium for roles that judge, approve or answer for",
-  "status": "untested",
-  "reason": "No study measures the pay of oversight roles.",
-  "keys": []
- },
- {
-  "chapter": "What being needed is worth",
-  "aspect": "A bottleneck that cannot be copied gains value as the rest gets cheaper",
-  "index": 3,
-  "test_start": "Wage premia for people who direct agents and answer for resu",
-  "status": "untested",
-  "reason": "A premium for directing agents specifically has not been measured. The nearest proxy, wage premia for AI skills in ten million US vacancies, rose after 2022.",
-  "keys": [
-   "castaneda2025pay"
-  ]
- },
- {
-  "chapter": "What being needed is worth",
-  "aspect": "Few people may be needed, and the gains may be unequal",
-  "index": 1,
-  "test_start": "In task-content decompositions for years after 2022, reinsta",
-  "status": "untested",
-  "reason": "No task-content decomposition covers the years after 2022.",
-  "keys": [
-   "acemoglu2019automation"
-  ]
- },
- {
-  "chapter": "What being needed is worth",
-  "aspect": "Few people may be needed, and the gains may be unequal",
-  "index": 2,
-  "test_start": "Employment of young workers in AI-exposed occupations recove",
-  "status": "untested",
-  "reason": "Window not yet closed (five years from 2022); through June 2026 the gap had widened to 19% (Brynjolfsson et al., pp. 1, 3), so recovery looks unlikely.",
-  "keys": [
-   "brynjolfsson2025canariesb"
   ]
  },
  {

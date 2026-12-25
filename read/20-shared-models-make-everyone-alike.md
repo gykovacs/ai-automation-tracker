@@ -1,4 +1,4 @@
-# 17. Shared models make everyone alike
+# 20. Shared models make everyone alike
 
 *Part VI. Worth it?*
 
@@ -31,11 +31,11 @@ Teaching materials show the same pull.
 Asked directly for maths problems, models made 81% of them computation tasks, against about 49% of problems written by people; in feedback on student essays, corrections made up 56% of model comments against 25% of human ones, while problems and comments that ask students to connect or evaluate ideas, already uncommon, became rarer still.
 Overall the model outputs were 78% more similar lexically and 51% more similar semantically than the human-written ones ([Tan et al., 2026](https://arxiv.org/abs/2611.14828)).
 
-**Tests: what would show the limit giving way**
+**Tests: what would show the way open for AI**
 
-- **17.1a** · not met · checked 2026-12 — † On diversity benchmarks such as NoveltyBench and Infinity-Chat, default model outputs (no special prompting) match the diversity of a comparable human population. *Evidence:* At default settings all 20 models tested were significantly less diverse than human writers on NoveltyBench ([Zhang et al., 2025b](https://arxiv.org/abs/2504.05228)); in teaching tasks model outputs were 78% more similar lexically and 51% more semantically than human-written ones ([Tan et al., 2026](https://arxiv.org/abs/2611.14828)); on creativity tests models’ responses are far more alike than people’s ([Wenger and Kenett, 2026](https://doi.org/10.1093/pnasnexus/pgag042)); and in 79% of cases a model’s answers to one open query exceed 0.8 average similarity ([Jiang et al., 2025](https://arxiv.org/abs/2510.22954)). Parity came only with special prompting.
-- **17.1b** · untested · checked 2026-12 — In blind judging by experts, not only lay readers, AI work wins juried prizes or top placements where novelty is the criterion (literary, design or research awards), at a rate comparable to human entrants.
-- **17.1c** · not met · checked 2026-12 — † AI-proposed research ideas keep their novelty advantage after they are carried out, judged blind by experts. *Evidence:* In the one study that carried ideas out, AI-proposed research ideas, rated more novel than experts’ beforehand, lost that edge once executed and scored no higher than the experts’ ([Si et al., 2025](https://arxiv.org/abs/2506.20803)).
+- **20.1a** · not met · checked 2026-12 — † On diversity benchmarks such as NoveltyBench and Infinity-Chat, default model outputs (no special prompting) match the diversity of a comparable human population. *Evidence:* At default settings all 20 models tested were significantly less diverse than human writers on NoveltyBench ([Zhang et al., 2025b](https://arxiv.org/abs/2504.05228)); in teaching tasks model outputs were 78% more similar lexically and 51% more semantically than human-written ones ([Tan et al., 2026](https://arxiv.org/abs/2611.14828)); on creativity tests models’ responses are far more alike than people’s ([Wenger and Kenett, 2026](https://doi.org/10.1093/pnasnexus/pgag042)); and in 79% of cases a model’s answers to one open query exceed 0.8 average similarity ([Jiang et al., 2025](https://arxiv.org/abs/2510.22954)). Parity came only with special prompting.
+- **20.1b** · untested · checked 2026-12 — In blind judging by experts, not only lay readers, AI work wins juried prizes or top placements where novelty is the criterion (literary, design or research awards), at a rate comparable to human entrants.
+- **20.1c** · not met · checked 2026-12 — † AI-proposed research ideas keep their novelty advantage after they are carried out, judged blind by experts. *Evidence:* In the one study that carried ideas out, AI-proposed research ideas, rated more novel than experts’ beforehand, lost that edge once executed and scored no higher than the experts’ ([Si et al., 2025](https://arxiv.org/abs/2506.20803)).
 
 **Research so far.** At default settings, models are less diverse than people, but much of the gap can be prompted away.
 NoveltyBench finds that 20 leading models produce significantly less diversity than human writers, and larger models in a family are often less diverse.
@@ -89,10 +89,10 @@ Shared failure also shows in who is failed.
 Commercial services from Google, Microsoft, Amazon and others that read sentiment, faces and speech, tested on eleven datasets, failed the same cases more often than independent errors would, so some users were misclassified by every service.
 When Amazon’s sentiment service cut its error rate on one dataset by 2.5% between 2020 and 2021, none of its 303 improvements was on a case that the other two services had both failed ([Toups et al., 2023](https://arxiv.org/abs/2307.05862)).
 
-**Tests: what would show the limit giving way**
+**Tests: what would show the way open for AI**
 
-- **17.2a** · untested · checked 2026-12 — † Across frontier models from different providers, agreement conditional on both being wrong is no higher than among independent human experts answering the same held-out multiple-choice items.
-- **17.2b** · partly met · checked 2026-12 — Insurers offer affirmative AI cover without aggregate exclusions for foundation-model failure. *Evidence:* Affirmative cover exists, such as a Lloyd’s coverholder’s policies since April 2025 that pay when an AI system underperforms ([Armilla AI, 2025](https://www.armilla.ai/resources/armilla-launches-affirmative-ai-liability-insurance-with-lloyds-underwriter-chaucer)), but no public product covers aggregation across many insureds ([Leung et al., 2026](https://arxiv.org/abs/2605.18784)); generative-AI exclusions for general liability have been available since January 2026 ([Insurance Journal, 2026a](https://www.insurancejournal.com/magazines/mag-features/2026/12/07/894423.htm)), and insurers have begun to exclude AI risks from standard cover ([Insurance Journal, 2026b](https://www.insurancejournal.com/magazines/mag-features/2026/08/17/881424.htm)).
+- **20.2a** · untested · checked 2026-12 — † Across frontier models from different providers, agreement conditional on both being wrong is no higher than among independent human experts answering the same held-out multiple-choice items.
+- **20.2b** · partly met · checked 2026-12 — Insurers offer affirmative AI cover without aggregate exclusions for foundation-model failure. *Evidence:* Affirmative cover exists, such as a Lloyd’s coverholder’s policies since April 2025 that pay when an AI system underperforms ([Armilla AI, 2025](https://www.armilla.ai/resources/armilla-launches-affirmative-ai-liability-insurance-with-lloyds-underwriter-chaucer)), but no public product covers aggregation across many insureds ([Leung et al., 2026](https://arxiv.org/abs/2605.18784)); generative-AI exclusions for general liability have been available since January 2026 ([Insurance Journal, 2026a](https://www.insurancejournal.com/magazines/mag-features/2026/12/07/894423.htm)), and insurers have begun to exclude AI risks from standard cover ([Insurance Journal, 2026b](https://www.insurancejournal.com/magazines/mag-features/2026/08/17/881424.htm)).
 
 **Research so far.** Errors are strongly correlated.
 On HELM, pairs of models agree about 60% of the time when both are wrong, against 33% by chance; people’s errors are correlated too ([Hedden and Raghavan, 2026](https://arxiv.org/abs/2604.06047)), and in one dermatology comparison human dermatologists were more alike than the models ([Toups et al., 2023](https://arxiv.org/abs/2307.05862)), but no study found measures human experts on the same multiple-choice items, so the first criterion is untested.
@@ -138,10 +138,10 @@ This entry covers who ends up bearing a loss too large and too correlated for pr
 Insurers were excluding cyber warfare and infrastructure outages, and the GAO asked the Treasury and the national cyber agency to assess whether a federal insurance response was needed ([U.S. Government Accountability Office, 2022](https://www.gao.gov/products/gao-22-104256)).
 Under the terrorism programme, once an insurer has paid its deductible, the government reimburses 80% of further losses, up to a cap of \$100 billion ([U.S. Government Accountability Office, 2022](https://www.gao.gov/products/gao-22-104256)).
 
-**Tests: what would show the limit giving way**
+**Tests: what would show the way open for AI**
 
-- **17.3a** · untested · checked 2026-12 — By 2030 private capital takes on the risk of many firms failing together through one AI provider, without public support: a catastrophe bond or reinsurance pool with a published trigger tied to provider incidents is placed.
-- **17.3b** · untested · checked 2026-12 — A correlated AI failure causing losses of at least \$1 billion is borne by insurers and the firms hit, without government guarantees, liquidity facilities or statutory schemes.
+- **20.3a** · untested · checked 2026-12 — By 2030 private capital takes on the risk of many firms failing together through one AI provider, without public support: a catastrophe bond or reinsurance pool with a published trigger tied to provider incidents is placed.
+- **20.3b** · untested · checked 2026-12 — A correlated AI failure causing losses of at least \$1 billion is borne by insurers and the firms hit, without government guarantees, liquidity facilities or statutory schemes.
 
 **Research so far.** The chain from shared models to public losses has each of its links documented, but not yet for AI as a whole.
 The Financial Stability Board warns that shocks to firms using the same models and data “could affect the segment as if it were a single institution” ([Financial Stability Board, 2024](https://www.fsb.org/2024/11/the-financial-stability-implications-of-artificial-intelligence/)).
@@ -196,11 +196,11 @@ A crop shows what a lack of variety costs when conditions change.
 The late blight of the 1840s was caused by a single genotype of the pathogen, and the potato varieties then grown in Europe and North America were all fully susceptible to it, so there was no resistant variety to fall back on.
 In Ireland, where people depended most on the potato, the famine that followed killed about a million people and forced another million to leave ([Yoshida et al., 2013](https://doi.org/10.7554/elife.00731)).
 
-**Tests: what would show the limit giving way**
+**Tests: what would show the way open for AI**
 
-- **17.4a** · not met · checked 2026-12 — † Responses to open-ended prompts pooled across models are as diverse as responses pooled across people, at the same quality, against a human baseline and with a demanding null (same prompt, different idea), and outputs from different providers are no more similar to each other than human responses are, so that variety need not come from people. *Evidence:* Against a human baseline, LLM responses on creativity tests are far more alike than people’s ([Wenger and Kenett, 2026](https://doi.org/10.1093/pnasnexus/pgag042)); on 100 open-ended prompts, inter-model homogeneity is pronounced ([Jiang et al., 2025](https://arxiv.org/abs/2510.22954)). Under a demanding null, 20–32% of pairs with different ideas still exceed the similarity threshold, against 28–44% of all pairs, which weakens but does not reverse it ([Schaeffer et al., 2026](https://arxiv.org/abs/2609.33936)).
-- **17.4b** · untested · checked 2026-12 — Firms that rely on the same model show no more convergence in product descriptions, prices or strategy than firms that rely on different models or none.
-- **17.4c** · untested · checked 2026-12 — † On open tasks without an automatic check, an AI chooser that picks among several AI candidates selects the candidate that experts rate best, in blind ratings, as often as a skilled human chooser does.
+- **20.4a** · not met · checked 2026-12 — † Responses to open-ended prompts pooled across models are as diverse as responses pooled across people, at the same quality, against a human baseline and with a demanding null (same prompt, different idea), and outputs from different providers are no more similar to each other than human responses are, so that variety need not come from people. *Evidence:* Against a human baseline, LLM responses on creativity tests are far more alike than people’s ([Wenger and Kenett, 2026](https://doi.org/10.1093/pnasnexus/pgag042)); on 100 open-ended prompts, inter-model homogeneity is pronounced ([Jiang et al., 2025](https://arxiv.org/abs/2510.22954)). Under a demanding null, 20–32% of pairs with different ideas still exceed the similarity threshold, against 28–44% of all pairs, which weakens but does not reverse it ([Schaeffer et al., 2026](https://arxiv.org/abs/2609.33936)).
+- **20.4b** · untested · checked 2026-12 — Firms that rely on the same model show no more convergence in product descriptions, prices or strategy than firms that rely on different models or none.
+- **20.4c** · untested · checked 2026-12 — † On open tasks without an automatic check, an AI chooser that picks among several AI candidates selects the candidate that experts rate best, in blind ratings, as often as a skilled human chooser does.
 
 **Research so far.** Different models give similar open-ended answers: on 100 open-ended prompts drawn from 26,000 real ones, intra-model repetition and inter-model homogeneity are pronounced ([Jiang et al., 2025](https://arxiv.org/abs/2510.22954)).
 A re-analysis finds the evidence weaker than claimed.
@@ -294,4 +294,4 @@ Management fashion spread practices across firms long before AI ([Abrahamson, 19
 
 ---
 
-[← 16. Competition pushes automation too far, too fast](16-competition-pushes-automation-too-far-too.md) · [Contents](../README.md#contents) · [18. Dependence on a few providers needs a fallback →](18-dependence-on-a-few-providers-needs.md)
+[← 19. Competition pushes automation too far, too fast](19-competition-pushes-automation-too-far-too.md) · [Contents](../README.md#contents) · [21. Dependence on a few providers needs a fallback →](21-dependence-on-a-few-providers-needs.md)

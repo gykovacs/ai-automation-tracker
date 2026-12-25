@@ -1,4 +1,4 @@
-# 10. Systems must be kept working
+# 12. Systems must be kept working
 
 *Part IV. Done?*
 
@@ -31,10 +31,10 @@ An older case comes from the office.
 To a consultant sent to slim an organisation down, secretaries chatting with one another or with clients can look like no work at all.
 Yet what they pass on about their bosses smooths communication between those bosses, speeds unusual requests through a network of favours, and keeps troublesome callers from interrupting; deleting such practices, Star and Strauss warn, may prove expensive in the long run ([Star and Strauss, 1999](https://doi.org/10.1023/a:1008651105359)).
 
-**Tests: what would show the limit giving way**
+**Tests: what would show the way open for AI**
 
-- **10.1a** · untested · checked 2026-12 — † Agents given only a firm’s documented procedures complete its real workflow, including exceptions and coordination with colleagues, at the rate of experienced staff, measured on the firm’s own logs.
-- **10.1b** · untested · checked 2026-12 — After a process is automated, the rate of incidents that need informal human repair is no higher than before.
+- **12.1a** · untested · checked 2026-12 — † Agents given only a firm’s documented procedures complete its real workflow, including exceptions and coordination with colleagues, at the rate of experienced staff, measured on the firm’s own logs.
+- **12.1b** · untested · checked 2026-12 — After a process is automated, the rate of incidents that need informal human repair is no higher than before.
 
 **Research so far.** Direct evidence is thin.
 In a simulated company with simulated colleagues, the best agent completed 30% of tasks ([Xu et al., 2024](https://arxiv.org/abs/2412.14161)).
@@ -77,10 +77,10 @@ A laboratory version of the children’s game of telephone shows the same drift 
 A news item about a lorry driver fined after his load of slabs fell off on a bend and wrote off a passing car worth 50,000 pounds was translated into Thai and back, again and again, by a small open model.
 By the tenth round a bus had been fined \$50,000 after a rock came loose from it; by the hundredth a small car had received \$50,000 in compensation after a rock collided with it ([Mohamed et al., 2025](https://arxiv.org/abs/2502.20258)).
 
-**Tests: what would show the limit giving way**
+**Tests: what would show the way open for AI**
 
-- **10.2a** · untested · checked 2026-12 — † Summaries passed through three or more layers of agents keep as many of the facts that independent raters, before seeing the decision, mark as relevant to it as the same number of layers of skilled human analysts keep, given the same inputs and time.
-- **10.2b** · partly met · checked 2026-12 — † Automatic faithfulness raters agree with human annotators on unfaithful claims as well as two humans agree with each other, so the loss can be monitored without people. *Evidence:* On whole books the best automatic rater reached only 58.2 F1 on unfaithful claims, against human agreement of 91.3% ([Kim et al., 2024](https://arxiv.org/abs/2404.01261)); checked against 4,000-token passages, a GPT-4o rater reached 91.6% balanced accuracy against expert labels, beating 67.8% for crowd workers, though expert agreement is unreported ([Deng et al., 2025](https://arxiv.org/abs/2508.19578)).
+- **12.2a** · untested · checked 2026-12 — † Summaries passed through three or more layers of agents keep as many of the facts that independent raters, before seeing the decision, mark as relevant to it as the same number of layers of skilled human analysts keep, given the same inputs and time.
+- **12.2b** · partly met · checked 2026-12 — † Automatic faithfulness raters agree with human annotators on unfaithful claims as well as two humans agree with each other, so the loss can be monitored without people. *Evidence:* On whole books the best automatic rater reached only 58.2 F1 on unfaithful claims, against human agreement of 91.3% ([Kim et al., 2024](https://arxiv.org/abs/2404.01261)); checked against 4,000-token passages, a GPT-4o rater reached 91.6% balanced accuracy against expert labels, beating 67.8% for crowd workers, though expert agreement is unreported ([Deng et al., 2025](https://arxiv.org/abs/2508.19578)).
 
 **Research so far.** In book-length summaries, 90% of the best model’s claims were faithful and 70% to 78% of others’.
 Key events were often left out by all models (in a third to two-thirds of summaries), and no automatic rater correlated strongly with human judgements of faithfulness ([Kim et al., 2024](https://arxiv.org/abs/2404.01261)).
@@ -133,10 +133,10 @@ The same ceiling appears in the laboratory.
 In studies of people steering teams of robots, one person could manage at most one robot plus as many others as could be serviced while that one was left alone.
 When the load was very high, operators stopped attending to every robot: they placed robots in separate regions and ignored any robot in a region where no task turned up ([Crandall et al., 2005](https://doi.org/10.1109/tsmca.2005.850587)).
 
-**Tests: what would show the limit giving way**
+**Tests: what would show the way open for AI**
 
-- **10.3a** · untested · checked 2026-12 — † One person oversees at least 100 agents doing work without automatic checks, in a setting where errors are later audited by people, such as claims handling or content moderation. The share of errors that escape is no higher than under one overseer per ten agents, because the agents’ own flags reliably pick out the hard cases.
-- **10.3b** · not met · checked 2026-12 — † Agents absorb disturbances locally with certified error rates, so that what reaches people is a small, well-chosen remainder. *Evidence:* No certified local error rates exist: in production, people still evaluate most agents and step in within ten steps for most of them ([Pan et al., 2025](https://arxiv.org/abs/2512.04123)), and targeted review of flagged cases gained about 15 points only at small scale ([Kale et al., 2025](https://arxiv.org/abs/2508.19461)).
+- **12.3a** · untested · checked 2026-12 — † One person oversees at least 100 agents doing work without automatic checks, in a setting where errors are later audited by people, such as claims handling or content moderation. The share of errors that escape is no higher than under one overseer per ten agents, because the agents’ own flags reliably pick out the hard cases.
+- **12.3b** · not met · checked 2026-12 — † Agents absorb disturbances locally with certified error rates, so that what reaches people is a small, well-chosen remainder. *Evidence:* No certified local error rates exist: in production, people still evaluate most agents and step in within ten steps for most of them ([Pan et al., 2025](https://arxiv.org/abs/2512.04123)), and targeted review of flagged cases gained about 15 points only at small scale ([Kale et al., 2025](https://arxiv.org/abs/2508.19461)).
 
 **Research so far.** In a model of audited agents, past a threshold of miscalibration, auditing the outputs the agents are least sure of is worse than auditing at random, and in that model, with an audit share of 2%, oversight was rubber-stamping almost whatever the calibration.
 Errors were correlated even across model families, because hard cases are hard for all ([Zavattari et al., 2026](https://arxiv.org/abs/2607.28317)).
@@ -181,11 +181,11 @@ The review found that the new platform was not ready to support all of TSB’s c
 TSB did not return to normal business until December 2018.
 It received 225,492 complaints, paid £32.7 million in redress and was fined £29.75 million by the Financial Conduct Authority (pp. 1–3) ([Authority, 2022](https://www.fca.org.uk/publication/final-notices/tsb-bank-plc-2022.pdf)).
 
-**Tests: what would show the limit giving way**
+**Tests: what would show the way open for AI**
 
-- **10.4a** · untested · checked 2026-12 — A large bank, insurer or government agency replaces a core system at least 20 years old by 2030 through a migration in which AI writes most of the new code, taking under two years from start to full cutover and causing no outage that a regulator or auditor reports as major.
-- **10.4b** · partly met · checked 2026-12 — † In published industrial studies, AI-led migrations of production code pass the existing tests and land with at least 80% of the changed code written by the AI, both in modern languages and in legacy ones such as COBOL, PL/I or assembler. *Evidence:* Met for modern code at Google: in one migration 80% of the code in landed changes was written by AI, and in another 87% of the AI’s code was committed unchanged ([Nikolov et al., 2025](https://arxiv.org/abs/2501.06972)), though in a third set the model made 69% of the edits ([Ziftci et al., 2025](https://arxiv.org/abs/2504.09691)). Untested for legacy languages: no field study reports such shares, and IBM’s COBOL assistant has a developer approve each translated method ([Froimovich et al., 2025](https://arxiv.org/abs/2507.23356)).
-- **10.4c** · met · checked 2026-12 — In Eurostat’s survey, fewer than half of the EU enterprises that have considered AI cite incompatibility with existing equipment, software or systems as a reason for not using it, fewer than half cite difficulties with data, and neither is the reason cited most often. *Evidence:* Met: in 2026, 42.6% of EU enterprises that had considered AI cited incompatibility with existing systems and 40.5% difficulties with data, behind lack of expertise (67.4%), privacy (55.0%) and legal uncertainty (54.4%) ([Eurostat, 2026](https://ec.europa.eu/eurostat/databrowser/view/isoc_e_airnus/default/table)).
+- **12.4a** · untested · checked 2026-12 — A large bank, insurer or government agency replaces a core system at least 20 years old by 2030 through a migration in which AI writes most of the new code, taking under two years from start to full cutover and causing no outage that a regulator or auditor reports as major.
+- **12.4b** · partly met · checked 2026-12 — † In published industrial studies, AI-led migrations of production code pass the existing tests and land with at least 80% of the changed code written by the AI, both in modern languages and in legacy ones such as COBOL, PL/I or assembler. *Evidence:* Met for modern code at Google: in one migration 80% of the code in landed changes was written by AI, and in another 87% of the AI’s code was committed unchanged ([Nikolov et al., 2025](https://arxiv.org/abs/2501.06972)), though in a third set the model made 69% of the edits ([Ziftci et al., 2025](https://arxiv.org/abs/2504.09691)). Untested for legacy languages: no field study reports such shares, and IBM’s COBOL assistant has a developer approve each translated method ([Froimovich et al., 2025](https://arxiv.org/abs/2507.23356)).
+- **12.4c** · met · checked 2026-12 — In Eurostat’s survey, fewer than half of the EU enterprises that have considered AI cite incompatibility with existing equipment, software or systems as a reason for not using it, fewer than half cite difficulties with data, and neither is the reason cited most often. *Evidence:* Met: in 2026, 42.6% of EU enterprises that had considered AI cited incompatibility with existing systems and 40.5% difficulties with data, behind lack of expertise (67.4%), privacy (55.0%) and legal uncertainty (54.4%) ([Eurostat, 2026](https://ec.europa.eu/eurostat/databrowser/view/isoc_e_airnus/default/table)).
 
 **Research so far.** The stock of old systems is large.
 The US federal government spends more than \$100 billion a year on IT, about 80% of it on operating and maintaining existing systems.
@@ -247,10 +247,10 @@ So the stock of things to maintain grows with AI activity, and maintenance falls
 A year of field data shows what kind of work the agents leave behind.
 In 182 open-source repositories followed from May 2025 to May 2026, code written by coding agents needed about as much maintenance overall as code written by people, but its rate of corrective maintenance was 46% higher and its rate of bug fixes 45% higher, and it brought in more security weaknesses ([Xia and Miller, 2026](https://arxiv.org/abs/2607.09902)).
 
-**Tests: what would show the limit giving way**
+**Tests: what would show the way open for AI**
 
-- **10.5a** · untested · checked 2026-12 — † In a randomised trial, AI-built code or workflows need no more human maintenance hours per year than human-built equivalents. This is measured by later developers’ time and defect rates over at least 12 months.
-- **10.5b** · untested · checked 2026-12 — † AI agents maintain AI-built systems unattended for a year, through dependency updates and requirement changes, with incident rates no higher than human-maintained controls.
+- **12.5a** · untested · checked 2026-12 — † In a randomised trial, AI-built code or workflows need no more human maintenance hours per year than human-built equivalents. This is measured by later developers’ time and defect rates over at least 12 months.
+- **12.5b** · untested · checked 2026-12 — † AI agents maintain AI-built systems unattended for a year, through dependency updates and requirement changes, with incident rates no higher than human-maintained controls.
 
 **Research so far.** Measured in commits, the speed gain in the example was 55% in the first month and 15% in the second ([He et al., 2025](https://arxiv.org/abs/2511.04427)).
 
@@ -294,10 +294,10 @@ A firm that had checked it in March was relying on a check that no longer held i
 In 2026, two vendor model updates were run on fixed credit-analysis prompts for 100 large US companies, 14,400 calls in all, each returning a rating of safe, watch or distress.
 The share of ratings that changed went beyond the noise of repeated runs of one version by 11.2 percentage points for one update and by 38.1 for the other; after the second, the share rated safe rose from 39% to 71%, with no clear gain among the decisions that changed ([Chincholikar and Chawla, 2026](https://doi.org/10.1109/access.2026.3745706)).
 
-**Tests: what would show the limit giving way**
+**Tests: what would show the way open for AI**
 
-- **10.6a** · not met · checked 2026-12 — Providers give contractual guarantees on behaviour across updates. For example, the share of decisions that change on a customer’s registered test suite stays below the noise floor, or the update is held back, and notice periods are longer than the customer’s time to revalidate. *Evidence:* No provider guarantees behaviour across a version change. Microsoft fixes a version’s weights only until it retires, with at least 60 days’ notice and no extension ([Microsoft, 2026](https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirements)); two vendor updates changed 11.2 and 38.1 points more credit decisions than repeated runs of one version ([Chincholikar and Chawla, 2026](https://doi.org/10.1109/access.2026.3745706)); GPT-4 under one name fell from 84% to 51% on telling primes from composites in three months ([Chen et al., 2023](https://arxiv.org/abs/2307.09009)); and a vendor reports a forced migration roughly every 12 months ([Casey et al., 2026](https://arxiv.org/abs/2604.27082)).
-- **10.6b** · untested · checked 2026-12 — † An automated pre-migration parallel run revalidates a firm’s processes at under a tenth of the cost of the first validation, and audits show it catches the regressions people would have caught. Before the firm moves its whole decision pipeline to the new version, the run shows that the share of decisions that change stays at the within-version noise floor, or flags every material shift, with no person reviewing the changed cases.
+- **12.6a** · not met · checked 2026-12 — Providers give contractual guarantees on behaviour across updates. For example, the share of decisions that change on a customer’s registered test suite stays below the noise floor, or the update is held back, and notice periods are longer than the customer’s time to revalidate. *Evidence:* No provider guarantees behaviour across a version change. Microsoft fixes a version’s weights only until it retires, with at least 60 days’ notice and no extension ([Microsoft, 2026](https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirements)); two vendor updates changed 11.2 and 38.1 points more credit decisions than repeated runs of one version ([Chincholikar and Chawla, 2026](https://doi.org/10.1109/access.2026.3745706)); GPT-4 under one name fell from 84% to 51% on telling primes from composites in three months ([Chen et al., 2023](https://arxiv.org/abs/2307.09009)); and a vendor reports a forced migration roughly every 12 months ([Casey et al., 2026](https://arxiv.org/abs/2604.27082)).
+- **12.6b** · untested · checked 2026-12 — † An automated pre-migration parallel run revalidates a firm’s processes at under a tenth of the cost of the first validation, and audits show it catches the regressions people would have caught. Before the firm moves its whole decision pipeline to the new version, the run shows that the share of decisions that change stays at the within-version noise floor, or flags every material shift, with no person reviewing the changed cases.
 
 **Research so far.** Behaviour shifts with versions, even under the same name.
 The authors of the credit study in the example propose a parallel-run check before cutover ([Chincholikar and Chawla, 2026](https://doi.org/10.1109/access.2026.3745706)).
@@ -365,4 +365,4 @@ Systems built on learned models accumulate hidden technical debt ([Sculley et al
 
 ---
 
-[← 9. Trust must be earned outside the AI](09-trust-must-be-earned-outside-the.md) · [Contents](../README.md#contents) · [11. Accountability stays with people →](11-accountability-stays-with-people.md)
+[← 11. Trust must be earned outside the AI](11-trust-must-be-earned-outside-the.md) · [Contents](../README.md#contents) · [13. Who does the work →](13-who-does-the-work.md)

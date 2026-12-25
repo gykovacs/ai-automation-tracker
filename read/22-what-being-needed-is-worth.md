@@ -1,12 +1,12 @@
-# 21. What being needed is worth
+# 22. What being needed is worth
 
-*Part VIII. What follows*
+*Part VI. Worth it?*
 
-The reasons in this atlas say that people stay needed.
+The limits in this atlas say where people stay needed.
 They do not say that people stay well paid, or that many of them are needed.
 These are different claims.
 The strongest takeover model grants the first: people keep working, but every wage is tied to the compute cost of replicating the work and labour’s share of income goes to zero, though total wages need not fall ([Restrepo, 2025](https://www.nber.org/papers/w34423)).
-The previous chapter listed what remains for people; two further points frame what it is worth.
+Two further points frame what being needed is worth.
 First, the human input that remains need not be paid employment; it can come from customers, owners and users.
 Second, the share of work done by people can fall while the total amount of human work rises.
 This chapter asks what being needed is worth, and to whom.
@@ -22,6 +22,8 @@ This chapter asks what being needed is worth, and to whom.
 - [Being needed is not being well paid](#being-needed-is-not-being-well-paid)
 - [A bottleneck that cannot be copied gains value as the rest gets cheaper](#a-bottleneck-that-cannot-be-copied-gains-value-as-the-rest-gets-cheaper)
 - [Few people may be needed, and the gains may be unequal](#few-people-may-be-needed-and-the-gains-may-be-unequal)
+- [Employers advertise more pay for AI skills, but not for using AI tools](#employers-advertise-more-pay-for-ai-skills-but-not-for-using-ai-tools)
+- [Local job losses, small effects on the whole economy so far](#local-job-losses-small-effects-on-the-whole-economy-so-far)
 
 ## Being needed is not being well paid
 
@@ -43,10 +45,10 @@ Over 1954–2019, the fall in the labour share is estimated to have contributed 
 Demand and pay can also part.
 In US occupations more exposed to language models, posted wages rose 3.2% per standard deviation of exposure by mid-2026, but the wages of workers who stayed in their jobs fell by about 0.9%, a significant change that the author links to looser labour markets: more unemployed workers per vacancy, and fewer chances to move ([Rinz, 2026](https://doi.org/10.26509/frbc-wp-202624)).
 
-**Tests: what would show the claim wrong**
+**Tests: what would show the way open for AI**
 
-- **21.1a** · untested · checked 2026-12 — In occupations where AI performs most tasks, the wages of the people who remain, in roles of judging, approving and answering, rise relative to the occupation’s past wage, rather than falling towards the estimated compute cost of the work, in matched employer–employee data over five years.
-- **21.1b** · untested · checked 2026-12 — Total wage income in AI-intensive industries rises in real terms while their labour share falls.
+- **22.1a** · untested · checked 2026-12 — In occupations where AI performs most tasks, the wages of the people who remain, in roles of judging, approving and answering, fall relative to the occupation’s past wage, towards the estimated compute cost of the work, in matched employer–employee data over five years.
+- **22.1b** · untested · checked 2026-12 — Total wage income in AI-intensive industries falls in real terms as their labour share falls.
 
 **Research so far.** The theory is clear and conditional.
 In the takeover model, wages converge to the compute cost of replicating the work, the labour share to zero, and total wages exceed their pre-AGI level unless AI uses a finite resource that labour also needs, or returns to scale diminish ([Restrepo, 2025](https://www.nber.org/papers/w34423)).
@@ -84,11 +86,11 @@ This entry covers the pay and share of spending of the bottleneck, not how it se
 Lower down the market the same pull shows in job postings.
 In some ten million US postings from 2018 to 2025, the share asking for AI skills stayed at about 1–1.5% until late 2022 and rose to nearly 3.5% by the end of 2025, while the adjusted wage premium for those skills rose steadily to almost 30% ([Castaneda et al., 2025](https://arxiv.org/abs/2507.20410)).
 
-**Tests: what would show the claim wrong**
+**Tests: what would show the way open for AI**
 
-- **21.2a** · untested · checked 2026-12 — The share of spending on human review, approval and oversight falls, not rises, in firms whose AI output grows, measured in firm accounts or time-use data.
-- **21.2b** · untested · checked 2026-12 — The wage premium for roles that judge, approve or answer for AI output does not rise relative to roles that produce, in job-posting or payroll data, over the years of AI adoption.
-- **21.2c** · untested · checked 2026-12 — Wage premia for people who direct agents and answer for results stay flat or fall as agent use grows, in vacancy or payroll data.
+- **22.2a** · untested · checked 2026-12 — The share of spending on human review, approval and oversight falls, not rises, in firms whose AI output grows, measured in firm accounts or time-use data.
+- **22.2b** · untested · checked 2026-12 — The wage premium for roles that judge, approve or answer for AI output does not rise relative to roles that produce, in job-posting or payroll data, over the years of AI adoption.
+- **22.2c** · untested · checked 2026-12 — Wage premia for people who direct agents and answer for results stay flat or fall as agent use grows, in vacancy or payroll data.
 
 **Research so far.** The first test counts spending, not the hours behind it.
 In theory, verified output is limited task by task by the lesser of machine output and skilled verification capacity, so cheaper answers can make verification bind, and junior tasks that build judgement feed the supply of verifiers ([Kolb and Caron, 2026](https://arxiv.org/abs/2608.11512)).
@@ -134,10 +136,10 @@ The entry jobs are already thinning.
 In US payroll data, employment of 22- to 25-year-olds in the two most AI-exposed groups of occupations fell about 11% between November 2022 and June 2026, while in the three least exposed it grew about 10%.
 By June 2026 it stood 19% below where it would have been had it kept pace, against 15% a year earlier; the gap runs through less hiring of the young, not more separations, and experienced workers show none ([Brynjolfsson et al., 2025](https://digitaleconomy.stanford.edu/publications/canaries-in-the-coal-mine)).
 
-**Tests: what would show the claim wrong**
+**Tests: what would show the way open for AI**
 
-- **21.3a** · untested · checked 2026-12 — In task-content decompositions for years after 2022, reinstatement from new tasks matches or exceeds displacement.
-- **21.3b** · untested · checked 2026-12 — Employment of young workers in AI-exposed occupations recovers to its pre-2022 trend relative to less exposed occupations within five years.
+- **22.3a** · untested · checked 2026-12 — In task-content decompositions for years after 2022, displacement by automation exceeds reinstatement from new tasks.
+- **22.3b** · untested · checked 2026-12 — Employment of young workers in AI-exposed occupations stays below its pre-2022 trend, relative to less exposed occupations, five years after 2022.
 
 **Research so far.** Since 1980 new work has shifted towards high-paid professional and low-paid service jobs, augmentation innovations predict new job titles while automation innovations do not, and the erosive effect of automation has intensified over four decades while the demand-raising effect of augmentation has not ([Autor et al., 2024](https://doi.org/10.1093/qje/qjae008)).
 The labour share fell mostly through reallocation towards large, productive firms, which grew in sales more than in employment ([Autor et al., 2020](https://doi.org/10.1093/qje/qjaa004)).
@@ -162,6 +164,98 @@ No decomposition yet covers the years after 2022, so the first criterion is unte
 
 </details>
 
+## Employers advertise more pay for AI skills, but not for using AI tools
+
+*Source of the limit: market.*
+
+Job ads that ask for AI skills offer more pay than comparable ads that do not, and the gap has widened since late 2022 ([Castaneda et al., 2025](https://arxiv.org/abs/2507.20410)).
+Most of the gap is about which jobs and which employers ask for AI.
+Within the same job title at the same employer, the AI premium in posted pay almost disappears ([Rinz, 2026](https://doi.org/10.26509/frbc-wp-202624)).
+Workers who simply use AI chatbots at work have so far seen almost none of the time they save show up in their earnings ([Humlum and Vestergaard, 2025](https://doi.org/10.2139/ssrn.5219933)).
+Posted pay is not paid pay: in the occupations most exposed to AI, posted wages have risen while the wages of workers who stay in those jobs have fallen slightly ([Rinz, 2026](https://doi.org/10.26509/frbc-wp-202624)).
+So the premium goes to people who build and deploy AI, a small share of jobs, and not yet to the much larger number who use it.
+
+**Example.** In about 10 million US job ads from 2018 to 2025, the share asking for at least one of 279 AI and machine-learning skills rose from 1–1.5% before late 2022 to nearly 3.5% by the end of 2025.
+Over the same period, the posted salary premium for those ads rose to almost 30%, after controlling for industry, education, experience, state and time (pp. 15–16, 20–21).
+The rise was steepest at small and medium firms: before late 2022 the premium was 15–20% in every group of firms, and afterwards it approached 30% at small and medium firms (p. 27).
+AI ads also more often offered remote work and parental leave (pp. 21–23) ([Castaneda et al., 2025](https://arxiv.org/abs/2507.20410)).
+
+**Tests: what would show the way open for AI**
+
+- **22.4a** · not met · checked 2026-12 — In job ads compared within industry, education, experience, state and time, the posted pay premium for AI skills is zero or has fallen since 2022. *Evidence:* The adjusted premium rose to almost 30% by 2025 (Castaneda et al., pp. 20–21). The authors call these associations descriptive, not causal (p. 34), and salary is posted in only about 36% of ads (p. 15).
+- **22.4b** · partly met · checked 2026-12 — Within the same job title at the same employer, ads that mention AI offer no more pay than ads that do not. *Evidence:* The ad-level AI premium is 0.606 log points with month fixed effects only, 0.294 with education and experience, 0.053 with job-title fixed effects, and 0.026 with title and employer fixed effects (Rinz, Fig. A5, p. 18). The premium is small but not reported as zero.
+- **22.4c** · met · checked 2026-12 — Workers who use AI chatbots at work earn no more than comparable workers who do not. *Evidence:* In linked survey and register data for 25,000 Danish workers, chatbot adoption had no measurable effect on earnings or hours, with confidence intervals ruling out effects above about 1% (Humlum and Vestergaard, pp. 3, 7, 18–20). Only 3–7% of the time saved passes through to earnings, and 7% where employers encourage use (pp. 21–22).
+- **22.4d** · met · checked 2026-12 — In occupations where employers ask more for AI, the pay of workers actually employed rises no faster than in other occupations. *Evidence:* Per standard deviation of exposure to language models, posted wages were 3.2% higher by 2026Q2 (Rinz, p. 6). In the Current Population Survey, wages of new hires rose about 1% (not significant), and wages of workers who stayed in their jobs fell 0.9% (significant) (p. 7). The rise in posted wages is, if anything, clearer in ads that do not mention AI (p. 6).
+
+**Research so far.** The posted premium is real but narrow.
+AI ads were still only about 3.5% of US postings at the end of 2025.
+S&P 500 firms posted about 7% of their ads with AI skills, against about 3% at other firms (pp. 20–21, 27).
+Before 2022, large firms offered higher wages and better benefits together, while smaller firms traded one for the other.
+After 2022 the two groups became more alike (pp. 29–30) ([Castaneda et al., 2025](https://arxiv.org/abs/2507.20410)).
+The authors note that the higher premium at small firms may partly reflect which jobs they post (p. 31), and that ads are not hires (p. 15).
+
+The strongest evidence against a broad premium is that AI may be turning into a basic expectation.
+In 2024Q3, mentions of "artificial intelligence" in US ads spiked and then faded.
+About 95% of the change happened within employers.
+Survey-measured AI adoption kept growing faster than mentions, which suggests employers stopped naming a skill they now expect (pp. 2–3) ([Rinz, 2026](https://doi.org/10.26509/frbc-wp-202624)).
+Among Danish workers, the benefits of chatbots are small: time savings average about 2.8% of work hours (p. 12), and only 3–7% of that reaches pay (p. 21) ([Humlum and Vestergaard, 2025](https://doi.org/10.2139/ssrn.5219933)).
+How far from the criterion: test 2 would be met if the within-title, within-employer premium fell to zero; it stands at 0.026 log points ([Rinz, 2026](https://doi.org/10.26509/frbc-wp-202624)).
+No study read so far follows the realised pay of hires into AI-skill jobs.
+
+<details><summary>References (3)</summary>
+
+- Alejandra Castaneda, Matthew Bone, and Fabian Stephany. Pay and Beyond: The Evolving Rewards for AI Skills. arXiv:2507.20410, 2025. URL https://arxiv.org/abs/2507.20410. https://arxiv.org/abs/2507.20410
+- Kevin Rinz. The Recent Evolution of AI-Related Labor Demand. Working paper, 2026. doi:10.26509/frbc-wp-202624. https://doi.org/10.26509/frbc-wp-202624
+- Anders Humlum and Emilie Vestergaard. Large Language Models, Small Labor Market Effects. SSRN Electronic Journal, 2025. doi:10.2139/ssrn.5219933. https://doi.org/10.2139/ssrn.5219933
+
+</details>
+
+## Local job losses, small effects on the whole economy so far
+
+*Source of the limit: market.*
+
+Where firms adopt AI, local employment can fall, but so far the losses do not add up to a fall in work across the economy.
+Places full of adopting firms lose jobs relative to other places, mostly in manufacturing, low-skill services and middle-skill work, yet the same estimates, carried through a model of the whole economy, give an aggregate effect that may be positive or negative ([Huang, 2024](https://doi.org/10.5089/9798400288555.001); [Huang, 2025](https://yh2056.github.io/jmp/AI_Labor_Region.pdf)).
+Since chatbots arrived, the share of US workers in the most exposed occupations has not moved ([Gimbel et al., 2025](https://budgetlab.yale.edu/research/evaluating-impact-ai-labor-market-current-state-affairs)), and in Danish registers the workers and workplaces that use chatbots have not lost earnings or hours ([Humlum and Vestergaard, 2025](https://doi.org/10.2139/ssrn.5219933)).
+The economy-wide need for people has held, so far.
+That is a weak finding: AI still fills only a few percent of working hours, and the null results are too imprecise to rule out large displacement per hour of AI use ([Meng and Chen, 2026](https://arxiv.org/abs/2603.09209)).
+This entry covers employment and earnings across the economy, not whether AI pays for one firm or one worker.
+
+**Example.** Across 722 US commuting zones in 2010–2021, before generative AI, one standard deviation more exposure to AI-adopting firms (machine learning, machine vision, language processing, voice recognition and guided vehicles) lowered the local employment-to-population ratio by 0.976 points, and a zone at the 75th percentile of exposure lost 1.25 points more than one at the 25th (pp. 1–2, 6, 14–15) ([Huang, 2024](https://doi.org/10.5089/9798400288555.001)).
+Average wages fell 2.34% per standard deviation (p. 17) ([Huang, 2025](https://yh2056.github.io/jmp/AI_Labor_Region.pdf)).
+These are relative effects: whatever lifts all regions alike, such as higher national income, drops out of the comparison.
+Carried into a general-equilibrium model calibrated to the regional estimates, one more AI-adopting firm in every thousand changes the national employment-to-population ratio by between –0.20 and +0.15 points and the average wage by between –0.8% and +1.0%, depending on how much AI cuts costs, while output rises 2.3–5.5%; at the baseline cost saving of 27%, employment rises 0.14 points (pp. 4–5, 34–35) ([Huang, 2025](https://yh2056.github.io/jmp/AI_Labor_Region.pdf)).
+
+**Tests: what would show the way open for AI**
+
+- **22.5a** · met · checked 2026-12 — Regions where more firms adopt AI lose employment relative to regions where fewer do. *Evidence:* Across 722 US commuting zones in 2010–2021, one standard deviation more AI exposure lowered the employment-to-population ratio by 0.976 points, instrumented with EU adoption and 1990 industry shares, with no effect on 1980–2010 trends (pp. 14–15); losses fell on manufacturing and low-skill services (p. 18), middle-skill and non-STEM work (p. 19), and the young and those over 46 (p. 21) ([Huang, 2024](https://doi.org/10.5089/9798400288555.001)). The period predates generative AI.
+- **22.5b** · partly met · checked 2026-12 — Adding up across regions, more AI adoption lowers national employment. *Evidence:* In a calibrated multi-region model, one more adopting firm per thousand changes the national employment-to-population ratio by –0.20 to +0.15 points: negative when AI saves little on costs, positive when it saves more, since higher income and lower prices raise demand for work AI cannot do (pp. 5, 35). The sign turns on a parameter the author says needs better measurement (p. 38) ([Huang, 2025](https://yh2056.github.io/jmp/AI_Labor_Region.pdf)).
+- **22.5c** · not met · checked 2026-12 — Since the release of ChatGPT, the share of US workers in the occupations most exposed to AI falls relative to the least exposed. *Evidence:* In the CPS through mid-2025, the shares of workers in the lowest, middle and highest exposure groups stayed at about 29%, 46% and 18% (p. 10 of 28); the occupational mix changed only about 1 point faster than in the internet era, and the shift began in 2021, before ChatGPT (p. 4 of 28) ([Gimbel et al., 2025](https://budgetlab.yale.edu/research/evaluating-impact-ai-labor-market-current-state-affairs)). The null rules out little: under proportional AI hours, the re-estimated comparison still allows a response of up to 0.39 per unit of AI time, above the 0.36 at which every saved hour becomes an hour of lost employment (pp. 2, 4) ([Meng and Chen, 2026](https://arxiv.org/abs/2603.09209)).
+- **22.5d** · not met · checked 2026-12 — Workers who use AI, or workplaces that adopt it more widely, lose earnings or recorded hours relative to comparable workers and workplaces. *Evidence:* In Danish matched employer-employee data for 25,000 workers in 11 exposed occupations through June 2024, adopters’ earnings and hours did not change, with confidence intervals ruling out average effects larger than 1% and occupation effects generally larger than 6% (pp. 3, 18–19); workplaces with more adoption did not differ in employment or wage bill, ruling out standardised effects larger than 1% (pp. 26–27) ([Humlum and Vestergaard, 2025](https://doi.org/10.2139/ssrn.5219933)).
+
+**Research so far.** The regional and the national pictures differ because they measure different things.
+Exposure to AI-adopting firms predicts relative job losses with the same pattern as earlier waves of routine-biased technology, robots and import competition, falling on middle-skill workers and men more than women (pp. 2, 17–21) ([Huang, 2024](https://doi.org/10.5089/9798400288555.001)).
+But the regional estimate cannot see the income and price effects that reach every region, and once these are modelled the national effect can go either way (pp. 4–5) ([Huang, 2025](https://yh2056.github.io/jmp/AI_Labor_Region.pdf)).
+Both studies end in 2021, before generative AI.
+For the period since, the broad US data show stability: the jobs of unemployed workers had 25–35% of their tasks exposed to AI, with no upward trend and no difference by length of unemployment (p. 11 of 28) ([Gimbel et al., 2025](https://budgetlab.yale.edu/research/evaluating-impact-ai-labor-market-current-state-affairs)).
+In Denmark, users reported saving 2.8% of their hours, and only 3–7% of the time saved reached their earnings (pp. 12, 21) ([Humlum and Vestergaard, 2025](https://doi.org/10.2139/ssrn.5219933)).
+
+The strongest evidence against the claim is that the nulls are weak.
+Employed US adults spent 4.1–6.3% of their work hours using generative AI between late 2024 and mid-2026 and report saving 1.4–2.2% of their hours (pp. 1, 3).
+At that intensity, neither main re-estimate of the US employment comparisons excludes the case in which all saved time turns into lost employment, and the standard errors would have to fall by 51–64% to reach it (pp. 3–5) ([Meng and Chen, 2026](https://arxiv.org/abs/2603.09209)).
+A small aggregate effect so far may be the effect of small use, not evidence that people stay needed as use grows.
+The third and fourth tests are not met on current data and should be re-run as AI’s share of working hours rises.
+
+<details><summary>References (5)</summary>
+
+- Yueling Huang. The Labor Market Impact of Artificial Intelligence: Evidence from US Regions. IMF Working Paper, 2024. doi:10.5089/9798400288555.001. https://doi.org/10.5089/9798400288555.001
+- Huang. The Labor Market Impact of Artificial Intelligence: Local vs. Aggregate Effect. https://yh2056.github.io/jmp/AI\_Labor\_Region.pdf, 2025. URL https://yh2056.github.io/jmp/AI\_Labor\_Region.pdf. https://yh2056.github.io/jmp/AI_Labor_Region.pdf
+- Gimbel et al. Evaluating the Impact of AI on the Labor Market: Current State of Affairs. https://budgetlab.yale.edu/research/evaluating-impact-ai-labor-market-current-state-affairs, 2025. https://budgetlab.yale.edu/research/evaluating-impact-ai-labor-market-current-state-affairs
+- Anders Humlum and Emilie Vestergaard. Large Language Models, Small Labor Market Effects. SSRN Electronic Journal, 2025. doi:10.2139/ssrn.5219933. https://doi.org/10.2139/ssrn.5219933
+- Shuchen Meng and Xupeng Chen. How Much Labour Displacement Do the Null Results on Generative AI Rule Out? arXiv:2603.09209, 2026. URL https://arxiv.org/abs/2603.09209. https://arxiv.org/abs/2603.09209
+
+</details>
+
 ## Where the chapter stands
 
 Being needed and being well paid are different claims, and the atlas supports only the first directly.
@@ -172,7 +266,7 @@ The evidence on the size of the human pool is the most worrying in this atlas: d
 ## Where the ideas come from
 
 That wages converge to the compute cost of replicating work, with labour’s share going to zero, is the takeover result ([Restrepo, 2025](https://www.nber.org/papers/w34423)); whether wages collapse depends on the race between automation and capital, and on whether task complexity is bounded ([Korinek and Suh, 2024](https://arxiv.org/abs/2403.12107)).
-The same work shows that jobs kept human by social choice can keep wages rising, and that slowing automation can maximise wage growth ([Korinek and Suh, 2024](https://arxiv.org/abs/2403.12107)), which ties the pay question to the institutional chapters (Chapters [11](11-accountability-stays-with-people.md)–[13](13-people-prefer-people.md)).
+The same work shows that jobs kept human by social choice can keep wages rising, and that slowing automation can maximise wage growth ([Korinek and Suh, 2024](https://arxiv.org/abs/2403.12107)), which ties the pay question to the institutional chapters (Chapters [14](14-accountability-stays-with-people.md)–[16](16-people-prefer-people.md)).
 That a falling labour share can raise wages is formalised and estimated across twelve countries ([Autor and Kausik, 2026](https://arxiv.org/abs/2601.06343)).
 That essential, unimprovable tasks absorb a rising share of spending is Baumol’s ([Baumol, 1967](https://www.jstor.org/stable/1812111)), and a recent calibration finds that a few such tasks cap growth ([Jones and Tonetti, 2026](https://www.nber.org/papers/w36050)).
 The displacement and reinstatement accounting is [Acemoğlu and Restrepo (2019)](https://doi.org/10.1257/jep.33.2.3); the origins and premium of new work are [Autor et al. (2024)](https://doi.org/10.1093/qje/qjae008) and [Autor et al. (2026)](https://doi.org/10.1146/annurev-economics-092325-041649); the reallocation to superstar firms is [Autor et al. (2020)](https://doi.org/10.1093/qje/qjaa004); verification as the scarce input is [Kolb and Caron (2026)](https://arxiv.org/abs/2608.11512).
@@ -196,4 +290,4 @@ The theoretical positions are clear and conflict; the decisive measurement, of p
 
 ---
 
-[← 20. Where AI can take over, and what remains for people](20-where-ai-can-take-over-and.md) · [Contents](../README.md#contents) · [22. Will capability or its funding stall? →](22-will-capability-or-its-funding-stall.md)
+[← 21. Dependence on a few providers needs a fallback](21-dependence-on-a-few-providers-needs.md) · [Contents](../README.md#contents) · [23. How the limits act together →](23-how-the-limits-act-together.md)

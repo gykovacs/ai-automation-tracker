@@ -25,7 +25,7 @@ Where answers can be checked automatically, AI can learn without them.
 On Wikipedia the first step, readers going elsewhere, is already visible.
 After ChatGPT’s launch in November 2022, popular new articles whose content overlapped with its answers lost views relative to dissimilar articles, with weaker, not statistically significant signs of fewer edits; the authors note that some editors may lose motivation as their readers go ([Lyu et al., 2025](https://arxiv.org/abs/2503.00757)).
 
-**Tests: what would show the limit giving way**
+**Tests: what would show the way open for AI**
 
 - **5.1a** · untested · checked 2026-12 — † A frontier model trained without new human-written data or human preference labels after a cut-off date stays within 2 points of a human-fed counterpart on a dated benchmark of new events and practices (questions about facts arising after the cut-off) for 18 months.
 - **5.1b** · partly met · checked 2026-12 — † In non-verifiable domains (writing quality, advice, law), AI-feedback reward models match human-feedback ones on blinded human preference over a fresh, dated test set. *Evidence:* AI-feedback reward models matched human-feedback ones on summarisation and dialogue, but not on a fresh, dated test set or in advice or law ([Lee et al., 2023](https://arxiv.org/abs/2309.00267)); Constitutional AI removed human labels for harmlessness but still needed them for helpfulness ([Bai et al., 2022](https://arxiv.org/abs/2212.08073)); on writing quality most leading LLM judges barely beat random, and the reward model that worked was trained on expert edits ([Chakrabarty et al., 2025](https://arxiv.org/abs/2504.07532)).
@@ -88,7 +88,7 @@ Where the AI competes with its source, a court has already stopped the copying.
 ROSS Intelligence trained a legal search tool, meant to compete with Westlaw, on Westlaw’s headnotes, the editors’ notes on the points of law in each opinion.
 On 29 September 2026 the Third Circuit held that this was not fair use, noting that ROSS’s AI was not generative and only returned passages from existing opinions ([United States Court of Appeals for the Third Circuit, 2026](https://www2.ca3.uscourts.gov/opinarch/252153p.pdf)).
 
-**Tests: what would show the limit giving way**
+**Tests: what would show the way open for AI**
 
 - **5.2a** · untested · checked 2026-12 — Appellate courts in the United States and the EU hold that training generative models on lawfully acquired works is non-infringing, and licence prices for training data fall rather than rise.
 
@@ -172,4 +172,4 @@ Settlements and European rules are putting a price on the supply of human work a
 
 ---
 
-[← 4. Knowledge that never reaches the model](04-knowledge-that-never-reaches-the-model.md) · [Contents](../README.md#contents) · [6. The person in the loop is a fragile check →](06-the-person-in-the-loop-is.md)
+[← 4. Knowledge that never reaches the model](04-knowledge-that-never-reaches-the-model.md) · [Contents](../README.md#contents) · [6. What AI takes over →](06-what-ai-takes-over.md)

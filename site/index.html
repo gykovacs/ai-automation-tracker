@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>AI Automation Tracker</title>
-<meta name="description" content="Someone Has to Check: why full automation by AI could fall short. An atlas and an evidence tracker: the reasons, the tests that would show each limit giving way, and the research so far.">
-<meta name="claude:search" content="An evidence tracker for an atlas of why full automation by AI could fall short. The centrepiece is a grid: the six questions any work must answer are rows, the levels where a limit binds are columns, and each entry is a card with its number, a badge saying whether better AI will remove it, and one square per test showing its status. Readers can list and filter the entries and all tests, download the atlas as a PDF, and read each entry with its example, tests and the research so far, with author-year citations that open their reference. Neutral white and grey surfaces, serif headings, light and dark mode.">
+<meta name="description" content="Someone Has to Check: an atlas of how AI changes work. An atlas and an evidence tracker: where AI takes the work over, where people stay, the tests that would show the way open for AI, and the research so far.">
+<meta name="claude:search" content="An evidence tracker for an atlas of how AI changes work. The centrepiece is a grid: the six questions any work must answer are rows, the levels where a claim binds are columns, and each entry is a card with its number, a badge saying whether better AI will remove it, and one square per test showing its status. Readers can list and filter the entries and all tests, download the atlas as a PDF, and read each entry with its example, tests and the research so far, with author-year citations that open their reference. Neutral white and grey surfaces, serif headings, light and dark mode.">
 <style>
 :root{color-scheme:light dark;
 --paper:light-dark(#ffffff,#0f141d);--paper2:light-dark(#f3f4f6,#151c28);--card:light-dark(#ffffff,#1a2230);
@@ -67,6 +67,7 @@ nav.main a[aria-current]{color:var(--ink);background:var(--paper2);font-weight:6
 .help{border:1.5px solid var(--ink);border-radius:18px;padding:clamp(20px,3vw,36px);display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(20px,3vw,44px)}
 .help ul{margin:0;padding-left:1.1em}.help li{margin-bottom:8px}
 .help .cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.inds{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:18px;margin-top:18px}.ind{border:1px solid var(--line);border-radius:10px;padding:14px 16px;background:var(--card)}.ind h3{font-size:15px;margin:2px 0 6px}.indc{font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--soft)}.indv b{font-size:24px;margin-right:8px}.indv span{font-size:12px;color:var(--soft)}.spk{width:100%;height:auto;display:block;margin:6px 0 2px}.spkl{fill:none;stroke:var(--tf);stroke-width:2;stroke-linejoin:round;stroke-linecap:round}.spkd{fill:var(--tf);stroke:var(--card);stroke-width:2}.spkh{fill:transparent;cursor:default}.spkh:hover{fill:color-mix(in srgb,var(--tf) 25%,transparent)}.spkb{stroke:var(--line);stroke-width:1}.spkn{font-size:11px;color:var(--faint)}.indf{font-size:12px;color:var(--soft);margin-top:4px}
 .upd{display:grid;grid-template-columns:minmax(150px,1fr) 3fr;gap:8px 40px;border-top:1px solid var(--line);padding:28px 0 8px;margin-top:8px}
 .upd h2{margin:4px 0 0;font-size:clamp(22px,2.2vw,28px)}
 .upd ol{list-style:none;margin:0;padding:0;grid-column:2}
@@ -247,7 +248,7 @@ a.cll:hover .cl{fill:var(--ink);text-decoration:underline}
 .st{display:inline-block;font:700 11px/1 var(--sans);text-transform:uppercase;letter-spacing:.05em;padding:4px 7px;margin-right:8px;border-radius:4px;white-space:nowrap;vertical-align:1px;color:light-dark(#fff,#0f141d)}
 .st.met{background:var(--met)}.st.pm{background:var(--pm);color:#1c1f26}.st.nm{background:var(--nm)}
 .st.un{background:none;border:1px dashed var(--faint);color:var(--soft);padding:3px 6px}
-.tnote{font-size:15px;color:var(--soft);margin-top:12px}
+.hist{font-size:12px;color:var(--soft);margin-top:4px}.tnote{font-size:15px;color:var(--soft);margin-top:12px}
 details.rf{margin-top:16px;font-size:14px;color:var(--soft)}
 details.rf summary{cursor:pointer;min-height:40px;display:inline-flex;align-items:center;color:var(--ink);font-weight:600}
 details.rf ol{margin:4px 0 0;padding-left:22px}
@@ -400,7 +401,7 @@ table.axt{width:100%;border-collapse:collapse;font-size:14px;margin-top:18px}tab
 .g6cell.empty{background:repeating-linear-gradient(135deg,transparent 0 7px,var(--paper2) 7px 8px);border-style:dashed}
 .g6e{display:flex;gap:7px;align-items:flex-start;text-decoration:none;color:var(--ink);font-size:13px;line-height:1.28;padding:5px 7px 5px 5px;border-radius:8px;background:var(--card);border:1px solid var(--line);transition:transform .12s,box-shadow .12s}
 .g6e:hover,.g6e:focus-visible{transform:translateY(-1px);box-shadow:var(--shadow);border-color:var(--soft)}
-.g6e i{margin-top:-1px}
+.g6e i{margin-top:-1px}.aitag{font-size:10.5px;font-weight:600;letter-spacing:.03em;text-transform:uppercase;color:var(--tf);white-space:nowrap}
 .g6e.lb span:first-of-type{font-weight:650}
 .g6e.cand{border:1.5px dashed var(--unl);background:transparent;color:var(--soft);font-style:italic}
 .ax-dim .g6e[data-n]:not(.on){opacity:.15}
@@ -485,7 +486,7 @@ svg.g6map{display:block;width:100%;min-width:1100px;height:auto;font-family:var(
   document.getElementById('annx').addEventListener('click', () => { ann.hidden = true; try { localStorage.setItem(k, '1'); } catch (e) {} }); }
 const app = document.getElementById('app');
 const $ = id => document.getElementById(id);
-let D = null, A = [], VIEW = '', EXPORT = null, CLEAN = [], S = null;
+let D = null, A = [], VIEW = '', EXPORT = null, CLEAN = [], S = null, H = null, IND = null;
 const esc = s => String(s).replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c]));
 const plain = h => { const d = document.createElement('div'); d.innerHTML = h; return d.textContent; };
 const P = a => (a || []).map(p => /^<(ul|ol|table)/.test(p) ? `<div class="p">${p}</div>` : `<p>${p}</p>`).join('');
@@ -497,7 +498,7 @@ const tid = (c, j, k) => `${c.n}.${j + 1}${'abcdefghijkl'[k]}`;
 // ---------- vocabulary
 const STK = ['met', 'partly met', 'not met', 'untested'];
 const SCL = {'met': 'met', 'partly met': 'pm', 'not met': 'nm', 'untested': 'un'};
-const SLAB = {'met': 'met: the limit gives way', 'partly met': 'partly met', 'not met': 'not met: the limit holds', 'untested': 'untested: nothing measures it yet'};
+const SLAB = {'met': 'met: the way is open for AI', 'partly met': 'partly met', 'not met': 'not met: not yet open for AI', 'untested': 'untested: nothing measures it yet'};
 const stKey = s => STK.includes(s) ? s : 'untested';
 const SRC = ['structural', 'institutional', 'market', 'capability'];
 const SRCV = k => SRC.indexOf(k) >= 0 ? `var(--s${SRC.indexOf(k)})` : 'var(--unl)';
@@ -559,7 +560,14 @@ const ORD = {'met': 0, 'partly met': 1, 'not met': 2, 'untested': 3};
 const ticks = st => `<span class="bar" aria-hidden="true">${st.slice().sort((p, q) => ORD[p.s] - ORD[q.s] || (q.cap - p.cap)).map(t => `<i class="${SCL[t.s]}${t.cap ? ' c' : ''}"></i>`).join('')}</span>`;
 const sbar = (st, withCount = true) => { const n = count(st);
   return `<div class="sbar" aria-hidden="true">${STK.filter(s => n[s]).map(s => `<span class="c-${SCL[s]}" style="flex:${n[s]}"></span>`).join('')}</div>${withCount ? `<div class="scount">Tests: ${esc(stText(st))}</div>` : ''}`; };
-const tags = x => `<span class="tag"><i style="background:${SRCV(x.src)}"></i>${esc(cap1(x.src))}</span><span class="tag"><i style="background:${WV(x.w)}"></i>${esc(x.w)}</span>${x.a.dag ? '<span class="tag">† rests partly on present capability</span>' : ''}`;
+const tags = x => `<span class="tag"><i style="background:${SRCV(x.src)}"></i>${esc(cap1(x.src))}</span><span class="tag"><i style="background:${WV(x.w)}"></i>${esc(x.w)}</span>${x.a.dag ? '<span class="tag">† rests partly on present capability</span>' : ''}${x.a.ai ? '<span class="tag" title="This entry claims that AI takes the work over: a met test counts for it">↓ AI takes over</span>' : ''}`;
+
+// ---------- status history (site/history.json, from the git record of each test)
+const fdate = d => { const [y, m, dd] = d.split('-').map(Number); return new Date(Date.UTC(y, m - 1, dd || 1)).toLocaleDateString('en-GB', {day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC'}); };
+const hkey = t => plain(t).replace(/†/g, '').replace(/\s+/g, ' ').trim();
+const hist = (x, k) => { const h = H && H.get(hkey(x.t) + '|' + (k + 1)); if (!h) return '';
+  const ch = h.changes.map(c => `${fdate(c.date)}: ${esc(c.from)} → ${esc(c.to)}`).join(' · ');
+  return `<div class="hist">Recorded since ${fdate(h.since)}${ch ? ` · ${ch}` : ' · no change of status'}</div>`; };
 
 // ---------- the ledger: one square per test, as in the PDF's Figure 2
 const sqOf = (x, k, c) => { const t = x.st[k], txt = plain(daggerT(x.a.tests[k] || '')).replace(/^†\s*/, '');
@@ -841,6 +849,39 @@ function sigCard(s, withQ = true) {
     <div class="sf">${sdirTag(s.direction)}${filed ? `<span class="sfl">Filed under ${filed}</span>` : ''}</div></article>`;
 }
 const recent = (days = 30) => { if (!S || !S.updated) return []; const t = Date.parse(S.updated) - days * 864e5; return S.signals.filter(s => Date.parse(s.date) >= t); };
+// ---------- indicators: published series of how fast AI changes work (site/indicators.json)
+const QN = {why: 'Why?', what: 'What?', how: 'How?', done: 'Done?', who: 'Who?', worth: 'Worth it?'};
+const LN = {work: 'the work', person: 'the person', org: 'the organization', market: 'the market', economy: 'the economy', society: 'society'};
+const IMON = 'Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split(' ');
+const iwhen = d => { const p = String(d).split('-'); return p.length > 1 ? `${IMON[+p[1] - 1]} ${p[0]}` : p[0]; };
+const ival = (v, u) => { const n = Math.abs(v) < 100 ? (+v.toFixed(2)).toLocaleString('en-GB') : Math.round(v).toLocaleString('en-GB');
+  return u.startsWith('$') ? `$${n}` : u.startsWith('%') ? `${n}%` : `${n} ${u}`; };
+const itime = d => { const p = String(d).split('-').map(Number); return Date.UTC(p[0], (p[1] || 7) - 1, p[2] || 1); };
+function spark(it) {
+  const P = [...it.points].sort((a, b) => itime(a.date) - itime(b.date)), W = 260, Hh = 64, pad = 6;
+  const vs = P.map(p => p.value), lo = Math.min(...vs), hi = Math.max(...vs), log = lo > 0 && hi / lo > 50;
+  const f = v => log ? Math.log10(v) : v, flo = f(lo), fhi = f(hi), t0 = itime(P[0].date), t1 = itime(P[P.length - 1].date);
+  const X = p => pad + (W - 2 * pad) * (t1 > t0 ? (itime(p.date) - t0) / (t1 - t0) : .5), Y = p => Hh - pad - (Hh - 2 * pad) * (fhi > flo ? (f(p.value) - flo) / (fhi - flo) : .5);
+  const pts = P.map(p => `${X(p).toFixed(1)},${Y(p).toFixed(1)}`).join(' ');
+  const tip = p => `${iwhen(p.date)}: ${ival(p.value, it.unit)}${p.label ? ' (' + p.label + ')' : ''}`;
+  return `<svg class="spk" viewBox="0 0 ${W} ${Hh}" role="img" aria-label="${esc(it.title)}, ${esc(tip(P[0]))} to ${esc(tip(P[P.length - 1]))}${log ? ', log scale' : ''}">
+    <line x1="${pad}" x2="${W - pad}" y1="${Hh - pad}" y2="${Hh - pad}" class="spkb"/>
+    <polyline points="${pts}" class="spkl"/>
+    ${[P[0], P[P.length - 1]].map(p => `<circle cx="${X(p)}" cy="${Y(p)}" r="4" class="spkd"/>`).join('')}
+    ${P.map(p => `<circle cx="${X(p)}" cy="${Y(p)}" r="9" class="spkh" data-tip="${esc(tip(p))}"><title>${esc(tip(p))}</title></circle>`).join('')}
+  </svg>${log ? '<div class="spkn">log scale</div>' : ''}`;
+}
+function indPanel() {
+  if (!IND || !IND.length) return '';
+  const card = it => { const P = [...it.points].sort((a, b) => itime(a.date) - itime(b.date)), a = P[0], z = P[P.length - 1];
+    return `<div class="ind"><div class="indc">${esc(QN[it.cell.question])} × ${esc(LN[it.cell.level])}</div><h3>${esc(it.title)}</h3>
+      <div class="indv"><b>${esc(ival(z.value, it.unit))}</b><span>${esc(iwhen(z.date))}${z.label ? ' · ' + esc(z.label) : ''}</span></div>
+      ${spark(it)}<div class="indf">from ${esc(ival(a.value, it.unit))} in ${esc(iwhen(a.date))} · <a href="${esc(it.url)}" rel="noopener">${esc(it.publisher)}</a></div></div>`; };
+  return `<div class="wrap"><section class="sec" aria-labelledby="ih"><div class="kick">Indicators</div><h2 id="ih">How fast the change runs</h2>
+    <p class="intro">Published series, each the publisher's own numbers, placed in the cell of the grid it measures. Point at a dot for its value. Capability and price move fast; use by firms and by workers moves slowly.</p>
+    <div class="inds">${IND.map(card).join('')}</div></section></div>`;
+}
+
 function sigPanel() {
   if (!S || !S.signals.length) return '';
   const R = recent(), max = Math.max(1, ...S.groups.map(g => R.filter(s => s.question === g.id).length));
@@ -917,7 +958,7 @@ function homeView() {
     </div>
     <div class="ledger">
       <div class="big">${nt}</div>
-      <div class="bigl">tests that would show a limit giving way, each with its status as research stood in December 2026. A met test counts against the atlas.</div>
+      <div class="bigl">tests that would show the way open for AI, each with its status as research stood in December 2026. A met test counts against an entry that says people stay.</div>
       <div class="hbar" aria-hidden="true">${STK.map(s => `<span class="c-${SCL[s]}" style="flex:${n[s]}"></span>`).join('')}</div>
       <div class="hnums">${STK.map(s => `<div style="--c:var(--${SCL[s]})"><b>${n[s]}</b><span>${esc(SLAB[s])}</span></div>`).join('')}</div>
       <div class="facts"><span><b>${A.length}</b> entries</span><span><b>${ch.length}</b> chapters</span><span><b>${Object.keys(D.refs).length}</b> works cited</span></div>
@@ -925,20 +966,21 @@ function homeView() {
   </section>
   ${updates()}${sigPanel()}</div>
   <section class="mapsec" aria-labelledby="mh"><div class="wrap wide">
-    <div class="head"><div><div class="kick">The grid</div><h2 id="mh">Every limit, and where its tests stand</h2>
-      <p>Each row is one of the six questions, each column the level where a limit binds. Each limit shows its number, a badge for whether better AI should remove it, and one square per test. Point at one to see it; select it to read it.</p></div>
+    <div class="head"><div><div class="kick">The grid</div><h2 id="mh">Every entry, and where its tests stand</h2>
+      <p>Each row is one of the six questions, each column the level where it binds. Each entry shows its number, a badge for whether the need for people grows, stays or falls, and one square per test. Point at one to see it; select it to read it.</p></div>
       <a class="btn" href="#axes">Full grid, with titles</a></div>
     <div id="homemap"></div></div></section>
+  ${indPanel()}
   <div class="wrap">
   <section class="sec" aria-labelledby="qh"><div class="kick">The argument</div><h2 id="qh">${nq === 6 ? 'Six' : nq} questions any work must answer</h2>
-    <p class="intro">Before work can run without people, it must answer all of them. Why and who lie at the edge of the work, where people set its purpose and answer for it; what, how and done lie inside it, where the dispute about the daily work turns; and worth it lies around it, where limits mostly delay automation or warn. Each question is a part of the atlas. Two further parts take the reasons together and draw the consequences.</p>
+    <p class="intro">Any work answers all of them, whether people or AI do it. Why and who lie at the edge of the work, where people set its purpose, do it and answer for it; what, how and done lie inside it, where the dispute about the daily work turns; and worth it lies around it, with what AI costs and pays, and to whom. Each question is a part of the atlas. Two further parts take the hypotheses together and read the grid as a whole.</p>
     <div class="qs">${qs}</div></section>
   <section class="sec" style="padding-top:0" aria-labelledby="lh"><div class="kick">The tests at a glance</div><h2 id="lh">Where the ${nt} tests stand</h2>
-    <p class="intro">One square per test, a row per chapter, sorted by status. Point at a square to read its test; select a row to open the chapter. A met test counts against the atlas.</p>
+    <p class="intro">One square per test, a row per chapter, sorted by status. Point at a square to read its test; select a row to open the chapter. Met means the way is open for AI.</p>
     ${lkey(true, all)}${ledger(D.parts)}</section>
   <section class="sec" style="padding-top:0" aria-label="How the tracker works"><div class="how">
-    <div><div class="i">01</div><h3>Each entry makes one claim</h3><p>Something work needs from people, stated where it bites and where it is small, with one real example.</p></div>
-    <div><div class="i">02</div><h3>Each claim names its tests</h3><p>What would show that the limit falls after all: that AI can do it, or that the law, the market or people stop requiring it. Met always means the limit gives way, so a met test counts against the atlas.</p></div>
+    <div><div class="i">01</div><h3>Each entry makes one claim</h3><p>How AI changes one part of work: where it takes over, where people stay, or where they are needed more, with one real example.</p></div>
+    <div><div class="i">02</div><h3>Each claim names its tests</h3><p>What would show the way open for AI: that AI can do the work, or that the law, the market or people stop requiring a person. Met always means the way is open, so it counts against an entry that says people stay, and for one that says AI takes over.</p></div>
     <div><div class="i">03</div><h3>Each test meets the evidence</h3><p>Where research stood in December 2026, with the strongest counter-evidence and every source cited.</p></div>
   </div></section>
   <section class="sec" style="padding-top:0" id="help" aria-labelledby="hh"><div class="help">
@@ -991,8 +1033,8 @@ function chapterView(c) {
       <div class="ahead">${glyph(x, 46)}<div><h2 id="h${j + 1}">${esc(x.t)}${a.dag ? ' <span class="dag" title="Rests partly on present capability">†</span>' : ''}<a class="self" href="${x.href}" aria-label="Link to this entry">#</a></h2><div class="tags">${tags(x)}</div></div></div>
       <div class="txt">${P(a.claim)}</div>
       ${a.example ? `<div class="ex"><div class="lab">Example</div><div class="txt">${P(a.example)}</div></div>` : ''}
-      ${a.tests && a.tests.length ? `<div class="lab">${esc(plain(a.tests_head || 'Tests: what would show the limit giving way'))}${a.tests_qual ? ` <span style="text-transform:none;letter-spacing:0;font-weight:400;color:var(--soft)">(${a.tests_qual})</span>` : ''}</div>
-        <ul class="tests">${a.tests.map((t, k) => { const s = x.st[k].s; return `<li style="--c:var(--${SCL[s]})"><span class="id">${tid(c, j, k)}</span><span>${chip(s)}${ev(daggerT(t))}</span></li>`; }).join('')}</ul>${a.tests_note ? `<div class="tnote">${P(a.tests_note)}</div>` : ''}` : ''}
+      ${a.tests && a.tests.length ? `<div class="lab">${esc(plain(a.tests_head || 'Tests: what would show the way open for AI'))}${a.tests_qual ? ` <span style="text-transform:none;letter-spacing:0;font-weight:400;color:var(--soft)">(${a.tests_qual})</span>` : ''}</div>
+        <ul class="tests">${a.tests.map((t, k) => { const s = x.st[k].s; return `<li style="--c:var(--${SCL[s]})"><span class="id">${tid(c, j, k)}</span><span>${chip(s)}${ev(daggerT(t))}${hist(x, k)}</span></li>`; }).join('')}</ul>${a.tests_note ? `<div class="tnote">${P(a.tests_note)}</div>` : ''}` : ''}
       ${sigStrip(x)}
       ${a.evidence ? `<div class="lab">Research so far</div><div class="txt">${P(a.evidence)}</div>` : ''}
       ${refList(a.refs)}
@@ -1104,11 +1146,11 @@ const G6Q = [
   ['what', 'What?', 'What do we actually know?', 'Inside the work'],
   ['how', 'How?', 'How does it get done, and who’s steering?', 'Inside the work'],
   ['done', 'Done?', 'Is it done, and does it stay done?', 'Inside the work'],
-  ['who', 'Who?', 'Who answers for it, and who has to agree?', 'At the edge'],
+  ['who', 'Who?', 'Who does it, who answers for it, and who has to agree?', 'At the edge'],
   ['worth', 'Worth it?', 'Is it worth it, and for whom?', 'Around the work']];
 const G6L = [['work', 'The work', 'the task itself'], ['person', 'The person', 'time, skill, trust'], ['org', 'The organization', 'the firm and its processes'],
   ['market', 'The market', 'rivals, buyers, suppliers'], ['economy', 'The economy', 'jobs, prices, the tax base'], ['society', 'Society', 'law, the state, the public']];
-const AXT = {grows: ['↑', 'Grows with AI', 'more or better AI makes the limit larger'], fixed: ['→', 'Fixed', 'better AI does not remove it'], falls: ['↓', 'Falls with capability', 'better AI should remove it']};
+const AXT = {grows: ['↑', 'Grows with AI', 'more AI makes people more needed here'], fixed: ['→', 'Fixed', 'better AI does not change the need for people'], falls: ['↓', 'Falls', 'better AI, or AI already, takes the work over']};
 const AXW = {'Load-bearing': 'load-bearing', 'Real but bounded': 'real but bounded', 'Delaying or warning': 'delaying or warning'};
 const hexIco = (t, cand, g) => `<i class="hxi tr-${t}${cand ? ' cand' : ''}" aria-hidden="true">${g || AXT[t][0]}</i>`;
 function bindAxCard(E) {
@@ -1124,7 +1166,7 @@ function bindAxCard(E) {
   addEventListener('scroll', hide, {passive: true}); CLEAN.push(() => removeEventListener('scroll', hide));
 }
 const sqs = st => `<span class="sqs" aria-hidden="true">${[...st].sort((a, b) => STK.indexOf(stKey(a)) - STK.indexOf(stKey(b))).map(t => `<span class="tq s-${SCL[stKey(t)]}"></span>`).join('')}</span>`;
-const statusKey = needs => { const st = needs.flatMap(e => e.status); return `<span class="g6sl g6slh">The ${st.length} tests of these ${needs.length} limits:</span>` + STK.map(k => `<span class="g6sl"><span class="tq s-${SCL[k]}"></span><b>${st.filter(t => t === k).length}</b> ${esc(SLAB[k])}</span>`).join(''); };
+const statusKey = needs => { const st = needs.flatMap(e => e.status); return `<span class="g6sl g6slh">The ${st.length} tests of these ${needs.length} entries:</span>` + STK.map(k => `<span class="g6sl"><span class="tq s-${SCL[k]}"></span><b>${st.filter(t => t === k).length}</b> ${esc(SLAB[k])}</span>`).join(''); };
 const stLabel = st => STK.map(k => [k, st.filter(t => t === k).length]).filter(x => x[1]).map(([k, c]) => `${c} ${k}`).join(', ') || 'no tests';
 // the grid: six questions by six levels; each limit a card with its number, trend badge, title and one square per test
 function cardGrid(all, needs, compact) {
@@ -1132,13 +1174,13 @@ function cardGrid(all, needs, compact) {
   const bar = xs => `<div class="g6bar" role="img" aria-label="${tc(xs).map(([t, k]) => `${k} ${AXT[t][1].toLowerCase()}`).join(', ')}">${tc(xs).filter(x => x[1]).map(([t, k]) => `<span class="tr-${t}" style="flex:${k}"></span>`).join('')}</div>`;
   const ord = {grows: 0, fixed: 1, falls: 2};
   const chip = e => { const cand = e.type === 'candidate', lb = e.weight === 'Load-bearing';
-    return `<a class="g6e tr-${e.trend}${lb ? ' lb' : ''}${cand ? ' cand' : ''}" data-t="${e.trend}" data-n="${e.n}" ${e.href ? `href="${e.href}"` : 'href="#axes" role="button"'}>${hexIco(e.trend, cand)}<span class="tx"><span>${cand ? '' : `<span class="n">${e.n}</span>`}<span class="tl">${esc(e.title)}${e.dag ? ' †' : ''}</span></span>${cand ? '' : sqs(e.status)}</span><span class="vh"> (${AXT[e.trend][1]}${cand ? ', idea for a new entry' : ', tests: ' + stLabel(e.status)})</span></a>`; };
+    return `<a class="g6e tr-${e.trend}${lb ? ' lb' : ''}${cand ? ' cand' : ''}" data-t="${e.trend}" data-n="${e.n}" ${e.href ? `href="${e.href}"` : 'href="#axes" role="button"'}>${hexIco(e.trend, cand)}<span class="tx"><span>${cand ? '' : `<span class="n">${e.n}</span>`}<span class="tl">${esc(e.title)}${e.dag ? ' †' : ''}${e.ai ? ' <span class="aitag" title="Claims that AI takes the work over">AI takes over</span>' : ''}</span></span>${cand ? '' : sqs(e.status)}</span><span class="vh"> (${AXT[e.trend][1]}${cand ? ', idea for a new entry' : ', tests: ' + stLabel(e.status)})</span></a>`; };
   const head = `<div class="g6c g6corner"><span>Question</span><span class="g6scope">Level →</span></div>` + G6L.map(([, n, g], k) => `<div class="g6c g6h"><span class="g6dot" style="--k:${k}" aria-hidden="true"></span><b>${n}</b><small>${g}</small></div>`).join('');
   const rows = G6Q.map(([id, q, sub, ring]) => { const xs = needs.filter(e => e.q6 === id);
-    return `<div class="g6c g6q"><span class="g6ring">${ring}</span><b>${q}</b><small>${sub}</small>${bar(xs)}<em>${xs.length} needs</em></div>` +
+    return `<div class="g6c g6q"><span class="g6ring">${ring}</span><b>${q}</b><small>${sub}</small>${bar(xs)}<em>${xs.length} entries</em></div>` +
       G6L.map(([lv]) => { const ys = all.filter(e => e.q6 === id && e.level6 === lv).sort((a, b) => (a.type === 'candidate') - (b.type === 'candidate') || ord[a.trend] - ord[b.trend]);
         return `<div class="g6c g6cell${ys.length ? '' : ' empty'}" style="--n:${Math.min(ys.filter(e => e.type === 'need').length, 8)}">${ys.map(chip).join('') || '<span class="g6none">no entry</span>'}</div>`; }).join(''); }).join('');
-  const foot = `<div class="g6c g6q g6tot"><b style="font-size:16px">All levels</b></div>` + G6L.map(([lv]) => { const xs = needs.filter(e => e.level6 === lv); return `<div class="g6c g6tot">${bar(xs)}<em>${xs.length} needs</em></div>`; }).join('');
+  const foot = `<div class="g6c g6q g6tot"><b style="font-size:16px">All levels</b></div>` + G6L.map(([lv]) => { const xs = needs.filter(e => e.level6 === lv); return `<div class="g6c g6tot">${bar(xs)}<em>${xs.length} entries</em></div>`; }).join('');
   return `<div class="g6${compact ? ' compact' : ''}">${head}${rows}${foot}</div>`;
 }
 const EMPTYNOTE = '<p class="g6empty"><b>Four cells are empty.</b> <i>Why? × The market</i> is empty by design: a market has no purpose of its own. Its direction is the sum of what buyers want and what firms choose, and both already sit in the same row, under the person and the organization. <i>Done? × The economy</i> is empty because the evidence does not support an entry: the published work, read in December 2026, shows the output to be checked outgrowing the checkers only in scientific publishing, and there the number of reviews kept pace while their depth fell. <i>Done? × The person</i> is empty because what a single checker can manage, and how alert and trusting a person stays, sits under How?; the competition for the few people who check is one of the hypotheses below the grid. <i>Who? × The economy</i> is empty because, at that level, the one who answers is the state, whose entries sit under society; losses that fall on the public are counted under Worth it?.</p>';
@@ -1153,8 +1195,8 @@ async function axesView() {
   app.innerHTML = `<div class="wrap"><section class="pg g6pg">
     <div class="kick">The atlas at a glance · Figure 1 of the PDF</div>
     <h1>Six questions any work must answer</h1>
-    <p class="intro">Before work can run without people, someone has to say why it is done, know what is true, steer how it gets done, confirm it is done, answer for it, and judge whether it was worth it. Each entry of the atlas is one thing the work still needs from people, placed by its <b>question</b> and by the <b>level</b> where it binds, from the task itself to society. Its badge says whether better AI should remove the limit, and the squares beneath show where its tests stand.</p>
-    <div class="g6sum"><div>${big}<div class="g6leg">${tc(needs).map(([t, k]) => `<span>${hexIco(t)}<b>${k}</b> ${{grows: 'grow with AI', fixed: 'are fixed', falls: 'fall with capability'}[t]}</span>`).join('')}</div></div><p>Of the atlas’s ${needs.length} limits, only ${needs.filter(e => e.trend === 'falls').length} should fall as AI gets better. ${needs.filter(e => e.trend === 'grows').length} grow as AI does more.</p></div>
+    <p class="intro">Any work has to say why it is done, know what is true, get done, be confirmed as done, be done and answered for by someone, and be worth it. Each entry of the atlas is one claim about how AI changes that, placed by its <b>question</b> and by the <b>level</b> where it binds, from the task itself to society. Its badge says whether the need for people grows, stays or falls, entries marked <b>AI takes over</b> record where it already falls, and the squares beneath show where its tests stand.</p>
+    <div class="g6sum"><div>${big}<div class="g6leg">${tc(needs).map(([t, k]) => `<span>${hexIco(t)}<b>${k}</b> ${{grows: 'need people more as AI does more', fixed: 'keep the need fixed', falls: 'need people less'}[t]}</span>`).join('')}</div></div><p>Of the ${needs.length} entries on the grid, ${needs.filter(e => e.trend === 'falls').length} say the need for people falls, ${needs.filter(e => e.ai).length} of them because AI already takes the work over. ${needs.filter(e => e.trend === 'grows').length} say it grows as AI does more.</p></div>
     <div class="ax-key" role="group" aria-label="Pick out one trend">${Object.entries(AXT).map(([t, [ar, n, g]]) => `<button type="button" data-t="${t}" aria-pressed="false" title="${esc(g)}">${hexIco(t)}${n}</button>`).join('')}
       <button type="button" data-t="cand" aria-pressed="false">${hexIco('fixed', true, '+')}Ideas for new entries · ${cands.length}</button>
       <span class="sp"></span><button type="button" id="axtb" aria-pressed="false">Show as a table</button></div>
@@ -1164,7 +1206,7 @@ async function axesView() {
     ${EMPTYNOTE}
     <p class="g6note">Dashed entries are ideas for new entries: candidates to research, not part of the atlas. Point at any entry to read it.</p>
     <h2 class="g6h2">Outside the grid</h2>
-    <div class="ax-out">${out('hypothesis', 'The frame', 'The atlas’s hypotheses about how the limits combine. They sit above the grid, not in it.')}${out('consequence', 'Consequences', 'What follows for jobs and pay if the limits hold.')}${out('bet', 'Capability bets', 'Where the case rests on what models cannot yet do.')}</div>
+    <div class="ax-out">${out('hypothesis', 'The frame', 'The atlas’s hypotheses about how the limits combine. They sit above the grid, not in it.')}${out('bet', 'Capability bets', 'Where the case rests on what models cannot yet do.')}</div>
   </section></div>`;
   bindAxCard(E);
   let sel = null;
@@ -1212,6 +1254,8 @@ async function load() {
   if (!r.ok) throw new Error(r.status + ' ' + r.statusText);
   D = await r.json();
   try { const rs = await fetch('signals.json', {cache: 'no-cache'}); if (rs.ok) S = await rs.json(); } catch (e) { S = null; }
+  try { const ri = await fetch('indicators.json', {cache: 'no-cache'}); if (ri.ok) IND = (await ri.json()).indicators; } catch (e) { IND = null; }
+  try { const rh = await fetch('history.json', {cache: 'no-cache'}); if (rh.ok) { const h = await rh.json(); H = new Map(h.tests.map(t => [hkey(t.aspect) + '|' + t.index, t])); } } catch (e) { H = null; }
   D.site = D.site || 'AI Automation Tracker';
   $('sitename').textContent = D.site;
   $('foot').textContent = `${D.author ? D.author + ' · ' : ''}${D.date ? 'Draft of ' + D.date + '. ' : ''}Evidence as it stood in December 2026.`;

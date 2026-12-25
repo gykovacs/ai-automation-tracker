@@ -38,7 +38,7 @@ This case, too, is told because the bet came off.
 Felin and Holweg offer a further case as a thought experiment.
 In 1633 the written record, from Aristotle and Ptolemy to the standard textbooks, overwhelmingly backed an Earth at the centre, and Ptolemy’s model predicted the planets’ motions with remarkable accuracy; a language model trained on everything written by then, they argue, would have sided against Galileo ([Felin and Holweg, 2024](https://doi.org/10.1287/stsc.2024.0189)).
 
-**Tests: what would show the limit giving way**
+**Tests: what would show the way open for AI**
 
 - **3.1a** · untested · checked 2026-12 — † In a prospective test, AI-ranked concepts for products in new categories, with no close precedent in the training data, predict market outcomes measured one to three years after launch better than the firm’s own managers or concept panels. An example criterion is the rank correlation with realised sales.
 - **3.1b** · untested · checked 2026-12 — Firms delegate the choice and staffing of a major new direction to an AI system, without a human sign-off, and the realised return over several years matches that of human-chosen bets of the same size.
@@ -88,7 +88,7 @@ A firm’s largest strategic bets are of this kind.
 In April 2014 Microsoft bought Nokia’s phone business for \$9.4 billion; a year later, after the business had missed its sales volume and revenue goals, Microsoft recorded impairment charges of \$7.5 billion on it, cutting its goodwill from \$5.4 billion to \$116 million ([Microsoft, 2015](https://www.sec.gov/Archives/edgar/data/789019/000119312515272806/d918813d10k.htm)).
 The bet produced one outcome, a year after it was made, which says little about who would have judged it better.
 
-**Tests: what would show the limit giving way**
+**Tests: what would show the way open for AI**
 
 - **3.2a** · untested · checked 2026-12 — † On forecasting benchmarks that are updated over time, such as ForecastBench, AI beats a live team of superforecasters (forecasters selected for their record in forecasting tournaments), not a frozen 2024 sample, on questions with horizons of one year or more, with a significant margin in Brier score (the mean squared error of probability forecasts; lower is better).
 - **3.2b** · untested · checked 2026-12 — † AI forecasts of strategic and social outcomes three to ten years ahead, made in public and recorded, beat expert panels once they resolve. Because such tests take years, this criterion cannot be met quickly.
@@ -145,7 +145,7 @@ A FourCastNet weather model trained on 1979–2015 data with roughly all Categor
 The pattern is not peculiar to weather.
 Language models whose arithmetic is near-perfect in base 10 sometimes drop to near zero when the same task is set in a less familiar base, such as 9 or 11 ([Wu et al., 2023](https://arxiv.org/abs/2307.02477)).
 
-**Tests: what would show the limit giving way**
+**Tests: what would show the way open for AI**
 
 - **3.3a** · not met · checked 2026-12 — † AI weather or risk models forecast events stronger than any in their training data, with skill no worse than for events inside the range of the data. This would be a direct test of extrapolation to “gray swans”. No human baseline exists here: people have not shown they can do this either. *Evidence:* A FourCastNet trained without Category 3–5 cyclones could not forecast Category 5 storms ([Sun et al., 2025b](https://doi.org/10.1073/pnas.2420914122)); AI models underpredicted 2020 records the more, the further they were broken ([Zhang et al., 2025](https://arxiv.org/abs/2508.15724)), and GraphCast’s Dubai forecast drew on stronger storms elsewhere in its data, not extrapolation ([Sun et al., 2025a](https://arxiv.org/abs/2505.10241)).
 - **3.3b** · untested · checked 2026-12 — † In finance or safety, AI-designed defences, such as buffers, stress scenarios or redundancy, perform at least as well as human-designed ones in a historical or simulated crisis that the training data did not include.
@@ -190,7 +190,7 @@ When Berkshire Hathaway became an 80% partner in Borsheims, an Omaha jeweller ru
 A year later Buffett reported that all the surprises had been on the plus side ([Buffett, 1990](https://www.berkshirehathaway.com/letters/1989.html)).
 The evidence was a family he had long admired and their word, judged by an owner with his own money at stake, not a data set.
 
-**Tests: what would show the limit giving way**
+**Tests: what would show the way open for AI**
 
 - **3.4a** · untested · checked 2026-12 — † In a prospective, pre-registered test, AI selections of first-time founders from applications and interviews beat the choices of experienced investors on realised outcomes, such as follow-on funding or survival after three to five years.
 - **3.4b** · untested · checked 2026-12 — In a firm or fund, AI makes senior-hire or partner decisions, and the human sign-off is nominal: overrides are rare and are not followed by better outcomes.
@@ -277,7 +277,7 @@ In July 2019, on net, banks put their standards for business loans at the easier
 Tolerance can also collapse after one incident, as it did for Cruise ([Koopman, 2024](https://arxiv.org/abs/2402.06046)).
 A model’s line moves too, but when its provider updates it, not when the use changes: after one vendor update the share of firms rated safe on fixed credit prompts rose from 39% to 71% ([Chincholikar and Chawla, 2026](https://doi.org/10.1109/access.2026.3745706)).
 
-**Tests: what would show the limit giving way**
+**Tests: what would show the way open for AI**
 
 - **3.5a** · not met · checked 2026-12 — † When told what each error costs, a model’s decisions move as decision theory prescribes: in at least five domains and across cost ratios from 2:1 to 50:1, without fine-tuning for the task, at least 95% of its decisions match the cost-optimal one. *Evidence:* In five domains, with medium reasoning and the costs stated, GPT-5-mini made the cost-optimal choice between acting and escalating in 87.1% of cases at a cost ratio of 4, and a smaller open model in 78.8%, below the 95% asked ([DiSorbo and Ju, 2026](https://arxiv.org/abs/2604.08588)); frontier models barely abstained more as the penalty for a wrong answer rose ([Wang et al., 2026](https://arxiv.org/abs/2601.07767)), and in a clinical task four open models moved the right way for both kinds of error in only 2 of 12 tests ([Liu et al., 2026b](https://arxiv.org/abs/2609.23999)).
 - **3.5b** · not met · checked 2026-12 — † In each of at least four fields, such as biology, medicine, law and cybersecurity, a widely used model at its default setting answers at least 98% of benign requests and refuses at least 95% of harmful ones. *Evidence:* In biology in 2026, none of 52 models did both: the Claude models that refused most high-risk requests, up to 96.4%, answered only 76.3% to 89.4% of benign ones, while the full-size GPT-5 models answered nearly all benign requests but refused about 65% to 73% of high-risk ones ([Marshall et al., 2026](https://arxiv.org/abs/2607.14479)); across 32 models in 2024, refusing more harmful prompts went with refusing more safe ones (rank correlation 0.89) ([Cui et al., 2024](https://arxiv.org/abs/2405.20947)).
@@ -362,7 +362,7 @@ This entry covers what can be known about the economy as a whole, not whether AI
 Over the same period, chatbots created new tasks for 8.4% of workers, many of them about fitting the tools into the work, which the authors find consistent with the trough of a productivity J-curve ([Humlum and Vestergaard, 2025](https://doi.org/10.2139/ssrn.5219933)).
 The same data fit two readings, that the gains are small or that they have not yet reached what the statistics count, and the data cannot yet tell them apart.
 
-**Tests: what would show the limit giving way**
+**Tests: what would show the way open for AI**
 
 - **3.6a** · not met · checked 2026-12 — Published forecasts of AI’s effect on productivity growth over the next ten years agree within a factor of three. *Evidence:* One estimate puts the gain in total factor productivity at no more than 0.71% over ten years, about 0.07% a year, while a forecast it cites expects 1.5% a year more US productivity growth, and another a baseline of 100% GDP growth over ten years ([Acemoğlu, 2024](https://doi.org/10.1093/epolic/eiae042)).
 - **3.6b** · untested · checked 2026-12 — The statistics see AI’s gains as they happen: a national statistical office publishes firms’ AI-related investment in data, process redesign and training as capital, and the later revisions this brings to measured productivity growth stay below 0.2 percentage points a year.
@@ -387,7 +387,7 @@ The strongest counter is the Danish registers themselves: their precise zeros ma
 This is among the least measured chapters, by construction.
 Decisions that are rare and scored late leave too few cases to compare AI with people, and no long-horizon test is under way.
 Short-horizon forecasting results, where AI does well, leave the core of the chapter untouched.
-The human role this chapter argues for is the one of Chapter [11](11-accountability-stays-with-people.md): where no learner can do better, the decision goes to whoever answers for it.
+The human role this chapter argues for is the one of Chapter [14](14-accountability-stays-with-people.md): where no learner can do better, the decision goes to whoever answers for it.
 What the chapter adds is that no track record lets that party hand the decision on.
 Even where data exist, one choice remains that no data make: how many false alarms to accept to avoid a miss.
 A model carries one such setting, chosen by its makers, and so far follows a setting it is told only in part, so the balance must be set for each use by those who bear its costs, and set again as those costs move: screening advice, lending standards and an emergency approval all moved within ten years, two of them within a year, so no fixed setting meets the new test.

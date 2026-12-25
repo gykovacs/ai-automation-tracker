@@ -31,6 +31,10 @@ def norm(s):
     return re.sub(r'[^a-z0-9]', '', re.sub(r'<[^>]+>', '', s).replace('†', '').replace('’', "'").lower())
 
 
+# Chapters that read the atlas as a whole take no signals.
+NOSIG = ('How the limits act together', 'What the grid shows')
+
+
 def atlas_index():
     doc = json.load(open(os.path.join(ROOT, 'site', 'atlas.json'), encoding='utf-8'))
     ids = {}
@@ -82,7 +86,7 @@ def main():
             if len(chs) > 2:
                 bad('at most two chapters')
             for n in chs:
-                if n not in chapters or n in (19, 20):
+                if n not in chapters or re.sub(r'<[^>]+>', '', chapters[n]['title']) in NOSIG:
                     bad(f'chapter {n} takes no signals')
             e = s.get('entry')
             if e and e not in entries:

@@ -1,4 +1,4 @@
-# 18. Dependence on a few providers needs a fallback
+# 21. Dependence on a few providers needs a fallback
 
 *Part VI. Worth it?*
 
@@ -23,10 +23,10 @@ Regulators already require such fallbacks in finance and aviation.
 **Example.** In June 2025 Anthropic cut nearly all of the coding-tool firm Windsurf’s first-party capacity for its Claude 3.x models with less than five days’ notice, after reports that a rival was buying Windsurf.
 Windsurf had to find other inference providers for those models at short notice, and for the newer Claude 4 models it could offer only a costlier option in which users brought their own Anthropic keys ([TechCrunch, 2025](https://techcrunch.com/2025/06/03/windsurf-says-anthropic-is-limiting-its-direct-access-to-claude-ai-models)).
 
-**Tests: what would show the limit giving way**
+**Tests: what would show the way open for AI**
 
-- **18.1a** · not met · checked 2026-12 — † An open-weight model is within 3 months of the frontier on agentic benchmarks, and firms switch providers within a week with less than 5% loss in task acceptance. *Evidence:* Open-weight models trail the frontier by about four months on Epoch’s capability index ([Edwards and Emberson, 2026](https://epoch.ai/data-insights/open-closed-eci-gap)) and by four to seven months on agentic cyber ranges ([UK AI Security Institute, 2026](https://aisi.gov.uk/blog/how-far-behind-the-frontier-are-leading-open-weight-models-on-cyber)), above the three-month threshold. In early 2025 they caught up on one benchmark within about three months, yet closed models still took about 80% of tokens on one platform ([Nagle and Yue, 2025](https://doi.org/10.2139/ssrn.5767103)); switching within a week with under 5% loss has not been measured.
-- **18.1b** · untested · checked 2026-12 — A firm runs its AI-dependent critical services through a full outage of its primary provider (24 hours or more) on a second model, with no manual fallback.
+- **21.1a** · not met · checked 2026-12 — † An open-weight model is within 3 months of the frontier on agentic benchmarks, and firms switch providers within a week with less than 5% loss in task acceptance. *Evidence:* Open-weight models trail the frontier by about four months on Epoch’s capability index ([Edwards and Emberson, 2026](https://epoch.ai/data-insights/open-closed-eci-gap)) and by four to seven months on agentic cyber ranges ([UK AI Security Institute, 2026](https://aisi.gov.uk/blog/how-far-behind-the-frontier-are-leading-open-weight-models-on-cyber)), above the three-month threshold. In early 2025 they caught up on one benchmark within about three months, yet closed models still took about 80% of tokens on one platform ([Nagle and Yue, 2025](https://doi.org/10.2139/ssrn.5767103)); switching within a week with under 5% loss has not been measured.
+- **21.1b** · untested · checked 2026-12 — A firm runs its AI-dependent critical services through a full outage of its primary provider (24 hours or more) on a second model, with no manual fallback.
 
 **Research so far.** Outages: on 19–20 October 2025, a race condition in DynamoDB DNS automation disrupted services in AWS’s N. Virginia (us-east-1) region for about 14.5 hours, with DynamoDB itself failing for about three hours ([Amazon Web Services, 2025](https://aws.amazon.com/message/101925/)).
 On 3 September 2026 ChatGPT, Claude and Grok failed at the same time, possibly through a shared dependency on one cloud region, and users who switched to the services still running added to their load ([Computing, 2026](https://www.computing.co.uk/news/2026/azure-failure-likely-brought-down-chatgpt-claude-and-grok)).
@@ -73,9 +73,9 @@ This is the firm-level side of skills that erode with automation.
 **Example.** For the 787 Dreamliner, Boeing bought about 65% of the airframe from suppliers and left them much of the design work.
 By January 2011 the programme was nearly three years behind schedule; in 2009 Boeing had paid \$580 million for the South Carolina operations of Vought, a supplier that worked on the rear fuselage, and in 2011 its commercial chief said that the outsourcing strategy had backfired ([Peterson and Hepher, 2011](https://www.nbcnews.com/id/wbna41175764); [Assembly Magazine, 2011](https://assemblymag.com/articles/88615-boeing-chief-outsourcing-strategy-was-a-mistake)).
 
-**Tests: what would show the limit giving way**
+**Tests: what would show the way open for AI**
 
-- **18.2a** · untested · checked 2026-12 — Firms that outsource a whole function to AI for three or more years detect vendor errors and switch vendors as well as firms that kept in-house staff, measured by error-detection rates on audited samples.
+- **21.2a** · untested · checked 2026-12 — Firms that outsource a whole function to AI for three or more years detect vendor errors and switch vendors as well as firms that kept in-house staff, measured by error-detection rates on audited samples.
 
 **Research so far.** The classic evidence is from manufacturing: firms keep knowledge beyond what they make to integrate what they buy ([Brusoni et al., 2001](https://doi.org/10.2307/3094825); [Cohen and Levinthal, 1990](https://doi.org/10.2307/2393553)).
 For AI, deskilling trials show the mechanism within a person: developers who used AI while learning a new programming library scored about 15% lower on a later quiz, most of all on debugging ([Shen and Tamkin, 2026](https://arxiv.org/abs/2601.20245)).
@@ -95,7 +95,7 @@ The strongest counter is that AI can itself judge vendor output, but correlated 
 ## Where the chapter stands
 
 Serving models pays, but in 2026 staying at the frontier still cost more than half of revenue at the one lab that files its accounts (the 2026 figures are unaudited); compute is committed for years while revenue can stop within months; and much of the money comes from suppliers and debt.
-Whether that business lasts is counted among the bets on capability (Chapter [22](22-will-capability-or-its-funding-stall.md)).
+Whether that business lasts is counted among the bets on capability (Chapter [25](25-will-capability-or-its-funding-stall.md)).
 For a firm that builds on AI, the practical answer is a fallback: another model first, which open-weight models now nearly provide, and people where no permitted model is good enough or all fail together.
 Whether firms that hand a function to AI keep the knowledge to judge it has not been tested.
 
@@ -184,4 +184,4 @@ Nobody has measured that last link.
 
 ---
 
-[← 17. Shared models make everyone alike](17-shared-models-make-everyone-alike.md) · [Contents](../README.md#contents) · [19. How the limits act together →](19-how-the-limits-act-together.md)
+[← 20. Shared models make everyone alike](20-shared-models-make-everyone-alike.md) · [Contents](../README.md#contents) · [22. What being needed is worth →](22-what-being-needed-is-worth.md)

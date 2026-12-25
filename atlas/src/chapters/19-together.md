@@ -4,11 +4,9 @@ title: How the limits act together
 labels:
 - sec:together
 ---
-Each chapter so far made one argument. Taken together, the limits do more than add up: work must clear all of them at once, most of them draw on the same few people, and several grow as AI does more. This chapter sets out how they interact, weighs the strongest answer, which is that work can be redesigned, and ranks the limits by weight. All seven entries are hypotheses about how the limits combine, and they sit off the grid of Figure 1. The first, third and fifth are the three hypotheses of the introduction; the second weighs the answer of redesign, the fourth is the mechanism of the pool, the sixth names the limits that capability does not lower, and the seventh a limit that may grow with it.
+Each chapter so far made one argument. Taken together, the limits do more than add up: work must clear all of them at once, most of them draw on the same few people, and several grow as AI does more. This chapter sets out how they interact, weighs the strongest answer, which is that work can be redesigned, and ranks the limits by weight. All six entries are hypotheses about how the limits combine, and they sit off the grid of Figure 1. The first, second and fourth are the three hypotheses of the introduction; the third is the mechanism of the pool, the fifth names the limits that capability does not lower, and the sixth a limit that may grow with it. The answer of redesign is an entry of its own in Chapter [[ch:reorg]], because firms reorganising around AI is a change in how work is done.
 
 {{entry all-the-hurdles-must-be-cleared-at-once}}
-
-{{entry work-can-be-redesigned-around-a-hurdle-but-not-around-all-of}}
 
 {{entry the-reasons-compete-for-the-same-few-people}}
 
@@ -26,39 +24,39 @@ The joint requirement ([[all-the-hurdles-must-be-cleared-at-once]]) and the queu
 
 ## Which reasons carry the weight
 
-The chapters are not equally strong, and they do not limit the same thing. Some limit *whether* work can run without people, some *how much* human work remains, some *how fast* automation comes, and some *how well* it goes. And their source differs, as each entry states: structural, institutional, market or capability (the section on how to read the atlas defines them). Of the 94 entries of the limits, 65 are structural, 19 institutional, 4 market and 6 capability (the three claims about pay in Chapter [[ch:worth]] are counted apart); 8 carry the † in their title and three more in part of their text. The ranking below follows the evidence only in part, and is open to dispute.
+The chapters are not equally strong, and they do not limit the same thing. Some limit *whether* work can run without people, some *how much* human work remains, some *how fast* automation comes, and some *how well* it goes. And their source differs, as each entry states: structural, institutional, market or capability (the section on how to read the atlas defines them). Of the 99 entries of the limits, 67 are structural, 19 institutional, 7 market and 6 capability; 8 carry the † in their title and three more in part of their text. The ranking below follows the evidence only in part, and is open to dispute.
 
 - **Load-bearing.** Checking (Chapter [[ch:check]]), wherever no independent test exists: someone must judge the result. Structural, with the most direct cost evidence, from one benchmark scenario with 2025 models: review time, not inference, dominated the cost of AI work, though that scenario has an expert read every output. Accountability (Chapter [[ch:account]]): load-bearing under duties of care and named-manager rules, where someone must answer for the result. Under strict liability and in driving for hire it has already given way to firms, and two of the atlas's three met tests are there. A firm can answer, with people behind it as owners and principals ([[someone-must-own-the-bet|-]]), so this limit keeps people at the edge of the work more surely than inside it. Purpose (Chapter [[ch:purpose]]) and the moving world (Chapter [[ch:goals]]): structural; they make a human role likely at any level of capability, but not a large one, since one person can set goals for a great deal of work. The single pool of attention ([[the-reasons-compete-for-the-same-few-people]]) and the limits that grow with activity (this chapter): structural if the measurements generalise, but so far measured in one firm and in software. The setting of caution ([[one-threshold-for-false-alarms-and-misses-cannot-fit-every|ch]]), although its chapter is otherwise bounded: no data say what a miss costs against a false alarm, so someone must choose the balance for every use, not only for rare decisions; the right balance moves with crises, cycles and new evidence while a model's moves only when its provider changes it, so it cannot be set once; and each new setting falls to the same few people who check and answer for the work.
 - **Real but bounded.** Decisions without data (Chapter [[ch:nodata]]) and the fragile human in the loop (Chapter [[ch:loop]]): structural, but they bind mainly on rare, high-stakes work. The human role in decisions without data is largely that of accountability, with one addition: no track record lets the party who answers hand the decision on. Watching agents (Chapter [[ch:control]]): partly structural, partly a matter of today's security. Knowledge that never reaches the model (Chapter [[ch:know]]): partly institutional (data that may not be shared), partly capability-dependent, and open to redesign. The consent of those affected and the preference for people (Chapters [[ch:consent]]–[[ch:prefer]]): institutional; strong where they apply, but they apply to part of the work and can change. Fit and upkeep (Chapters [[ch:fit]] and [[ch:keep]]): structural in form, but the most open to redesign.
 - **Delaying or warning.** Cost and adoption (Chapter [[ch:cost]]): they slow automation and weaken as compute grows. Finite demand (Chapter [[ch:demand]]): it limits how much cheaper output is worth, not whether AI can produce it. Competition (Chapter [[ch:compete]]): it speeds automation rather than limiting it, and its limits show later as errors and reversals. Human work as raw material, shared models and dependence on a few providers (Chapters [[ch:commons]], [[ch:same]] and [[ch:depend]]): they say less that automation cannot happen than that it may not last, through thinning commons, correlated failures and fragile providers.
 
-If the load-bearing limits failed, the rest would delay a takeover but not prevent it. If only the minor ones failed, the argument would stand.
+If the load-bearing limits failed, the rest would delay a takeover but not prevent it. If only the minor ones failed, the argument would stand. Four chapters are not ranked, because they record how AI changes work rather than a limit on it: what AI takes over (Chapter [[ch:tasks]]), how work is reorganised around it (Chapter [[ch:reorg]]), who does the work (Chapter [[ch:whodoes]]) and what being needed is worth (Chapter [[ch:worth]]). Like the bets on capability (Chapter [[ch:bets]]), their entries are counted apart.
 
 ```latex
 \begin{table}[h]
 \centering
 \begin{tabular}{lrrrrr}
 \toprule
-Question & met & in part & not met & untested & total \\
+Part & met & in part & not met & untested & total \\
 \midrule
 Why? & 0 & 0 & 4 & 13 & 17 \\
-What? & 0 & 3 & 16 & 21 & 40 \\
-How? & 0 & 6 & 22 & 11 & 39 \\
+What? & 0 & 3 & 19 & 22 & 44 \\
+How? & 1 & 9 & 29 & 13 & 52 \\
 Done? & 1 & 4 & 12 & 17 & 34 \\
-Who? & 2 & 5 & 9 & 20 & 36 \\
-Worth it? & 0 & 4 & 15 & 23 & 42 \\
-Taken together & 0 & 2 & 0 & 8 & 10 \\
+Who? & 5 & 5 & 13 & 21 & 44 \\
+Worth it? & 3 & 6 & 18 & 30 & 57 \\
+Taken together & 0 & 1 & 0 & 7 & 8 \\
+What the grid shows & 3 & 2 & 4 & 11 & 20 \\
 \midrule
-All limits & 3 & 24 & 78 & 113 & 218 \\
-\midrule
-What being needed is worth & 0 & 0 & 0 & 7 & 7 \\
-Will capability or its funding stall? & 3 & 2 & 4 & 11 & 20 \\
+All tests & 13 & 30 & 99 & 134 & 276 \\
 \bottomrule
 \end{tabular}
-\caption{Status of the tests by part, December 2026. The tests of what being needed is worth and of the bets
-are counted apart: in the first a met test means a claim about pay is wrong, in the second that capability, or the business that pays for it, continues.
-Of the 218 tests of the limits, 79 (marked \dag\ in the text) are thresholds of present capability: 40 of those not
-met, 7 of those met in part and 32 of those untested. A test is untested until the period it names has ended.}
+\caption{Status of the tests by part, December 2026. A met test means the way is open for AI: it counts against
+the entries that say people stay, and for the six entries that say AI takes over, whose 19 tests stand at 3 met,
+1 met in part, 8 not met and 7 untested. The tests of What the grid shows are the bets, where a met test means that
+capability, or the business that pays for it, continues. Of the 237 tests of the limits, 79 (marked \dag\ in the text)
+are thresholds of present capability: 40 of those not met, 7 of those met in part and 32 of those untested. A test is
+untested until the period it names has ended.}
 \label{t:status}
 \end{table}
 ```

@@ -11,6 +11,33 @@
 - date: 2026-12-25
   kind: Structure
   text: >-
+    The atlas is no longer only about the limits of full automation. It is now "An Atlas of How AI
+    Changes Work": each entry makes a claim about how AI changes work, and a met test always means
+    the way is open for AI, counting against an entry that says people stay and for one marked
+    "AI takes over". Who? now also asks who does the work. "What being needed is worth" moves into
+    Part VI, the redesign entry into a new chapter on how work is reorganised, and Part VIII becomes
+    "What the grid shows". Chapter numbers and test ids have changed.
+- date: 2026-12-25
+  kind: New entry
+  text: >-
+    Eight new entries, in three new chapters and in "What being needed is worth":
+    [[ai-takes-over-tasks-within-jobs-rarely-whole-jobs]],
+    [[where-ai-does-the-whole-task-demand-for-the-person-falls]],
+    [[firms-swap-bought-in-labour-for-ai-before-their-own-staff]],
+    [[coordination-work-shrinks-where-ai-lets-people-work-alone]],
+    [[adoption-is-uneven-large-firms-and-some-functions-first]],
+    [[leaning-on-ai-raises-output-but-drains-confidence-and-motivation]],
+    [[employers-advertise-more-pay-for-ai-skills-but-not-for-using-ai-tools]] and
+    [[local-job-losses-small-effects-on-the-whole-economy-so-far]].
+- date: 2026-12-25
+  kind: Design
+  text: >-
+    Indicators: nine published series of how fast AI changes work, from firms' use of AI to the
+    length of task AI completes and job postings that mention AI, in Chapter 24 and on the home page.
+    On the site, every test now shows its status history.
+- date: 2026-12-25
+  kind: Structure
+  text: >-
     Every entry is now called a limit. The seven entries of Part VII are all hypotheses and sit off
     the grid. "The providers' business may not last" joins the bets in Chapter 22, now "Will
     capability or its funding stall?". "When many firms fail together, the public pays" moves next

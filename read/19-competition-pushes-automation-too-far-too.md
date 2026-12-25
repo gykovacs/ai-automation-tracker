@@ -1,4 +1,4 @@
-# 16. Competition pushes automation too far, too fast
+# 19. Competition pushes automation too far, too fast
 
 *Part VI. Worth it?*
 
@@ -29,10 +29,10 @@ When AI-written reports flooded in, the share of reports confirmed as vulnerabil
 In US commuting zones in 1990–2007, industrial robots cut local employment, and Acemoglu and Restrepo’s calibrated model attributes about two-thirds of the fall in labour demand to the contraction of local nontradable work, such as construction, retail and personal services, as those who lost work or pay spent less nearby.
 That loss fell on other firms, not on the ones that bought the robots ([Acemoğlu and Restrepo, 2019](https://doi.org/10.1086/705716)).
 
-**Tests: what would show the limit giving way**
+**Tests: what would show the way open for AI**
 
-- **16.1a** · untested · checked 2026-12 — Across industries, firms’ automation rates do not exceed what a joint-profit benchmark predicts. In an empirical calibration of the demand externality, the gap is below 5% of displaced employment.
-- **16.1b** · not met · checked 2026-12 — Regions where more firms automate show no extra demand loss beyond what each firm internalises. *Evidence:* On a proxy, an earlier technology: in US commuting zones in 1990–2007, robots cut local employment, about two-thirds of it through local nontradable work the adopters did not bear ([Acemoğlu and Restrepo, 2019](https://doi.org/10.1086/705716)), as theory predicts ([Falk and Tsoukalas, 2026](https://arxiv.org/abs/2603.20617)). For AI before generative models, one standard deviation more exposure lowered local employment-to-population by 0.976 points in 2010–21, mostly in manufacturing and low-skill services ([Huang, 2024](https://doi.org/10.5089/9798400288555.001)), though the aggregate effect may be near zero ([Huang, 2025](https://yh2056.github.io/jmp/AI_Labor_Region.pdf)).
+- **19.1a** · untested · checked 2026-12 — Across industries, firms’ automation rates do not exceed what a joint-profit benchmark predicts. In an empirical calibration of the demand externality, the gap is below 5% of displaced employment.
+- **19.1b** · not met · checked 2026-12 — Regions where more firms automate show no extra demand loss beyond what each firm internalises. *Evidence:* On a proxy, an earlier technology: in US commuting zones in 1990–2007, robots cut local employment, about two-thirds of it through local nontradable work the adopters did not bear ([Acemoğlu and Restrepo, 2019](https://doi.org/10.1086/705716)), as theory predicts ([Falk and Tsoukalas, 2026](https://arxiv.org/abs/2603.20617)). For AI before generative models, one standard deviation more exposure lowered local employment-to-population by 0.976 points in 2010–21, mostly in manufacturing and low-skill services ([Huang, 2024](https://doi.org/10.5089/9798400288555.001)), though the aggregate effect may be near zero ([Huang, 2025](https://yh2056.github.io/jmp/AI_Labor_Region.pdf)).
 
 **Research so far.** The mechanism is now formal.
 In a task-based model, each firm captures the full cost saving from automation but bears only part of the demand loss it causes.
@@ -79,11 +79,11 @@ France has taken the other route, moving social insurance off wages.
 In 2018 it abolished employees’ health contributions, 0.75% of gross pay, and their unemployment contributions, 2.4 points, together about €14 billion, and raised by 1.7 points the CSG, a levy on earnings, pensions and capital income alike; some 40% of pensioners paid more without compensation ([Vanlerenberghe, 2017](https://www.senat.fr/rap/l17-077-1/l17-077-13.html)).
 In 2024 the CSG and related levies raised €163 billion, against €89 billion from the income tax proper ([OECD, 2026](https://www.oecd.org/en/publications/revenue-statistics-2026_a8a96038-en.html)).
 
-**Tests: what would show the limit giving way**
+**Tests: what would show the way open for AI**
 
-- **16.2a** · untested · checked 2026-12 — By 2035 the OECD average share of tax revenue from personal income taxes, social security contributions and payroll taxes falls by five points or more from its 2024 level while tax revenue holds as a share of GDP, without new taxes on capital, compute or automation.
-- **16.2b** · not met · checked 2026-12 — From 2024 to 2030, no G20 economy, at national or state level, adopts a tax aimed at automation, AI or compute, or withdraws a tax relief for automation. *Evidence:* Not met: from July 2026 Virginia taxes every kilowatt-hour its data centres consume, at 1.1 cents, expected to raise \$600 million a year ([Virginia General Assembly, 2026](https://budget.lis.virginia.gov/item/2026/2/HB30/Chapter/3/3-5.24/)). No national government has taxed AI or compute; IMF staff advise against a specific tax on generative AI ([Brollo et al., 2024](https://www.imf.org/en/Publications/Staff-Discussion-Notes/Issues/2024/06/11/Broadening-the-Gains-from-Generative-AI-The-Role-of-Fiscal-Policies-549639)), and South Korea’s cut in its automation credit came in 2018, before the window ([Holtmann et al., 2025](https://hdl.handle.net/10419/335022)).
-- **16.2c** · not met · checked 2026-12 — Where a state raises the tax cost of automation, firms’ investment in automation does not fall measurably within three years relative to comparable firms or countries. *Evidence:* Not met in the one case measured: after South Korea cut its tax credit for automation in 2018, its industries installed 28% fewer robots than their Japanese counterparts and affected firms invested less, with no significant change in their employment overall ([Holtmann et al., 2025](https://hdl.handle.net/10419/335022)). One reform, studied in a working paper, so the evidence is thin.
+- **19.2a** · untested · checked 2026-12 — By 2035 the OECD average share of tax revenue from personal income taxes, social security contributions and payroll taxes falls by five points or more from its 2024 level while tax revenue holds as a share of GDP, without new taxes on capital, compute or automation.
+- **19.2b** · not met · checked 2026-12 — From 2024 to 2030, no G20 economy, at national or state level, adopts a tax aimed at automation, AI or compute, or withdraws a tax relief for automation. *Evidence:* Not met: from July 2026 Virginia taxes every kilowatt-hour its data centres consume, at 1.1 cents, expected to raise \$600 million a year ([Virginia General Assembly, 2026](https://budget.lis.virginia.gov/item/2026/2/HB30/Chapter/3/3-5.24/)). No national government has taxed AI or compute; IMF staff advise against a specific tax on generative AI ([Brollo et al., 2024](https://www.imf.org/en/Publications/Staff-Discussion-Notes/Issues/2024/06/11/Broadening-the-Gains-from-Generative-AI-The-Role-of-Fiscal-Policies-549639)), and South Korea’s cut in its automation credit came in 2018, before the window ([Holtmann et al., 2025](https://hdl.handle.net/10419/335022)).
+- **19.2c** · not met · checked 2026-12 — Where a state raises the tax cost of automation, firms’ investment in automation does not fall measurably within three years relative to comparable firms or countries. *Evidence:* Not met in the one case measured: after South Korea cut its tax credit for automation in 2018, its industries installed 28% fewer robots than their Japanese counterparts and affected firms invested less, with no significant change in their employment overall ([Holtmann et al., 2025](https://hdl.handle.net/10419/335022)). One reform, studied in a working paper, so the evidence is thin.
 
 **Research so far.** The base is large and has not yet shrunk.
 In 2024 social security contributions supplied 25.7% of tax revenue across the OECD on average and personal income tax 24.0%, against 11.4% from corporate income tax and 20.4% from VAT; since 1965 social contributions have doubled from 4.5% to 9.0% of GDP (pp. 11, 20, 22–23) ([OECD, 2026](https://www.oecd.org/en/publications/revenue-statistics-2026_a8a96038-en.html)).
@@ -146,10 +146,10 @@ Both are the company’s statements, not measured outcomes.
 In a survey of more than 1,000 executives worldwide, reported by the *Harvard Business Review* in January 2026, 60% of the organisations that had cut staff for reasons tied to AI had done so in anticipation of its future effect, and only 2% had made large cuts tied to AI actually in use ([Noor, 2026](https://doi.org/10.2139/ssrn.6523802)).
 The cuts ran ahead of the evidence.
 
-**Tests: what would show the limit giving way**
+**Tests: what would show the way open for AI**
 
-- **16.3a** · untested · checked 2026-12 — Firms under stronger competitive pressure do not automate tasks where AI performs measurably worse than people. Test: compare automation timing with task-level AI performance, such as GDPval win rates by occupation.
-- **16.3b** · untested · checked 2026-12 — Reversals of AI-driven cuts (rehiring for the same roles within two years) stay below 5% of AI-attributed layoffs in administrative data.
+- **19.3a** · untested · checked 2026-12 — Firms under stronger competitive pressure do not automate tasks where AI performs measurably worse than people. Test: compare automation timing with task-level AI performance, such as GDPval win rates by occupation.
+- **19.3b** · untested · checked 2026-12 — Reversals of AI-driven cuts (rehiring for the same roles within two years) stay below 5% of AI-attributed layoffs in administrative data.
 
 **Research so far.** Untested in peer-reviewed work.
 Theory predicts a race driven by the demand externality ([Falk and Tsoukalas, 2026](https://arxiv.org/abs/2603.20617)), though not one in which AI performs worse than people, and practices spread beyond the evidence ([Abrahamson, 1991](https://doi.org/10.2307/258919)).
@@ -195,11 +195,11 @@ In malicious email detected by one security firm, at least 51% of spam and 14% o
 Many were reworded variants of a single message, apparently to slip past filters that look for the same email sent in volume; whether they fool more people is not known ([Hao et al., 2025](https://doi.org/10.1145/3730567.3732922)).
 In hiring, firms answered AI-written applications with harder screening, and the share of hires that came through online applications fell from 72% to 59% after 2023, as firms went back to referrals and recruiters ([Ramani and Zhang, 2026](https://drive.google.com/file/d/1_u30ecKI2NnLjyE7fbSLbcpKF-njASfb/view)).
 
-**Tests: what would show the limit giving way**
+**Tests: what would show the way open for AI**
 
-- **16.4a** · untested · checked 2026-12 — By 2028, the share of entry-level hires made through online applications, and the difficulty and length of interviews, return to their 2022 levels while applicants write with AI.
-- **16.4b** · untested · checked 2026-12 — By 2027, payment-fraud losses as a share of transaction value fall below their 2022 level, for scams that trick customers into paying as well as for card fraud, while criminals use AI.
-- **16.4c** · not met · checked 2026-12 — In US federal civil courts, docket entries per case in the first 180 days stay within 10% of their pre-2023 level through 2027 as AI-assisted filing spreads. *Evidence:* By mid-2025 docket entries per case were up 38% for self-represented litigants and 23% for represented ones, and judges may not use AI to draft opinions ([Shah and Levy, 2026](https://avshah1.github.io/assets/pdf/papers/pro-se/Pro_Se_Automation.pdf)).
+- **19.4a** · untested · checked 2026-12 — By 2028, the share of entry-level hires made through online applications, and the difficulty and length of interviews, return to their 2022 levels while applicants write with AI.
+- **19.4b** · untested · checked 2026-12 — By 2027, payment-fraud losses as a share of transaction value fall below their 2022 level, for scams that trick customers into paying as well as for card fraud, while criminals use AI.
+- **19.4c** · not met · checked 2026-12 — In US federal civil courts, docket entries per case in the first 180 days stay within 10% of their pre-2023 level through 2027 as AI-assisted filing spreads. *Evidence:* By mid-2025 docket entries per case were up 38% for self-represented litigants and 23% for represented ones, and judges may not use AI to draft opinions ([Shah and Levy, 2026](https://avshah1.github.io/assets/pdf/papers/pro-se/Pro_Se_Automation.pdf)).
 
 **Research so far.** The idea is old.
 When rivals spend to win a prize, much of the prize can go on the contest ([Tullock, 1980](https://doi.org/10.1007/978-0-387-09705-4_7)); a signal both types can afford stops separating them ([Spence, 1973](https://doi.org/10.2307/1882010)); and in high-frequency trading, speed bought on all sides raised investment without making the market better ([Budish et al., 2015](https://doi.org/10.1093/qje/qjv027)).
@@ -267,12 +267,12 @@ Illustration shows the same pressure with a cleaner comparison.
 After the NovelAI image generator launched in October 2022, illustrators on Pixiv who did not use AI uploaded about 10% less than comic artists, whose work AI could not yet imitate, and the bookmarks their work drew fell by 28.5% to 32.4% (pp. 16, 20).
 Commercial creators, those whose posts link to paid channels, cut uploads most, by 14.3% against 9.4% for the rest (p. 17) ([Kim et al., 2026](https://www.nber.org/papers/w34733)).
 
-**Tests: what would show the limit giving way**
+**Tests: what would show the way open for AI**
 
-- **16.5a** · not met · checked 2026-12 — After a flood of AI output, attention or revenue per human-made work in the exposed segment falls no more than in comparable unexposed segments. *Evidence:* After Pixiv allowed AI images in October 2022, bookmarks of illustrators who did not adopt AI fell 28.5% to 32.4% against comics, and their uploads about 10% ([Kim et al., 2026](https://www.nber.org/papers/w34733)); on Amazon, revenue per book without AI fell in seven of eight genres ([Chakrabarty et al., 2026](https://arxiv.org/abs/2607.20349)).
-- **16.5b** · partly met · checked 2026-12 — † A platform sorts a flood of AI output automatically, without self-reported labels, user reports or limits set by people, and overall engagement does not fall. *Evidence:* On Kuaishou’s local-life channel the recommender gave AI-made videos less exposure while overall engagement did not fall, but the AI videos were identified from the platform’s own tool metadata, not detected ([Shi et al., 2026](https://arxiv.org/abs/2604.01690)); Pixiv’s flag rests on self-report ([Kim et al., 2026](https://www.nber.org/papers/w34733)).
-- **16.5c** · not met · checked 2026-12 — Buyers sort a flooded market themselves: work they suspect is AI-made loses sales or rank against comparable work, without platform filtering. *Evidence:* Among 78 bestselling books, those whose reviews flagged AI authorship ranked no lower than the others (median rank 5.5 against 7.0, p = 0.604), on one snapshot with no sales data ([Dibia, 2026](https://arxiv.org/abs/2609.33950)).
-- **16.5d** · untested · checked 2026-12 — After a flood, the share of sales or attention going to established or verified producers does not rise.
+- **19.5a** · not met · checked 2026-12 — After a flood of AI output, attention or revenue per human-made work in the exposed segment falls no more than in comparable unexposed segments. *Evidence:* After Pixiv allowed AI images in October 2022, bookmarks of illustrators who did not adopt AI fell 28.5% to 32.4% against comics, and their uploads about 10% ([Kim et al., 2026](https://www.nber.org/papers/w34733)); on Amazon, revenue per book without AI fell in seven of eight genres ([Chakrabarty et al., 2026](https://arxiv.org/abs/2607.20349)).
+- **19.5b** · partly met · checked 2026-12 — † A platform sorts a flood of AI output automatically, without self-reported labels, user reports or limits set by people, and overall engagement does not fall. *Evidence:* On Kuaishou’s local-life channel the recommender gave AI-made videos less exposure while overall engagement did not fall, but the AI videos were identified from the platform’s own tool metadata, not detected ([Shi et al., 2026](https://arxiv.org/abs/2604.01690)); Pixiv’s flag rests on self-report ([Kim et al., 2026](https://www.nber.org/papers/w34733)).
+- **19.5c** · not met · checked 2026-12 — Buyers sort a flooded market themselves: work they suspect is AI-made loses sales or rank against comparable work, without platform filtering. *Evidence:* Among 78 bestselling books, those whose reviews flagged AI authorship ranked no lower than the others (median rank 5.5 against 7.0, p = 0.604), on one snapshot with no sales data ([Dibia, 2026](https://arxiv.org/abs/2609.33950)).
+- **19.5d** · untested · checked 2026-12 — After a flood, the share of sales or attention going to established or verified producers does not rise.
 
 **Research so far.** The evidence shows dilution, not rejection.
 AI-made goods sell: the 15 best-selling books with substantial AI text each earned more than \$220,000, the top one \$643,000 (p. 7), and the market’s growth outpaced its sales, so revenue per book fell ([Chakrabarty et al., 2026](https://arxiv.org/abs/2607.20349)).
@@ -330,7 +330,7 @@ That AI is being steered towards the wrong kind of automation, replacing people 
 Races to adopt a new technology are a classic of industrial organisation ([Fudenberg and Tirole, 1985](https://doi.org/10.2307/2297660)).
 Automation just good enough to be adopted but not much more productive than the people it replaces is their “so-so automation”; they add that tax codes that subsidise capital and tax labour push firms towards automation ([Acemoglu and Restrepo, 2019](https://www.nber.org/papers/w25682)).
 A race to automate driven by competition, when AI performs *worse* than people, appears to be open.
-Red Queen competition, in which gains are competed away, is documented in organisational evolution ([Barnett and Hansen, 1996](https://doi.org/10.1002/smj.4250171010); [Derfus et al., 2008](https://doi.org/10.5465/amj.2008.30708624)); in the resource-based view, a technology every firm can buy is no source of lasting advantage ([Mata et al., 1995](https://doi.org/10.2307/249630)), and competition for scarce AI talent raises its price ([Akcigit et al., 2026](https://www.nber.org/papers/w34964)) (Chapter [21](21-what-being-needed-is-worth.md)).
+Red Queen competition, in which gains are competed away, is documented in organisational evolution ([Barnett and Hansen, 1996](https://doi.org/10.1002/smj.4250171010); [Derfus et al., 2008](https://doi.org/10.5465/amj.2008.30708624)); in the resource-based view, a technology every firm can buy is no source of lasting advantage ([Mata et al., 1995](https://doi.org/10.2307/249630)), and competition for scarce AI talent raises its price ([Akcigit et al., 2026](https://www.nber.org/papers/w34964)) (Chapter [22](22-what-being-needed-is-worth.md)).
 That cheap artefacts pool good and bad sellers, and that only a costly guarantee such as an outcome warranty separates them again, is modelled by [Bauer (2026)](https://arxiv.org/abs/2607.26327).
 
 <details><summary>References (8)</summary>
@@ -348,4 +348,4 @@ That cheap artefacts pool good and bad sellers, and that only a costly guarantee
 
 ---
 
-[← 15. Demand is finite](15-demand-is-finite.md) · [Contents](../README.md#contents) · [17. Shared models make everyone alike →](17-shared-models-make-everyone-alike.md)
+[← 18. Demand is finite](18-demand-is-finite.md) · [Contents](../README.md#contents) · [20. Shared models make everyone alike →](20-shared-models-make-everyone-alike.md)

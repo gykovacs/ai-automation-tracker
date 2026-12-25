@@ -4,13 +4,17 @@ title: What being needed is worth
 labels:
 - ch:worth
 ---
-The reasons in this atlas say that people stay needed. They do not say that people stay well paid, or that many of them are needed. These are different claims. The strongest takeover model grants the first: people keep working, but every wage is tied to the compute cost of replicating the work and labour's share of income goes to zero, though total wages need not fall [@restrepo2025we]. The previous chapter listed what remains for people; two further points frame what it is worth. First, the human input that remains need not be paid employment; it can come from customers, owners and users. Second, the share of work done by people can fall while the total amount of human work rises. This chapter asks what being needed is worth, and to whom.
+The limits in this atlas say where people stay needed. They do not say that people stay well paid, or that many of them are needed. These are different claims. The strongest takeover model grants the first: people keep working, but every wage is tied to the compute cost of replicating the work and labour's share of income goes to zero, though total wages need not fall [@restrepo2025we]. Two further points frame what being needed is worth. First, the human input that remains need not be paid employment; it can come from customers, owners and users. Second, the share of work done by people can fall while the total amount of human work rises. This chapter asks what being needed is worth, and to whom.
 
 {{entry being-needed-is-not-being-well-paid}}
 
 {{entry a-bottleneck-that-cannot-be-copied-gains-value-as-the-rest}}
 
 {{entry the-pool-can-be-small-and-its-gains-unequal}}
+
+{{entry employers-advertise-more-pay-for-ai-skills-but-not-for-using-ai-tools}}
+
+{{entry local-job-losses-small-effects-on-the-whole-economy-so-far}}
 
 ## Where the chapter stands
 

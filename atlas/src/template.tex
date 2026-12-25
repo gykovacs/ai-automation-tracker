@@ -125,11 +125,12 @@
 \newcommand{\atlas@overview}{\clearpage
   \begin{landscape}\thispagestyle{plain}%
   \noindent\kicker{Figure 1\quad The atlas at a glance}\par\vspace{2pt}
-  {\noindent\fontsize{19}{22}\selectfont What each limit asks, and where it binds\par}\vspace{4pt}
+  {\noindent\fontsize{19}{22}\selectfont What each entry asks, and where it binds\par}\vspace{4pt}
   {\noindent\begin{minipage}{\linewidth}\sffamily\footnotesize\color{soft}Each row is one of the six questions and a part
-  of the atlas, each column the level at which a limit binds. Each of the \fig{axes@needs} limits is listed by number and
-  title; the badge says whether it should grow as AI does more, stay fixed, or fall as AI gets better, and the squares
-  show where its tests stand as of December 2026. Empty cells are explained in How to read the atlas.\end{minipage}\par}\vspace{5pt}
+  of the atlas, each column the level at which an entry binds. Each of the \fig{axes@needs} entries is listed by number and
+  title; the badge says whether the need for people grows as AI does more, stays fixed, or falls, where AI takes the work
+  over or will as it improves, and the squares show where its tests stand as of December 2026. A met test means the way
+  is open for AI. Empty cells are explained in How to read the atlas.\end{minipage}\par}\vspace{5pt}
   \noindent\gridkey\par\vspace{5pt}
   \setlength{\gridwidth}{\linewidth}\noindent\adjustbox{max width=\linewidth, max totalheight=.74\textwidth}{\fig{axesgridA}}\par
   \end{landscape}
@@ -211,7 +212,7 @@
   left=0pt, right=0pt, top=1pt, bottom=1pt,
   before skip=6pt, after skip=8pt}
 \makeatletter
-\newcommand{\tests}[1][the limit giving way]{\ifinexample\end{examplebox}\fi
+\newcommand{\tests}[1][the way open for AI]{\ifinexample\end{examplebox}\fi
   \par\medskip\noindent\kicker{Tests: what would show #1}\par\nopagebreak[4]%
   \begin{testbox}\setcounter{testitem}{0}%
   \setlist[itemize]{leftmargin=2.6em, labelsep=.6em, itemsep=7pt, topsep=2pt, align=left,
@@ -242,7 +243,8 @@
   st/not met/.style={fill=stnot, text=white}, st/untested/.style={draw=soft, dash pattern=on 1.2pt off .9pt, line width=.4pt, text=soft}}
 \newcommand{\statuspill}[1]{\tikz[baseline=(p.base)]\node[inner xsep=3pt, inner ysep=1.6pt, rounded corners=1.5pt,
   font=\sffamily\bfseries\fontsize{6.6}{7}\selectfont, st/#1] (p) {\vphantom{Ag}\MakeUppercase{#1}};}
-\newcommand{\limitsource}[1]{\noindent\metatext{\MakeUppercase{#1} limit\quad\textcolor{rulec}{|}\quad
+\def\aiclaimtag{ai}
+\newcommand{\limitsource}[2][]{\def\claimarg{#1}\noindent\metatext{\MakeUppercase{#2} \ifx\claimarg\aiclaimtag source\quad\textcolor{rulec}{|}\quad AI TAKES OVER\else limit\fi\quad\textcolor{rulec}{|}\quad
   \MakeUppercase{Tests}\enspace\fig{entrymarks@\arabic{section}.\arabic{subsection}}}\par\vspace{6pt}\noindent\ignorespaces}
 \newcommand{\doi}{\begingroup\catcode`\_=12 \catcode`\%=12 \catcode`\#=12 \catcode`\&=12 \doi@}
 \newcommand{\doi@}[1]{\endgroup doi:~\href{https://doi.org/#1}{\nolinkurl{#1}}}
@@ -253,7 +255,7 @@
 \newcommand{\update}[3]{\item[#1]{\sffamily\footnotesize\bfseries #2.}\enspace #3}
 \makeatother
 
-\title{Someone Has to Check\\[0.4em]\large An Atlas of the Limits of Full Automation by AI}
+\title{Someone Has to Check\\[0.4em]\large An Atlas of How AI Changes Work}
 \author{Gyorgy Kovacs\\\normalsize\texttt{gyuriofkovacs@gmail.com}\thanks{Draft of %%DATE%%. The atlas was
 researched and drafted with the help of Claude, an AI model made by Anthropic. Anthropic is one of the providers the
 atlas discusses, and its claims and filings were treated with the same scepticism as the others'.}}

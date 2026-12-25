@@ -7,6 +7,14 @@
 # Entries of the hypotheses, consequences and bets sit outside the grid: kind: hypothesis | consequence | bet.
 
 entries:
+  ai-takes-over-tasks-within-jobs-rarely-whole-jobs: {question: what, level: work, trend: falls}
+  where-ai-does-the-whole-task-demand-for-the-person-falls: {question: who, level: market, trend: falls}
+  firms-swap-bought-in-labour-for-ai-before-their-own-staff: {question: who, level: org, trend: falls}
+  coordination-work-shrinks-where-ai-lets-people-work-alone: {question: how, level: org, trend: falls}
+  adoption-is-uneven-large-firms-and-some-functions-first: {question: how, level: market, trend: fixed}
+  leaning-on-ai-raises-output-but-drains-confidence-and-motivation: {question: how, level: person, trend: grows}
+  employers-advertise-more-pay-for-ai-skills-but-not-for-using-ai-tools: {question: worth, level: person, trend: grows}
+  local-job-losses-small-effects-on-the-whole-economy-so-far: {question: worth, level: economy, trend: fixed}
   deciding-which-problem-to-solve: {question: why, level: org, trend: fixed}
   requests-rest-on-shared-ground-the-ai-lacks: {question: why, level: person, trend: falls}
   only-the-person-who-wants-the-work-can-say-when-it-is-done: {question: why, level: work, trend: fixed}
@@ -98,12 +106,12 @@ entries:
   attention-works-like-a-queue: {kind: hypothesis}
   rarer-errors-bigger-failures: {kind: hypothesis}
   all-the-hurdles-must-be-cleared-at-once: {kind: hypothesis}
-  work-can-be-redesigned-around-a-hurdle-but-not-around-all-of: {kind: hypothesis}
+  work-can-be-redesigned-around-a-hurdle-but-not-around-all-of: {question: how, level: org, trend: falls}
   many-hurdles-grow-with-ai-activity: {kind: hypothesis}
   some-hurdles-do-not-fall-as-capability-rises: {kind: hypothesis}
-  being-needed-is-not-being-well-paid: {kind: consequence}
-  a-bottleneck-that-cannot-be-copied-gains-value-as-the-rest: {kind: consequence}
-  the-pool-can-be-small-and-its-gains-unequal: {kind: consequence}
+  being-needed-is-not-being-well-paid: {question: worth, level: person, trend: fixed}
+  a-bottleneck-that-cannot-be-copied-gains-value-as-the-rest: {question: worth, level: market, trend: grows}
+  the-pool-can-be-small-and-its-gains-unequal: {question: worth, level: society, trend: grows}
   every-exponential-bends: {kind: bet}
   new-frames-come-from-people: {kind: bet}
   learning-from-a-handful-of-examples: {kind: bet}

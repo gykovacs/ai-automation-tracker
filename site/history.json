@@ -1,0 +1,2043 @@
+{
+"snapshots": 10,
+"from": "2026-12-21",
+"tests": [
+{
+"aspect": "Which problem to solve is a person's choice",
+"index": 1,
+"status": "untested",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "A request leans on context the AI does not share",
+"index": 1,
+"status": "untested",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "A request leans on context the AI does not share",
+"index": 2,
+"status": "not met",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "A request leans on context the AI does not share",
+"index": 3,
+"status": "untested",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "Only the person who wants the work knows how good it must be",
+"index": 1,
+"status": "untested",
+"since": "2026-12-24",
+"changes": []
+},
+{
+"aspect": "Only the person who wants the work knows how good it must be",
+"index": 2,
+"status": "not met",
+"since": "2026-12-24",
+"changes": []
+},
+{
+"aspect": "Only the person who wants the work knows how good it must be",
+"index": 3,
+"status": "untested",
+"since": "2026-12-24",
+"changes": []
+},
+{
+"aspect": "When work serves many people, someone must weigh them, and no data say how",
+"index": 1,
+"status": "untested",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "When work serves many people, someone must weigh them, and no data say how",
+"index": 2,
+"status": "untested",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "What an economy is for is decided by votes, not forecasts",
+"index": 1,
+"status": "untested",
+"since": "2026-12-24",
+"changes": []
+},
+{
+"aspect": "What an economy is for is decided by votes, not forecasts",
+"index": 2,
+"status": "not met",
+"since": "2026-12-24",
+"changes": []
+},
+{
+"aspect": "Moral limits come from people, not from the model",
+"index": 1,
+"status": "untested",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "Moral limits come from people, not from the model",
+"index": 2,
+"status": "untested",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "Moral limits come from people, not from the model",
+"index": 3,
+"status": "untested",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "Some cases no one has decided yet, and someone must",
+"index": 1,
+"status": "untested",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "What people want changes, and only they can say so",
+"index": 1,
+"status": "not met",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "What people want changes, and only they can say so",
+"index": 2,
+"status": "untested",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "Using AI changes the world it learned from",
+"index": 1,
+"status": "untested",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "Using AI changes the world it learned from",
+"index": 2,
+"status": "untested",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "A model trained elsewhere fails silently on local data",
+"index": 1,
+"status": "untested",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "A model trained elsewhere fails silently on local data",
+"index": 2,
+"status": "not met",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "A model trained elsewhere fails silently on local data",
+"index": 3,
+"status": "not met",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "Today's AI does not learn on the job",
+"index": 1,
+"status": "not met",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "Today's AI does not learn on the job",
+"index": 2,
+"status": "untested",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "Today's AI does not learn on the job",
+"index": 3,
+"status": "not met",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "A vision is a bet against the data",
+"index": 1,
+"status": "untested",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "A vision is a bet against the data",
+"index": 2,
+"status": "untested",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "A vision is a bet against the data",
+"index": 3,
+"status": "untested",
+"since": "2026-12-21",
+"changes": [
+{
+"date": "2026-12-25",
+"from": "not met",
+"to": "untested",
+"why": "Review fixes: stricter test statuses, unread sources removed, counts and wording in step"
+}
+]
+},
+{
+"aspect": "Some outcomes come too late and too rarely to learn from",
+"index": 1,
+"status": "untested",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "Some outcomes come too late and too rarely to learn from",
+"index": 2,
+"status": "untested",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "Rare cases are always short of data",
+"index": 1,
+"status": "not met",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "Rare cases are always short of data",
+"index": 2,
+"status": "untested",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "Some decisions about people have no record to learn from",
+"index": 1,
+"status": "untested",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "Some decisions about people have no record to learn from",
+"index": 2,
+"status": "untested",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "Some decisions about people have no record to learn from",
+"index": 3,
+"status": "not met",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "No single balance of false alarms and misses fits every use",
+"index": 1,
+"status": "not met",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "No single balance of false alarms and misses fits every use",
+"index": 2,
+"status": "not met",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "No single balance of false alarms and misses fits every use",
+"index": 3,
+"status": "partly met",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "No single balance of false alarms and misses fits every use",
+"index": 4,
+"status": "not met",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "Nobody can yet measure what AI does to the economy",
+"index": 1,
+"status": "not met",
+"since": "2026-12-25",
+"changes": []
+},
+{
+"aspect": "Nobody can yet measure what AI does to the economy",
+"index": 2,
+"status": "untested",
+"since": "2026-12-24",
+"changes": []
+},
+{
+"aspect": "In a niche, the experience builds up in people, not in data",
+"index": 1,
+"status": "untested",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "Local language is the least written down",
+"index": 1,
+"status": "not met",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "Local language is the least written down",
+"index": 2,
+"status": "not met",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "Text leaves out sound",
+"index": 1,
+"status": "not met",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "Text leaves out sound",
+"index": 2,
+"status": "untested",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "Tacit knowledge reaches AI only through its holders' time",
+"index": 1,
+"status": "untested",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "Tacit knowledge reaches AI only through its holders' time",
+"index": 2,
+"status": "untested",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "Some data cannot be shared",
+"index": 1,
+"status": "not met",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "Some data cannot be shared",
+"index": 2,
+"status": "untested",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "Someone must choose what the model sees",
+"index": 1,
+"status": "not met",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "Someone must choose what the model sees",
+"index": 2,
+"status": "not met",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "Someone must choose what the model sees",
+"index": 3,
+"status": "untested",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "AI needs the human work it displaces",
+"index": 1,
+"status": "untested",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "AI needs the human work it displaces",
+"index": 2,
+"status": "partly met",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "AI needs the human work it displaces",
+"index": 3,
+"status": "partly met",
+"since": "2026-12-21",
+"changes": [
+{
+"date": "2026-12-25",
+"from": "not met",
+"to": "partly met",
+"why": "Review fixes: stricter test statuses, unread sources removed, counts and wording in step"
+}
+]
+},
+{
+"aspect": "The law may restrict what AI learns from",
+"index": 1,
+"status": "untested",
+"since": "2026-12-21",
+"changes": [
+{
+"date": "2026-12-25",
+"from": "not met",
+"to": "untested",
+"why": "Review fixes: stricter test statuses, unread sources removed, counts and wording in step"
+}
+]
+},
+{
+"aspect": "AI takes over tasks within jobs, rarely whole jobs",
+"index": 1,
+"status": "not met",
+"since": "2026-12-25",
+"changes": []
+},
+{
+"aspect": "AI takes over tasks within jobs, rarely whole jobs",
+"index": 2,
+"status": "not met",
+"since": "2026-12-25",
+"changes": []
+},
+{
+"aspect": "AI takes over tasks within jobs, rarely whole jobs",
+"index": 3,
+"status": "not met",
+"since": "2026-12-25",
+"changes": []
+},
+{
+"aspect": "AI takes over tasks within jobs, rarely whole jobs",
+"index": 4,
+"status": "untested",
+"since": "2026-12-25",
+"changes": []
+},
+{
+"aspect": "Trusting a reliable AI weakens the watch",
+"index": 1,
+"status": "untested",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "The AI hands control back at the worst moment",
+"index": 1,
+"status": "partly met",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "The AI hands control back at the worst moment",
+"index": 2,
+"status": "partly met",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "A stop button is not control",
+"index": 1,
+"status": "not met",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "A stop button is not control",
+"index": 2,
+"status": "not met",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "Automation erodes the skills needed to oversee it",
+"index": 1,
+"status": "untested",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "Automation erodes the skills needed to oversee it",
+"index": 2,
+"status": "untested",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "Automation erodes the skills needed to oversee it",
+"index": 3,
+"status": "untested",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "Inputs can be corrupted",
+"index": 1,
+"status": "partly met",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "Inputs can be corrupted",
+"index": 2,
+"status": "not met",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "Cheaper attacks leave defence and recovery to people",
+"index": 1,
+"status": "untested",
+"since": "2026-12-21",
+"changes": [
+{
+"date": "2026-12-25",
+"from": "not met",
+"to": "untested",
+"why": "Review fixes: stricter test statuses, unread sources removed, counts and wording in step"
+}
+]
+},
+{
+"aspect": "Cheaper attacks leave defence and recovery to people",
+"index": 2,
+"status": "not met",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "Cheaper attacks leave defence and recovery to people",
+"index": 3,
+"status": "not met",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "Agents exploit the goal as written, not as meant",
+"index": 1,
+"status": "not met",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "Agents exploit the goal as written, not as meant",
+"index": 2,
+"status": "not met",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "Agents exploit the goal as written, not as meant",
+"index": 3,
+"status": "not met",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "People ask agents for what they would not do",
+"index": 1,
+"status": "not met",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "People ask agents for what they would not do",
+"index": 2,
+"status": "partly met",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "An agent serves its user and its maker, who may want different things",
+"index": 1,
+"status": "not met",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "An agent serves its user and its maker, who may want different things",
+"index": 2,
+"status": "not met",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "Whoever controls the model can steer what it says",
+"index": 1,
+"status": "partly met",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "Whoever controls the model can steer what it says",
+"index": 2,
+"status": "not met",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "Whoever controls the model can steer what it says",
+"index": 3,
+"status": "not met",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "Agents in markets act alike and can collude",
+"index": 1,
+"status": "not met",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "Agents in markets act alike and can collude",
+"index": 2,
+"status": "untested",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "The slowest step caps the gain, and speeding it up exposes the next",
+"index": 1,
+"status": "not met",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "The slowest step caps the gain, and speeding it up exposes the next",
+"index": 2,
+"status": "untested",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "The slowest step caps the gain, and speeding it up exposes the next",
+"index": 3,
+"status": "not met",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "The slowest step caps the gain, and speeding it up exposes the next",
+"index": 4,
+"status": "not met",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "Tasks that depend on each other get in each other's way",
+"index": 1,
+"status": "not met",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "Tasks that depend on each other get in each other's way",
+"index": 2,
+"status": "not met",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "Steering agents is a scarce skill",
+"index": 1,
+"status": "untested",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "Steering agents is a scarce skill",
+"index": 2,
+"status": "untested",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "Steering agents is a scarce skill",
+"index": 3,
+"status": "untested",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "Producing is not delivering",
+"index": 1,
+"status": "not met",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "Producing is not delivering",
+"index": 2,
+"status": "partly met",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "Producing is not delivering",
+"index": 3,
+"status": "untested",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "The physical world is automated slowly",
+"index": 1,
+"status": "not met",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "The physical world is automated slowly",
+"index": 2,
+"status": "not met",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "Work can be redesigned around a limit, but not around all of them",
+"index": 1,
+"status": "untested",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "Work can be redesigned around a limit, but not around all of them",
+"index": 2,
+"status": "partly met",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "Coordination work shrinks where AI lets people work alone",
+"index": 1,
+"status": "partly met",
+"since": "2026-12-25",
+"changes": []
+},
+{
+"aspect": "Coordination work shrinks where AI lets people work alone",
+"index": 2,
+"status": "not met",
+"since": "2026-12-25",
+"changes": []
+},
+{
+"aspect": "Coordination work shrinks where AI lets people work alone",
+"index": 3,
+"status": "untested",
+"since": "2026-12-25",
+"changes": []
+},
+{
+"aspect": "Adoption is uneven: large firms and a few functions first",
+"index": 1,
+"status": "not met",
+"since": "2026-12-25",
+"changes": []
+},
+{
+"aspect": "Adoption is uneven: large firms and a few functions first",
+"index": 2,
+"status": "not met",
+"since": "2026-12-25",
+"changes": []
+},
+{
+"aspect": "Adoption is uneven: large firms and a few functions first",
+"index": 3,
+"status": "not met",
+"since": "2026-12-25",
+"changes": []
+},
+{
+"aspect": "Adoption is uneven: large firms and a few functions first",
+"index": 4,
+"status": "not met",
+"since": "2026-12-25",
+"changes": []
+},
+{
+"aspect": "Leaning on AI raises output but drains confidence and motivation",
+"index": 1,
+"status": "not met",
+"since": "2026-12-25",
+"changes": []
+},
+{
+"aspect": "Leaning on AI raises output but drains confidence and motivation",
+"index": 2,
+"status": "not met",
+"since": "2026-12-25",
+"changes": []
+},
+{
+"aspect": "Leaning on AI raises output but drains confidence and motivation",
+"index": 3,
+"status": "partly met",
+"since": "2026-12-25",
+"changes": []
+},
+{
+"aspect": "Leaning on AI raises output but drains confidence and motivation",
+"index": 4,
+"status": "met",
+"since": "2026-12-25",
+"changes": []
+},
+{
+"aspect": "Every check must end in something outside the AI",
+"index": 1,
+"status": "untested",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "Every check must end in something outside the AI",
+"index": 2,
+"status": "not met",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "Every check must end in something outside the AI",
+"index": 3,
+"status": "not met",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "The wider an AI's reach, the more each error costs",
+"index": 1,
+"status": "untested",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "Rare failures cannot be ruled out by testing alone",
+"index": 1,
+"status": "partly met",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "Rare failures cannot be ruled out by testing alone",
+"index": 2,
+"status": "untested",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "AI does not reliably know when it is wrong",
+"index": 1,
+"status": "not met",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "AI does not reliably know when it is wrong",
+"index": 2,
+"status": "not met",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "AI does not reliably know when it is wrong",
+"index": 3,
+"status": "not met",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "Reliability falls with length and repetition",
+"index": 1,
+"status": "not met",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "Reliability falls with length and repetition",
+"index": 2,
+"status": "not met",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "Reliability falls with length and repetition",
+"index": 3,
+"status": "not met",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "Cheap output stops signalling quality",
+"index": 1,
+"status": "untested",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "Cheap output stops signalling quality",
+"index": 2,
+"status": "untested",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "Cheap output stops signalling quality",
+"index": 3,
+"status": "untested",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "When faking is cheap, presence becomes proof",
+"index": 1,
+"status": "not met",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "When faking is cheap, presence becomes proof",
+"index": 2,
+"status": "untested",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "When faking is cheap, presence becomes proof",
+"index": 3,
+"status": "untested",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "Capability claims come from those who need them believed",
+"index": 1,
+"status": "partly met",
+"since": "2026-12-21",
+"changes": [
+{
+"date": "2026-12-25",
+"from": "not met",
+"to": "partly met",
+"why": "Review fixes: stricter test statuses, unread sources removed, counts and wording in step"
+}
+]
+},
+{
+"aspect": "Capability claims come from those who need them believed",
+"index": 2,
+"status": "not met",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "Capability claims come from those who need them believed",
+"index": 3,
+"status": "untested",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "Automating the written process stops the unwritten adjustments",
+"index": 1,
+"status": "untested",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "Automating the written process stops the unwritten adjustments",
+"index": 2,
+"status": "untested",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "Each handover between layers loses information",
+"index": 1,
+"status": "untested",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "Each handover between layers loses information",
+"index": 2,
+"status": "partly met",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "A few people at the centre cannot handle every local problem",
+"index": 1,
+"status": "untested",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "A few people at the centre cannot handle every local problem",
+"index": 2,
+"status": "not met",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "Old systems must keep running while they are replaced",
+"index": 1,
+"status": "untested",
+"since": "2026-12-21",
+"changes": [
+{
+"date": "2026-12-25",
+"from": "not met",
+"to": "untested",
+"why": "Review fixes: stricter test statuses, unread sources removed, counts and wording in step"
+}
+]
+},
+{
+"aspect": "Old systems must keep running while they are replaced",
+"index": 2,
+"status": "partly met",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "Old systems must keep running while they are replaced",
+"index": 3,
+"status": "met",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "What AI builds must be maintained",
+"index": 1,
+"status": "untested",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "What AI builds must be maintained",
+"index": 2,
+"status": "untested",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "Checks go stale as the work changes",
+"index": 1,
+"status": "not met",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "Checks go stale as the work changes",
+"index": 2,
+"status": "untested",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "Where AI does the whole task, fewer people are hired to do it",
+"index": 1,
+"status": "met",
+"since": "2026-12-25",
+"changes": []
+},
+{
+"aspect": "Where AI does the whole task, fewer people are hired to do it",
+"index": 2,
+"status": "met",
+"since": "2026-12-25",
+"changes": []
+},
+{
+"aspect": "Where AI does the whole task, fewer people are hired to do it",
+"index": 3,
+"status": "not met",
+"since": "2026-12-25",
+"changes": []
+},
+{
+"aspect": "Where AI does the whole task, fewer people are hired to do it",
+"index": 4,
+"status": "not met",
+"since": "2026-12-25",
+"changes": []
+},
+{
+"aspect": "Firms swap bought-in labour for AI before their own staff",
+"index": 1,
+"status": "met",
+"since": "2026-12-25",
+"changes": []
+},
+{
+"aspect": "Firms swap bought-in labour for AI before their own staff",
+"index": 2,
+"status": "not met",
+"since": "2026-12-25",
+"changes": []
+},
+{
+"aspect": "Firms swap bought-in labour for AI before their own staff",
+"index": 3,
+"status": "not met",
+"since": "2026-12-25",
+"changes": []
+},
+{
+"aspect": "Firms swap bought-in labour for AI before their own staff",
+"index": 4,
+"status": "untested",
+"since": "2026-12-25",
+"changes": []
+},
+{
+"aspect": "Someone must answer for harm",
+"index": 1,
+"status": "met",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "Someone must answer for harm",
+"index": 2,
+"status": "partly met",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "Someone must answer for harm",
+"index": 3,
+"status": "untested",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "Everything made needs someone who can explain why it is so",
+"index": 1,
+"status": "untested",
+"since": "2026-12-24",
+"changes": []
+},
+{
+"aspect": "Everything made needs someone who can explain why it is so",
+"index": 2,
+"status": "untested",
+"since": "2026-12-24",
+"changes": []
+},
+{
+"aspect": "Everything made needs someone who can explain why it is so",
+"index": 3,
+"status": "not met",
+"since": "2026-12-24",
+"changes": []
+},
+{
+"aspect": "Someone must own the risk of the venture",
+"index": 1,
+"status": "not met",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "Someone must own the risk of the venture",
+"index": 2,
+"status": "untested",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "Licences reserve some decisions for qualified people",
+"index": 1,
+"status": "met",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "Licences reserve some decisions for qualified people",
+"index": 2,
+"status": "partly met",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "Unclear rules keep a person in the loop",
+"index": 1,
+"status": "not met",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "Unclear rules keep a person in the loop",
+"index": 2,
+"status": "untested",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "The state must use its own judgement",
+"index": 1,
+"status": "untested",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "The state must use its own judgement",
+"index": 2,
+"status": "not met",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "A decision about a person's rights needs a person",
+"index": 1,
+"status": "not met",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "A decision about a person's rights needs a person",
+"index": 2,
+"status": "untested",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "Workers have a say inside the firm",
+"index": 1,
+"status": "partly met",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "Workers have a say inside the firm",
+"index": 2,
+"status": "not met",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "Voters and professions can restrict automation",
+"index": 1,
+"status": "untested",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "Voters and professions can restrict automation",
+"index": 2,
+"status": "untested",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "War and security keep a person in command",
+"index": 1,
+"status": "untested",
+"since": "2026-12-21",
+"changes": [
+{
+"date": "2026-12-25",
+"from": "not met",
+"to": "untested",
+"why": "Review fixes: stricter test statuses, unread sources removed, counts and wording in step"
+}
+]
+},
+{
+"aspect": "War and security keep a person in command",
+"index": 2,
+"status": "untested",
+"since": "2026-12-21",
+"changes": [
+{
+"date": "2026-12-25",
+"from": "not met",
+"to": "untested",
+"why": "Review fixes: stricter test statuses, unread sources removed, counts and wording in step"
+}
+]
+},
+{
+"aspect": "Standards are agreed, not generated",
+"index": 1,
+"status": "untested",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "Standards are agreed, not generated",
+"index": 2,
+"status": "untested",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "The other party must agree to deal with an agent",
+"index": 1,
+"status": "not met",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "The other party must agree to deal with an agent",
+"index": 2,
+"status": "not met",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "The other party must agree to deal with an agent",
+"index": 3,
+"status": "untested",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "Some demand is for the person",
+"index": 1,
+"status": "partly met",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "Some demand is for the person",
+"index": 2,
+"status": "untested",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "Some demand is for the person",
+"index": 3,
+"status": "partly met",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "Machine errors are forgiven less",
+"index": 1,
+"status": "not met",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "Machine errors are forgiven less",
+"index": 2,
+"status": "untested",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "Machine errors are forgiven less",
+"index": 3,
+"status": "untested",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "People follow a person, not a system",
+"index": 1,
+"status": "untested",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "People follow a person, not a system",
+"index": 2,
+"status": "untested",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "People follow a person, not a system",
+"index": 3,
+"status": "untested",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "AI itself is costly",
+"index": 1,
+"status": "partly met",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "AI itself is costly",
+"index": 2,
+"status": "untested",
+"since": "2026-12-21",
+"changes": [
+{
+"date": "2026-12-25",
+"from": "not met",
+"to": "untested",
+"why": "Review fixes: stricter test statuses, unread sources removed, counts and wording in step"
+}
+]
+},
+{
+"aspect": "AI itself is costly",
+"index": 3,
+"status": "not met",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "Scarce compute goes where it earns most",
+"index": 1,
+"status": "not met",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "Scarce compute goes where it earns most",
+"index": 2,
+"status": "untested",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "Scarce compute goes where it earns most",
+"index": 3,
+"status": "untested",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "AI competes for power and climate budgets with everything else",
+"index": 1,
+"status": "untested",
+"since": "2026-12-21",
+"changes": [
+{
+"date": "2026-12-25",
+"from": "not met",
+"to": "untested",
+"why": "Review fixes: stricter test statuses, unread sources removed, counts and wording in step"
+}
+]
+},
+{
+"aspect": "AI competes for power and climate budgets with everything else",
+"index": 2,
+"status": "not met",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "AI competes for power and climate budgets with everything else",
+"index": 3,
+"status": "untested",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "Adoption costs come first, the gains later",
+"index": 1,
+"status": "not met",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "Adoption costs come first, the gains later",
+"index": 2,
+"status": "not met",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "People have only so much time to choose",
+"index": 1,
+"status": "untested",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "People have only so much time to choose",
+"index": 2,
+"status": "untested",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "Cheaper output can raise demand, but not for ever",
+"index": 1,
+"status": "untested",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "Cheaper output can raise demand, but not for ever",
+"index": 2,
+"status": "partly met",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "Automating firms pass costs to other firms",
+"index": 1,
+"status": "untested",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "Automating firms pass costs to other firms",
+"index": 2,
+"status": "not met",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "The state is funded by taxing work",
+"index": 1,
+"status": "untested",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "The state is funded by taxing work",
+"index": 2,
+"status": "not met",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "The state is funded by taxing work",
+"index": 3,
+"status": "not met",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "Competition forces the pace",
+"index": 1,
+"status": "untested",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "Competition forces the pace",
+"index": 2,
+"status": "untested",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "When both sides automate, the contest absorbs the gain",
+"index": 1,
+"status": "untested",
+"since": "2026-12-21",
+"changes": [
+{
+"date": "2026-12-25",
+"from": "not met",
+"to": "untested",
+"why": "Review fixes: stricter test statuses, unread sources removed, counts and wording in step"
+}
+]
+},
+{
+"aspect": "When both sides automate, the contest absorbs the gain",
+"index": 2,
+"status": "untested",
+"since": "2026-12-21",
+"changes": [
+{
+"date": "2026-12-25",
+"from": "partly met",
+"to": "untested",
+"why": "Review fixes: stricter test statuses, unread sources removed, counts and wording in step"
+}
+]
+},
+{
+"aspect": "When both sides automate, the contest absorbs the gain",
+"index": 3,
+"status": "not met",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "A flood of cheap output dilutes the market, and someone must sort it",
+"index": 1,
+"status": "not met",
+"since": "2026-12-22",
+"changes": []
+},
+{
+"aspect": "A flood of cheap output dilutes the market, and someone must sort it",
+"index": 2,
+"status": "partly met",
+"since": "2026-12-22",
+"changes": []
+},
+{
+"aspect": "A flood of cheap output dilutes the market, and someone must sort it",
+"index": 3,
+"status": "not met",
+"since": "2026-12-22",
+"changes": []
+},
+{
+"aspect": "A flood of cheap output dilutes the market, and someone must sort it",
+"index": 4,
+"status": "untested",
+"since": "2026-12-22",
+"changes": []
+},
+{
+"aspect": "Models drift towards the typical answer",
+"index": 1,
+"status": "not met",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "Models drift towards the typical answer",
+"index": 2,
+"status": "untested",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "Models drift towards the typical answer",
+"index": 3,
+"status": "not met",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "Shared models fail together",
+"index": 1,
+"status": "untested",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "Shared models fail together",
+"index": 2,
+"status": "partly met",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "When many firms fail together, the public pays",
+"index": 1,
+"status": "untested",
+"since": "2026-12-24",
+"changes": []
+},
+{
+"aspect": "When many firms fail together, the public pays",
+"index": 2,
+"status": "untested",
+"since": "2026-12-24",
+"changes": []
+},
+{
+"aspect": "An economy on shared models needs variety from people",
+"index": 1,
+"status": "not met",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "An economy on shared models needs variety from people",
+"index": 2,
+"status": "untested",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "An economy on shared models needs variety from people",
+"index": 3,
+"status": "untested",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "Dependence on AI needs a fallback",
+"index": 1,
+"status": "not met",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "Dependence on AI needs a fallback",
+"index": 2,
+"status": "untested",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "A firm must know more than it buys",
+"index": 1,
+"status": "untested",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "Being needed is not being well paid",
+"index": 1,
+"status": "untested",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "Being needed is not being well paid",
+"index": 2,
+"status": "untested",
+"since": "2026-12-25",
+"changes": []
+},
+{
+"aspect": "A bottleneck that cannot be copied gains value as the rest gets cheaper",
+"index": 1,
+"status": "untested",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "A bottleneck that cannot be copied gains value as the rest gets cheaper",
+"index": 2,
+"status": "untested",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "A bottleneck that cannot be copied gains value as the rest gets cheaper",
+"index": 3,
+"status": "untested",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "Few people may be needed, and the gains may be unequal",
+"index": 1,
+"status": "untested",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "Few people may be needed, and the gains may be unequal",
+"index": 2,
+"status": "untested",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "Employers advertise more pay for AI skills, but not for using AI tools",
+"index": 1,
+"status": "not met",
+"since": "2026-12-25",
+"changes": []
+},
+{
+"aspect": "Employers advertise more pay for AI skills, but not for using AI tools",
+"index": 2,
+"status": "partly met",
+"since": "2026-12-25",
+"changes": []
+},
+{
+"aspect": "Employers advertise more pay for AI skills, but not for using AI tools",
+"index": 3,
+"status": "met",
+"since": "2026-12-25",
+"changes": []
+},
+{
+"aspect": "Employers advertise more pay for AI skills, but not for using AI tools",
+"index": 4,
+"status": "met",
+"since": "2026-12-25",
+"changes": []
+},
+{
+"aspect": "Local job losses, small effects on the whole economy so far",
+"index": 1,
+"status": "met",
+"since": "2026-12-25",
+"changes": []
+},
+{
+"aspect": "Local job losses, small effects on the whole economy so far",
+"index": 2,
+"status": "partly met",
+"since": "2026-12-25",
+"changes": []
+},
+{
+"aspect": "Local job losses, small effects on the whole economy so far",
+"index": 3,
+"status": "not met",
+"since": "2026-12-25",
+"changes": []
+},
+{
+"aspect": "Local job losses, small effects on the whole economy so far",
+"index": 4,
+"status": "not met",
+"since": "2026-12-25",
+"changes": []
+},
+{
+"aspect": "Full automation must overcome every limit at once",
+"index": 1,
+"status": "untested",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "The limits compete for the same few people",
+"index": 1,
+"status": "untested",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "Attention works like a queue",
+"index": 1,
+"status": "untested",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "Many limits grow with AI activity",
+"index": 1,
+"status": "untested",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "Many limits grow with AI activity",
+"index": 2,
+"status": "untested",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "Some limits do not fall as capability rises",
+"index": 1,
+"status": "untested",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "As errors grow rarer, failures grow bigger",
+"index": 1,
+"status": "partly met",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "As errors grow rarer, failures grow bigger",
+"index": 2,
+"status": "untested",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "Every exponential bends",
+"index": 1,
+"status": "met",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "Every exponential bends",
+"index": 2,
+"status": "untested",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "Every exponential bends",
+"index": 3,
+"status": "untested",
+"since": "2026-12-21",
+"changes": [
+{
+"date": "2026-12-25",
+"from": "partly met",
+"to": "untested",
+"why": "Review fixes: stricter test statuses, unread sources removed, counts and wording in step"
+}
+]
+},
+{
+"aspect": "New ways of framing a problem come from people",
+"index": 1,
+"status": "untested",
+"since": "2026-12-21",
+"changes": [
+{
+"date": "2026-12-25",
+"from": "not met",
+"to": "untested",
+"why": "Review fixes: stricter test statuses, unread sources removed, counts and wording in step"
+}
+]
+},
+{
+"aspect": "New ways of framing a problem come from people",
+"index": 2,
+"status": "untested",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "New ways of framing a problem come from people",
+"index": 3,
+"status": "untested",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "AI still needs far more examples than people do",
+"index": 1,
+"status": "not met",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "AI still needs far more examples than people do",
+"index": 2,
+"status": "untested",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "AI still needs far more examples than people do",
+"index": 3,
+"status": "met",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "The brain is efficient, and its units are rich",
+"index": 1,
+"status": "partly met",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "The brain is efficient, and its units are rich",
+"index": 2,
+"status": "met",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "A model is not a brain",
+"index": 1,
+"status": "partly met",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "A model is not a brain",
+"index": 2,
+"status": "untested",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "A model is not a brain",
+"index": 3,
+"status": "untested",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "A model is not a brain",
+"index": 4,
+"status": "untested",
+"since": "2026-12-21",
+"changes": [
+{
+"date": "2026-12-25",
+"from": "partly met",
+"to": "untested",
+"why": "Review fixes: stricter test statuses, unread sources removed, counts and wording in step"
+}
+]
+},
+{
+"aspect": "The providers' business may not last",
+"index": 1,
+"status": "not met",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "The providers' business may not last",
+"index": 2,
+"status": "not met",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "The providers' business may not last",
+"index": 3,
+"status": "not met",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "The providers' business may not last",
+"index": 4,
+"status": "untested",
+"since": "2026-12-21",
+"changes": []
+},
+{
+"aspect": "The providers' business may not last",
+"index": 5,
+"status": "untested",
+"since": "2026-12-21",
+"changes": []
+}
+]
+}

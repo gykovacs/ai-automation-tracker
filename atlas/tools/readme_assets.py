@@ -57,7 +57,7 @@ PREAMBLE = r"""\documentclass[border=4pt]{standalone}
 PAGES = {
     'banner': r"""\begin{minipage}{17cm}
 {\fontsize{34}{38}\selectfont Someone Has to Check\par}\vspace{5pt}
-{\fontsize{15}{19}\selectfont\itshape\color{soft} An Atlas of the Limits of Full Automation by AI\par}\vspace{16pt}
+{\fontsize{15}{19}\selectfont\itshape\color{soft} An Atlas of How AI Changes Work\par}\vspace{16pt}
 \resizebox{17cm}{!}{\fig{coverart}}\par\vspace{10pt}
 \key\par\vspace{4pt}
 {\sffamily\small\color{soft}Every entry of the atlas as a hexagon, one stripe per test, coloured by its status in December 2026.\par}

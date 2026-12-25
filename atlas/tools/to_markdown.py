@@ -234,7 +234,7 @@ def main():
                 L += ['**Example.** ' + cv.paras(a['example']), '']
             if a.get('tests'):
                 q = f" ({cv.inline(a['tests_qual'])})" if a.get('tests_qual') else ''
-                L += [f"**{a.get('tests_head', 'Tests: what would show the limit giving way')}**{q}", '']
+                L += [f"**{a.get('tests_head', 'Tests: what would show the way open for AI')}**{q}", '']
                 for k, t in enumerate(a['tests']):
                     tid = f"{c['n']}.{j + 1}{'abcdefghijkl'[k]}"
                     st = (a.get('status') or [])[k] if k < len(a.get('status') or []) else 'not yet assessed'
@@ -295,7 +295,7 @@ def main():
          '## How to read it', '',
          f"Start with the [Introduction](chapters/{intro['file']}), or go straight to any chapter below.",
          'Each chapter makes one argument, in several *entries*.',
-         'Each entry states a limit and says where it is small, then gives a real **example**, the **tests** that would show the limit giving way (a met test always counts against the atlas), and the **research so far** as it stood in December 2026, with the strongest counter-evidence.',
+         'Each entry makes one claim about how AI changes work, then gives a real **example**, the **tests** that would show the way open for AI (a met test counts against an entry that says people stay, and for one marked *AI takes over*), and the **research so far** as it stood in December 2026, with the strongest counter-evidence.',
          'Each entry names the source of its limit: structural (holds at any capability), institutional (law, norms, preferences), market (prices, finance, industry structure) or capability (what AI cannot do yet).',
          'Entries marked † rest partly on present capability and may shrink as AI improves.',
          'A test marked † is a threshold of present capability, which a better model could meet on its own; when such a test is not met, the limit holds today, not necessarily tomorrow.',

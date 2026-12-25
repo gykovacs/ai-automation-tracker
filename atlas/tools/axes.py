@@ -26,7 +26,7 @@ ROWS = [('why', 'Why?', 'Why are we doing this, and who decides?', 'At the edge'
         ('what', 'What?', 'What do we actually know?', 'Inside the work'),
         ('how', 'How?', 'How does it get done, and who’s steering?', 'Inside the work'),
         ('done', 'Done?', 'Is it done, and does it stay done?', 'Inside the work'),
-        ('who', 'Who?', 'Who answers for it, and who has to agree?', 'At the edge'),
+        ('who', 'Who?', 'Who does it, who answers for it, and who has to agree?', 'At the edge'),
         ('worth', 'Worth it?', 'Is it worth it, and for whom?', 'Around the work')]
 LEVELS = [('work', 'The work', 'the task itself'), ('person', 'The person', 'time, skill, trust'),
           ('org', 'The organization', 'the firm and its processes'), ('market', 'The market', 'rivals, buyers, suppliers'),
@@ -60,7 +60,7 @@ def load(doc=None):
                 continue
             e = {'n': f"{c['n']}.{j}", 'id': eid, 'title': re.sub(r'<[^>]+>', '', a['title']).replace('†', '').strip(),
                  'summary': re.sub(r'<[^>]+>', '', a.get('summary', '')), 'href': f"#{c['slug']}/a{j}",
-                 'weight': a.get('weight'), 'dag': bool(a.get('dag')), 'status': list(a.get('status') or [])}
+                 'weight': a.get('weight'), 'dag': bool(a.get('dag')), 'ai': bool(a.get('ai')), 'status': list(a.get('status') or [])}
             if p.get('kind'):
                 if p['kind'] not in KINDS:
                     bad.append(f'{eid}: unknown kind {p["kind"]}')

@@ -44,4 +44,4 @@ It is a normative question, not a prediction, and it does not depend on any of t
 
 ---
 
-[← Where this leads](23-where-this-leads.md) · [Contents](../README.md#contents)
+[← Where this leads](26-where-this-leads.md) · [Contents](../README.md#contents)

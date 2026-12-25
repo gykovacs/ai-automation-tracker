@@ -12,14 +12,17 @@ files:
   - chapters/03-nodata.md
   - chapters/04-know.md
   - chapters/16-commons.md
+  - chapters/23-tasks.md
   - part-3.md
   - chapters/06-loop.md
   - chapters/07-control.md
   - chapters/11-fit.md
+  - chapters/24-reorg.md
   - part-4.md
   - chapters/05-check.md
   - chapters/15-keep.md
   - part-5.md
+  - chapters/25-who.md
   - chapters/08-account.md
   - chapters/09-consent.md
   - chapters/10-prefer.md
@@ -29,11 +32,11 @@ files:
   - chapters/14-compete.md
   - chapters/17-same.md
   - chapters/18-depend.md
+  - chapters/21-worth.md
   - part-7.md
   - chapters/19-together.md
   - part-8.md
   - chapters/20-takeover.md
-  - chapters/21-worth.md
   - chapters/22-bets.md
   - conclusion.md
   - coda.md
