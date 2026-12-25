@@ -204,7 +204,6 @@ Computers paid where the organisation and the skills had been changed around the
 
 - **14.4a** · not met · checked 2026-12 — Adoption becomes deep, not wide. The share of firms with significant AI use in at least half of their business functions exceeds 50% in representative surveys (US Census BTOS, ECB SAFE). *Evidence:* Far below the 50% bar: 18% of US firms used AI in late 2025 and early 2026, most in three or fewer functions ([Bonney et al., 2026](https://www.census.gov/library/working-papers/2026/adrm/CES-WP-26-25.html)); only 7% of euro-area firms report significant use ([Ferrando et al., 2026](https://doi.org/10.2866/6856108)); and where about 70% of firms use AI, executives use it only 1.5 hours a week ([Yotzov et al., 2026](https://doi.org/10.29338/wp2026-03)).
 - **14.4b** · not met · checked 2026-12 — Firm surveys report measurable productivity gains of more than 5% from AI within three years of adoption, without a visible J-curve dip, an initial fall before the gain, in measured total factor productivity. *Evidence:* Over 80% of firms report no productivity effect over three years, with realised gains of about 0.24–0.29% and an expected 1.4% ([Yotzov et al., 2026](https://doi.org/10.29338/wp2026-03)); the best causal estimate, from more than 12,000 firms, is a 4% rise in labour productivity, not TFP, close to the 5% bar but below it ([Aldasoro et al., 2026](https://www.bis.org/publ/work1325.htm)); in the euro area there is no clear gain outside technology sectors ([Ferrando et al., 2026](https://doi.org/10.2866/6856108)).
-- **14.4c** · untested · checked 2026-12 — The statistics see AI’s gains as they happen: a national statistical office publishes firms’ AI-related investment in data, process redesign and training as capital, and the later revisions this brings to measured productivity growth stay below 0.2 percentage points a year.
 
 **Research so far.** In a representative survey of almost 6,000 executives in the US, UK, Germany and Australia, about 70% of firms use AI.
 But executives use it only 1.5 hours a week on average, and more than 80% of firms report no effect on employment or productivity over three years ([Yotzov et al., 2026](https://doi.org/10.29338/wp2026-03)).
@@ -212,17 +211,10 @@ Firms expect a productivity gain of 1.4%, 0.8% more output and 0.7% fewer jobs o
 Instrumenting European firms’ adoption with that of comparable US firms, a study of more than 12,000 firms finds that AI adoption raises the level of labour productivity by 4%, through capital deepening ([Aldasoro et al., 2026](https://www.bis.org/publ/work1325.htm)).
 That firms adopt widely but use AI shallowly, and expect small gains, fits the classic pattern of a general-purpose technology that needs complementary investment first ([Brynjolfsson et al., 2020](https://doi.org/10.1257/mac.20180386)).
 
-The statistics lag as well.
-The reorganisation, training and know-how a general-purpose technology needs are barely counted in the national accounts, so measured productivity understates the gains at first and overstates them later ([Brynjolfsson et al., 2020](https://doi.org/10.1257/mac.20180386)).
-Two years after chatbots spread faster than any earlier technology, Danish registers covering 25,000 workers in exposed occupations show no effect on earnings or recorded hours, with confidence intervals ruling out effects larger than 1%.
-Meanwhile chatbots created new tasks for 8.4% of workers, many of them about fitting the tools into the work, which the authors read as the trough of a J-curve ([Humlum and Vestergaard, 2025](https://doi.org/10.2139/ssrn.5219933)).
-Even a sceptical estimate, of no more than 0.71% added to total factor productivity over ten years, treats the J-shaped path as a reason the gains come later ([Acemoğlu, 2024](https://doi.org/10.1093/epolic/eiae042)).
-Until the statistics catch up, firms and governments must judge whether AI pays without them.
-
 How far from the criterion: far in the surveys; the best causal estimate, 4% in labour productivity rather than total factor productivity, is close to the bar but below it.
 The strongest counter is the speed of individual adoption, faster than the personal computer or the internet ([Bick et al., 2024](https://www.nber.org/papers/w32966)), which may compress the lag.
 
-<details><summary>References (10)</summary>
+<details><summary>References (8)</summary>
 
 - Paul A. David. The Dynamo and the Computer: An Historical Perspective on the Modern Productivity Paradox. American Economic Review, 80 (2): 355–361, 1990. URL https://ideas.repec.org/a/aea/aecrev/v80y1990i2p355-61.html. https://ideas.repec.org/a/aea/aecrev/v80y1990i2p355-61.html
 - Timothy F. Bresnahan, Erik Brynjolfsson, and Lorin M. Hitt. Information Technology, Workplace Organization, and the Demand for Skilled Labor: Firm-Level Evidence. The Quarterly Journal of Economics, 2002. doi:10.1162/003355302753399526. https://doi.org/10.1162/003355302753399526
@@ -231,8 +223,6 @@ The strongest counter is the speed of individual adoption, faster than the perso
 - Yotzov et al. Firm Data on AI. Working Paper 2026-3, Federal Reserve Bank of Atlanta, 2026. URL https://doi.org/10.29338/wp2026-03. https://doi.org/10.29338/wp2026-03
 - Aldasoro et al. AI adoption, productivity and employment: evidence from European firms. https://www.bis.org/publ/work1325.htm, 2026. URL https://www.bis.org/publ/work1325.htm. https://www.bis.org/publ/work1325.htm
 - Erik Brynjolfsson, Daniel Joseph Rock, and Chad Syverson. The Productivity J-Curve: How Intangibles Complement General Purpose Technologies. American Economic Journal: Macroeconomics, 2020. doi:10.1257/mac.20180386. https://doi.org/10.1257/mac.20180386
-- Anders Humlum and Emilie Vestergaard. Large Language Models, Small Labor Market Effects. SSRN Electronic Journal, 2025. doi:10.2139/ssrn.5219933. https://doi.org/10.2139/ssrn.5219933
-- Daron Acemoğlu. The simple macroeconomics of AI. Economic Policy, 2024. doi:10.1093/epolic/eiae042. https://doi.org/10.1093/epolic/eiae042
 - Bick, Blandin, and Deming. The Rapid Adoption of Generative AI. NBER Working Paper w32966, National Bureau of Economic Research, 2024. URL https://www.nber.org/papers/w32966. https://www.nber.org/papers/w32966
 
 </details>

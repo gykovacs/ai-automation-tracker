@@ -8,9 +8,9 @@ The criteria are meant to be measurable, and the text says where a test is met o
 **Two chapters are counted apart.** The 15 tests of Chapter [22](22-will-capability-itself-stall.md) concern capability itself, not a limit: there a met test means capability continues.
 The 8 tests of Chapter [21](21-what-being-needed-is-worth.md) concern claims about pay: there a met test means the claim is wrong.
 
-**The tally.** Of the 246 tests, 223 test the reasons.
-Of these, 3 are met, 23 met in part, 92 not met and 105 untested.
-Of the 92 not met, 16 concern limits at the edge of the work, 55 limits inside it, and 21 limits around it, which mostly delay automation or warn.
+**The tally.** Of the 248 tests, 225 test the reasons.
+Of these, 3 are met, 23 met in part, 94 not met and 105 untested.
+Of the 94 not met, 16 concern limits at the edge of the work, 57 limits inside it, and 21 limits around it, which mostly delay automation or warn.
 
 **The source of a limit.** Each entry names the source of its limit.
 A *structural* limit follows from the situation itself and holds at any level of capability.
@@ -25,7 +25,7 @@ Some warn that automation will go ahead, but badly.
 **The dagger.** An entry whose title is marked † rests partly on present capability: its consequence is the same, but it would weaken as capability improves.
 A † inside an entry’s text marks the part that rests on present capability.
 A test marked † is a threshold of present capability: a better model could meet it on its own, with no change in law, markets or behaviour.
-Of the 223 tests of the reasons, 79 are of this kind, among them 42 of the 92 that are not met.
+Of the 225 tests of the reasons, 79 are of this kind, among them 42 of the 92 that are not met.
 A capability test that is not met says that the limit holds today, not that it will hold; the 50 tests that are not met and are not capability thresholds are the stronger evidence.
 Eleven entries whose source is given as structural, and whose title carries no †, have only capability thresholds among their tests, among them *Verification needs an independent anchor*; for these the structural claim is argued here, not yet tested.
 
@@ -39,10 +39,9 @@ Its rows are the six questions and the parts of the atlas.
 Its columns say where a need binds: the work itself, the person, the organization, the market, the economy or society.
 And each entry carries a trend: a need that should grow as AI does more, one that stays fixed, or one that falls as AI gets better.
 Figure 2 shows the same grid coloured by the status of each entry’s tests.
-Two cells are empty on purpose, and a third for now.
-Where a firm should compete is a choice, but the evidence that data cannot make it is mixed, so it stays inside the entries on shared models and on visions.
-The skills to repair old systems nobody runs by hand are real, but no study yet shows them growing scarce across the economy, so they stay inside the entry on old systems.
-And what is known about AI’s gains for the economy as a whole is covered, for now, by the lag of the statistics in the entry on adoption costs.
+Two cells are empty.
+Why? at the level of the market is empty by design: a market has no purpose of its own, and its direction is the sum of what buyers want and what firms choose, which sit in the same row under the person and the organization.
+Done? at the level of the economy is empty for now: whether the economy has enough people qualified to check a growing output is not yet settled by published work.
 The levels and trends are a reading of each entry, not a test result.
 
 **Weight.** The reasons differ in weight.

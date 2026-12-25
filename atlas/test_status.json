@@ -458,6 +458,39 @@
   "why_tex": "In all three it moved within ten years, and in two within a year: the US Food and Drug Administration authorised hydroxychloroquine for COVID-19 on 28 March 2020 and revoked the authorisation on 15 June 2020 \\citep{administration2020revocation}; the US Preventive Services Task Force changed its advice on PSA screening from against at any age (2012) to an individual choice at 55 to 69 (2018) \\citep{force2018screening}, and on mammography in the forties from an individual choice (2016) to screening every other year from 40 (2024), at about 60\\% more false positives \\citep{force2024screening}; US banks put their business-lending standards at the easier end of their range since 2005 in July 2019 and at the tighter end in July 2020 \\citep{system2020july}."
  },
  {
+  "chapter": "Decisions no data can settle",
+  "aspect": "Nobody can yet measure what AI does to the economy",
+  "index": 1,
+  "test_start": "Within two years of wide adoption, administrative data detec",
+  "status": "not met",
+  "reason": "Difference-in-differences estimates are precise zeros that rule out effects larger than 1% (Humlum and Vestergaard, abstract and p. 2).",
+  "keys": [
+   "humlum2025large"
+  ],
+  "why_tex": "In Danish registers covering 25,000 workers in 11 exposed occupations, the effects on earnings and recorded hours are precisely estimated zeros, with confidence intervals ruling out average effects larger than 1\\% \\citep{humlum2025large}."
+ },
+ {
+  "chapter": "Decisions no data can settle",
+  "aspect": "Nobody can yet measure what AI does to the economy",
+  "index": 2,
+  "test_start": "Published forecasts of AI's effect on productivity growth ov",
+  "status": "not met",
+  "reason": "Acemoglu's own estimate is about 0.07% a year (p. 4); the forecasts he cites are 1.5% a year for US productivity growth and 100% GDP growth over ten years (p. 1 and note 1), a spread of more than twentyfold.",
+  "keys": [
+   "acemoglu2024simple"
+  ],
+  "why_tex": "One estimate puts the gain in total factor productivity at no more than 0.71\\% over ten years, about 0.07\\% a year, while a forecast it cites expects 1.5\\% a year more US productivity growth, and another a baseline of 100\\% GDP growth over ten years \\citep{acemoglu2024simple}."
+ },
+ {
+  "chapter": "Decisions no data can settle",
+  "aspect": "Nobody can yet measure what AI does to the economy",
+  "index": 3,
+  "test_start": "The statistics see AI's gains as they happen: a national sta",
+  "status": "untested",
+  "reason": "No statistical office yet capitalises AI-related intangible investment, so the size of the revisions is unknown.",
+  "keys": []
+ },
+ {
   "chapter": "Knowledge that never reaches the model",
   "aspect": "The repetitions in the niche happen to people",
   "index": 1,
@@ -2258,15 +2291,6 @@
    "aldasoro2026ai"
   ],
   "why_tex": "Over 80\\% of firms report no productivity effect over three years, with realised gains of about 0.24--0.29\\% and an expected 1.4\\% \\citep{yotzov2026firm}; the best causal estimate, from more than 12,000 firms, is a 4\\% rise in labour productivity, not TFP, close to the 5\\% bar but below it \\citep{aldasoro2026ai}; in the euro area there is no clear gain outside technology sectors \\citep{ferrando2026adoption}."
- },
- {
-  "chapter": "AI is not free",
-  "aspect": "Adoption costs come first, the gains later",
-  "index": 3,
-  "test_start": "The statistics see AI's gains as they happen: a national sta",
-  "status": "untested",
-  "reason": "No statistical office yet capitalises AI-related intangible investment, so the size of the revisions is unknown.",
-  "keys": []
  },
  {
   "chapter": "Demand is finite",

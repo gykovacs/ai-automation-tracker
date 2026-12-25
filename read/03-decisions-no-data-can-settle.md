@@ -12,6 +12,7 @@ Here nobody, human or machine, can show in advance who decides better.
 - [The tail is always short of data](#the-tail-is-always-short-of-data)
 - [Some bets on people have no record to score](#some-bets-on-people-have-no-record-to-score)
 - [One threshold for false alarms and misses cannot fit every use](#one-threshold-for-false-alarms-and-misses-cannot-fit-every-use)
+- [Nobody can yet measure what AI does to the economy](#nobody-can-yet-measure-what-ai-does-to-the-economy)
 
 ## A vision is a bet against the data
 
@@ -345,6 +346,41 @@ No study found tests whether a deployed model changes its line between users who
 - Kyle Siler, Kirby P. Lee, and Lisa Anne Bero. Measuring the effectiveness of scientific gatekeeping. Proceedings of the National Academy of Sciences, 2014. doi:10.1073/pnas.1418218112. https://doi.org/10.1073/pnas.1418218112
 - Brian Hedden and Manish Raghavan. Algorithmic Monoculture and its Critics. arXiv:2604.06047, 2026. URL https://arxiv.org/abs/2604.06047. https://arxiv.org/abs/2604.06047
 - Chenglei Si, Tatsunori Hashimoto, and Diyi Yang. The Ideation-Execution Gap: Execution Outcomes of LLM-Generated versus Human Research Ideas. arXiv:2506.20803, 2025. URL https://arxiv.org/abs/2506.20803. https://arxiv.org/abs/2506.20803
+
+</details>
+
+## Nobody can yet measure what AI does to the economy
+
+*Source of the limit: structural.*
+
+Whether AI raises a country’s productivity, wages and tax base is not known while the decisions that depend on it are made.
+The reorganisation, training and know-how that AI needs are barely counted as investment, so the statistics understate the gains at first and overstate them later, and forecasts for the same decade differ twentyfold.
+Policy on taxes, training and welfare must be set by people, on a judgement no data yet settle.
+This entry covers what can be known about the economy as a whole, not whether AI pays for one firm.
+
+**Example.** Two years after chatbots spread through Danish workplaces, registers covering 25,000 workers in 11 exposed occupations show no effect on earnings or recorded hours, with confidence intervals ruling out effects larger than 1%.
+Over the same period, chatbots created new tasks for 8.4% of workers, many of them about fitting the tools into the work, which the authors find consistent with the trough of a productivity J-curve ([Humlum and Vestergaard, 2025](https://doi.org/10.2139/ssrn.5219933)).
+The same data fit two readings, that the gains are small or that they have not yet reached what the statistics count, and the data cannot yet tell them apart.
+
+**Tests: what would show the limit giving way**
+
+- **3.6a** · not met · checked 2026-12 — Within two years of wide adoption, administrative data detect an effect of AI on workers’ earnings or hours larger than 1% in exposed occupations. *Evidence:* In Danish registers covering 25,000 workers in 11 exposed occupations, the effects on earnings and recorded hours are precisely estimated zeros, with confidence intervals ruling out average effects larger than 1% ([Humlum and Vestergaard, 2025](https://doi.org/10.2139/ssrn.5219933)).
+- **3.6b** · not met · checked 2026-12 — Published forecasts of AI’s effect on productivity growth over the next ten years agree within a factor of three. *Evidence:* One estimate puts the gain in total factor productivity at no more than 0.71% over ten years, about 0.07% a year, while a forecast it cites expects 1.5% a year more US productivity growth, and another a baseline of 100% GDP growth over ten years ([Acemoğlu, 2024](https://doi.org/10.1093/epolic/eiae042)).
+- **3.6c** · untested · checked 2026-12 — The statistics see AI’s gains as they happen: a national statistical office publishes firms’ AI-related investment in data, process redesign and training as capital, and the later revisions this brings to measured productivity growth stay below 0.2 percentage points a year.
+
+**Research so far.** The reorganisation, training and know-how a general-purpose technology needs are barely counted in the national accounts, so measured productivity understates the gains at first and overstates them later ([Brynjolfsson et al., 2020](https://doi.org/10.1257/mac.20180386)).
+For software, the size is large: with intangibles counted, total factor productivity at the start of 2017 is 18.2% above the measured level, and the understatement of productivity growth rose from almost nothing in 2010 to 0.86% a year by the end of 2016 ([Brynjolfsson et al., 2020](https://doi.org/10.1257/mac.20180386)).
+Even a sceptical estimate, of no more than 0.71% added to total factor productivity over ten years, treats the J-shaped path as a reason the gains come later ([Acemoğlu, 2024](https://doi.org/10.1093/epolic/eiae042)).
+
+How far from the criterion: far on both measured tests.
+Registers rule out effects larger than 1% two years in, and forecasts for the same decade differ more than twentyfold.
+The strongest counter is that the Danish zeros may be the true effect rather than a lag, in which case the economy-wide question is settled, at a small number.
+
+<details><summary>References (3)</summary>
+
+- Anders Humlum and Emilie Vestergaard. Large Language Models, Small Labor Market Effects. SSRN Electronic Journal, 2025. doi:10.2139/ssrn.5219933. https://doi.org/10.2139/ssrn.5219933
+- Daron Acemoğlu. The simple macroeconomics of AI. Economic Policy, 2024. doi:10.1093/epolic/eiae042. https://doi.org/10.1093/epolic/eiae042
+- Erik Brynjolfsson, Daniel Joseph Rock, and Chad Syverson. The Productivity J-Curve: How Intangibles Complement General Purpose Technologies. American Economic Journal: Macroeconomics, 2020. doi:10.1257/mac.20180386. https://doi.org/10.1257/mac.20180386
 
 </details>
 

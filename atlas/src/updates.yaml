@@ -8,6 +8,13 @@
 #
 # To find status changes since a commit or tag: python3 tools/updates.py --since <ref>
 
+- date: 2026-12-25
+  kind: New entry
+  text: >-
+    [[nobody-can-yet-measure-what-ai-does-to-the-economy]] fills the grid's cell for What? at the
+    level of the economy. The lag of the statistics moves there from the entry on adoption costs,
+    with two new tests, both not met.
+
 - date: 2026-12-24
   kind: Structure
   text: >-

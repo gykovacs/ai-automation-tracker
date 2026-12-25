@@ -281,6 +281,24 @@
    "trend": "fixed"
   },
   {
+   "n": "3.6",
+   "id": "nobody-can-yet-measure-what-ai-does-to-the-economy",
+   "title": "Nobody can yet measure what AI does to the economy",
+   "summary": "Whether AI raises a country’s productivity, wages and tax base is not known while the decisions that depend on it are made.",
+   "href": "#chapter-3/a6",
+   "weight": "Real but bounded",
+   "dag": false,
+   "status": [
+    "not met",
+    "not met",
+    "untested"
+   ],
+   "type": "need",
+   "q6": "what",
+   "level6": "economy",
+   "trend": "fixed"
+  },
+  {
    "n": "4.1",
    "id": "the-repetitions-in-the-niche-happen-to-people",
    "title": "The repetitions in the niche happen to people",
@@ -1267,8 +1285,7 @@
    "dag": false,
    "status": [
     "not met",
-    "not met",
-    "untested"
+    "not met"
    ],
    "type": "need",
    "q6": "worth",

@@ -46,7 +46,7 @@ Why and who lie at the edge of the work and hold the reasons that secure a human
 Each entry also names the level at which its need binds, from the work itself through the person, the organization, the market and the economy to society, and whether the need should grow as AI does more, stay fixed, or fall as AI gets better (Figure 1).
 Two further parts take the reasons together (Chapter [19](19-how-the-reasons-act-together.md)) and draw the consequences (Chapters [20](20-where-ai-can-take-over-and.md)–[22](22-will-capability-itself-stall.md)).
 Each entry states a limit and says where it is small, gives an example, sets out *Tests* that would show the limit giving way, and reports the *Research so far*.
-Each of the 246 tests carries its status as of December 2026: 6 are met, 27 met in part, 94 not met and 119 untested.
+Each of the 248 tests carries its status as of December 2026: 6 are met, 27 met in part, 94 not met and 119 untested.
 A met test always counts against the atlas.
 The next section says how to read the statuses, the sources of the limits and the marks.
 

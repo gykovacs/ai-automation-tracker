@@ -71,6 +71,7 @@ entries:
   scarce-compute-goes-where-it-earns-most: {question: worth, level: economy, trend: grows}
   the-grid-and-the-climate-have-other-claims: {question: worth, level: society, trend: grows}
   adoption-costs-come-first-the-gains-later: {question: worth, level: org, trend: fixed}
+  nobody-can-yet-measure-what-ai-does-to-the-economy: {question: what, level: economy, trend: fixed}
   people-have-only-so-much-time-to-choose: {question: worth, level: person, trend: grows}
   cheaper-output-can-raise-demand-but-not-for-ever: {question: worth, level: economy, trend: fixed}
   automating-firms-pass-costs-to-other-firms: {question: worth, level: economy, trend: grows}

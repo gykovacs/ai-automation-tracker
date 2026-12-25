@@ -21,19 +21,19 @@
 > This atlas argues that full automation by AI could fall short, for reasons that are easy to miss, and it says,
 > for every one of them, **what would prove it wrong**.
 
-It is an **atlas and a tracker**. Each of its **100 entries** names one limit on handing work to AI, gives real
+It is an **atlas and a tracker**. Each of its **101 entries** names one limit on handing work to AI, gives real
 cases, sets out the **tests** that would show the limit giving way, and reports the **research so far**, including
-the strongest evidence against it. Each of the **246 tests** carries its status as research stands, and the atlas is
+the strongest evidence against it. Each of the **248 tests** carries its status as research stands, and the atlas is
 meant to change as the evidence does.
 
 <!-- updates:start (written by atlas/tools/updates.py from atlas/src/updates.yaml) -->
 ### Latest updates
 
+- **25 December 2026** · New entry. *Nobody can yet measure what AI does to the economy* (Chapter 3) fills the grid’s cell for What? at the level of the economy. The lag of the statistics moves there from the entry on adoption costs, with two new tests, both not met.
 - **24 December 2026** · Structure. The atlas is now built on the six questions: its parts are Why?, What?, How?, Done?, Who? and Worth it?, the grid is its main view, and the map is retired. Chapters are renumbered, so test ids and chapter links have changed; entries and their tests are unchanged.
 - **24 December 2026** · Structure. A second way to read the atlas: Figures 1 and 2 of the PDF and the site’s Grid place every entry by six questions (why, what, how, done, who, worth it) and six levels, from the task itself to society, and mark whether each need should grow as AI does more, stay fixed, or fall as AI gets better.
-- **24 December 2026** · New entry. Four new entries fill gaps found by placing every entry by question and level: *Only the person who wants the work can say when it is done* (Chapter 1), *What an economy is for is decided by votes, not forecasts* (Chapter 1), *Every artefact needs someone who can say why it is as it is* (Chapter 11) and *When many firms fail together, the public pays* (Chapter 11). Of their ten tests, three are not met and seven are untested.
 
-All 11 updates are listed [on the site](https://gykovacs.github.io/ai-automation-tracker/) and at the front of the [PDF](site/pdf/someone-has-to-check.pdf).
+All 12 updates are listed [on the site](https://gykovacs.github.io/ai-automation-tracker/) and at the front of the [PDF](site/pdf/someone-has-to-check.pdf).
 <!-- updates:end -->
 
 ## Contents
@@ -62,7 +62,7 @@ Every citation links to the work itself.
 </details>
 
 <details>
-<summary><b>Part II. What?</b> · 4 chapters, 15 entries</summary>
+<summary><b>Part II. What?</b> · 4 chapters, 16 entries</summary>
 
 - [2. The world keeps moving](read/02-the-world-keeps-moving.md)
   - [AI moves the target](read/02-the-world-keeps-moving.md#ai-moves-the-target)
@@ -74,6 +74,7 @@ Every citation links to the work itself.
   - [The tail is always short of data](read/03-decisions-no-data-can-settle.md#the-tail-is-always-short-of-data)
   - [Some bets on people have no record to score](read/03-decisions-no-data-can-settle.md#some-bets-on-people-have-no-record-to-score)
   - [One threshold for false alarms and misses cannot fit every use](read/03-decisions-no-data-can-settle.md#one-threshold-for-false-alarms-and-misses-cannot-fit-every-use)
+  - [Nobody can yet measure what AI does to the economy](read/03-decisions-no-data-can-settle.md#nobody-can-yet-measure-what-ai-does-to-the-economy)
 - [4. Knowledge that never reaches the model](read/04-knowledge-that-never-reaches-the-model.md)
   - [The repetitions in the niche happen to people](read/04-knowledge-that-never-reaches-the-model.md#the-repetitions-in-the-niche-happen-to-people)
   - [Language is not one thing, and text leaves out its sound](read/04-knowledge-that-never-reaches-the-model.md#language-is-not-one-thing-and-text-leaves-out-its-sound)
@@ -292,7 +293,7 @@ budget in 17.5% of resamples.
 
 On the [website](https://gykovacs.github.io/ai-automation-tracker/#axes) every hexagon opens its entry. Colour the
 grid by trend or by the status of the tests, pick out one trend, or go straight to the
-[list of all 246 tests](https://gykovacs.github.io/ai-automation-tracker/#tests).
+[list of all 248 tests](https://gykovacs.github.io/ai-automation-tracker/#tests).
 
 ## Help improve it
 
@@ -317,7 +318,7 @@ The studies that would settle the most open tests are collected in the [research
 ## How it is built
 
 ```
-atlas/src/entries/    100 entries, one Markdown file each: statement, examples, tests with status and evidence, research so far
+atlas/src/entries/    101 entries, one Markdown file each: statement, examples, tests with status and evidence, research so far
 atlas/src/            chapters, parts, introduction and outline.yaml, which puts the entries in order
 atlas/tools/          build.py turns the sources into LaTeX and the PDF; site_data.py into the website's data
 read/                 the atlas as GitHub Markdown, one file per chapter, generated (start at Contents above)
@@ -344,7 +345,7 @@ python3 tools/axes.py                  # the six questions × six levels grid (s
 
 ## About
 
-By **Gyorgy Kovacs** ([gyuriofkovacs@gmail.com](mailto:gyuriofkovacs@gmail.com)). Draft of 24 December 2026; the
+By **Gyorgy Kovacs** ([gyuriofkovacs@gmail.com](mailto:gyuriofkovacs@gmail.com)). Draft of 25 December 2026; the
 evidence is as it stood in December 2026. The atlas was researched and drafted with the help of Claude, an AI model
 made by Anthropic; Anthropic is one of the providers the atlas discusses, and its claims were treated with the same
 scepticism as the others'.
@@ -354,7 +355,7 @@ scepticism as the others'.
   author = {Kovacs, Gyorgy},
   title  = {Someone Has to Check: An Atlas of the Limits of Full Automation by AI},
   year   = {2026},
-  note   = {Draft of 24 December 2026},
+  note   = {Draft of 25 December 2026},
   url    = {https://gykovacs.github.io/ai-automation-tracker/}
 }
 ```
