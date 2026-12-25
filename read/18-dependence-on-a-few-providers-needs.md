@@ -9,7 +9,7 @@ So a firm whose work runs on AI needs a fallback: another model first, and in th
 **Entries**
 
 - [The providers’ business may not last](#the-providers-business-may-not-last)
-- [Dependence needs a fallback, and a firm must know more than it buys](#dependence-needs-a-fallback-and-a-firm-must-know-more-than-it-buys)
+- [A firm must know more than it buys](#a-firm-must-know-more-than-it-buys)
 
 ## The providers’ business may not last
 
@@ -93,7 +93,7 @@ The test of spending by 2030 is not yet due, though spending is far below its pa
 
 </details>
 
-## Dependence needs a fallback, and a firm must know more than it buys
+## A firm must know more than it buys
 
 *Source of the limit: structural.*
 
@@ -255,4 +255,4 @@ Nobody has measured that last link.
 
 ---
 
-[← 17. Shared models make everyone alike](17-shared-models-make-everyone-alike.md) · [Contents](../README.md#contents) · [19. How the reasons act together →](19-how-the-reasons-act-together.md)
+[← 17. Shared models make everyone alike](17-shared-models-make-everyone-alike.md) · [Contents](../README.md#contents) · [19. How the hurdles act together →](19-how-the-hurdles-act-together.md)

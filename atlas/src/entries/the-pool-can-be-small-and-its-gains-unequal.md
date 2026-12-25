@@ -1,6 +1,6 @@
 ---
 id: the-pool-can-be-small-and-its-gains-unequal
-title: The pool can be small, and its gains unequal
+title: Few people may be needed, and the gains may be unequal
 source: institutional
 tests_heading: the claim wrong
 ---

@@ -1,6 +1,6 @@
 ---
 id: stakes-rise-with-reach
-title: Stakes rise with reach
+title: The wider an AI's reach, the more each error costs
 source: structural
 ---
 The more AI executes on the basis of one decision, such as a shared instruction or a pricing rule, the more an error in that decision costs, while the cost of checking it stays the same. So a check pays more as reach grows, and a decision that steers much and cannot be undone is worth an independent check even when the AI is usually right. Where decisions are small or easily reversed, it is not. This entry covers the size of the loss from one decision, not change that voids a past check.

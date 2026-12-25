@@ -1,6 +1,6 @@
 ---
 id: verification-needs-an-independent-anchor
-title: Verification needs an independent anchor
+title: Every check must end in something outside the AI
 source: structural
 ---
 AI checkers built on similar models and data share blind spots, so ten of them carry the information of only a few independent ones. A chain of checkers must end in something whose errors do not follow the AI's: a formal proof against a specification, a test, an outcome in the world, or a person. Where the right answer can be read off automatically, the chain can end without people. Where work has no formal specification and its outcomes arrive late, the anchor is a person.

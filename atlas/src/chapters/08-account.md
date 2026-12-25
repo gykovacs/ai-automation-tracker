@@ -1,6 +1,6 @@
 ---
 kind: chapter
-title: Someone must answer for the work and own it
+title: Accountability stays with people
 labels:
 - ch:account
 ---

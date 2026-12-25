@@ -8,13 +8,13 @@ Beyond the team, someone must still decide, win approvals and carry each result 
 
 **Entries**
 
-- [The slowest link caps the gain, and moves when sped up](#the-slowest-link-caps-the-gain-and-moves-when-sped-up)
-- [Coupled work collides](#coupled-work-collides)
+- [The slowest step caps the gain, and speeding it up exposes the next](#the-slowest-step-caps-the-gain-and-speeding-it-up-exposes-the-next)
+- [Tasks that depend on each other get in each other’s way](#tasks-that-depend-on-each-other-get-in-each-others-way)
 - [Steering agents is a scarce skill](#steering-agents-is-a-scarce-skill)
 - [Producing is not delivering](#producing-is-not-delivering)
 - [The physical world is automated slowly†](#the-physical-world-is-automated-slowly)
 
-## The slowest link caps the gain, and moves when sped up
+## The slowest step caps the gain, and speeding it up exposes the next
 
 *Source of the limit: structural.*
 
@@ -86,7 +86,7 @@ The cap moves only as the human share shrinks, and automated review is the first
 
 </details>
 
-## Coupled work collides
+## Tasks that depend on each other get in each other’s way
 
 *Source of the limit: structural.*
 
@@ -324,4 +324,4 @@ Robot foundation models promise to speed up the physical side ([Gemini Robotics 
 
 ---
 
-[← 7. Agents must be watched](07-agents-must-be-watched.md) · [Contents](../README.md#contents) · [9. A check needs an anchor outside the AI →](09-a-check-needs-an-anchor-outside.md)
+[← 7. Agents must be watched](07-agents-must-be-watched.md) · [Contents](../README.md#contents) · [9. Trust must be earned outside the AI →](09-trust-must-be-earned-outside-the.md)

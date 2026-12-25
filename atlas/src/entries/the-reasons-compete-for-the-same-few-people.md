@@ -1,6 +1,6 @@
 ---
 id: the-reasons-compete-for-the-same-few-people
-title: The reasons compete for the same few people
+title: The hurdles compete for the same few people
 source: structural
 ---
 Most of the reasons draw on the same scarce resource: the time and attention of people who can judge, decide and answer. Each demand may look affordable alone; together they compete for a limited pool, and that is where the reasons add up. In the one firm where this has been measured, an AI developer studying its own staff (Anthropic, whose model helped draft this atlas), agents spent most of their session time waiting for a person, and the share of sessions spent on meta-work, mostly managing agents, more than doubled [@wilmers2026employment]. For review and approval inside a firm, this competition for the same accountable reviewers has been named the span of evaluation [@baumann2026agentic]; here the same pool also carries the other reasons. This entry covers the competition between reasons for one set of reviewers, approvers and answerers, not the growth of the total demand on them with activity.

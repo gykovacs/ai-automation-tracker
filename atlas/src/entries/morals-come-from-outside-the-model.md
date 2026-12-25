@@ -1,6 +1,6 @@
 ---
 id: morals-come-from-outside-the-model
-title: Morals come from outside the model
+title: Moral limits come from people, not from the model
 source: structural
 ---
 A model's ethical judgements are learnt from human text and shaped by the rules and raters its makers choose. Such models can reproduce prevailing views well, though with biases, and the norms they learnt keep changing after training. Reproducing a consensus does not give standing to settle a disagreement. Morals change through argument, experience and law, among people who must live with the result, so contested or changing moral questions go back to people, and a model's values must be checked against theirs, the more so as model preferences grow more coherent with scale [@mazeika2025utility]. Where the norm is settled and written down, the limit is small. This entry covers contested and changing norms and who has standing to settle them, not the weighting of interests.

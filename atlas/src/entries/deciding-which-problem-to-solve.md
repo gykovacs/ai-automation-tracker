@@ -1,6 +1,6 @@
 ---
 id: deciding-which-problem-to-solve
-title: Deciding which problem to solve
+title: Which problem to solve is a person's choice
 source: structural
 ---
 Solving a problem is one thing; deciding which problem to solve, for whom and within which limits is another. Part of the answer exists only in the heads of the people the work is for, and some of it forms only when they see a first draft. Two clients may both ask for “a faster checkout” and mean different things. An AI's goals, including any curiosity built into it, come from its training and its instructions, not from needs it shares with the people the work serves. So AI can ask, and can propose problems, but the sense of which problems are worth years of effort comes from those people. Where the purpose is standard and known in advance, this limit is small. This entry covers the choice of a problem from the needs of the people the work serves, not the choice among untried answers to it.

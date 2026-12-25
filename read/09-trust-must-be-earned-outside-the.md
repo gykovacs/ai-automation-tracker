@@ -1,4 +1,4 @@
-# 9. A check needs an anchor outside the AI
+# 9. Trust must be earned outside the AI
 
 *Part IV. Done?*
 
@@ -11,8 +11,8 @@ Cheap AI output weakens all three, so the check falls back on something outside 
 
 **Entries**
 
-- [Verification needs an independent anchor](#verification-needs-an-independent-anchor)
-- [Stakes rise with reach](#stakes-rise-with-reach)
+- [Every check must end in something outside the AI](#every-check-must-end-in-something-outside-the-ai)
+- [The wider an AI’s reach, the more each error costs](#the-wider-an-ais-reach-the-more-each-error-costs)
 - [Rare failures cannot be ruled out by testing alone](#rare-failures-cannot-be-ruled-out-by-testing-alone)
 - [AI does not reliably know when it is wrong†](#ai-does-not-reliably-know-when-it-is-wrong)
 - [Reliability falls with length and repetition†](#reliability-falls-with-length-and-repetition)
@@ -20,7 +20,7 @@ Cheap AI output weakens all three, so the check falls back on something outside 
 - [When faking is cheap, presence becomes proof](#when-faking-is-cheap-presence-becomes-proof)
 - [Capability claims come from those who need them believed](#capability-claims-come-from-those-who-need-them-believed)
 
-## Verification needs an independent anchor
+## Every check must end in something outside the AI
 
 *Source of the limit: structural.*
 
@@ -117,7 +117,7 @@ Where they cannot, the gap is large and has not shrunk with capability in the st
 
 </details>
 
-## Stakes rise with reach
+## The wider an AI’s reach, the more each error costs
 
 *Source of the limit: structural.*
 
@@ -533,7 +533,7 @@ The counter-literature itself concedes limits: the success of oversight falls as
 In an audit for hidden objectives, human teams with access to a model’s weights and training data succeeded, while a team with access only through the interface did not ([Marks et al., 2025](https://arxiv.org/abs/2503.10965)).
 In a practitioner survey, most teams evaluated their agents mainly by people (Chapter [8](08-the-slowest-part-sets-the-pace.md)) ([Pan et al., 2025](https://arxiv.org/abs/2512.04123)), and AI legal research tools still gave wrong answers in a sizeable share of queries ([Magesh et al., 2025](https://doi.org/10.1111/jels.12413)).
 
-The strongest recent case for a chain that ends without people is mathematics: the 2026 Lean proof of the Riemann hypothesis found with Claude, told in the entry *Verification needs an independent anchor* ([Alpöge, 2026](https://alpo.ge/remark.pdf)).
+The strongest recent case for a chain that ends without people is mathematics: the 2026 Lean proof of the Riemann hypothesis found with Claude, told in the entry *Every check must end in something outside the AI* ([Alpöge, 2026](https://alpo.ge/remark.pdf)).
 Trust in high-stakes uses can be built, as the screening and driving records in the entry *Rare failures cannot be ruled out by testing alone* show ([Eisemann et al., 2025](https://doi.org/10.1038/s41591-024-03408-6); [Kusano et al., 2025](https://doi.org/10.1080/15389588.2025.2499887)).
 This weakens the claim that rare failures cannot be handled, and shifts it to the cost and time of building the evidence.
 

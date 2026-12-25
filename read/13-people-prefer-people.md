@@ -9,7 +9,7 @@ Some demand is for the person: for care, art and leadership, the value attaches 
 
 - [Some demand is for the person](#some-demand-is-for-the-person)
 - [Machine errors are forgiven less](#machine-errors-are-forgiven-less)
-- [People follow people](#people-follow-people)
+- [People follow a person, not a system](#people-follow-a-person-not-a-system)
 
 ## Some demand is for the person
 
@@ -128,7 +128,7 @@ No study compares how regulators treat the same error by an AI and by a person.
 
 </details>
 
-## People follow people
+## People follow a person, not a system
 
 *Source of the limit: structural.*
 

@@ -1,6 +1,6 @@
 ---
 id: people-follow-people
-title: People follow people
+title: People follow a person, not a system
 source: structural
 ---
 Employees, customers and investors commit to a plan partly because someone who will lose by it stands behind it: a leader's own costly commitment is the signal that the plan is worth following. A launch, a rallying speech or a hard negotiation runs on that signal, and it attaches to someone with a name, a record and a stake, often in the same room. AI can draft the case, and in one-off conversations it already persuades as well as people do; but persuasion is not commitment. Where nobody has to commit, as in routine transactions, this does not apply.

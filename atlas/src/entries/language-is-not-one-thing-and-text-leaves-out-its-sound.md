@@ -1,6 +1,6 @@
 ---
 id: language-is-not-one-thing-and-text-leaves-out-its-sound
-title: Language is not one thing, and text leaves out its sound
+title: Text captures only part of language
 source: structural
 ---
 Language varies by time, region, profession, firm and team, and the local varieties are the least written down, so a model trained mostly on public text fits them worst. Intent reaches the AI through language, so misreading what “urgent” or “done” means in a team is a mistake about what is wanted, not only about words. Only the people who use a local variety can tell the AI what its words mean there. Whether communities also drift away from AI's style on purpose, which would keep the gap open, is contested.

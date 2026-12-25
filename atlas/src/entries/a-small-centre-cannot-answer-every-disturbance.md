@@ -1,6 +1,6 @@
 ---
 id: a-small-centre-cannot-answer-every-disturbance
-title: A small centre cannot answer every disturbance
+title: A few people at the centre cannot handle every local problem
 source: structural
 ---
 An organisation meets disturbances at every level, from customers, suppliers, markets, regulators and its own agents. A controller can answer only as many kinds of disturbance as it can tell apart. Either the agents absorb most of the variety themselves, which is safe only as far as the checks on their work allow, or the variety reaches people, through layers that lose information or summaries whose omissions are judgements about what matters. Both routes keep people at several levels, not only at the top. This entry covers how disturbances spread across the levels of an organisation, not who has the skill to steer agents.

@@ -1,6 +1,6 @@
 ---
 id: some-cases-nobody-has-decided
-title: Some cases nobody has decided
+title: Some cases no one has decided yet, and someone must
 source: structural
 ---
 No firm, team or person has written down what to do in every case. Some cases are too rare to be worth a rule; others cannot be decided until they arrive. Each case that no rule covers goes back to a person, or the AI guesses. Guessing is acceptable where errors are cheap and reversible; where they are not, such cases come back to people, and their number grows with the volume of work. This entry covers cases that no rule or person has settled, not meaning that a person holds but left unsaid.

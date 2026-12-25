@@ -21,7 +21,7 @@ This chapter asks what being needed is worth, and to whom.
 
 - [Being needed is not being well paid](#being-needed-is-not-being-well-paid)
 - [A bottleneck that cannot be copied gains value as the rest gets cheaper](#a-bottleneck-that-cannot-be-copied-gains-value-as-the-rest-gets-cheaper)
-- [The pool can be small, and its gains unequal](#the-pool-can-be-small-and-its-gains-unequal)
+- [Few people may be needed, and the gains may be unequal](#few-people-may-be-needed-and-the-gains-may-be-unequal)
 
 ## Being needed is not being well paid
 
@@ -122,7 +122,7 @@ The strongest counter is that shared algorithms can sustain higher margins.
 
 </details>
 
-## The pool can be small, and its gains unequal
+## Few people may be needed, and the gains may be unequal
 
 *Source of the limit: institutional.*
 
@@ -178,7 +178,7 @@ The evidence on the size of the human pool is the most worrying in this atlas: d
 ## Where the ideas come from
 
 That wages converge to the compute cost of replicating work, with labour’s share going to zero, is the takeover result ([Restrepo, 2025](https://www.nber.org/papers/w34423)); whether wages collapse depends on the race between automation and capital, and on whether task complexity is bounded ([Korinek and Suh, 2024](https://arxiv.org/abs/2403.12107)).
-The same work shows that jobs kept human by social choice can keep wages rising, and that slowing automation can maximise wage growth ([Korinek and Suh, 2024](https://arxiv.org/abs/2403.12107)), which ties the pay question to the institutional chapters (Chapters [11](11-someone-must-answer-for-the-work.md)–[13](13-people-prefer-people.md)).
+The same work shows that jobs kept human by social choice can keep wages rising, and that slowing automation can maximise wage growth ([Korinek and Suh, 2024](https://arxiv.org/abs/2403.12107)), which ties the pay question to the institutional chapters (Chapters [11](11-accountability-stays-with-people.md)–[13](13-people-prefer-people.md)).
 That a falling labour share can raise wages is formalised and estimated across twelve countries ([Autor and Kausik, 2026](https://arxiv.org/abs/2601.06343)).
 That essential, unimprovable tasks absorb a rising share of spending is Baumol’s ([Baumol, 1967](https://www.jstor.org/stable/1812111)), and a recent calibration finds that a few such tasks cap growth ([Jones and Tonetti, 2026](https://www.nber.org/papers/w36050)).
 The displacement and reinstatement accounting is [Acemoğlu and Restrepo (2019)](https://doi.org/10.1257/jep.33.2.3); the origins and premium of new work are [Autor et al. (2024)](https://doi.org/10.1093/qje/qjae008) and [Autor et al. (2026)](https://doi.org/10.1146/annurev-economics-092325-041649); the reallocation to superstar firms is [Autor et al. (2020)](https://doi.org/10.1093/qje/qjaa004); verification as the scarce input is [Kolb and Caron (2026)](https://arxiv.org/abs/2608.11512).

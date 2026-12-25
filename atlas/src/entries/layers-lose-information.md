@@ -1,6 +1,6 @@
 ---
 id: layers-lose-information
-title: Layers lose information
+title: Each handover between layers loses information
 source: structural
 ---
 A summary passed up a hierarchy keeps what its writer thought mattered and drops the rest. Each layer adds to the loss, and errors made low down can travel up unchecked. A hierarchy of agents loses information in the same way as a hierarchy of people, and what is lost is decided by whoever, or whatever, writes the summary.

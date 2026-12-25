@@ -9,11 +9,11 @@ The real process differs from the written one, information is lost between layer
 **Entries**
 
 - [Automating the written process stops the unwritten adjustments](#automating-the-written-process-stops-the-unwritten-adjustments)
-- [Layers lose information](#layers-lose-information)
-- [A small centre cannot answer every disturbance](#a-small-centre-cannot-answer-every-disturbance)
+- [Each handover between layers loses information](#each-handover-between-layers-loses-information)
+- [A few people at the centre cannot handle every local problem](#a-few-people-at-the-centre-cannot-handle-every-local-problem)
 - [Old systems must keep running while they are replaced](#old-systems-must-keep-running-while-they-are-replaced)
 - [What AI builds must be maintained](#what-ai-builds-must-be-maintained)
-- [Checks go stale](#checks-go-stale)
+- [Checks go stale as the work changes](#checks-go-stale-as-the-work-changes)
 
 ## Automating the written process stops the unwritten adjustments
 
@@ -58,7 +58,7 @@ The entry is well grounded in field studies of work but has no quantitative test
 
 </details>
 
-## Layers lose information
+## Each handover between layers loses information
 
 *Source of the limit: structural.*
 
@@ -112,7 +112,7 @@ But what a summary omits is still decided by whatever writes it, and the omissio
 
 </details>
 
-## A small centre cannot answer every disturbance
+## A few people at the centre cannot handle every local problem
 
 *Source of the limit: structural.*
 
@@ -278,7 +278,7 @@ The strongest counter is Borg et al.; the strongest support is the persistence o
 
 </details>
 
-## Checks go stale
+## Checks go stale as the work changes
 
 *Source of the limit: structural.*
 
@@ -364,4 +364,4 @@ Systems built on learned models accumulate hidden technical debt ([Sculley et al
 
 ---
 
-[← 9. A check needs an anchor outside the AI](09-a-check-needs-an-anchor-outside.md) · [Contents](../README.md#contents) · [11. Someone must answer for the work and own it →](11-someone-must-answer-for-the-work.md)
+[← 9. Trust must be earned outside the AI](09-trust-must-be-earned-outside-the.md) · [Contents](../README.md#contents) · [11. Accountability stays with people →](11-accountability-stays-with-people.md)

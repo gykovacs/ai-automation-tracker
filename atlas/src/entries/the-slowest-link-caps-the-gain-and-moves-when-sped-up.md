@@ -1,6 +1,6 @@
 ---
 id: the-slowest-link-caps-the-gain-and-moves-when-sped-up
-title: The slowest link caps the gain, and moves when sped up
+title: The slowest step caps the gain, and speeding it up exposes the next
 source: structural
 ---
 Work is a chain: information is gathered, decisions made, results checked, goals revised. Speeding up the links that AI does well makes the remaining links the bottleneck, and handing those to more agents may only move it again.

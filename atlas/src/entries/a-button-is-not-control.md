@@ -1,6 +1,6 @@
 ---
 id: a-button-is-not-control
-title: A button is not control
+title: A stop button is not control
 source: structural
 ---
 Putting a person in the loop to press a button does not give them control. If they lack the time, information or authority to overrule the AI, blaming them when things go wrong makes them a crumple zone, not an overseer. Real answerability needs real oversight, and that costs more.

@@ -1,6 +1,6 @@
 ---
 id: the-tail-is-always-short-of-data
-title: The tail is always short of data
+title: Rare cases are always short of data
 source: structural
 ---
 Rare, extreme events dominate outcomes in finance, safety and crises, and they are scarce in any data. Models that do well inside the range of their data can fail on events without precedent, and often cannot tell which case they are in†: a weather model that never saw the strongest storms could not forecast them. People do not predict such events better. But they set the buffers, insurance, redundancy and rules for who decides when the unprecedented arrives, and they answer for the call that nobody can make from data. Where extremes have precedents in the data, AI can do well. This entry covers the shortage of data on extremes, not how rarely the AI fails in general or whether it knows when it is outside its data.

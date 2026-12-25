@@ -1,6 +1,6 @@
 ---
 id: dependence-needs-a-fallback-and-a-firm-must-know-more-than
-title: Dependence needs a fallback, and a firm must know more than it buys
+title: A firm must know more than it buys
 source: structural
 ---
 A firm that cannot run without its AI is exposed to everything that can stop it: an outage, a provider that changes prices or terms or withdraws a model, a provider whose debt-financed build-out fails when expectations fall, an export rule that bars the model in one country. The first fallback is another model, and in 2026 open-weight models trailed the frontier by only a few months. Where no permitted model is good enough, or the work must go on when all of them stop, the fallback is people who can still do the work and keep it in practice. Regulators already require such fallbacks in finance and aviation. The last fallback, and the means to judge what is bought, is knowledge inside the firm. To judge, adapt and combine work bought from outside, a firm needs people who understand that work; firms that outsource production keep engineers for this reason. A firm that hands a whole function to AI loses, over time, the knowledge it needs to tell good output from bad and to change course. This is the firm-level side of skills that erode with automation.

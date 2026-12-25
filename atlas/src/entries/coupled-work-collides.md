@@ -1,6 +1,6 @@
 ---
 id: coupled-work-collides
-title: Coupled work collides
+title: Tasks that depend on each other get in each other's way
 source: structural
 ---
 Coordination costs come from how the parts of the work depend on one another. Agents working at the same time on parts that depend on each other produce conflicting results, and each conflict has to be found and reconciled. More agents help on parts that are independent and add conflicts on parts that are not, so the coupling of the work, not the number of agents, limits what parallel agents can gain.

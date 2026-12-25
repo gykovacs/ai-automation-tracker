@@ -8,8 +8,8 @@ backgrounds are transparent; the README picks the version that matches GitHub's 
 
   banner   the title and every entry as a hexagon, striped by the status of its tests
   tests    every test as one square, a row per chapter (Figure 2 of the PDF)
-  grid     the six questions by six levels, shaded by trend (Figure 1 of the PDF)
-  status   the same grid, striped by test status (Figure 2 of the PDF)
+  grid     the six questions by six levels, shaded by trend (as Figure 1 of the PDF)
+  status   the same grid, striped by test status (the site's grid in status mode)
 """
 import os
 import shutil
@@ -36,6 +36,7 @@ PREAMBLE = r"""\documentclass[border=4pt]{standalone}
 \usepackage{newpxtext}
 \usepackage[scale=0.92]{sourcesanspro}
 \usepackage{tikz}
+\usepackage{array}
 \usetikzlibrary{patterns}
 %(colours)s
 \color{ink}
@@ -67,13 +68,10 @@ PAGES = {
 \resizebox{17cm}{!}{\fig{testledger}}
 \end{minipage}""",
     'grid': r"""\begin{minipage}{17cm}
-{\sffamily\small\color{soft}Each row is one of the six questions, each column the level where a need binds, each hexagon an entry. The shade says whether better AI will remove the need: it grows with AI activity, stays fixed or falls with capability. A dark outline marks an entry that carries the argument.\par}\vspace{12pt}
-\resizebox{17cm}{!}{\fig{axesgrid}}
-\end{minipage}""",
-    'status': r"""\begin{minipage}{17cm}
-\key\par\vspace{4pt}
-{\sffamily\small\color{soft}The same grid, each hexagon striped by the status of its tests.\par}\vspace{12pt}
-\resizebox{17cm}{!}{\fig{axesstatus}}
+{\sffamily\small\color{soft}Each row is one of the six questions, each column the level where a need binds. Every need is listed by number and title; its badge says whether it grows with AI activity, stays fixed or falls as AI improves, and the squares beneath show where its tests stand.\par}\vspace{8pt}
+\gridkey\par\vspace{8pt}
+\resizebox{17cm}{!}{\fig{axesgridA}}\par\vspace{6pt}
+\resizebox{17cm}{!}{\fig{axesgridB}}
 \end{minipage}""",
 }
 

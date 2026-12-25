@@ -1,6 +1,6 @@
 ---
 kind: chapter
-title: The fragile human in the loop
+title: The person in the loop is a fragile check
 labels:
 - ch:loop
 ---

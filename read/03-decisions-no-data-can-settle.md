@@ -9,9 +9,9 @@ Here nobody, human or machine, can show in advance who decides better.
 
 - [A vision is a bet against the data](#a-vision-is-a-bet-against-the-data)
 - [Some outcomes come too late and too rarely to learn from](#some-outcomes-come-too-late-and-too-rarely-to-learn-from)
-- [The tail is always short of data](#the-tail-is-always-short-of-data)
-- [Some bets on people have no record to score](#some-bets-on-people-have-no-record-to-score)
-- [One threshold for false alarms and misses cannot fit every use](#one-threshold-for-false-alarms-and-misses-cannot-fit-every-use)
+- [Rare cases are always short of data](#rare-cases-are-always-short-of-data)
+- [Some decisions about people have no record to learn from](#some-decisions-about-people-have-no-record-to-learn-from)
+- [No single balance of false alarms and misses fits every use](#no-single-balance-of-false-alarms-and-misses-fits-every-use)
 - [Nobody can yet measure what AI does to the economy](#nobody-can-yet-measure-what-ai-does-to-the-economy)
 
 ## A vision is a bet against the data
@@ -123,7 +123,7 @@ No long-horizon test of this kind has been found under way.
 
 </details>
 
-## The tail is always short of data
+## Rare cases are always short of data
 
 *Source of the limit: structural.*
 
@@ -172,7 +172,7 @@ The human role argued here is the design of defences and the authority to decide
 
 </details>
 
-## Some bets on people have no record to score
+## Some decisions about people have no record to learn from
 
 *Source of the limit: structural.*
 
@@ -227,7 +227,7 @@ Even with rich records, individual lives resist prediction: in the Fragile Famil
 
 </details>
 
-## One threshold for false alarms and misses cannot fit every use
+## No single balance of false alarms and misses fits every use
 
 *Source of the limit: structural.*
 
@@ -389,7 +389,7 @@ The strongest counter is that the Danish zeros may be the true effect rather tha
 This is among the least measured chapters, by construction.
 Decisions that are rare and scored late leave too few cases to compare AI with people, and no long-horizon test is under way.
 Short-horizon forecasting results, where AI does well, leave the core of the chapter untouched.
-The human role this chapter argues for is the one of Chapter [11](11-someone-must-answer-for-the-work.md): where no learner can do better, the decision goes to whoever answers for it.
+The human role this chapter argues for is the one of Chapter [11](11-accountability-stays-with-people.md): where no learner can do better, the decision goes to whoever answers for it.
 What the chapter adds is that no track record lets that party hand the decision on.
 Even where data exist, one choice remains that no data make: how many false alarms to accept to avoid a miss.
 A model carries one such setting, chosen by its makers, and so far follows a setting it is told only in part, so the balance must be set for each use by those who bear its costs, and set again as those costs move: screening advice, lending standards and an emergency approval all moved within ten years, two of them within a year, so no fixed setting meets the new test.

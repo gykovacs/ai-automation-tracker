@@ -11,11 +11,11 @@ Each change needs someone to notice it and to say what it means.
 
 **Entries**
 
-- [AI moves the target](#ai-moves-the-target)
+- [Using AI changes the world it learned from](#using-ai-changes-the-world-it-learned-from)
 - [A model trained elsewhere fails silently on local data†](#a-model-trained-elsewhere-fails-silently-on-local-data)
 - [Today’s AI does not learn on the job†](#todays-ai-does-not-learn-on-the-job)
 
-## AI moves the target
+## Using AI changes the world it learned from
 
 *Source of the limit: structural.*
 

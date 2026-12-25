@@ -11,8 +11,8 @@ The 2026 evidence below moved against most of them.
 **Entries**
 
 - [Every exponential bends](#every-exponential-bends)
-- [New frames come from people](#new-frames-come-from-people)
-- [Learning from a handful of examples](#learning-from-a-handful-of-examples)
+- [New ways of framing a problem come from people](#new-ways-of-framing-a-problem-come-from-people)
+- [AI still needs far more examples than people do](#ai-still-needs-far-more-examples-than-people-do)
 - [The brain is efficient, and its units are rich](#the-brain-is-efficient-and-its-units-are-rich)
 - [A model is not a brain](#a-model-is-not-a-brain)
 
@@ -64,7 +64,7 @@ The strongest support is METR’s own caveat on tasks without feedback.
 
 </details>
 
-## New frames come from people
+## New ways of framing a problem come from people
 
 People sometimes make new frames of thought, as when relativity recast space and time: new concepts that later prove fruitful far from where they were made.
 Models recombine known methods, sometimes across distant fields, and have begun to settle hard open problems this way.
@@ -152,7 +152,7 @@ If recombination at this scale suffices for the hardest open problems, the disti
 
 </details>
 
-## Learning from a handful of examples
+## AI still needs far more examples than people do
 
 A child learns a new concept from a few examples, helped by evolved priors and years of rich experience.
 Models learn in context from a few examples when the concept is close to what they saw in training.
@@ -383,12 +383,12 @@ The length of tasks that agents complete has kept doubling, recently about every
 Normal science works inside a paradigm, and new frames arrive in revolutions that the old frame cannot justify ([Kuhn, 1962](https://openlibrary.org/isbn/9780226458083)).
 High-impact science mixes conventional prior work with a few atypical combinations ([Uzzi et al., 2013](https://doi.org/10.1126/science.1240474)), and growth theory models new ideas as recombined old ones ([Weitzman, 1998](https://doi.org/10.1162/003355398555595)).
 The step analysis of the Riemann proof found an earlier argument behind most steps ([Askianakis, 2026](https://arxiv.org/abs/2612.00887)), while the Lean community’s statement speaks of “the new ideas in this proof” ([Lean FRO and Mathlib Initiative, 2026](https://leanprover-community.github.io/blog/posts/riemann-hypothesis/)); without a comparison with human proofs, which also reuse earlier arguments, this does not decide the frame claim.
-The unit-distance disproof of *New frames come from people* brought algebraic number theory to a geometric problem ([OpenAI, 2026b](https://openai.com/index/model-disproves-discrete-geometry-conjecture/); [Alon et al., 2026](https://arxiv.org/abs/2605.20695); [Kakaes, 2026](https://www.quantamagazine.org/how-ai-tore-through-a-mathematical-community-20260803/)): transfer across fields, short of a new frame.
+The unit-distance disproof of *New ways of framing a problem come from people* brought algebraic number theory to a geometric problem ([OpenAI, 2026b](https://openai.com/index/model-disproves-discrete-geometry-conjecture/); [Alon et al., 2026](https://arxiv.org/abs/2605.20695); [Kakaes, 2026](https://www.quantamagazine.org/how-ai-tore-through-a-mathematical-community-20260803/)): transfer across fields, short of a new frame.
 Search over programs with language models has found new constructions in combinatorics ([Romera-Paredes et al., 2023](https://doi.org/10.1038/s41586-023-06924-6)).
 
 Models degrade when familiar rules change slightly ([Wu et al., 2023](https://arxiv.org/abs/2307.02477)), and people learn concepts from few examples, arguably by building causal models ([Lake et al., 2016](https://doi.org/10.1017/s0140525x16001837)).
 Models also learn from a few examples in context ([Brown et al., 2020](https://arxiv.org/abs/2005.14165)), a few gradient steps at test time made a small model competitive on abstract puzzles ([Akyürek et al., 2024](https://arxiv.org/abs/2411.07279)), and a network trained by meta-learning matched human few-shot generalisation ([Lake and Baroni, 2023](https://doi.org/10.1038/s41586-023-06668-3)).
-Children learn language from far less input than models, though with rich sensory and social input (the example of *Learning from a handful of examples*) ([Frank, 2023](https://doi.org/10.1016/j.tics.2023.08.007)).
+Children learn language from far less input than models, though with rich sensory and social input (the example of *AI still needs far more examples than people do*) ([Frank, 2023](https://doi.org/10.1016/j.tics.2023.08.007)).
 Puzzles that need only the knowledge people are born with, which most people can solve and the machine learning of 2019 could not ([Chollet, 2019](https://arxiv.org/abs/1911.01547)), were first approached only at very large cost per task ([Chollet, 2024](https://arcprize.org/blog/oai-o3-pub-breakthrough); [Chollet et al., 2026](https://arxiv.org/abs/2601.10904); [ARC Prize Foundation, 2026](https://arcprize.org/leaderboard)); on the interactive successor, which people solve fully, frontier systems scored below one per cent in March 2026 ([ARC Prize Foundation, 2026b](https://arxiv.org/abs/2603.24621)) and up to about 83% by December, 100% with the providers’ memory features, with a compute-limited entry at about 73% on the private set, which does not count towards the ranking ([ARC Prize Foundation, 2026](https://arcprize.org/leaderboard)).
 
 On the brain, the energy budget ([Raichle and Gusnard, 2002](https://doi.org/10.1073/pnas.172399499)), neuron counts ([Herculano-Houzel, 2009](https://doi.org/10.3389/neuro.09.031.2009)) and synapse counts ([Tang et al., 2001](https://doi.org/10.1002/syn.1083)) are measured.

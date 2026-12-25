@@ -10365,8 +10365,9 @@
   "note": "[verified against PDF 2026-12-18] when AI makes research production cheaper and quality is private, separating strong from weak researchers costs ever more reviewer time; beyond a threshold, verified knowledge and voluntary reviewer supply both decline even under optimal editorial policy (Thm. 5); with observable quality both rise. Full note: research/notes/Achim_2026_Verification_Bottleneck.md",
   "oa_pdf": null,
   "themes": [
-   "verification",
-   "econ-strategic"
+   "econ-human-role",
+   "econ-strategic",
+   "verification"
   ],
   "added": "2026-12-18",
   "status": "ok",
@@ -63665,5 +63666,32 @@
   "match": true,
   "file": "Laeven-Valencia_2026_Systemic_Banking_Crises_Database_1970_2025.pdf",
   "source_url": "https://www.imf.org/-/media/files/publications/wp/2026/english/wpiea2026094-source-pdf.pdf"
+ },
+ {
+  "id": "arxiv:2309.15884",
+  "title": "The strain on scientific publishing",
+  "authors": [
+   "Mark A. Hanson",
+   "Pablo Gómez Barreiro",
+   "Paolo Crosetto",
+   "Dan Brockington"
+  ],
+  "year": "2023",
+  "priority": "core",
+  "kind": "paper",
+  "oa_pdf": "https://arxiv.org/pdf/2309.15884",
+  "note": "Read in full (arXiv version). Articles up ~47% 2016-2022, outpacing PhD proxies; pre-generative AI. Not cited.",
+  "themes": [
+   "econ-human-role"
+  ],
+  "added": "2026-12-25",
+  "status": "ok",
+  "pdf_urls": [
+   "https://arxiv.org/pdf/2309.15884"
+  ],
+  "match": true,
+  "venue": "arXiv",
+  "file": "Hanson-etal_2023_strain_scientific_publishing.pdf",
+  "source_url": "https://arxiv.org/pdf/2309.15884"
  }
 ]

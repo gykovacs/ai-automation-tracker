@@ -1,6 +1,6 @@
 ---
 id: an-economy-on-shared-models-needs-variety-from-people-or-a
-title: An economy on shared models needs variety from people, or a person to choose
+title: An economy on shared models needs variety from people
 source: structural
 ---
 An economy adapts by selection among firms that do things differently. If all firms use the same models trained on the same text, they see the same opportunities and drift towards the same strategies, products and prices, and an economy with little variation has little to select from when conditions change. Different models, own data and deliberate sampling supply some variety; people whose views do not come from the models, such as unusual founders, local tastes and dissenting experts, supply the rest. Firms herded before AI too; the question is whether shared models make it worse. This entry is about lost exploration, not errors made at the same time.

@@ -1,6 +1,6 @@
 ---
 id: the-other-side-must-accept-the-agent
-title: The other side must accept the agent
+title: The other party must agree to deal with an agent
 source: institutional
 ---
 An agent can buy, book, pay or file only where the website, bank or marketplace on the other side lets it in, and counterparties may refuse: to protect their customers, their data or their own agents, or because no one knows who pays when an agent's purchase goes wrong. So how far agents reach is negotiated firm by firm, by people. Where an agent works only inside its owner's own systems, the limit is small.

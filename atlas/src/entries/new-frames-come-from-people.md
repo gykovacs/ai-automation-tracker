@@ -1,6 +1,6 @@
 ---
 id: new-frames-come-from-people
-title: New frames come from people
+title: New ways of framing a problem come from people
 tests_heading: capability continuing
 ---
 People sometimes make new frames of thought, as when relativity recast space and time: new concepts that later prove fruitful far from where they were made. Models recombine known methods, sometimes across distant fields, and have begun to settle hard open problems this way. Breadth may look like depth until a case arrives that resembles nothing in the data. Human discovery is also mostly recombination, so the difference, if there is one, lies in new concepts rather than new proofs. Whether human abstraction runs deeper than what emerges in models cannot yet be measured. If it does, models will extend existing fields faster than they found new ones.

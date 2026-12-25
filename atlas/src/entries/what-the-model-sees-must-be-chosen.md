@@ -1,6 +1,6 @@
 ---
 id: what-the-model-sees-must-be-chosen
-title: What the model sees must be chosen
+title: Someone must choose what the model sees
 source: structural
 ---
 A model sees only what is put before it at each step, and today it uses long inputs less reliably than short ones†: facts in the middle of a long input are often missed. So someone, or something, has to choose what the model sees at the moment of decision. A retrieval system can choose by similarity, but choosing by relevance means knowing what the decision is for. Larger windows ease the limit of size, not the limit of relevance. This entry covers written knowledge that must be selected, not knowledge that was never written.

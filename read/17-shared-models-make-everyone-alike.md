@@ -7,11 +7,11 @@ When everyone uses the same few models, everyone gets similar answers and makes 
 
 **Entries**
 
-- [Models lean towards the typical†](#models-lean-towards-the-typical)
+- [Models drift towards the typical answer†](#models-drift-towards-the-typical-answer)
 - [Shared models fail together](#shared-models-fail-together)
-- [An economy on shared models needs variety from people, or a person to choose](#an-economy-on-shared-models-needs-variety-from-people-or-a-person-to-choose)
+- [An economy on shared models needs variety from people](#an-economy-on-shared-models-needs-variety-from-people)
 
-## Models lean towards the typical†
+## Models drift towards the typical answer†
 
 *Source of the limit: capability.*
 
@@ -123,7 +123,7 @@ The strongest counter is that welfare costs of monoculture are debated ([Hedden 
 
 </details>
 
-## An economy on shared models needs variety from people, or a person to choose
+## An economy on shared models needs variety from people
 
 *Source of the limit: structural.*
 

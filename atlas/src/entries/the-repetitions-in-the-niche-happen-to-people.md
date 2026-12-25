@@ -1,6 +1,6 @@
 ---
 id: the-repetitions-in-the-niche-happen-to-people
-title: The repetitions in the niche happen to people
+title: In a niche, the experience builds up in people, not in data
 source: structural
 ---
 A team that has done a task a hundred times has met the exceptions that general data rarely contain, and has learned which of them matter; some of this cannot be put into words. General capability does not supply it; repetition with feedback in the niche does. Where those repetitions happen only to people, as in surgery or field service, those people stay needed. Where an AI system gathers them in use, the advantage passes to whoever runs it, not to AI in general. This entry covers who has met the niche's exceptions, not whether a model could learn them in use.

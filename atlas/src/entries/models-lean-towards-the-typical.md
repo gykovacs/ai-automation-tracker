@@ -1,6 +1,6 @@
 ---
 id: models-lean-towards-the-typical
-title: Models lean towards the typical†
+title: Models drift towards the typical answer†
 source: capability
 ---
 A language model learns the whole spread of human text, but to write well it is made to cut off the unreliable tail of that spread, and preference training then pushes it towards answers most raters like. So its output is more typical than people's, and different models resemble one another. Where value lies in surprise, as in poetry, design, research and strategy, the prize is the unexpected choice that, once seen, feels right; wider sampling gives the unexpected, not the right. Quality is not the issue: models trained on one author's works now write prose that expert readers prefer. Range is. And as the typical gets cheap, its value falls, so value moves towards what models are least drawn to. Where the standard answer is what is wanted, this limit does not apply. This entry covers the narrow range of one model's output, not what the economy loses when all firms use such models.

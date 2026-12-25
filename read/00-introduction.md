@@ -2,7 +2,7 @@
 
 The economy is entering a transition to one in which AI does much of the work.
 How it goes will depend on choices by firms, regulators, workers and users, and those choices need an honest picture of where things stand.
-Today that picture comes mostly from those who build and sell AI, who need their claims believed (Chapter [9](09-a-check-needs-an-anchor-outside.md)), and from scenarios that start from a premise this atlas questions.
+Today that picture comes mostly from those who build and sell AI, who need their claims believed (Chapter [9](09-trust-must-be-earned-outside-the.md)), and from scenarios that start from a premise this atlas questions.
 This atlas maps the limits on the transition and tracks the evidence on each.
 Its thesis is that full automation could fall short for reasons that are easy to miss.
 For each reason it says what would settle the question and where it stood in December 2026, and the companion site follows the same questions as the evidence comes in.
@@ -44,7 +44,7 @@ Small effects fit slow adoption as well as they fit the argument of this atlas.
 The atlas is ordered by six questions that any piece of work must answer before it can run without people. *Why?* Why are we doing this, and who decides (Part I)? *What?* What do we actually know (Part II)? *How?* How does it get done, and who is steering (Part III)? *Done?* Is it done, and does it stay done (Part IV)? *Who?* Who answers for it, and who has to agree (Part V)? *Worth it?* Is it worth it, and for whom (Part VI)?
 Why and who lie at the edge of the work and hold the reasons that secure a human role there; what, how and done lie inside it, where the dispute about the daily work turns; worth it lies around it, with reasons that mostly delay automation, make it go too fast, or show that what is automated may not last.
 Each entry also names the level at which its need binds, from the work itself through the person, the organization, the market and the economy to society, and whether the need should grow as AI does more, stay fixed, or fall as AI gets better (Figure 1).
-Two further parts take the reasons together (Chapter [19](19-how-the-reasons-act-together.md)) and draw the consequences (Chapters [20](20-where-ai-can-take-over-and.md)–[22](22-will-capability-itself-stall.md)).
+Two further parts take the reasons together (Chapter [19](19-how-the-hurdles-act-together.md)) and draw the consequences (Chapters [20](20-where-ai-can-take-over-and.md)–[22](22-will-capability-itself-stall.md)).
 Each entry states a limit and says where it is small, gives an example, sets out *Tests* that would show the limit giving way, and reports the *Research so far*.
 Each of the 248 tests carries its status as of December 2026: 6 are met, 27 met in part, 94 not met and 119 untested.
 A met test always counts against the atlas.
@@ -53,7 +53,7 @@ The next section says how to read the statuses, the sources of the limits and th
 Most of the mechanisms are known in some field, from organisation theory and economics to AI safety, reliability engineering, law and linguistics, and they are credited as such.
 The closest overall view treats AI as a normal technology, whose effects arrive over decades through diffusion and institutions, and in which human work shifts towards specifying and controlling AI ([Narayanan and Kapoor, 2025](https://knightcolumbia.org/content/ai-as-normal-technology)).
 Others doubt that current AI understands, reasons or generalises ([Marcus, 2018](https://arxiv.org/abs/1801.00631); [Chollet, 2019](https://arxiv.org/abs/1911.01547); [Mitchell, 2021](https://arxiv.org/abs/2104.12871); [Bender and Koller, 2020](https://doi.org/10.18653/v1/2020.acl-main.463)), or expect modest macroeconomic gains ([Acemoğlu, 2024](https://doi.org/10.1093/epolic/eiae042)).
-What this atlas adds is the collection, the tests, and three hypotheses (Chapter [19](19-how-the-reasons-act-together.md)) that build on others’ work: the weak-link view of automation ([Gans and Goldfarb, 2026](https://www.nber.org/papers/w34639)), verification as the cost that does not fall ([Catalini et al., 2026](https://arxiv.org/abs/2602.20946); [Kolb and Caron, 2026](https://arxiv.org/abs/2608.11512)), and the span of evaluation for review and approval inside the firm ([Baumann and Wu, 2026](https://doi.org/10.2139/ssrn.7630858)), extended here to the other reasons.
+What this atlas adds is the collection, the tests, and three hypotheses (Chapter [19](19-how-the-hurdles-act-together.md)) that build on others’ work: the weak-link view of automation ([Gans and Goldfarb, 2026](https://www.nber.org/papers/w34639)), verification as the cost that does not fall ([Catalini et al., 2026](https://arxiv.org/abs/2602.20946); [Kolb and Caron, 2026](https://arxiv.org/abs/2608.11512)), and the span of evaluation for review and approval inside the firm ([Baumann and Wu, 2026](https://doi.org/10.2139/ssrn.7630858)), extended here to the other reasons.
 
 <details><summary>References (37)</summary>
 

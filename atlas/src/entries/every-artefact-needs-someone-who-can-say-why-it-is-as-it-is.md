@@ -1,6 +1,6 @@
 ---
 id: every-artefact-needs-someone-who-can-say-why-it-is-as-it-is
-title: Every artefact needs someone who can say why it is as it is
+title: Everything made needs someone who can explain why it is so
 source: structural
 ---
 Code, reports and models are relied on, changed and audited only if someone can be asked why they are as they are. Work without such an owner is harder to trust and more often wrong. As AI multiplies what is made, it multiplies the need for people who engaged with it closely enough to answer. This entry covers answering for the work before anything goes wrong, not liability after harm and not the cost of keeping the work running.

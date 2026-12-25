@@ -1,6 +1,6 @@
 ---
 id: ai-moves-the-target
-title: AI moves the target
+title: Using AI changes the world it learned from
 source: structural
 ---
 Deploying AI changes what rivals, customers and regulators do, so the data and goals it was built for shift because of its own use. AI also creates options people have never seen, and people often form a preference only when they see an option. So the more AI changes the world, the more new goals there are to set, and these cannot be set in advance. This entry covers the feedback of deployment on the data and goals, not change that comes from outside the AI.

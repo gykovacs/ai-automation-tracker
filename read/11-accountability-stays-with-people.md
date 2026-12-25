@@ -1,4 +1,4 @@
-# 11. Someone must answer for the work and own it
+# 11. Accountability stays with people
 
 *Part V. Who?*
 
@@ -10,8 +10,8 @@ Contracts, liability and the law need someone who can be held to account and som
 **Entries**
 
 - [Someone must answer for harm](#someone-must-answer-for-harm)
-- [Every artefact needs someone who can say why it is as it is](#every-artefact-needs-someone-who-can-say-why-it-is-as-it-is)
-- [Someone must own the bet](#someone-must-own-the-bet)
+- [Everything made needs someone who can explain why it is so](#everything-made-needs-someone-who-can-explain-why-it-is-so)
+- [Someone must own the risk of the venture](#someone-must-own-the-risk-of-the-venture)
 - [Licences reserve some decisions for qualified people](#licences-reserve-some-decisions-for-qualified-people)
 - [Unclear rules keep a person in the loop](#unclear-rules-keep-a-person-in-the-loop)
 - [The state must use its own judgement](#the-state-must-use-its-own-judgement)
@@ -81,7 +81,7 @@ The distinction between strict liability and duties of reasonable care holds.
 
 </details>
 
-## Every artefact needs someone who can say why it is as it is
+## Everything made needs someone who can explain why it is so
 
 *Source of the limit: structural.*
 
@@ -124,7 +124,7 @@ The strongest counter is AI that records and explains its own reasoning; if its 
 
 </details>
 
-## Someone must own the bet
+## Someone must own the risk of the venture
 
 *Source of the limit: institutional.*
 
@@ -359,7 +359,7 @@ The strongest counter is that the first responses are private: insurers cap and 
 Where liability is strict, a firm is enough to answer, and the law has started to say so.
 Where duties of care or reserved decisions apply, a person is still required, except in driving, where US robotaxis already run without one and Britain has named a firm to answer; elsewhere the rules are being written with deadlines that keep moving.
 Ownership and risk stay with people as a legal fact.
-So a firm, not a person, can be the one who answers, with people behind it as owners and principals (*Someone must own the bet*).
+So a firm, not a person, can be the one who answers, with people behind it as owners and principals (*Someone must own the risk of the venture*).
 This is where the atlas’s limits have given way: both of its met tests are in this chapter.
 Answering for the work before anything goes wrong is untested for AI-made work; so far people understand code they generated with AI less well than code they wrote.
 And when many firms fail together through the same models, the loss can end with the public: no AI loss has yet been carried by the state, and the first responses are private caps and exclusions.

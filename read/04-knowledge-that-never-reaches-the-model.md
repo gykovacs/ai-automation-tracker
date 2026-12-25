@@ -8,13 +8,13 @@ Much of this never reaches it.
 
 **Entries**
 
-- [The repetitions in the niche happen to people](#the-repetitions-in-the-niche-happen-to-people)
-- [Language is not one thing, and text leaves out its sound](#language-is-not-one-thing-and-text-leaves-out-its-sound)
+- [In a niche, the experience builds up in people, not in data](#in-a-niche-the-experience-builds-up-in-people-not-in-data)
+- [Text captures only part of language](#text-captures-only-part-of-language)
 - [Tacit knowledge reaches AI only through its holders’ time](#tacit-knowledge-reaches-ai-only-through-its-holders-time)
 - [Some data cannot be shared](#some-data-cannot-be-shared)
-- [What the model sees must be chosen](#what-the-model-sees-must-be-chosen)
+- [Someone must choose what the model sees](#someone-must-choose-what-the-model-sees)
 
-## The repetitions in the niche happen to people
+## In a niche, the experience builds up in people, not in data
 
 *Source of the limit: structural.*
 
@@ -57,7 +57,7 @@ The in-vivo criterion is untested: the surgical system worked on eight gallbladd
 
 </details>
 
-## Language is not one thing, and text leaves out its sound
+## Text captures only part of language
 
 *Source of the limit: structural.*
 
@@ -219,7 +219,7 @@ The second is a matter of law as much as of capability.
 
 </details>
 
-## What the model sees must be chosen
+## Someone must choose what the model sees
 
 *Source of the limit: structural.*
 

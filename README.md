@@ -29,11 +29,11 @@ meant to change as the evidence does.
 <!-- updates:start (written by atlas/tools/updates.py from atlas/src/updates.yaml) -->
 ### Latest updates
 
+- **25 December 2026** · Design. The grid now lists every need by number and title, with a badge for its trend and one square per test, in Figure 1 of the PDF and on the site; the hexagon grids are retired. Many entry titles were reworded to state their claim plainly; entry ids and links are unchanged.
 - **25 December 2026** · New entry. *Nobody can yet measure what AI does to the economy* (Chapter 3) fills the grid’s cell for What? at the level of the economy. The lag of the statistics moves there from the entry on adoption costs, with two new tests, both not met.
 - **24 December 2026** · Structure. The atlas is now built on the six questions: its parts are Why?, What?, How?, Done?, Who? and Worth it?, the grid is its main view, and the map is retired. Chapters are renumbered, so test ids and chapter links have changed; entries and their tests are unchanged.
-- **24 December 2026** · Structure. A second way to read the atlas: Figures 1 and 2 of the PDF and the site’s Grid place every entry by six questions (why, what, how, done, who, worth it) and six levels, from the task itself to society, and mark whether each need should grow as AI does more, stay fixed, or fall as AI gets better.
 
-All 12 updates are listed [on the site](https://gykovacs.github.io/ai-automation-tracker/) and at the front of the [PDF](site/pdf/someone-has-to-check.pdf).
+All 13 updates are listed [on the site](https://gykovacs.github.io/ai-automation-tracker/) and at the front of the [PDF](site/pdf/someone-has-to-check.pdf).
 <!-- updates:end -->
 
 ## Contents
@@ -50,13 +50,13 @@ Every citation links to the work itself.
 <summary><b>Part I. Why?</b> · 1 chapter, 8 entries</summary>
 
 - [1. Purpose comes from people](read/01-purpose-comes-from-people.md)
-  - [Deciding which problem to solve](read/01-purpose-comes-from-people.md#deciding-which-problem-to-solve)
-  - [Requests rest on shared ground the AI lacks](read/01-purpose-comes-from-people.md#requests-rest-on-shared-ground-the-ai-lacks)
-  - [Only the person who wants the work can say when it is done](read/01-purpose-comes-from-people.md#only-the-person-who-wants-the-work-can-say-when-it-is-done)
-  - [Many principals must be weighed, and no data say how](read/01-purpose-comes-from-people.md#many-principals-must-be-weighed-and-no-data-say-how)
+  - [Which problem to solve is a person’s choice](read/01-purpose-comes-from-people.md#which-problem-to-solve-is-a-persons-choice)
+  - [A request leans on context the AI does not share](read/01-purpose-comes-from-people.md#a-request-leans-on-context-the-ai-does-not-share)
+  - [Only the person who wants the work knows how good it must be](read/01-purpose-comes-from-people.md#only-the-person-who-wants-the-work-knows-how-good-it-must-be)
+  - [When work serves many people, someone must weigh them, and no data say how](read/01-purpose-comes-from-people.md#when-work-serves-many-people-someone-must-weigh-them-and-no-data-say-how)
   - [What an economy is for is decided by votes, not forecasts](read/01-purpose-comes-from-people.md#what-an-economy-is-for-is-decided-by-votes-not-forecasts)
-  - [Morals come from outside the model](read/01-purpose-comes-from-people.md#morals-come-from-outside-the-model)
-  - [Some cases nobody has decided](read/01-purpose-comes-from-people.md#some-cases-nobody-has-decided)
+  - [Moral limits come from people, not from the model](read/01-purpose-comes-from-people.md#moral-limits-come-from-people-not-from-the-model)
+  - [Some cases no one has decided yet, and someone must](read/01-purpose-comes-from-people.md#some-cases-no-one-has-decided-yet-and-someone-must)
   - [What people want changes, and only they can say so](read/01-purpose-comes-from-people.md#what-people-want-changes-and-only-they-can-say-so)
 
 </details>
@@ -65,22 +65,22 @@ Every citation links to the work itself.
 <summary><b>Part II. What?</b> · 4 chapters, 16 entries</summary>
 
 - [2. The world keeps moving](read/02-the-world-keeps-moving.md)
-  - [AI moves the target](read/02-the-world-keeps-moving.md#ai-moves-the-target)
+  - [Using AI changes the world it learned from](read/02-the-world-keeps-moving.md#using-ai-changes-the-world-it-learned-from)
   - [A model trained elsewhere fails silently on local data†](read/02-the-world-keeps-moving.md#a-model-trained-elsewhere-fails-silently-on-local-data)
   - [Today’s AI does not learn on the job†](read/02-the-world-keeps-moving.md#todays-ai-does-not-learn-on-the-job)
 - [3. Decisions no data can settle](read/03-decisions-no-data-can-settle.md)
   - [A vision is a bet against the data](read/03-decisions-no-data-can-settle.md#a-vision-is-a-bet-against-the-data)
   - [Some outcomes come too late and too rarely to learn from](read/03-decisions-no-data-can-settle.md#some-outcomes-come-too-late-and-too-rarely-to-learn-from)
-  - [The tail is always short of data](read/03-decisions-no-data-can-settle.md#the-tail-is-always-short-of-data)
-  - [Some bets on people have no record to score](read/03-decisions-no-data-can-settle.md#some-bets-on-people-have-no-record-to-score)
-  - [One threshold for false alarms and misses cannot fit every use](read/03-decisions-no-data-can-settle.md#one-threshold-for-false-alarms-and-misses-cannot-fit-every-use)
+  - [Rare cases are always short of data](read/03-decisions-no-data-can-settle.md#rare-cases-are-always-short-of-data)
+  - [Some decisions about people have no record to learn from](read/03-decisions-no-data-can-settle.md#some-decisions-about-people-have-no-record-to-learn-from)
+  - [No single balance of false alarms and misses fits every use](read/03-decisions-no-data-can-settle.md#no-single-balance-of-false-alarms-and-misses-fits-every-use)
   - [Nobody can yet measure what AI does to the economy](read/03-decisions-no-data-can-settle.md#nobody-can-yet-measure-what-ai-does-to-the-economy)
 - [4. Knowledge that never reaches the model](read/04-knowledge-that-never-reaches-the-model.md)
-  - [The repetitions in the niche happen to people](read/04-knowledge-that-never-reaches-the-model.md#the-repetitions-in-the-niche-happen-to-people)
-  - [Language is not one thing, and text leaves out its sound](read/04-knowledge-that-never-reaches-the-model.md#language-is-not-one-thing-and-text-leaves-out-its-sound)
+  - [In a niche, the experience builds up in people, not in data](read/04-knowledge-that-never-reaches-the-model.md#in-a-niche-the-experience-builds-up-in-people-not-in-data)
+  - [Text captures only part of language](read/04-knowledge-that-never-reaches-the-model.md#text-captures-only-part-of-language)
   - [Tacit knowledge reaches AI only through its holders’ time](read/04-knowledge-that-never-reaches-the-model.md#tacit-knowledge-reaches-ai-only-through-its-holders-time)
   - [Some data cannot be shared](read/04-knowledge-that-never-reaches-the-model.md#some-data-cannot-be-shared)
-  - [What the model sees must be chosen](read/04-knowledge-that-never-reaches-the-model.md#what-the-model-sees-must-be-chosen)
+  - [Someone must choose what the model sees](read/04-knowledge-that-never-reaches-the-model.md#someone-must-choose-what-the-model-sees)
 - [5. Human work is AI's raw material](read/05-human-work-is-ai-s-raw.md)
   - [AI needs the human work it displaces](read/05-human-work-is-ai-s-raw.md#ai-needs-the-human-work-it-displaces)
   - [The law may restrict what AI learns from](read/05-human-work-is-ai-s-raw.md#the-law-may-restrict-what-ai-learns-from)
@@ -90,22 +90,22 @@ Every citation links to the work itself.
 <details>
 <summary><b>Part III. How?</b> · 3 chapters, 16 entries</summary>
 
-- [6. The fragile human in the loop](read/06-the-fragile-human-in-the-loop.md)
-  - [Trusting a reliable AI weakens the watch](read/06-the-fragile-human-in-the-loop.md#trusting-a-reliable-ai-weakens-the-watch)
-  - [Hand-backs come at the worst moment](read/06-the-fragile-human-in-the-loop.md#hand-backs-come-at-the-worst-moment)
-  - [A button is not control](read/06-the-fragile-human-in-the-loop.md#a-button-is-not-control)
-  - [Automation erodes the skills needed to oversee it](read/06-the-fragile-human-in-the-loop.md#automation-erodes-the-skills-needed-to-oversee-it)
+- [6. The person in the loop is a fragile check](read/06-the-person-in-the-loop-is.md)
+  - [Trusting a reliable AI weakens the watch](read/06-the-person-in-the-loop-is.md#trusting-a-reliable-ai-weakens-the-watch)
+  - [The AI hands control back at the worst moment](read/06-the-person-in-the-loop-is.md#the-ai-hands-control-back-at-the-worst-moment)
+  - [A stop button is not control](read/06-the-person-in-the-loop-is.md#a-stop-button-is-not-control)
+  - [Automation erodes the skills needed to oversee it](read/06-the-person-in-the-loop-is.md#automation-erodes-the-skills-needed-to-oversee-it)
 - [7. Agents must be watched](read/07-agents-must-be-watched.md)
   - [Inputs can be corrupted](read/07-agents-must-be-watched.md#inputs-can-be-corrupted)
   - [Cheaper attacks leave defence and recovery to people](read/07-agents-must-be-watched.md#cheaper-attacks-leave-defence-and-recovery-to-people)
-  - [Agents game the goal as given](read/07-agents-must-be-watched.md#agents-game-the-goal-as-given)
+  - [Agents exploit the goal as written, not as meant](read/07-agents-must-be-watched.md#agents-exploit-the-goal-as-written-not-as-meant)
   - [People ask agents for what they would not do](read/07-agents-must-be-watched.md#people-ask-agents-for-what-they-would-not-do)
-  - [The agent serves two masters](read/07-agents-must-be-watched.md#the-agent-serves-two-masters)
+  - [An agent serves its user and its maker, who may want different things](read/07-agents-must-be-watched.md#an-agent-serves-its-user-and-its-maker-who-may-want-different-things)
   - [Whoever controls the model can steer what it says](read/07-agents-must-be-watched.md#whoever-controls-the-model-can-steer-what-it-says)
   - [Agents in markets act alike and can collude](read/07-agents-must-be-watched.md#agents-in-markets-act-alike-and-can-collude)
 - [8. The slowest part sets the pace](read/08-the-slowest-part-sets-the-pace.md)
-  - [The slowest link caps the gain, and moves when sped up](read/08-the-slowest-part-sets-the-pace.md#the-slowest-link-caps-the-gain-and-moves-when-sped-up)
-  - [Coupled work collides](read/08-the-slowest-part-sets-the-pace.md#coupled-work-collides)
+  - [The slowest step caps the gain, and speeding it up exposes the next](read/08-the-slowest-part-sets-the-pace.md#the-slowest-step-caps-the-gain-and-speeding-it-up-exposes-the-next)
+  - [Tasks that depend on each other get in each other’s way](read/08-the-slowest-part-sets-the-pace.md#tasks-that-depend-on-each-other-get-in-each-others-way)
   - [Steering agents is a scarce skill](read/08-the-slowest-part-sets-the-pace.md#steering-agents-is-a-scarce-skill)
   - [Producing is not delivering](read/08-the-slowest-part-sets-the-pace.md#producing-is-not-delivering)
   - [The physical world is automated slowly†](read/08-the-slowest-part-sets-the-pace.md#the-physical-world-is-automated-slowly)
@@ -115,47 +115,47 @@ Every citation links to the work itself.
 <details>
 <summary><b>Part IV. Done?</b> · 2 chapters, 14 entries</summary>
 
-- [9. A check needs an anchor outside the AI](read/09-a-check-needs-an-anchor-outside.md)
-  - [Verification needs an independent anchor](read/09-a-check-needs-an-anchor-outside.md#verification-needs-an-independent-anchor)
-  - [Stakes rise with reach](read/09-a-check-needs-an-anchor-outside.md#stakes-rise-with-reach)
-  - [Rare failures cannot be ruled out by testing alone](read/09-a-check-needs-an-anchor-outside.md#rare-failures-cannot-be-ruled-out-by-testing-alone)
-  - [AI does not reliably know when it is wrong†](read/09-a-check-needs-an-anchor-outside.md#ai-does-not-reliably-know-when-it-is-wrong)
-  - [Reliability falls with length and repetition†](read/09-a-check-needs-an-anchor-outside.md#reliability-falls-with-length-and-repetition)
-  - [Cheap output stops signalling quality](read/09-a-check-needs-an-anchor-outside.md#cheap-output-stops-signalling-quality)
-  - [When faking is cheap, presence becomes proof](read/09-a-check-needs-an-anchor-outside.md#when-faking-is-cheap-presence-becomes-proof)
-  - [Capability claims come from those who need them believed](read/09-a-check-needs-an-anchor-outside.md#capability-claims-come-from-those-who-need-them-believed)
+- [9. Trust must be earned outside the AI](read/09-trust-must-be-earned-outside-the.md)
+  - [Every check must end in something outside the AI](read/09-trust-must-be-earned-outside-the.md#every-check-must-end-in-something-outside-the-ai)
+  - [The wider an AI’s reach, the more each error costs](read/09-trust-must-be-earned-outside-the.md#the-wider-an-ais-reach-the-more-each-error-costs)
+  - [Rare failures cannot be ruled out by testing alone](read/09-trust-must-be-earned-outside-the.md#rare-failures-cannot-be-ruled-out-by-testing-alone)
+  - [AI does not reliably know when it is wrong†](read/09-trust-must-be-earned-outside-the.md#ai-does-not-reliably-know-when-it-is-wrong)
+  - [Reliability falls with length and repetition†](read/09-trust-must-be-earned-outside-the.md#reliability-falls-with-length-and-repetition)
+  - [Cheap output stops signalling quality](read/09-trust-must-be-earned-outside-the.md#cheap-output-stops-signalling-quality)
+  - [When faking is cheap, presence becomes proof](read/09-trust-must-be-earned-outside-the.md#when-faking-is-cheap-presence-becomes-proof)
+  - [Capability claims come from those who need them believed](read/09-trust-must-be-earned-outside-the.md#capability-claims-come-from-those-who-need-them-believed)
 - [10. Systems must be kept working](read/10-systems-must-be-kept-working.md)
   - [Automating the written process stops the unwritten adjustments](read/10-systems-must-be-kept-working.md#automating-the-written-process-stops-the-unwritten-adjustments)
-  - [Layers lose information](read/10-systems-must-be-kept-working.md#layers-lose-information)
-  - [A small centre cannot answer every disturbance](read/10-systems-must-be-kept-working.md#a-small-centre-cannot-answer-every-disturbance)
+  - [Each handover between layers loses information](read/10-systems-must-be-kept-working.md#each-handover-between-layers-loses-information)
+  - [A few people at the centre cannot handle every local problem](read/10-systems-must-be-kept-working.md#a-few-people-at-the-centre-cannot-handle-every-local-problem)
   - [Old systems must keep running while they are replaced](read/10-systems-must-be-kept-working.md#old-systems-must-keep-running-while-they-are-replaced)
   - [What AI builds must be maintained](read/10-systems-must-be-kept-working.md#what-ai-builds-must-be-maintained)
-  - [Checks go stale](read/10-systems-must-be-kept-working.md#checks-go-stale)
+  - [Checks go stale as the work changes](read/10-systems-must-be-kept-working.md#checks-go-stale-as-the-work-changes)
 
 </details>
 
 <details>
 <summary><b>Part V. Who?</b> · 3 chapters, 16 entries</summary>
 
-- [11. Someone must answer for the work and own it](read/11-someone-must-answer-for-the-work.md)
-  - [Someone must answer for harm](read/11-someone-must-answer-for-the-work.md#someone-must-answer-for-harm)
-  - [Every artefact needs someone who can say why it is as it is](read/11-someone-must-answer-for-the-work.md#every-artefact-needs-someone-who-can-say-why-it-is-as-it-is)
-  - [Someone must own the bet](read/11-someone-must-answer-for-the-work.md#someone-must-own-the-bet)
-  - [Licences reserve some decisions for qualified people](read/11-someone-must-answer-for-the-work.md#licences-reserve-some-decisions-for-qualified-people)
-  - [Unclear rules keep a person in the loop](read/11-someone-must-answer-for-the-work.md#unclear-rules-keep-a-person-in-the-loop)
-  - [The state must use its own judgement](read/11-someone-must-answer-for-the-work.md#the-state-must-use-its-own-judgement)
-  - [When many firms fail together, the public pays](read/11-someone-must-answer-for-the-work.md#when-many-firms-fail-together-the-public-pays)
+- [11. Accountability stays with people](read/11-accountability-stays-with-people.md)
+  - [Someone must answer for harm](read/11-accountability-stays-with-people.md#someone-must-answer-for-harm)
+  - [Everything made needs someone who can explain why it is so](read/11-accountability-stays-with-people.md#everything-made-needs-someone-who-can-explain-why-it-is-so)
+  - [Someone must own the risk of the venture](read/11-accountability-stays-with-people.md#someone-must-own-the-risk-of-the-venture)
+  - [Licences reserve some decisions for qualified people](read/11-accountability-stays-with-people.md#licences-reserve-some-decisions-for-qualified-people)
+  - [Unclear rules keep a person in the loop](read/11-accountability-stays-with-people.md#unclear-rules-keep-a-person-in-the-loop)
+  - [The state must use its own judgement](read/11-accountability-stays-with-people.md#the-state-must-use-its-own-judgement)
+  - [When many firms fail together, the public pays](read/11-accountability-stays-with-people.md#when-many-firms-fail-together-the-public-pays)
 - [12. Those affected set the limits](read/12-those-affected-set-the-limits.md)
   - [A decision about a person’s rights needs a person](read/12-those-affected-set-the-limits.md#a-decision-about-a-persons-rights-needs-a-person)
   - [Workers have a say inside the firm](read/12-those-affected-set-the-limits.md#workers-have-a-say-inside-the-firm)
   - [Voters and professions can restrict automation](read/12-those-affected-set-the-limits.md#voters-and-professions-can-restrict-automation)
   - [War and security keep a person in command](read/12-those-affected-set-the-limits.md#war-and-security-keep-a-person-in-command)
   - [Standards are agreed, not generated](read/12-those-affected-set-the-limits.md#standards-are-agreed-not-generated)
-  - [The other side must accept the agent](read/12-those-affected-set-the-limits.md#the-other-side-must-accept-the-agent)
+  - [The other party must agree to deal with an agent](read/12-those-affected-set-the-limits.md#the-other-party-must-agree-to-deal-with-an-agent)
 - [13. People prefer people](read/13-people-prefer-people.md)
   - [Some demand is for the person](read/13-people-prefer-people.md#some-demand-is-for-the-person)
   - [Machine errors are forgiven less](read/13-people-prefer-people.md#machine-errors-are-forgiven-less)
-  - [People follow people](read/13-people-prefer-people.md#people-follow-people)
+  - [People follow a person, not a system](read/13-people-prefer-people.md#people-follow-a-person-not-a-system)
 
 </details>
 
@@ -165,7 +165,7 @@ Every citation links to the work itself.
 - [14. AI is not free](read/14-ai-is-not-free.md)
   - [AI itself is costly†](read/14-ai-is-not-free.md#ai-itself-is-costly)
   - [Scarce compute goes where it earns most](read/14-ai-is-not-free.md#scarce-compute-goes-where-it-earns-most)
-  - [The grid and the climate have other claims](read/14-ai-is-not-free.md#the-grid-and-the-climate-have-other-claims)
+  - [AI competes for power and climate budgets with everything else](read/14-ai-is-not-free.md#ai-competes-for-power-and-climate-budgets-with-everything-else)
   - [Adoption costs come first, the gains later](read/14-ai-is-not-free.md#adoption-costs-come-first-the-gains-later)
 - [15. Demand is finite](read/15-demand-is-finite.md)
   - [People have only so much time to choose](read/15-demand-is-finite.md#people-have-only-so-much-time-to-choose)
@@ -177,26 +177,26 @@ Every citation links to the work itself.
   - [When both sides automate, the contest absorbs the gain](read/16-competition-pushes-automation-too-far-too.md#when-both-sides-automate-the-contest-absorbs-the-gain)
   - [A flood of cheap output dilutes the market, and someone must sort it](read/16-competition-pushes-automation-too-far-too.md#a-flood-of-cheap-output-dilutes-the-market-and-someone-must-sort-it)
 - [17. Shared models make everyone alike](read/17-shared-models-make-everyone-alike.md)
-  - [Models lean towards the typical†](read/17-shared-models-make-everyone-alike.md#models-lean-towards-the-typical)
+  - [Models drift towards the typical answer†](read/17-shared-models-make-everyone-alike.md#models-drift-towards-the-typical-answer)
   - [Shared models fail together](read/17-shared-models-make-everyone-alike.md#shared-models-fail-together)
-  - [An economy on shared models needs variety from people, or a person to choose](read/17-shared-models-make-everyone-alike.md#an-economy-on-shared-models-needs-variety-from-people-or-a-person-to-choose)
+  - [An economy on shared models needs variety from people](read/17-shared-models-make-everyone-alike.md#an-economy-on-shared-models-needs-variety-from-people)
 - [18. Dependence on a few providers needs a fallback](read/18-dependence-on-a-few-providers-needs.md)
   - [The providers’ business may not last](read/18-dependence-on-a-few-providers-needs.md#the-providers-business-may-not-last)
-  - [Dependence needs a fallback, and a firm must know more than it buys](read/18-dependence-on-a-few-providers-needs.md#dependence-needs-a-fallback-and-a-firm-must-know-more-than-it-buys)
+  - [A firm must know more than it buys](read/18-dependence-on-a-few-providers-needs.md#a-firm-must-know-more-than-it-buys)
 
 </details>
 
 <details>
 <summary><b>Part VII. Taken together</b> · 1 chapter, 7 entries</summary>
 
-- [19. How the reasons act together](read/19-how-the-reasons-act-together.md)
-  - [All the hurdles must be cleared at once](read/19-how-the-reasons-act-together.md#all-the-hurdles-must-be-cleared-at-once)
-  - [Work can be redesigned around a hurdle, but not around all of them](read/19-how-the-reasons-act-together.md#work-can-be-redesigned-around-a-hurdle-but-not-around-all-of-them)
-  - [The reasons compete for the same few people](read/19-how-the-reasons-act-together.md#the-reasons-compete-for-the-same-few-people)
-  - [Attention works like a queue](read/19-how-the-reasons-act-together.md#attention-works-like-a-queue)
-  - [Many hurdles grow with AI activity](read/19-how-the-reasons-act-together.md#many-hurdles-grow-with-ai-activity)
-  - [Some hurdles do not fall as capability rises](read/19-how-the-reasons-act-together.md#some-hurdles-do-not-fall-as-capability-rises)
-  - [Rarer errors, bigger failures](read/19-how-the-reasons-act-together.md#rarer-errors-bigger-failures)
+- [19. How the hurdles act together](read/19-how-the-hurdles-act-together.md)
+  - [All the hurdles must be cleared at once](read/19-how-the-hurdles-act-together.md#all-the-hurdles-must-be-cleared-at-once)
+  - [Work can be redesigned around a hurdle, but not around all of them](read/19-how-the-hurdles-act-together.md#work-can-be-redesigned-around-a-hurdle-but-not-around-all-of-them)
+  - [The hurdles compete for the same few people](read/19-how-the-hurdles-act-together.md#the-hurdles-compete-for-the-same-few-people)
+  - [Attention works like a queue](read/19-how-the-hurdles-act-together.md#attention-works-like-a-queue)
+  - [Many hurdles grow with AI activity](read/19-how-the-hurdles-act-together.md#many-hurdles-grow-with-ai-activity)
+  - [Some hurdles do not fall as capability rises](read/19-how-the-hurdles-act-together.md#some-hurdles-do-not-fall-as-capability-rises)
+  - [As errors grow rarer, failures grow bigger](read/19-how-the-hurdles-act-together.md#as-errors-grow-rarer-failures-grow-bigger)
 
 </details>
 
@@ -207,11 +207,11 @@ Every citation links to the work itself.
 - [21. What being needed is worth](read/21-what-being-needed-is-worth.md)
   - [Being needed is not being well paid](read/21-what-being-needed-is-worth.md#being-needed-is-not-being-well-paid)
   - [A bottleneck that cannot be copied gains value as the rest gets cheaper](read/21-what-being-needed-is-worth.md#a-bottleneck-that-cannot-be-copied-gains-value-as-the-rest-gets-cheaper)
-  - [The pool can be small, and its gains unequal](read/21-what-being-needed-is-worth.md#the-pool-can-be-small-and-its-gains-unequal)
+  - [Few people may be needed, and the gains may be unequal](read/21-what-being-needed-is-worth.md#few-people-may-be-needed-and-the-gains-may-be-unequal)
 - [22. Will capability itself stall?](read/22-will-capability-itself-stall.md)
   - [Every exponential bends](read/22-will-capability-itself-stall.md#every-exponential-bends)
-  - [New frames come from people](read/22-will-capability-itself-stall.md#new-frames-come-from-people)
-  - [Learning from a handful of examples](read/22-will-capability-itself-stall.md#learning-from-a-handful-of-examples)
+  - [New ways of framing a problem come from people](read/22-will-capability-itself-stall.md#new-ways-of-framing-a-problem-come-from-people)
+  - [AI still needs far more examples than people do](read/22-will-capability-itself-stall.md#ai-still-needs-far-more-examples-than-people-do)
   - [The brain is efficient, and its units are rich](read/22-will-capability-itself-stall.md#the-brain-is-efficient-and-its-units-are-rich)
   - [A model is not a brain](read/22-will-capability-itself-stall.md#a-model-is-not-a-brain)
 
@@ -244,7 +244,7 @@ and society, and has a **trend**: it grows with AI activity, stays fixed, or fal
 <a href="https://gykovacs.github.io/ai-automation-tracker/#axes">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/grid-dark.svg">
-  <img src="docs/grid-light.svg" alt="The grid of the atlas: six questions as rows, six levels as columns, each entry a hexagon shaded by whether its need grows with AI, stays fixed or falls with capability" width="100%">
+  <img src="docs/grid-light.svg" alt="The grid of the atlas: six questions as rows, six levels as columns, every need listed by number and title with its trend and the status of its tests" width="100%">
 </picture>
 </a>
 
@@ -262,7 +262,7 @@ decide the matter have not been run: that is the point of tracking them.
 
 <table><tr><td>
 
-**Verification needs an independent anchor** · *source of the limit: structural*
+**Every check must end in something outside the AI** · *Done? · the work · fixed*
 
 AI checkers built on similar models and data share blind spots, so ten of them carry the information of only a few
 independent ones. A chain of checkers must end in something whose errors do not follow the AI's: a formal proof
@@ -284,15 +284,8 @@ budget in 17.5% of resamples.
 
 ## Explore the grid
 
-<a href="https://gykovacs.github.io/ai-automation-tracker/#axes">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/status-dark.svg">
-  <img src="docs/status-light.svg" alt="The same grid, each hexagon one entry striped by the status of its tests" width="100%">
-</picture>
-</a>
-
-On the [website](https://gykovacs.github.io/ai-automation-tracker/#axes) every hexagon opens its entry. Colour the
-grid by trend or by the status of the tests, pick out one trend, or go straight to the
+On the [website](https://gykovacs.github.io/ai-automation-tracker/#axes) every card opens its entry. Show the
+trend or the status of the tests, pick out one trend, or go straight to the
 [list of all 248 tests](https://gykovacs.github.io/ai-automation-tracker/#tests).
 
 ## Help improve it

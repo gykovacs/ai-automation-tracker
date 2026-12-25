@@ -13,7 +13,7 @@ The shared standards that let AI work at scale must be agreed among those who us
 - [Voters and professions can restrict automation](#voters-and-professions-can-restrict-automation)
 - [War and security keep a person in command](#war-and-security-keep-a-person-in-command)
 - [Standards are agreed, not generated](#standards-are-agreed-not-generated)
-- [The other side must accept the agent](#the-other-side-must-accept-the-agent)
+- [The other party must agree to deal with an agent](#the-other-party-must-agree-to-deal-with-an-agent)
 
 ## A decision about a person’s rights needs a person
 
@@ -275,7 +275,7 @@ The counter is that drafting is cheap and fast with AI, so the human part shrink
 
 </details>
 
-## The other side must accept the agent
+## The other party must agree to deal with an agent
 
 *Source of the limit: institutional.*
 
@@ -362,4 +362,4 @@ Employers must inform worker representatives before using high-risk AI ([Europea
 
 ---
 
-[← 11. Someone must answer for the work and own it](11-someone-must-answer-for-the-work.md) · [Contents](../README.md#contents) · [13. People prefer people →](13-people-prefer-people.md)
+[← 11. Accountability stays with people](11-accountability-stays-with-people.md) · [Contents](../README.md#contents) · [13. People prefer people →](13-people-prefer-people.md)

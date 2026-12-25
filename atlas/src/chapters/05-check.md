@@ -1,6 +1,6 @@
 ---
 kind: chapter
-title: A check needs an anchor outside the AI
+title: Trust must be earned outside the AI
 labels:
 - ch:check
 ---

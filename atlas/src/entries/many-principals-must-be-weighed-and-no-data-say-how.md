@@ -1,6 +1,6 @@
 ---
 id: many-principals-must-be-weighed-and-no-data-say-how
-title: Many principals must be weighed, and no data say how
+title: When work serves many people, someone must weigh them, and no data say how
 source: structural
 ---
 A firm serves owners, customers, employees, regulators and the public. Where their goals conflict, any plan serves them in some proportion, and no data say what the proportion should be: choosing it is a value choice, not a calculation. AI can lay out the options and their costs; the choice stays with those who govern the firm and must defend it to those who lose. Where goals agree, this hurdle disappears. This entry covers the weighting of interested parties, not contested norms that bind all of them or the balance between two kinds of error within one use.

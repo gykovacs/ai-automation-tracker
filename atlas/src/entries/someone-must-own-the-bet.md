@@ -1,6 +1,6 @@
 ---
 id: someone-must-own-the-bet
-title: Someone must own the bet
+title: Someone must own the risk of the venture
 source: institutional
 ---
 A decision under uncertainty that cannot be priced is a bet, and someone must place it and take the loss. An AI cannot own property or hold residual control over a firm's assets, so the final say and the risk stay with its owners, unless the law makes AI a person. This keeps people as owners and principals; it does not by itself keep them in the daily running of the work. This entry covers the residual claim and the bearing of loss before the outcome, not sanction for harm after it.

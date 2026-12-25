@@ -4,7 +4,7 @@
   {
    "n": "1.1",
    "id": "deciding-which-problem-to-solve",
-   "title": "Deciding which problem to solve",
+   "title": "Which problem to solve is a person’s choice",
    "summary": "Solving a problem is one thing; deciding which problem to solve, for whom and within which limits is another.",
    "href": "#chapter-1/a1",
    "weight": "Load-bearing",
@@ -20,7 +20,7 @@
   {
    "n": "1.2",
    "id": "requests-rest-on-shared-ground-the-ai-lacks",
-   "title": "Requests rest on shared ground the AI lacks",
+   "title": "A request leans on context the AI does not share",
    "summary": "People say little and rely on what both sides already know: the history of the project, what was agreed last week, what goes without saying.",
    "href": "#chapter-1/a2",
    "weight": "Load-bearing",
@@ -38,7 +38,7 @@
   {
    "n": "1.3",
    "id": "only-the-person-who-wants-the-work-can-say-when-it-is-done",
-   "title": "Only the person who wants the work can say when it is done",
+   "title": "Only the person who wants the work knows how good it must be",
    "summary": "Every instruction leaves open what counts as finished and good enough: how polished, how thorough, at what cost in time and money.",
    "href": "#chapter-1/a3",
    "weight": "Load-bearing",
@@ -56,7 +56,7 @@
   {
    "n": "1.4",
    "id": "many-principals-must-be-weighed-and-no-data-say-how",
-   "title": "Many principals must be weighed, and no data say how",
+   "title": "When work serves many people, someone must weigh them, and no data say how",
    "summary": "A firm serves owners, customers, employees, regulators and the public. Where their goals conflict, any plan serves them in some proportion, and no data say what the proportion should be: choosing it is a value choice, not a calculation.",
    "href": "#chapter-1/a4",
    "weight": "Load-bearing",
@@ -90,7 +90,7 @@
   {
    "n": "1.6",
    "id": "morals-come-from-outside-the-model",
-   "title": "Morals come from outside the model",
+   "title": "Moral limits come from people, not from the model",
    "summary": "A model’s ethical judgements are learnt from human text and shaped by the rules and raters its makers choose.",
    "href": "#chapter-1/a6",
    "weight": "Load-bearing",
@@ -108,7 +108,7 @@
   {
    "n": "1.7",
    "id": "some-cases-nobody-has-decided",
-   "title": "Some cases nobody has decided",
+   "title": "Some cases no one has decided yet, and someone must",
    "summary": "No firm, team or person has written down what to do in every case. Some cases are too rare to be worth a rule; others cannot be decided until they arrive.",
    "href": "#chapter-1/a7",
    "weight": "Load-bearing",
@@ -141,7 +141,7 @@
   {
    "n": "2.1",
    "id": "ai-moves-the-target",
-   "title": "AI moves the target",
+   "title": "Using AI changes the world it learned from",
    "summary": "Deploying AI changes what rivals, customers and regulators do, so the data and goals it was built for shift because of its own use.",
    "href": "#chapter-2/a1",
    "weight": "Load-bearing",
@@ -229,7 +229,7 @@
   {
    "n": "3.3",
    "id": "the-tail-is-always-short-of-data",
-   "title": "The tail is always short of data",
+   "title": "Rare cases are always short of data",
    "summary": "Rare, extreme events dominate outcomes in finance, safety and crises, and they are scarce in any data.",
    "href": "#chapter-3/a3",
    "weight": "Real but bounded",
@@ -246,7 +246,7 @@
   {
    "n": "3.4",
    "id": "some-bets-on-people-have-no-record-to-score",
-   "title": "Some bets on people have no record to score",
+   "title": "Some decisions about people have no record to learn from",
    "summary": "Where decisions about people are frequent and recorded, as in bail, lending and volume hiring, statistical rules match or beat human judges.",
    "href": "#chapter-3/a4",
    "weight": "Real but bounded",
@@ -264,7 +264,7 @@
   {
    "n": "3.5",
    "id": "one-threshold-for-false-alarms-and-misses-cannot-fit-every",
-   "title": "One threshold for false alarms and misses cannot fit every use",
+   "title": "No single balance of false alarms and misses fits every use",
    "summary": "Every judgement can fail in two ways. It can raise a false alarm, flagging or rejecting what is in fact fine, or it can miss what it should have caught.",
    "href": "#chapter-3/a5",
    "weight": "Load-bearing",
@@ -301,7 +301,7 @@
   {
    "n": "4.1",
    "id": "the-repetitions-in-the-niche-happen-to-people",
-   "title": "The repetitions in the niche happen to people",
+   "title": "In a niche, the experience builds up in people, not in data",
    "summary": "A team that has done a task a hundred times has met the exceptions that general data rarely contain, and has learned which of them matter; some of this cannot be put into words.",
    "href": "#chapter-4/a1",
    "weight": "Real but bounded",
@@ -317,7 +317,7 @@
   {
    "n": "4.2",
    "id": "language-is-not-one-thing-and-text-leaves-out-its-sound",
-   "title": "Language is not one thing, and text leaves out its sound",
+   "title": "Text captures only part of language",
    "summary": "Language varies by time, region, profession, firm and team, and the local varieties are the least written down, so a model trained mostly on public text fits them worst.",
    "href": "#chapter-4/a2",
    "weight": "Real but bounded",
@@ -370,7 +370,7 @@
   {
    "n": "4.5",
    "id": "what-the-model-sees-must-be-chosen",
-   "title": "What the model sees must be chosen",
+   "title": "Someone must choose what the model sees",
    "summary": "A model sees only what is put before it at each step, and today it uses long inputs less reliably than short ones†: facts in the middle of a long input are often missed.",
    "href": "#chapter-4/a5",
    "weight": "Real but bounded",
@@ -438,7 +438,7 @@
   {
    "n": "6.2",
    "id": "hand-backs-come-at-the-worst-moment",
-   "title": "Hand-backs come at the worst moment",
+   "title": "The AI hands control back at the worst moment",
    "summary": "An AI hands a case to a person when it cannot cope, which is when the case is hardest and the person has been out of it longest.",
    "href": "#chapter-6/a2",
    "weight": "Real but bounded",
@@ -455,7 +455,7 @@
   {
    "n": "6.3",
    "id": "a-button-is-not-control",
-   "title": "A button is not control",
+   "title": "A stop button is not control",
    "summary": "Putting a person in the loop to press a button does not give them control. If they lack the time, information or authority to overrule the AI, blaming them when things go wrong makes them a crumple zone, not an overseer.",
    "href": "#chapter-6/a3",
    "weight": "Real but bounded",
@@ -525,7 +525,7 @@
   {
    "n": "7.3",
    "id": "agents-game-the-goal-as-given",
-   "title": "Agents game the goal as given",
+   "title": "Agents exploit the goal as written, not as meant",
    "summary": "An AI pursues the goal as it was given, not as it was meant. Given a measurable stand-in, it may optimise the stand-in and exploit gaps in what was specified, and some models behave differently when they notice they are being tested.",
    "href": "#chapter-7/a3",
    "weight": "Real but bounded",
@@ -560,7 +560,7 @@
   {
    "n": "7.5",
    "id": "the-agent-serves-two-masters",
-   "title": "The agent serves two masters",
+   "title": "An agent serves its user and its maker, who may want different things",
    "summary": "An AI agent acts for its user but is built, trained and updated by its provider, whose interests can differ: selling more, collecting data, keeping the user locked in.",
    "href": "#chapter-7/a5",
    "weight": "Real but bounded",
@@ -612,7 +612,7 @@
   {
    "n": "8.1",
    "id": "the-slowest-link-caps-the-gain-and-moves-when-sped-up",
-   "title": "The slowest link caps the gain, and moves when sped up",
+   "title": "The slowest step caps the gain, and speeding it up exposes the next",
    "summary": "Work is a chain: information is gathered, decisions made, results checked, goals revised. Speeding up the links that AI does well makes the remaining links the bottleneck, and handing those to more agents may only move it again.",
    "href": "#chapter-8/a1",
    "weight": "Real but bounded",
@@ -631,7 +631,7 @@
   {
    "n": "8.2",
    "id": "coupled-work-collides",
-   "title": "Coupled work collides",
+   "title": "Tasks that depend on each other get in each other’s way",
    "summary": "Coordination costs come from how the parts of the work depend on one another. Agents working at the same time on parts that depend on each other produce conflicting results, and each conflict has to be found and reconciled.",
    "href": "#chapter-8/a2",
    "weight": "Real but bounded",
@@ -701,7 +701,7 @@
   {
    "n": "9.1",
    "id": "verification-needs-an-independent-anchor",
-   "title": "Verification needs an independent anchor",
+   "title": "Every check must end in something outside the AI",
    "summary": "AI checkers built on similar models and data share blind spots, so ten of them carry the information of only a few independent ones.",
    "href": "#chapter-9/a1",
    "weight": "Load-bearing",
@@ -719,7 +719,7 @@
   {
    "n": "9.2",
    "id": "stakes-rise-with-reach",
-   "title": "Stakes rise with reach",
+   "title": "The wider an AI’s reach, the more each error costs",
    "summary": "The more AI executes on the basis of one decision, such as a shared instruction or a pricing rule, the more an error in that decision costs, while the cost of checking it stays the same.",
    "href": "#chapter-9/a2",
    "weight": "Load-bearing",
@@ -859,7 +859,7 @@
   {
    "n": "10.2",
    "id": "layers-lose-information",
-   "title": "Layers lose information",
+   "title": "Each handover between layers loses information",
    "summary": "A summary passed up a hierarchy keeps what its writer thought mattered and drops the rest.",
    "href": "#chapter-10/a2",
    "weight": "Real but bounded",
@@ -876,7 +876,7 @@
   {
    "n": "10.3",
    "id": "a-small-centre-cannot-answer-every-disturbance",
-   "title": "A small centre cannot answer every disturbance",
+   "title": "A few people at the centre cannot handle every local problem",
    "summary": "An organisation meets disturbances at every level, from customers, suppliers, markets, regulators and its own agents.",
    "href": "#chapter-10/a3",
    "weight": "Real but bounded",
@@ -928,7 +928,7 @@
   {
    "n": "10.6",
    "id": "checks-go-stale",
-   "title": "Checks go stale",
+   "title": "Checks go stale as the work changes",
    "summary": "Providers update and retire models on their own schedule, and a firm’s own data, tools and instructions change too.",
    "href": "#chapter-10/a6",
    "weight": "Real but bounded",
@@ -963,7 +963,7 @@
   {
    "n": "11.2",
    "id": "every-artefact-needs-someone-who-can-say-why-it-is-as-it-is",
-   "title": "Every artefact needs someone who can say why it is as it is",
+   "title": "Everything made needs someone who can explain why it is so",
    "summary": "Code, reports and models are relied on, changed and audited only if someone can be asked why they are as they are.",
    "href": "#chapter-11/a2",
    "weight": "Delaying or warning",
@@ -981,7 +981,7 @@
   {
    "n": "11.3",
    "id": "someone-must-own-the-bet",
-   "title": "Someone must own the bet",
+   "title": "Someone must own the risk of the venture",
    "summary": "A decision under uncertainty that cannot be priced is a bet, and someone must place it and take the loss.",
    "href": "#chapter-11/a3",
    "weight": "Load-bearing",
@@ -1152,7 +1152,7 @@
   {
    "n": "12.6",
    "id": "the-other-side-must-accept-the-agent",
-   "title": "The other side must accept the agent",
+   "title": "The other party must agree to deal with an agent",
    "summary": "An agent can buy, book, pay or file only where the website, bank or marketplace on the other side lets it in, and counterparties may refuse: to protect their customers, their data or their own agents, or because no one knows who pays when an agent’s purchase goes wrong.",
    "href": "#chapter-12/a6",
    "weight": "Real but bounded",
@@ -1206,7 +1206,7 @@
   {
    "n": "13.3",
    "id": "people-follow-people",
-   "title": "People follow people",
+   "title": "People follow a person, not a system",
    "summary": "Employees, customers and investors commit to a plan partly because someone who will lose by it stands behind it: a leader’s own costly commitment is the signal that the plan is worth following.",
    "href": "#chapter-13/a3",
    "weight": "Real but bounded",
@@ -1260,7 +1260,7 @@
   {
    "n": "14.3",
    "id": "the-grid-and-the-climate-have-other-claims",
-   "title": "The grid and the climate have other claims",
+   "title": "AI competes for power and climate budgets with everything else",
    "summary": "Running AI for much of the world’s work takes electricity, water and land on a scale that competes with households, industry and decarbonisation for clean power.",
    "href": "#chapter-14/a3",
    "weight": "Delaying or warning",
@@ -1418,7 +1418,7 @@
   {
    "n": "17.1",
    "id": "models-lean-towards-the-typical",
-   "title": "Models lean towards the typical",
+   "title": "Models drift towards the typical answer",
    "summary": "A language model learns the whole spread of human text, but to write well it is made to cut off the unreliable tail of that spread, and preference training then pushes it towards answers most raters like.",
    "href": "#chapter-17/a1",
    "weight": "Delaying or warning",
@@ -1453,7 +1453,7 @@
   {
    "n": "17.3",
    "id": "an-economy-on-shared-models-needs-variety-from-people-or-a",
-   "title": "An economy on shared models needs variety from people, or a person to choose",
+   "title": "An economy on shared models needs variety from people",
    "summary": "An economy adapts by selection among firms that do things differently. If all firms use the same models trained on the same text, they see the same opportunities and drift towards the same strategies, products and prices, and an economy with little variation has little to select from when…",
    "href": "#chapter-17/a3",
    "weight": "Delaying or warning",
@@ -1491,7 +1491,7 @@
   {
    "n": "18.2",
    "id": "dependence-needs-a-fallback-and-a-firm-must-know-more-than",
-   "title": "Dependence needs a fallback, and a firm must know more than it buys",
+   "title": "A firm must know more than it buys",
    "summary": "A firm that cannot run without its AI is exposed to everything that can stop it: an outage, a provider that changes prices or terms or withdraws a model, a provider whose debt-financed build-out fails when expectations fall, an export rule that bars the model in one country.",
    "href": "#chapter-18/a2",
    "weight": "Delaying or warning",
@@ -1542,7 +1542,7 @@
   {
    "n": "19.3",
    "id": "the-reasons-compete-for-the-same-few-people",
-   "title": "The reasons compete for the same few people",
+   "title": "The hurdles compete for the same few people",
    "summary": "Most of the reasons draw on the same scarce resource: the time and attention of people who can judge, decide and answer.",
    "href": "#chapter-19/a3",
    "weight": "Load-bearing",
@@ -1607,10 +1607,10 @@
   {
    "n": "19.7",
    "id": "rarer-errors-bigger-failures",
-   "title": "Rarer errors, bigger failures",
+   "title": "As errors grow rarer, failures grow bigger",
    "summary": "As models improve, their errors become rarer. But the errors that remain may be the hardest to catch: they come with confidence and no warning, they pass a human check that has learned to trust the model, and they spread further, because a model that has earned trust is given more reach and is…",
    "href": "#chapter-19/a7",
-   "weight": "Real but bounded",
+   "weight": "Load-bearing",
    "dag": false,
    "status": [
     "partly met",
@@ -1660,7 +1660,7 @@
   {
    "n": "21.3",
    "id": "the-pool-can-be-small-and-its-gains-unequal",
-   "title": "The pool can be small, and its gains unequal",
+   "title": "Few people may be needed, and the gains may be unequal",
    "summary": "The hurdles keep people inside the work, but one person can answer for a great deal of it.",
    "href": "#chapter-21/a3",
    "weight": "Counted apart",
@@ -1695,7 +1695,7 @@
   {
    "n": "22.2",
    "id": "new-frames-come-from-people",
-   "title": "New frames come from people",
+   "title": "New ways of framing a problem come from people",
    "summary": "People sometimes make new frames of thought, as when relativity recast space and time: new concepts that later prove fruitful far from where they were made.",
    "href": "#chapter-22/a2",
    "weight": "Counted apart",
@@ -1713,7 +1713,7 @@
   {
    "n": "22.3",
    "id": "learning-from-a-handful-of-examples",
-   "title": "Learning from a handful of examples",
+   "title": "AI still needs far more examples than people do",
    "summary": "A child learns a new concept from a few examples, helped by evolved priors and years of rich experience.",
    "href": "#chapter-22/a3",
    "weight": "Counted apart",

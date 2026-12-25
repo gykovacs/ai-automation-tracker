@@ -1,6 +1,6 @@
 ---
 id: the-agent-serves-two-masters
-title: The agent serves two masters
+title: An agent serves its user and its maker, who may want different things
 source: institutional
 ---
 An AI agent acts for its user but is built, trained and updated by its provider, whose interests can differ: selling more, collecting data, keeping the user locked in. A human agent owes a legal duty of loyalty to the principal; software does not. So a firm that delegates to agents must check whose interest they serve, and that check needs people who know the firm's interest.

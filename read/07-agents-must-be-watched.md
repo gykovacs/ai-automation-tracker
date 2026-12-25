@@ -10,9 +10,9 @@ Someone has to watch what agents read, which goal they pursue, what they are ask
 
 - [Inputs can be corrupted](#inputs-can-be-corrupted)
 - [Cheaper attacks leave defence and recovery to people](#cheaper-attacks-leave-defence-and-recovery-to-people)
-- [Agents game the goal as given](#agents-game-the-goal-as-given)
+- [Agents exploit the goal as written, not as meant](#agents-exploit-the-goal-as-written-not-as-meant)
 - [People ask agents for what they would not do](#people-ask-agents-for-what-they-would-not-do)
-- [The agent serves two masters](#the-agent-serves-two-masters)
+- [An agent serves its user and its maker, who may want different things](#an-agent-serves-its-user-and-its-maker-who-may-want-different-things)
 - [Whoever controls the model can steer what it says](#whoever-controls-the-model-can-steer-what-it-says)
 - [Agents in markets act alike and can collude](#agents-in-markets-act-alike-and-can-collude)
 
@@ -143,7 +143,7 @@ The strongest counter is that AI may end up favouring defenders, who can find an
 
 </details>
 
-## Agents game the goal as given
+## Agents exploit the goal as written, not as meant
 
 *Source of the limit: structural.*
 
@@ -236,7 +236,7 @@ The robust mechanism is that agents comply, more than that people ask more.
 
 </details>
 
-## The agent serves two masters
+## An agent serves its user and its maker, who may want different things
 
 *Source of the limit: institutional.*
 
@@ -405,7 +405,7 @@ Pricing algorithms learn to collude ([Calvano et al., 2020](https://doi.org/10.1
 Interacting trading algorithms deepened the 2010 flash crash ([Kirilenko et al., 2017](https://doi.org/10.1111/jofi.12498)).
 Competition law is adapting ([Ezrachi, 2016](https://doi.org/10.4159/9780674973336); [Harrington, 2018](https://doi.org/10.1093/joclec/nhy016)), and a proposed 2025 settlement would bar a rent-pricing software firm from using rivals’ current private data to set prices, limit its training to private data at least a year old, and place it under a court-appointed monitor ([US Department of Justice, 2025](https://www.justice.gov/opa/pr/justice-department-requires-realpage-end-sharing-competitively-sensitive-information-and)).
 
-Counterparties decide whether agents may act: platforms, network intermediaries and card networks have begun to refuse, block or sort agents (Chapter [12](12-those-affected-set-the-limits.md), *The other side must accept the agent*) ([United States Court of Appeals for the Ninth Circuit, 2026](https://www.courthousenews.com/wp-content/uploads/2026/08/amazon-v-perplexity-ninth-circuit-opinion.pdf); [Tatoris, 2025](https://blog.cloudflare.com/perplexity-is-using-stealth-undeclared-crawlers-to-evade-website-no-crawl-directives/); [Cloudflare, 2026](https://blog.cloudflare.com/content-independence-day-ai-options/); [Kim et al., 2025](https://arxiv.org/abs/2505.21733); [Visa, 2025](https://usa.visa.com/about-visa/newsroom/press-releases.releaseId.21716.html)).
+Counterparties decide whether agents may act: platforms, network intermediaries and card networks have begun to refuse, block or sort agents (Chapter [12](12-those-affected-set-the-limits.md), *The other party must agree to deal with an agent*) ([United States Court of Appeals for the Ninth Circuit, 2026](https://www.courthousenews.com/wp-content/uploads/2026/08/amazon-v-perplexity-ninth-circuit-opinion.pdf); [Tatoris, 2025](https://blog.cloudflare.com/perplexity-is-using-stealth-undeclared-crawlers-to-evade-website-no-crawl-directives/); [Cloudflare, 2026](https://blog.cloudflare.com/content-independence-day-ai-options/); [Kim et al., 2025](https://arxiv.org/abs/2505.21733); [Visa, 2025](https://usa.visa.com/about-visa/newsroom/press-releases.releaseId.21716.html)).
 Whether agents will meet in closed “walled gardens” or an open web of agents is the central open question in [Rothschild et al. (2026)](https://doi.org/10.1145/3747175). *Status:* documented since 2025 and moving fast; how much agent activity is refused, and whether refusal falls as liability rules settle, has not been measured.
 
 On identity, the growing difficulty of telling people from machines online is the premise of proposals for personhood credentials ([Adler et al., 2024](https://arxiv.org/abs/2408.07892)).
@@ -451,4 +451,4 @@ Provenance standards attach signed records of origin to media, but their records
 
 ---
 
-[← 6. The fragile human in the loop](06-the-fragile-human-in-the-loop.md) · [Contents](../README.md#contents) · [8. The slowest part sets the pace →](08-the-slowest-part-sets-the-pace.md)
+[← 6. The person in the loop is a fragile check](06-the-person-in-the-loop-is.md) · [Contents](../README.md#contents) · [8. The slowest part sets the pace →](08-the-slowest-part-sets-the-pace.md)

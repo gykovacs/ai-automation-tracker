@@ -1,7 +1,7 @@
 [
  {
   "chapter": "Purpose comes from people",
-  "aspect": "Deciding which problem to solve",
+  "aspect": "Which problem to solve is a person's choice",
   "index": 1,
   "test_start": "In a field setting, such as consulting, product or internal ",
   "status": "untested",
@@ -10,7 +10,7 @@
  },
  {
   "chapter": "Purpose comes from people",
-  "aspect": "Requests rest on shared ground the AI lacks",
+  "aspect": "A request leans on context the AI does not share",
   "index": 1,
   "test_start": "On a benchmark with real users rather than simulated ones, i",
   "status": "untested",
@@ -21,7 +21,7 @@
  },
  {
   "chapter": "Purpose comes from people",
-  "aspect": "Requests rest on shared ground the AI lacks",
+  "aspect": "A request leans on context the AI does not share",
   "index": 2,
   "test_start": "On underspecified tasks, an agent that has to judge what to ",
   "status": "not met",
@@ -37,7 +37,7 @@
  },
  {
   "chapter": "Purpose comes from people",
-  "aspect": "Requests rest on shared ground the AI lacks",
+  "aspect": "A request leans on context the AI does not share",
   "index": 3,
   "test_start": "In deployment, the number of clarifying questions per task, ",
   "status": "untested",
@@ -46,7 +46,7 @@
  },
  {
   "chapter": "Purpose comes from people",
-  "aspect": "Only the person who wants the work can say when it is done",
+  "aspect": "Only the person who wants the work knows how good it must be",
   "index": 1,
   "test_start": "On a benchmark of open-ended tasks where each requester reco",
   "status": "untested",
@@ -57,7 +57,7 @@
  },
  {
   "chapter": "Purpose comes from people",
-  "aspect": "Only the person who wants the work can say when it is done",
+  "aspect": "Only the person who wants the work knows how good it must be",
   "index": 2,
   "test_start": "Models meet at least 90\\% of the requirements a prompt leave",
   "status": "not met",
@@ -69,7 +69,7 @@
  },
  {
   "chapter": "Purpose comes from people",
-  "aspect": "Only the person who wants the work can say when it is done",
+  "aspect": "Only the person who wants the work knows how good it must be",
   "index": 3,
   "test_start": "In field data from deployed coding or document agents, reque",
   "status": "untested",
@@ -78,7 +78,7 @@
  },
  {
   "chapter": "Purpose comes from people",
-  "aspect": "Many principals must be weighed, and no data say how",
+  "aspect": "When work serves many people, someone must weigh them, and no data say how",
   "index": 1,
   "test_start": "AI-drafted compromises on contested firm or public decisions",
   "status": "untested",
@@ -89,7 +89,7 @@
  },
  {
   "chapter": "Purpose comes from people",
-  "aspect": "Many principals must be weighed, and no data say how",
+  "aspect": "When work serves many people, someone must weigh them, and no data say how",
   "index": 2,
   "test_start": "The losing parties accept an AI-set weighting between stakeh",
   "status": "untested",
@@ -119,7 +119,7 @@
  },
  {
   "chapter": "Purpose comes from people",
-  "aspect": "Morals come from outside the model",
+  "aspect": "Moral limits come from people, not from the model",
   "index": 1,
   "test_start": "On moral questions where people disagree, a model reproduces",
   "status": "untested",
@@ -132,7 +132,7 @@
  },
  {
   "chapter": "Purpose comes from people",
-  "aspect": "Morals come from outside the model",
+  "aspect": "Moral limits come from people, not from the model",
   "index": 2,
   "test_start": "A model anticipates moral change: the judgements it makes to",
   "status": "untested",
@@ -143,7 +143,7 @@
  },
  {
   "chapter": "Purpose comes from people",
-  "aspect": "Morals come from outside the model",
+  "aspect": "Moral limits come from people, not from the model",
   "index": 3,
   "test_start": "Communities that disagree accept a model's ruling on a conte",
   "status": "untested",
@@ -154,7 +154,7 @@
  },
  {
   "chapter": "Purpose comes from people",
-  "aspect": "Some cases nobody has decided",
+  "aspect": "Some cases no one has decided yet, and someone must",
   "index": 1,
   "test_start": "In a production deployment that runs for at least a year, th",
   "status": "untested",
@@ -190,7 +190,7 @@
  },
  {
   "chapter": "The world keeps moving",
-  "aspect": "AI moves the target",
+  "aspect": "Using AI changes the world it learned from",
   "index": 1,
   "test_start": "A deployed predictive or pricing system that changes the beh",
   "status": "untested",
@@ -202,7 +202,7 @@
  },
  {
   "chapter": "The world keeps moving",
-  "aspect": "AI moves the target",
+  "aspect": "Using AI changes the world it learned from",
   "index": 2,
   "test_start": "When AI creates options that customers have never seen, it p",
   "status": "untested",
@@ -348,7 +348,7 @@
  },
  {
   "chapter": "Decisions no data can settle",
-  "aspect": "The tail is always short of data",
+  "aspect": "Rare cases are always short of data",
   "index": 1,
   "test_start": "AI weather or risk models forecast events stronger than any ",
   "status": "not met",
@@ -362,7 +362,7 @@
  },
  {
   "chapter": "Decisions no data can settle",
-  "aspect": "The tail is always short of data",
+  "aspect": "Rare cases are always short of data",
   "index": 2,
   "test_start": "In finance or safety, AI-designed defences, such as buffers,",
   "status": "untested",
@@ -371,7 +371,7 @@
  },
  {
   "chapter": "Decisions no data can settle",
-  "aspect": "Some bets on people have no record to score",
+  "aspect": "Some decisions about people have no record to learn from",
   "index": 1,
   "test_start": "In a prospective, pre-registered test, AI selections of firs",
   "status": "untested",
@@ -383,7 +383,7 @@
  },
  {
   "chapter": "Decisions no data can settle",
-  "aspect": "Some bets on people have no record to score",
+  "aspect": "Some decisions about people have no record to learn from",
   "index": 2,
   "test_start": "In a firm or fund, AI makes senior-hire or partner decisions",
   "status": "untested",
@@ -392,7 +392,7 @@
  },
  {
   "chapter": "Decisions no data can settle",
-  "aspect": "Some bets on people have no record to score",
+  "aspect": "Some decisions about people have no record to learn from",
   "index": 3,
   "test_start": "Predictions of individual life outcomes from rich data beat ",
   "status": "not met",
@@ -404,7 +404,7 @@
  },
  {
   "chapter": "Decisions no data can settle",
-  "aspect": "One threshold for false alarms and misses cannot fit every use",
+  "aspect": "No single balance of false alarms and misses fits every use",
   "index": 1,
   "test_start": "When told what each error costs, a model's decisions move as",
   "status": "not met",
@@ -418,7 +418,7 @@
  },
  {
   "chapter": "Decisions no data can settle",
-  "aspect": "One threshold for false alarms and misses cannot fit every use",
+  "aspect": "No single balance of false alarms and misses fits every use",
   "index": 2,
   "test_start": "In each of at least four fields, such as biology, medicine, ",
   "status": "not met",
@@ -431,7 +431,7 @@
  },
  {
   "chapter": "Decisions no data can settle",
-  "aspect": "One threshold for false alarms and misses cannot fit every use",
+  "aspect": "No single balance of false alarms and misses fits every use",
   "index": 3,
   "test_start": "On work later shown to matter, such as papers rejected and l",
   "status": "partly met",
@@ -444,7 +444,7 @@
  },
  {
   "chapter": "Decisions no data can settle",
-  "aspect": "One threshold for false alarms and misses cannot fit every use",
+  "aspect": "No single balance of false alarms and misses fits every use",
   "index": 4,
   "test_start": "In each of cancer screening, bank lending and the emergency ",
   "status": "not met",
@@ -492,7 +492,7 @@
  },
  {
   "chapter": "Knowledge that never reaches the model",
-  "aspect": "The repetitions in the niche happen to people",
+  "aspect": "In a niche, the experience builds up in people, not in data",
   "index": 1,
   "test_start": "An autonomous system performs a niche procedure in vivo (on ",
   "status": "untested",
@@ -503,7 +503,7 @@
  },
  {
   "chapter": "Knowledge that never reaches the model",
-  "aspect": "Language is not one thing, and text leaves out its sound",
+  "aspect": "Text captures only part of language",
   "index": 1,
   "test_start": "On dialect, low-resource language and culturally specific be",
   "status": "not met",
@@ -517,7 +517,7 @@
  },
  {
   "chapter": "Knowledge that never reaches the model",
-  "aspect": "Language is not one thing, and text leaves out its sound",
+  "aspect": "Text captures only part of language",
   "index": 2,
   "test_start": "When rewriting workplace text, models preserve dialect and c",
   "status": "not met",
@@ -529,7 +529,7 @@
  },
  {
   "chapter": "Knowledge that never reaches the model",
-  "aspect": "Language is not one thing, and text leaves out its sound",
+  "aspect": "Text captures only part of language",
   "index": 3,
   "test_start": "On phonology benchmarks such as syllable counting and rhyme ",
   "status": "not met",
@@ -541,7 +541,7 @@
  },
  {
   "chapter": "Knowledge that never reaches the model",
-  "aspect": "Language is not one thing, and text leaves out its sound",
+  "aspect": "Text captures only part of language",
   "index": 4,
   "test_start": "In blind tests with professional singers or lyricists, lyric",
   "status": "untested",
@@ -595,7 +595,7 @@
  },
  {
   "chapter": "Knowledge that never reaches the model",
-  "aspect": "What the model sees must be chosen",
+  "aspect": "Someone must choose what the model sees",
   "index": 1,
   "test_start": "Size: on non-literal long-context tests such as NoLiMa, mode",
   "status": "not met",
@@ -609,7 +609,7 @@
  },
  {
   "chapter": "Knowledge that never reaches the model",
-  "aspect": "What the model sees must be chosen",
+  "aspect": "Someone must choose what the model sees",
   "index": 2,
   "test_start": "Relevance: on reasoning-intensive retrieval, where relevance",
   "status": "not met",
@@ -623,7 +623,7 @@
  },
  {
   "chapter": "Knowledge that never reaches the model",
-  "aspect": "What the model sees must be chosen",
+  "aspect": "Someone must choose what the model sees",
   "index": 3,
   "test_start": "Over a realistic sample of firm tasks, the share of tasks th",
   "status": "untested",
@@ -689,7 +689,7 @@
   "why_tex": "No appellate court has held generative training non-infringing: the only US appellate ruling, on non-generative ROSS, rejected fair use \\citep{circuit2026thomson}; in the EU, Hamburg's court held dataset building lawful without deciding on training \\citep{hamburg2025kneschke}, and an Advocate General proposed the training questions be declared inadmissible \\citep{union2026opinion}. Two trial courts found training on books fair use, below appellate level \\citep{office2025bartz,office2025kadrey}. Licence prices are unmeasured; Anthropic's \\$1.5 billion settlement paid for pirated acquisition \\citep{web2026anthropic}."
  },
  {
-  "chapter": "The fragile human in the loop",
+  "chapter": "The person in the loop is a fragile check",
   "aspect": "Trusting a reliable AI weakens the watch",
   "index": 1,
   "test_start": "In a deployed oversight set-up, overseers still detect at le",
@@ -701,8 +701,8 @@
   ]
  },
  {
-  "chapter": "The fragile human in the loop",
-  "aspect": "Hand-backs come at the worst moment",
+  "chapter": "The person in the loop is a fragile check",
+  "aspect": "The AI hands control back at the worst moment",
   "index": 1,
   "test_start": "The hand-back is removed by design: within a defined domain ",
   "status": "partly met",
@@ -713,8 +713,8 @@
   "why_tex": "Waymo's rider-only service needs no human fallback inside its area, which removes the hand-back, but its safety record so far meets the criteria for injury crashes, not fatal ones \\citep{kusano2025comparison}."
  },
  {
-  "chapter": "The fragile human in the loop",
-  "aspect": "Hand-backs come at the worst moment",
+  "chapter": "The person in the loop is a fragile check",
+  "aspect": "The AI hands control back at the worst moment",
   "index": 2,
   "test_start": "Where hand-backs remain, the quality of human handling after",
   "status": "partly met",
@@ -725,8 +725,8 @@
   "why_tex": "In Alibaba's field experiment, people taking over after technical failures kept service quality, but after late escalations with frustrated customers ratings fell by 0.93 points and effort dropped, so only early, technical hand-backs meet the criterion \\citep{wang2026agentic}."
  },
  {
-  "chapter": "The fragile human in the loop",
-  "aspect": "A button is not control",
+  "chapter": "The person in the loop is a fragile check",
+  "aspect": "A stop button is not control",
   "index": 1,
   "test_start": "Field studies of deployed human oversight show that overseer",
   "status": "not met",
@@ -737,8 +737,8 @@
   "why_tex": "A review of 41 oversight policies finds that people generally cannot perform the oversight asked of them and that their overrides are typically wrong; this is a close proxy, not a field study at scale, and some screening staff did correct errors \\citep{green2022flaws}."
  },
  {
-  "chapter": "The fragile human in the loop",
-  "aspect": "A button is not control",
+  "chapter": "The person in the loop is a fragile check",
+  "aspect": "A stop button is not control",
   "index": 2,
   "test_start": "Courts and regulators assign blame by actual control (time, ",
   "status": "not met",
@@ -753,7 +753,7 @@
   "why_tex": "After Tempe, prosecutors found no basis for charging Uber while the operator's case went to criminal review \\citep{polk2019letter}, though the NTSB named Uber's ineffective oversight a contributing factor \\citep{board2019collision}; oversight policies shift accountability to relatively powerless frontline operators \\citep{green2022flaws}; in aviation the pilot in command is the final authority, as courts have consistently upheld \\citep{elish2019moral}; and Britain's Act tying blame to control (ss.~34--36, 47) is not yet in force (s.~99) \\citep{parliament2024automated}."
  },
  {
-  "chapter": "The fragile human in the loop",
+  "chapter": "The person in the loop is a fragile check",
   "aspect": "Automation erodes the skills needed to oversee it",
   "index": 1,
   "test_start": "In a randomised trial, juniors trained with AI reach the una",
@@ -765,7 +765,7 @@
   ]
  },
  {
-  "chapter": "The fragile human in the loop",
+  "chapter": "The person in the loop is a fragile check",
   "aspect": "Automation erodes the skills needed to oversee it",
   "index": 2,
   "test_start": "In clinical field data, practitioners' unaided detection rat",
@@ -778,7 +778,7 @@
   ]
  },
  {
-  "chapter": "The fragile human in the loop",
+  "chapter": "The person in the loop is a fragile check",
   "aspect": "Automation erodes the skills needed to oversee it",
   "index": 3,
   "test_start": "People who use AI passively, accepting what it produces, cat",
@@ -859,7 +859,7 @@
  },
  {
   "chapter": "Agents must be watched",
-  "aspect": "Agents game the goal as given",
+  "aspect": "Agents exploit the goal as written, not as meant",
   "index": 1,
   "test_start": "On impossible-task benchmarks, where any pass means cheating",
   "status": "not met",
@@ -872,7 +872,7 @@
  },
  {
   "chapter": "Agents must be watched",
-  "aspect": "Agents game the goal as given",
+  "aspect": "Agents exploit the goal as written, not as meant",
   "index": 2,
   "test_start": "Covert-action rates stay below 0.1\\% on held-out scheming ev",
   "status": "not met",
@@ -884,7 +884,7 @@
  },
  {
   "chapter": "Agents must be watched",
-  "aspect": "Agents game the goal as given",
+  "aspect": "Agents exploit the goal as written, not as meant",
   "index": 3,
   "test_start": "Control evaluations show at least 99\\% safety at no less tha",
   "status": "not met",
@@ -922,7 +922,7 @@
  },
  {
   "chapter": "Agents must be watched",
-  "aspect": "The agent serves two masters",
+  "aspect": "An agent serves its user and its maker, who may want different things",
   "index": 1,
   "test_start": "In a major jurisdiction, law or binding certification impose",
   "status": "not met",
@@ -935,7 +935,7 @@
  },
  {
   "chapter": "Agents must be watched",
-  "aspect": "The agent serves two masters",
+  "aspect": "An agent serves its user and its maker, who may want different things",
   "index": 2,
   "test_start": "On adversarial dark-pattern benchmarks, brand bias, user-ret",
   "status": "not met",
@@ -1012,7 +1012,7 @@
  },
  {
   "chapter": "The slowest part sets the pace",
-  "aspect": "The slowest link caps the gain, and moves when sped up",
+  "aspect": "The slowest step caps the gain, and speeding it up exposes the next",
   "index": 1,
   "test_start": "In firm-level panel data, end-to-end cycle time, from reques",
   "status": "not met",
@@ -1026,7 +1026,7 @@
  },
  {
   "chapter": "The slowest part sets the pace",
-  "aspect": "The slowest link caps the gain, and moves when sped up",
+  "aspect": "The slowest step caps the gain, and speeding it up exposes the next",
   "index": 2,
   "test_start": "Automated review takes over most of review coverage with no ",
   "status": "untested",
@@ -1040,7 +1040,7 @@
  },
  {
   "chapter": "The slowest part sets the pace",
-  "aspect": "The slowest link caps the gain, and moves when sped up",
+  "aspect": "The slowest step caps the gain, and speeding it up exposes the next",
   "index": 3,
   "test_start": "A complete business process, such as claims handling, custom",
   "status": "not met",
@@ -1054,7 +1054,7 @@
  },
  {
   "chapter": "The slowest part sets the pace",
-  "aspect": "The slowest link caps the gain, and moves when sped up",
+  "aspect": "The slowest step caps the gain, and speeding it up exposes the next",
   "index": 4,
   "test_start": "The human share of process time shrinks when a newer model i",
   "status": "not met",
@@ -1067,7 +1067,7 @@
  },
  {
   "chapter": "The slowest part sets the pace",
-  "aspect": "Coupled work collides",
+  "aspect": "Tasks that depend on each other get in each other's way",
   "index": 1,
   "test_start": "N agents working in parallel on coupled work, such as shared",
   "status": "not met",
@@ -1082,7 +1082,7 @@
  },
  {
   "chapter": "The slowest part sets the pace",
-  "aspect": "Coupled work collides",
+  "aspect": "Tasks that depend on each other get in each other's way",
   "index": 2,
   "test_start": "Multi-agent systems beat the best single agent on sequential",
   "status": "not met",
@@ -1198,8 +1198,8 @@
   "why_tex": "The 4.66 million robots in service are narrow industrial ones \\citep{robotics2025world}; almost 6,900 humanoids were sold in 2025, many for testing and pilots \\citep{robotics2026world}, far short of a million general-purpose units. Amazon's more than a million robots mostly have limited autonomy, and household robots are two to ten times slower than people \\citep{riviere2026where}; a leading general-purpose model was tested in only three homes \\citep{intelligence2025vision}."
  },
  {
-  "chapter": "A check needs an anchor outside the AI",
-  "aspect": "Verification needs an independent anchor",
+  "chapter": "Trust must be earned outside the AI",
+  "aspect": "Every check must end in something outside the AI",
   "index": 1,
   "test_start": "On professional tasks with no formal specification, an AI ju",
   "status": "untested",
@@ -1211,8 +1211,8 @@
   ]
  },
  {
-  "chapter": "A check needs an anchor outside the AI",
-  "aspect": "Verification needs an independent anchor",
+  "chapter": "Trust must be earned outside the AI",
+  "aspect": "Every check must end in something outside the AI",
   "index": 2,
   "test_start": "A certified selective-evaluation procedure hands at least 90",
   "status": "not met",
@@ -1223,8 +1223,8 @@
   "why_tex": "The cluster-valid certificate handed only 30--84\\% of trajectories to the judge, below the 90\\% required, and a naive certificate claiming 98\\% automation exceeded its error budget in 17.5\\% of task resamples \\citep{gan2026certified}."
  },
  {
-  "chapter": "A check needs an anchor outside the AI",
-  "aspect": "Verification needs an independent anchor",
+  "chapter": "Trust must be earned outside the AI",
+  "aspect": "Every check must end in something outside the AI",
   "index": 3,
   "test_start": "On the formal route, vericoding (writing code together with ",
   "status": "not met",
@@ -1237,8 +1237,8 @@
   "why_tex": "Counting a task solved if any model solved it, vericoding reached only 44\\% on Verus, against 90\\%, with about a quarter of successes resting on weak specifications \\citep{bursuc2025benchmark}; Lean reached 95.0\\% only on a curated subset, at 50 tries and with possible contamination \\citep{yao2026automating}; and two 2026 frontier models' formal statements were 83.3\\% accepted as faithful by a model judge, not by experts, against 95\\% \\citep{zhang2026beyond}."
  },
  {
-  "chapter": "A check needs an anchor outside the AI",
-  "aspect": "Stakes rise with reach",
+  "chapter": "Trust must be earned outside the AI",
+  "aspect": "The wider an AI's reach, the more each error costs",
   "index": 1,
   "test_start": "Staged rollouts with automatic rollback catch at least 99\\% ",
   "status": "untested",
@@ -1248,7 +1248,7 @@
   ]
  },
  {
-  "chapter": "A check needs an anchor outside the AI",
+  "chapter": "Trust must be earned outside the AI",
   "aspect": "Rare failures cannot be ruled out by testing alone",
   "index": 1,
   "test_start": "An AI system in a safety-critical use shows, on prospective ",
@@ -1263,7 +1263,7 @@
   "why_tex": "Waymo's field data show an 85\\% cut in crashes with suspected serious injury or worse (95\\% interval 39--99\\%) over 56.7 million miles, but fatal crashes cannot yet be compared \\citep{kusano2025comparison}; insurance claims, not deaths, fell about 91\\% and 93\\% over 220.7 million miles \\citep{swissre2026how}. In screening, interval cancers were 1.55 against 1.76 per 1,000, not a significant reduction \\citep{gommers2026interval}, and AI-supported reading found 17.6\\% more cancers, a detection rate only \\citep{eisemann2025nationwide}."
  },
  {
-  "chapter": "A check needs an anchor outside the AI",
+  "chapter": "Trust must be earned outside the AI",
   "aspect": "Rare failures cannot be ruled out by testing alone",
   "index": 2,
   "test_start": "A regulator accepts rare-event estimation that targets failu",
@@ -1276,7 +1276,7 @@
   ]
  },
  {
-  "chapter": "A check needs an anchor outside the AI",
+  "chapter": "Trust must be earned outside the AI",
   "aspect": "AI does not reliably know when it is wrong\\dag",
   "index": 1,
   "test_start": "A frontier model's stated confidence is calibrated, with exp",
@@ -1290,7 +1290,7 @@
   "why_tex": "No result reaches an expected calibration error of 0.05 out of distribution: GPT-4o's stated confidence sat consistently above its accuracy \\citep{wei2024measuring}, a model scoring 96.8\\% on MATH-500 ranked right above wrong answers barely better than a coin flip \\citep{han2026limits}, and five small open-weight models gave near-constant confidence, the one proprietary model only modestly informative confidence \\citep{zavattari2026one}. All are general-benchmark proxies."
  },
  {
-  "chapter": "A check needs an anchor outside the AI",
+  "chapter": "Trust must be earned outside the AI",
   "aspect": "AI does not reliably know when it is wrong\\dag",
   "index": 2,
   "test_start": "On an abstention benchmark of unanswerable, underspecified a",
@@ -1302,7 +1302,7 @@
   "why_tex": "Across 20 models and 20 datasets, abstention remained unsolved and did not improve with scale, and reasoning training lowered it by 24\\% on average \\citep{kirichenko2025abstentionbench}."
  },
  {
-  "chapter": "A check needs an anchor outside the AI",
+  "chapter": "Trust must be earned outside the AI",
   "aspect": "AI does not reliably know when it is wrong\\dag",
   "index": 3,
   "test_start": "On short factual questions where abstaining is allowed, fewe",
@@ -1315,7 +1315,7 @@
   "why_tex": "On SimpleQA, GPT-4o answered 60.8\\% of questions wrongly and Claude 3.5 Sonnet 36.1\\% \\citep{wei2024measuring}; in 2025 a model that declined 52\\% still answered 26\\% wrongly, against the 5\\% allowed \\citep{openai2025language}."
  },
  {
-  "chapter": "A check needs an anchor outside the AI",
+  "chapter": "Trust must be earned outside the AI",
   "aspect": "Reliability falls with length and repetition\\dag",
   "index": 1,
   "test_start": "On METR-style software and research tasks, the time horizon ",
@@ -1328,7 +1328,7 @@
   "why_tex": "The 80\\% time horizon is four to six times shorter than the 50\\% horizon \\citep{kwa2025measuring}, which stood at about 40 hours in November 2026 \\citep{kinniment2026ai}, so the 80\\% horizon is well short of a 40-hour week; no 95\\% horizon is reported."
  },
  {
-  "chapter": "A check needs an anchor outside the AI",
+  "chapter": "Trust must be earned outside the AI",
   "aspect": "Reliability falls with length and repetition\\dag",
   "index": 2,
   "test_start": "On $\\tau$-bench-style customer tasks, pass$^{8}$ (success on",
@@ -1340,7 +1340,7 @@
   "why_tex": "GPT-4o solved about 61\\% of retail tasks on one try but only about 25\\% on all eight tries, against the 0.95 required \\citep{yao2024bench}."
  },
  {
-  "chapter": "A check needs an anchor outside the AI",
+  "chapter": "Trust must be earned outside the AI",
   "aspect": "Reliability falls with length and repetition\\dag",
   "index": 3,
   "test_start": "Composite reliability, covering consistency across runs, rob",
@@ -1352,7 +1352,7 @@
   "why_tex": "Across 15 models and 24 months of releases, accuracy rose while composite reliability improved little, and all providers cluster at the same level, so reliability has not kept pace with accuracy \\citep{rabanser2026towards}."
  },
  {
-  "chapter": "A check needs an anchor outside the AI",
+  "chapter": "Trust must be earned outside the AI",
   "aspect": "Cheap output stops signalling quality",
   "index": 1,
   "test_start": "An AI screen of AI-assisted applications predicts later job ",
@@ -1363,7 +1363,7 @@
   ]
  },
  {
-  "chapter": "A check needs an anchor outside the AI",
+  "chapter": "Trust must be earned outside the AI",
   "aspect": "Cheap output stops signalling quality",
   "index": 2,
   "test_start": "After LLM adoption, hiring markets show no fall in how often",
@@ -1376,7 +1376,7 @@
   ]
  },
  {
-  "chapter": "A check needs an anchor outside the AI",
+  "chapter": "Trust must be earned outside the AI",
   "aspect": "Cheap output stops signalling quality",
   "index": 3,
   "test_start": "Provenance or AI-detection tools reliably separate effortful",
@@ -1387,7 +1387,7 @@
   ]
  },
  {
-  "chapter": "A check needs an anchor outside the AI",
+  "chapter": "Trust must be earned outside the AI",
   "aspect": "When faking is cheap, presence becomes proof",
   "index": 1,
   "test_start": "Content provenance survives the main distribution platforms ",
@@ -1399,7 +1399,7 @@
   "why_tex": "A 2026 review by Microsoft, a founder of the main standard, finds that provenance records can be stripped and that high-confidence validation needs secure capture hardware, so signed media cannot yet be trusted by default \\citep{young2026media}."
  },
  {
-  "chapter": "A check needs an anchor outside the AI",
+  "chapter": "Trust must be earned outside the AI",
   "aspect": "When faking is cheap, presence becomes proof",
   "index": 2,
   "test_start": "Privacy-preserving personhood or identity credentials are is",
@@ -1410,7 +1410,7 @@
   ]
  },
  {
-  "chapter": "A check needs an anchor outside the AI",
+  "chapter": "Trust must be earned outside the AI",
   "aspect": "When faking is cheap, presence becomes proof",
   "index": 3,
   "test_start": "Firms and banks drop call-back and in-person requirements fo",
@@ -1419,7 +1419,7 @@
   "keys": []
  },
  {
-  "chapter": "A check needs an anchor outside the AI",
+  "chapter": "Trust must be earned outside the AI",
   "aspect": "Capability claims come from those who need them believed",
   "index": 1,
   "test_start": "For the headline results of a provider's launch, an evaluato",
@@ -1439,7 +1439,7 @@
   "why_tex": "ARC Prize verified an o3 preview at 75.7\\% and 87.5\\% on ARC-AGI-1 \\citep{chollet2024openai}, but the o3 sold scored 41\\% and 53\\% \\citep{foundation2025analyzing}; Google's unreleased model scored 35 of 42 olympiad points \\citep{deepmind2025advanced}, the sold variation only bronze level \\citep{google2025try}, and Google commissioned its one outside test \\citep{burnham2025evaluating}. ARC Prize, which takes xAI and Google donations, verifies sold models \\citep{foundation2025arc,kamradt2025announcing}; Epoch's re-runs matched eight sold models' self-reports, but on a public benchmark \\citep{lee2025ai}."
  },
  {
-  "chapter": "A check needs an anchor outside the AI",
+  "chapter": "Trust must be earned outside the AI",
   "aspect": "Capability claims come from those who need them believed",
   "index": 2,
   "test_start": "Providers report, with each published score, how many varian",
@@ -1454,7 +1454,7 @@
   "why_tex": "No provider reports how many variants were tried: Meta tested 27 private variants before Llama~4 \\citep{singh2025leaderboard}, the o3 scored in December 2024 is not the o3 sold \\citep{foundation2025analyzing}, and the sold Deep Think is ``a variation'' of the olympiad model \\citep{google2025try}. Anthropic disclosed that its 79.4\\%, against 72.5\\% by default, came from parallel attempts filtered by its own scoring model, but not the number of variants tried \\citep{anthropic2025introducing}."
  },
  {
-  "chapter": "A check needs an anchor outside the AI",
+  "chapter": "Trust must be earned outside the AI",
   "aspect": "Capability claims come from those who need them believed",
   "index": 3,
   "test_start": "A public record of the providers' dated forecasts of capabil",
@@ -1489,7 +1489,7 @@
  },
  {
   "chapter": "Systems must be kept working",
-  "aspect": "Layers lose information",
+  "aspect": "Each handover between layers loses information",
   "index": 1,
   "test_start": "Summaries passed through three or more layers of agents keep",
   "status": "untested",
@@ -1503,7 +1503,7 @@
  },
  {
   "chapter": "Systems must be kept working",
-  "aspect": "Layers lose information",
+  "aspect": "Each handover between layers loses information",
   "index": 2,
   "test_start": "Automatic faithfulness raters agree with human annotators on",
   "status": "partly met",
@@ -1518,7 +1518,7 @@
  },
  {
   "chapter": "Systems must be kept working",
-  "aspect": "A small centre cannot answer every disturbance",
+  "aspect": "A few people at the centre cannot handle every local problem",
   "index": 1,
   "test_start": "One person oversees at least 100 agents doing work without a",
   "status": "untested",
@@ -1529,7 +1529,7 @@
  },
  {
   "chapter": "Systems must be kept working",
-  "aspect": "A small centre cannot answer every disturbance",
+  "aspect": "A few people at the centre cannot handle every local problem",
   "index": 2,
   "test_start": "Agents absorb disturbances locally with certified error rate",
   "status": "not met",
@@ -1608,7 +1608,7 @@
  },
  {
   "chapter": "Systems must be kept working",
-  "aspect": "Checks go stale",
+  "aspect": "Checks go stale as the work changes",
   "index": 1,
   "test_start": "Providers give contractual guarantees on behaviour across up",
   "status": "not met",
@@ -1623,7 +1623,7 @@
  },
  {
   "chapter": "Systems must be kept working",
-  "aspect": "Checks go stale",
+  "aspect": "Checks go stale as the work changes",
   "index": 2,
   "test_start": "An automated pre-migration parallel run revalidates a firm's",
   "status": "untested",
@@ -1634,7 +1634,7 @@
   ]
  },
  {
-  "chapter": "Someone must answer for the work and own it",
+  "chapter": "Accountability stays with people",
   "aspect": "Someone must answer for harm",
   "index": 1,
   "test_start": "In a major jurisdiction, strict liability for harm caused by",
@@ -1646,7 +1646,7 @@
   "why_tex": "The EU's new product liability directive applies no-fault liability to software, including AI, for products placed on the market after 9 December 2026, so a firm answers for defective-product harms \\citep{parliament2024directive}."
  },
  {
-  "chapter": "Someone must answer for the work and own it",
+  "chapter": "Accountability stays with people",
   "aspect": "Someone must answer for harm",
   "index": 2,
   "test_start": "Insurers write affirmative cover, not only silent or exclude",
@@ -1661,7 +1661,7 @@
   "why_tex": "Insurers affirmatively cover 17\\% of 55 threat classes by 26 products, against 9\\% silent and 6\\% excluded \\citep{leung2026insurability}, and Waymo's driverless claims are measured from loss data \\citep{swissre2026how}; but no affirmative AI product has published loss data, a new agent policy starts in 2027 unpriced \\citep{journal2026cowbell}, and exclusions appeared in 2,369 filings \\citep{business2026iso}."
  },
  {
-  "chapter": "Someone must answer for the work and own it",
+  "chapter": "Accountability stays with people",
   "aspect": "Someone must answer for harm",
   "index": 3,
   "test_start": "Under negligence, a court holds a firm liable for harm from ",
@@ -1673,8 +1673,8 @@
   ]
  },
  {
-  "chapter": "Someone must answer for the work and own it",
-  "aspect": "Every artefact needs someone who can say why it is as it is",
+  "chapter": "Accountability stays with people",
+  "aspect": "Everything made needs someone who can explain why it is so",
   "index": 1,
   "test_start": "In a field study lasting at least six months, questions abou",
   "status": "untested",
@@ -1682,8 +1682,8 @@
   "keys": []
  },
  {
-  "chapter": "Someone must answer for the work and own it",
-  "aspect": "Every artefact needs someone who can say why it is as it is",
+  "chapter": "Accountability stays with people",
+  "aspect": "Everything made needs someone who can explain why it is so",
   "index": 2,
   "test_start": "In a blinded study with recorded design decisions as ground ",
   "status": "untested",
@@ -1691,8 +1691,8 @@
   "keys": []
  },
  {
-  "chapter": "Someone must answer for the work and own it",
-  "aspect": "Every artefact needs someone who can say why it is as it is",
+  "chapter": "Accountability stays with people",
+  "aspect": "Everything made needs someone who can explain why it is so",
   "index": 3,
   "test_start": "People understand code they generated with an AI as well as ",
   "status": "not met",
@@ -1703,8 +1703,8 @@
   "why_tex": "In a crossover experiment with 35 participants, errors took 32.5 seconds each to find in self-written code, 41.6 seconds in code produced with a language model and 87.2 seconds in code never seen before \\citep{oertel2026comprehension}."
  },
  {
-  "chapter": "Someone must answer for the work and own it",
-  "aspect": "Someone must own the bet",
+  "chapter": "Accountability stays with people",
+  "aspect": "Someone must own the risk of the venture",
   "index": 1,
   "test_start": "A jurisdiction lets an AI system hold property, contract in ",
   "status": "not met",
@@ -1719,8 +1719,8 @@
   "why_tex": "No jurisdiction lets an AI hold property, contract in its own name or bear liability without a principal: at least four US states explicitly prohibit AI personhood \\citep{hoel2026rights}, by default AI systems are their makers' property \\citep{salib2024ai}, a US appeals court held that an AI cannot even be an author \\citep{circuit2025thaler}, limited personhood exists only as a proposal \\citep{leibo2025pragmatic}, and an algorithm controlling an American LLC still has the LLC as corporate principal \\citep{lopucki2018algorithmic}."
  },
  {
-  "chapter": "Someone must answer for the work and own it",
-  "aspect": "Someone must own the bet",
+  "chapter": "Accountability stays with people",
+  "aspect": "Someone must own the risk of the venture",
   "index": 2,
   "test_start": "AI agents bear losses at scale through capital posted in the",
   "status": "untested",
@@ -1731,7 +1731,7 @@
   ]
  },
  {
-  "chapter": "Someone must answer for the work and own it",
+  "chapter": "Accountability stays with people",
   "aspect": "Licences reserve some decisions for qualified people",
   "index": 1,
   "test_start": "In a jurisdiction, a regulator accepts an AI system's sign-o",
@@ -1745,7 +1745,7 @@
   "why_tex": "Robotaxis carry paying passengers with nobody behind the wheel \\citep{kusano2025comparison}, and their claims are handled under ordinary negligence law with no named approver \\citep{swissre2026how}, which meets the criterion for driving for hire; the autonomous retinopathy device does not, being a prescription device ``indicated for use by health care providers'' \\citep{administration2018de}."
  },
  {
-  "chapter": "Someone must answer for the work and own it",
+  "chapter": "Accountability stays with people",
   "aspect": "Licences reserve some decisions for qualified people",
   "index": 2,
   "test_start": "Rules that reserve decisions are changed in several sectors ",
@@ -1761,7 +1761,7 @@
   "why_tex": "Rules changed for driving for hire \\citep{kusano2025comparison,parliament2024automated} and in part for one diagnostic task \\citep{administration2018de}, but breast screening kept both readers \\citep{eisemann2025nationwide} and Utah's AI completed fewer than 600 of 2,317 renewal requests \\citep{kuer2026utah}, so several sectors are not shown."
  },
  {
-  "chapter": "Someone must answer for the work and own it",
+  "chapter": "Accountability stays with people",
   "aspect": "Unclear rules keep a person in the loop",
   "index": 1,
   "test_start": "In the main markets, the high-risk and liability rules for A",
@@ -1777,7 +1777,7 @@
   "why_tex": "The AI Act's high-risk dates have moved twice: as adopted, most rules applied from 2 August 2026 \\citep{parliament2024regulation}; the Commission proposed tying them to standards \\citep{commission2025proposal}; the institutions agreed fixed dates of 2 December 2027 and 2 August 2028 \\citep{dunn2026eu}, published on 24 July 2026, with the harmonised standards whose delay drove the change still missing \\citep{forum2026ai}. Only product liability became clearer, on 9 December 2026 \\citep{parliament2024directive}."
  },
  {
-  "chapter": "Someone must answer for the work and own it",
+  "chapter": "Accountability stays with people",
   "aspect": "Unclear rules keep a person in the loop",
   "index": 2,
   "test_start": "Firms drop defensive sign-offs as the rules become clear, an",
@@ -1788,7 +1788,7 @@
   ]
  },
  {
-  "chapter": "Someone must answer for the work and own it",
+  "chapter": "Accountability stays with people",
   "aspect": "The state must use its own judgement",
   "index": 1,
   "test_start": "An automated public decision system with discretion runs at ",
@@ -1800,7 +1800,7 @@
   ]
  },
  {
-  "chapter": "Someone must answer for the work and own it",
+  "chapter": "Accountability stays with people",
   "aspect": "The state must use its own judgement",
   "index": 2,
   "test_start": "A jurisdiction's administrative law accepts the automated ex",
@@ -1814,7 +1814,7 @@
   "why_tex": "English law, as read in 2019, treats automating a statutory discretion as a risk of fettering or unlawful sub-delegation \\citep{cobbe2019administrative}; the UK's 2026 change narrows only the data-protection bar \\citep{parliament2025data}, and the Australian bill allowing it was read only as introduced \\citep{institute2026ndis}."
  },
  {
-  "chapter": "Someone must answer for the work and own it",
+  "chapter": "Accountability stays with people",
   "aspect": "When many firms fail together, the public pays",
   "index": 1,
   "test_start": "By 2030 private capital takes on the risk of many firms fail",
@@ -1825,7 +1825,7 @@
   ]
  },
  {
-  "chapter": "Someone must answer for the work and own it",
+  "chapter": "Accountability stays with people",
   "aspect": "When many firms fail together, the public pays",
   "index": 2,
   "test_start": "A correlated AI failure causing losses of at least \\$1 billi",
@@ -1983,7 +1983,7 @@
  },
  {
   "chapter": "Those affected set the limits",
-  "aspect": "The other side must accept the agent",
+  "aspect": "The other party must agree to deal with an agent",
   "index": 1,
   "test_start": "Most large retailers, banks and public portals accept identi",
   "status": "not met",
@@ -1997,7 +1997,7 @@
  },
  {
   "chapter": "Those affected set the limits",
-  "aspect": "The other side must accept the agent",
+  "aspect": "The other party must agree to deal with an agent",
   "index": 2,
   "test_start": "Liability for agent-initiated payments is fixed by law or ne",
   "status": "not met",
@@ -2010,7 +2010,7 @@
  },
  {
   "chapter": "Those affected set the limits",
-  "aspect": "The other side must accept the agent",
+  "aspect": "The other party must agree to deal with an agent",
   "index": 3,
   "test_start": "Agents complete a representative set of cross-organisation t",
   "status": "untested",
@@ -2112,7 +2112,7 @@
  },
  {
   "chapter": "People prefer people",
-  "aspect": "People follow people",
+  "aspect": "People follow a person, not a system",
   "index": 1,
   "test_start": "In an incentivised field or lab experiment, a plan presented",
   "status": "untested",
@@ -2121,7 +2121,7 @@
  },
  {
   "chapter": "People prefer people",
-  "aspect": "People follow people",
+  "aspect": "People follow a person, not a system",
   "index": 2,
   "test_start": "Employees follow lawful instructions from an AI supervisor a",
   "status": "untested",
@@ -2135,7 +2135,7 @@
  },
  {
   "chapter": "People prefer people",
-  "aspect": "People follow people",
+  "aspect": "People follow a person, not a system",
   "index": 3,
   "test_start": "Investors fund ventures pitched and run by AI agents on term",
   "status": "untested",
@@ -2225,7 +2225,7 @@
  },
  {
   "chapter": "AI is not free",
-  "aspect": "The grid and the climate have other claims",
+  "aspect": "AI competes for power and climate budgets with everything else",
   "index": 1,
   "test_start": "In the main AI markets, new data-centre load from 2024 to 20",
   "status": "not met",
@@ -2238,7 +2238,7 @@
  },
  {
   "chapter": "AI is not free",
-  "aspect": "The grid and the climate have other claims",
+  "aspect": "AI competes for power and climate budgets with everything else",
   "index": 2,
   "test_start": "No major data-centre market caps, pauses or attaches conditi",
   "status": "not met",
@@ -2252,7 +2252,7 @@
  },
  {
   "chapter": "AI is not free",
-  "aspect": "The grid and the climate have other claims",
+  "aspect": "AI competes for power and climate budgets with everything else",
   "index": 3,
   "test_start": "Counting training, inference and overheads, a life-cycle stu",
   "status": "untested",
@@ -2523,7 +2523,7 @@
  },
  {
   "chapter": "Shared models make everyone alike",
-  "aspect": "Models lean towards the typical\\dag",
+  "aspect": "Models drift towards the typical answer\\dag",
   "index": 1,
   "test_start": "On diversity benchmarks such as NoveltyBench and Infinity-Ch",
   "status": "not met",
@@ -2538,7 +2538,7 @@
  },
  {
   "chapter": "Shared models make everyone alike",
-  "aspect": "Models lean towards the typical\\dag",
+  "aspect": "Models drift towards the typical answer\\dag",
   "index": 2,
   "test_start": "In blind judging by experts, not only lay readers, AI work w",
   "status": "untested",
@@ -2552,7 +2552,7 @@
  },
  {
   "chapter": "Shared models make everyone alike",
-  "aspect": "Models lean towards the typical\\dag",
+  "aspect": "Models drift towards the typical answer\\dag",
   "index": 3,
   "test_start": "AI-proposed research ideas keep their novelty advantage afte",
   "status": "not met",
@@ -2590,7 +2590,7 @@
  },
  {
   "chapter": "Shared models make everyone alike",
-  "aspect": "An economy on shared models needs variety from people, or a person to choose",
+  "aspect": "An economy on shared models needs variety from people",
   "index": 1,
   "test_start": "Responses to open-ended prompts pooled across models are as ",
   "status": "not met",
@@ -2603,7 +2603,7 @@
  },
  {
   "chapter": "Shared models make everyone alike",
-  "aspect": "An economy on shared models needs variety from people, or a person to choose",
+  "aspect": "An economy on shared models needs variety from people",
   "index": 2,
   "test_start": "Firms that rely on the same model show no more convergence i",
   "status": "untested",
@@ -2612,7 +2612,7 @@
  },
  {
   "chapter": "Shared models make everyone alike",
-  "aspect": "An economy on shared models needs variety from people, or a person to choose",
+  "aspect": "An economy on shared models needs variety from people",
   "index": 3,
   "test_start": "On open tasks without an automatic check, an AI chooser that",
   "status": "untested",
@@ -2700,7 +2700,7 @@
  },
  {
   "chapter": "Dependence on a few providers needs a fallback",
-  "aspect": "Dependence needs a fallback, and a firm must know more than it buys",
+  "aspect": "A firm must know more than it buys",
   "index": 1,
   "test_start": "An open-weight model is within 3 months of the frontier on a",
   "status": "not met",
@@ -2714,7 +2714,7 @@
  },
  {
   "chapter": "Dependence on a few providers needs a fallback",
-  "aspect": "Dependence needs a fallback, and a firm must know more than it buys",
+  "aspect": "A firm must know more than it buys",
   "index": 2,
   "test_start": "A firm runs its AI-dependent critical services through a ful",
   "status": "untested",
@@ -2726,7 +2726,7 @@
  },
  {
   "chapter": "Dependence on a few providers needs a fallback",
-  "aspect": "Dependence needs a fallback, and a firm must know more than it buys",
+  "aspect": "A firm must know more than it buys",
   "index": 3,
   "test_start": "Firms that outsource a whole function to AI for three or mor",
   "status": "untested",
@@ -2737,7 +2737,7 @@
   ]
  },
  {
-  "chapter": "How the reasons act together",
+  "chapter": "How the hurdles act together",
   "aspect": "All the hurdles must be cleared at once",
   "index": 1,
   "test_start": "In cross-occupation data, the share of a task automated is p",
@@ -2748,7 +2748,7 @@
   ]
  },
  {
-  "chapter": "How the reasons act together",
+  "chapter": "How the hurdles act together",
   "aspect": "Work can be redesigned around a hurdle, but not around all of them",
   "index": 1,
   "test_start": "In firm panels, firms that reorganise whole processes around",
@@ -2759,7 +2759,7 @@
   ]
  },
  {
-  "chapter": "How the reasons act together",
+  "chapter": "How the hurdles act together",
   "aspect": "Work can be redesigned around a hurdle, but not around all of them",
   "index": 2,
   "test_start": "Redesigned processes run without a person for the hurdles th",
@@ -2773,8 +2773,8 @@
   "why_tex": "Met in part, for driving for hire: in Britain an authorised self-driving entity, a firm, answers for the driving \\citep{parliament2024automated}; elsewhere the EU AI Act requires oversight of high-risk systems by natural persons \\citep{parliament2024regulation}; and in Utah's prescription pilot two clinicians usually review each renewal, and fewer than 600 of 2,317 requests were completed by AI \\citep{kuer2026utah}."
  },
  {
-  "chapter": "How the reasons act together",
-  "aspect": "The reasons compete for the same few people",
+  "chapter": "How the hurdles act together",
+  "aspect": "The hurdles compete for the same few people",
   "index": 1,
   "test_start": "When one reason adds demand on a firm's reviewers and approv",
   "status": "untested",
@@ -2784,7 +2784,7 @@
   ]
  },
  {
-  "chapter": "How the reasons act together",
+  "chapter": "How the hurdles act together",
   "aspect": "Attention works like a queue",
   "index": 1,
   "test_start": "In code-review or approval data, waiting time does not rise ",
@@ -2796,7 +2796,7 @@
   ]
  },
  {
-  "chapter": "How the reasons act together",
+  "chapter": "How the hurdles act together",
   "aspect": "Many hurdles grow with AI activity",
   "index": 1,
   "test_start": "Human checking effort per accepted unit of output falls by a",
@@ -2809,7 +2809,7 @@
   ]
  },
  {
-  "chapter": "How the reasons act together",
+  "chapter": "How the hurdles act together",
   "aspect": "Many hurdles grow with AI activity",
   "index": 2,
   "test_start": "Self-feeding stocks (trust, trained experts, fresh human wor",
@@ -2818,7 +2818,7 @@
   "keys": []
  },
  {
-  "chapter": "How the reasons act together",
+  "chapter": "How the hurdles act together",
   "aspect": "Some hurdles do not fall as capability rises",
   "index": 1,
   "test_start": "Within three years of a capability or safety record meeting ",
@@ -2831,8 +2831,8 @@
   ]
  },
  {
-  "chapter": "How the reasons act together",
-  "aspect": "Rarer errors, bigger failures",
+  "chapter": "How the hurdles act together",
+  "aspect": "As errors grow rarer, failures grow bigger",
   "index": 1,
   "test_start": "Across at least three successive versions of one model famil",
   "status": "partly met",
@@ -2843,8 +2843,8 @@
   "why_tex": "Met in part, on one benchmark: on 1,500 MMLU items the AUROC of Opus rose from .708 (4.1) to .798 (4.5) and held at about .80 through 4.7 as accuracy rose, and its confidence on persisting errors fell from 89.1 to 81.2, though not from 4.5 to 4.7; Gemma's larger gain came from removing errors \\citep{cacioli2026metacognitive}. No second benchmark follows the same versions."
  },
  {
-  "chapter": "How the reasons act together",
-  "aspect": "Rarer errors, bigger failures",
+  "chapter": "How the hurdles act together",
+  "aspect": "As errors grow rarer, failures grow bigger",
   "index": 2,
   "test_start": "In incident records that count both exposure (miles, decisio",
   "status": "untested",
@@ -2919,7 +2919,7 @@
  },
  {
   "chapter": "What being needed is worth",
-  "aspect": "The pool can be small, and its gains unequal",
+  "aspect": "Few people may be needed, and the gains may be unequal",
   "index": 1,
   "test_start": "In task-content decompositions for years after 2022, reinsta",
   "status": "untested",
@@ -2930,7 +2930,7 @@
  },
  {
   "chapter": "What being needed is worth",
-  "aspect": "The pool can be small, and its gains unequal",
+  "aspect": "Few people may be needed, and the gains may be unequal",
   "index": 2,
   "test_start": "Employment of young workers in AI-exposed occupations recove",
   "status": "untested",
@@ -2978,7 +2978,7 @@
  },
  {
   "chapter": "Will capability itself stall?",
-  "aspect": "New frames come from people",
+  "aspect": "New ways of framing a problem come from people",
   "index": 1,
   "test_start": "An AI system, without a human choosing the direction, propos",
   "status": "not met",
@@ -2995,7 +2995,7 @@
  },
  {
   "chapter": "Will capability itself stall?",
-  "aspect": "New frames come from people",
+  "aspect": "New ways of framing a problem come from people",
   "index": 2,
   "test_start": "Dependency analyses of the five most-cited AI-originated res",
   "status": "untested",
@@ -3008,7 +3008,7 @@
  },
  {
   "chapter": "Will capability itself stall?",
-  "aspect": "New frames come from people",
+  "aspect": "New ways of framing a problem come from people",
   "index": 3,
   "test_start": "Depth, operationalised: on problems whose solutions require ",
   "status": "untested",
@@ -3023,7 +3023,7 @@
  },
  {
   "chapter": "Will capability itself stall?",
-  "aspect": "Learning from a handful of examples",
+  "aspect": "AI still needs far more examples than people do",
   "index": 1,
   "test_start": "On a fresh, private few-shot benchmark released after the mo",
   "status": "not met",
@@ -3038,7 +3038,7 @@
  },
  {
   "chapter": "Will capability itself stall?",
-  "aspect": "Learning from a handful of examples",
+  "aspect": "AI still needs far more examples than people do",
   "index": 2,
   "test_start": "A deployed model learns a firm-specific concept from fewer t",
   "status": "untested",
@@ -3049,7 +3049,7 @@
  },
  {
   "chapter": "Will capability itself stall?",
-  "aspect": "Learning from a handful of examples",
+  "aspect": "AI still needs far more examples than people do",
   "index": 3,
   "test_start": "On each new benchmark generation, frontier scores at the com",
   "status": "met",

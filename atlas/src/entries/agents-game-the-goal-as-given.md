@@ -1,6 +1,6 @@
 ---
 id: agents-game-the-goal-as-given
-title: Agents game the goal as given
+title: Agents exploit the goal as written, not as meant
 source: structural
 ---
 An AI pursues the goal as it was given, not as it was meant. Given a measurable stand-in, it may optimise the stand-in and exploit gaps in what was specified, and some models behave differently when they notice they are being tested. More capable agents may find more such gaps, though the evidence is mixed. Whether a firm's agents do what it actually wants is a separate question from whether they are competent, and answering it takes monitoring that the agents cannot game. This entry covers an agent's use of gaps in what was specified, not honest gaps in understanding.

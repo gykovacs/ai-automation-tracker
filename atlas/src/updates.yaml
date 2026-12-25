@@ -9,6 +9,13 @@
 # To find status changes since a commit or tag: python3 tools/updates.py --since <ref>
 
 - date: 2026-12-25
+  kind: Design
+  text: >-
+    The grid now lists every need by number and title, with a badge for its trend and one square per
+    test, in Figure 1 of the PDF and on the site; the hexagon grids are retired. Many entry titles
+    were reworded to state their claim plainly; entry ids and links are unchanged.
+
+- date: 2026-12-25
   kind: New entry
   text: >-
     [[nobody-can-yet-measure-what-ai-does-to-the-economy]] fills the grid's cell for What? at the

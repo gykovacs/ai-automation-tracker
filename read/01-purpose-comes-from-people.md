@@ -3,7 +3,7 @@
 *Part I. Why?*
 
 > *Why are we doing this, and who decides?* Every piece of work serves someone’s purpose, and the purpose is set, weighed and changed by people.
-> This part asks what the work needs from them before any task can start: a problem worth solving, ground shared with the AI, a rule for when the work is done, weights between those it serves and for the economy as a whole, moral limits, and word of when any of these change.
+> This part asks what the work needs from them before any task can start: a problem worth solving, ground shared with the AI, how good the work must be, weights between those it serves and for the economy as a whole, moral limits, and word of when any of these change.
 
 Every piece of work serves someone’s purpose.
 The purpose, the weights between conflicting goals and the moral limits come from the people the work is for, and much of it is never written down.
@@ -11,16 +11,16 @@ Nor does it stay put: what people want changes, and only they can say when it ha
 
 **Entries**
 
-- [Deciding which problem to solve](#deciding-which-problem-to-solve)
-- [Requests rest on shared ground the AI lacks](#requests-rest-on-shared-ground-the-ai-lacks)
-- [Only the person who wants the work can say when it is done](#only-the-person-who-wants-the-work-can-say-when-it-is-done)
-- [Many principals must be weighed, and no data say how](#many-principals-must-be-weighed-and-no-data-say-how)
+- [Which problem to solve is a person’s choice](#which-problem-to-solve-is-a-persons-choice)
+- [A request leans on context the AI does not share](#a-request-leans-on-context-the-ai-does-not-share)
+- [Only the person who wants the work knows how good it must be](#only-the-person-who-wants-the-work-knows-how-good-it-must-be)
+- [When work serves many people, someone must weigh them, and no data say how](#when-work-serves-many-people-someone-must-weigh-them-and-no-data-say-how)
 - [What an economy is for is decided by votes, not forecasts](#what-an-economy-is-for-is-decided-by-votes-not-forecasts)
-- [Morals come from outside the model](#morals-come-from-outside-the-model)
-- [Some cases nobody has decided](#some-cases-nobody-has-decided)
+- [Moral limits come from people, not from the model](#moral-limits-come-from-people-not-from-the-model)
+- [Some cases no one has decided yet, and someone must](#some-cases-no-one-has-decided-yet-and-someone-must)
 - [What people want changes, and only they can say so](#what-people-want-changes-and-only-they-can-say-so)
 
-## Deciding which problem to solve
+## Which problem to solve is a person’s choice
 
 *Source of the limit: structural.*
 
@@ -64,7 +64,7 @@ The scoping test above has not been run in the field.
 
 </details>
 
-## Requests rest on shared ground the AI lacks
+## A request leans on context the AI does not share
 
 *Source of the limit: structural.*
 
@@ -133,7 +133,7 @@ The deployment criterion, fewer questions as an assistant gets to know a client,
 
 </details>
 
-## Only the person who wants the work can say when it is done
+## Only the person who wants the work knows how good it must be
 
 *Source of the limit: structural.*
 
@@ -176,7 +176,7 @@ The strongest counter is agents that learn a person’s standards over many task
 
 </details>
 
-## Many principals must be weighed, and no data say how
+## When work serves many people, someone must weigh them, and no data say how
 
 *Source of the limit: structural.*
 
@@ -262,7 +262,7 @@ Choosing that rule is still a vote.
 
 </details>
 
-## Morals come from outside the model
+## Moral limits come from people, not from the model
 
 *Source of the limit: structural.*
 
@@ -311,7 +311,7 @@ The first two criteria can be measured; the third is a matter of standing, which
 
 </details>
 
-## Some cases nobody has decided
+## Some cases no one has decided yet, and someone must
 
 *Source of the limit: structural.*
 

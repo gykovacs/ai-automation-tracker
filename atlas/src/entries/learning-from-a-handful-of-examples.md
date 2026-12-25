@@ -1,6 +1,6 @@
 ---
 id: learning-from-a-handful-of-examples
-title: Learning from a handful of examples
+title: AI still needs far more examples than people do
 tests_heading: capability continuing
 ---
 A child learns a new concept from a few examples, helped by evolved priors and years of rich experience. Models learn in context from a few examples when the concept is close to what they saw in training. On interactive puzzles built to be far from it, which people solve fully, they scored below one per cent in early 2026, and by the end of the year the best systems solved most of them, some at modest cost. Whether this transfers to a firm's own niche, where each example takes weeks to arrive, is open. If it does, this bet fails.

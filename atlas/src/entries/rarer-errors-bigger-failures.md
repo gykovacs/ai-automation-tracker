@@ -1,6 +1,6 @@
 ---
 id: rarer-errors-bigger-failures
-title: Rarer errors, bigger failures
+title: As errors grow rarer, failures grow bigger
 source: structural
 ---
 As models improve, their errors become rarer. But the errors that remain may be the hardest to catch: they come with confidence and no warning, they pass a human check that has learned to trust the model, and they spread further, because a model that has earned trust is given more reach and is shared by more users. So the number of failures falls while the cost of the worst ones may rise, which would make this one of the few limits that grows with capability. It is a hypothesis about capability, trust and reach together; each link has evidence, but their joint effect has not been measured. It combines four links: a model that does not know when it is wrong and a watch weakened by trust hide the error, and wider reach and shared models spread it.

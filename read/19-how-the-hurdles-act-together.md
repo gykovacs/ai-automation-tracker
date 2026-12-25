@@ -1,4 +1,4 @@
-# 19. How the reasons act together
+# 19. How the hurdles act together
 
 *Part VII. Taken together*
 
@@ -14,11 +14,11 @@ The first, third and fifth entries are the three hypotheses of the introduction;
 
 - [All the hurdles must be cleared at once](#all-the-hurdles-must-be-cleared-at-once)
 - [Work can be redesigned around a hurdle, but not around all of them](#work-can-be-redesigned-around-a-hurdle-but-not-around-all-of-them)
-- [The reasons compete for the same few people](#the-reasons-compete-for-the-same-few-people)
+- [The hurdles compete for the same few people](#the-hurdles-compete-for-the-same-few-people)
 - [Attention works like a queue](#attention-works-like-a-queue)
 - [Many hurdles grow with AI activity](#many-hurdles-grow-with-ai-activity)
 - [Some hurdles do not fall as capability rises](#some-hurdles-do-not-fall-as-capability-rises)
-- [Rarer errors, bigger failures](#rarer-errors-bigger-failures)
+- [As errors grow rarer, failures grow bigger](#as-errors-grow-rarer-failures-grow-bigger)
 
 ## All the hurdles must be cleared at once
 
@@ -102,7 +102,7 @@ Elsewhere it is not met: the EU AI Act requires oversight of high-risk systems b
 
 </details>
 
-## The reasons compete for the same few people
+## The hurdles compete for the same few people
 
 *Source of the limit: structural.*
 
@@ -166,10 +166,15 @@ Agent-authored pull requests, most of them merged and many only after human chan
 In vendor telemetry, the median wait for a first review rose 156.6% between each team’s quarters of lowest and highest AI adoption ([Faros AI, 2026](https://pages.faros.ai/hubfs/AI_Engineering_Report_2026_The_Acceleration_Whiplash_Faros.pdf)).
 That fits a queue, but reviewer load was not measured, so no curve can be fitted.
 
+Where the load grows steadily rather than in bursts, the pool can stretch, and the strain shows in thinner checks rather than longer waits.
+At ICLR, a machine-learning conference, reviewed submissions rose from 1,565 in 2019 to 19,474 in 2026, and reviews written from 4,764 to 75,859, so reviews per paper stayed near four, partly because from 2025 every submission needed an author registered to review.
+Per-report measures did not keep up: mean review length fell from its 2022 peak of 507 words to 439 in 2026, and mean reviewer confidence fell from 3.77 to 3.62.
+The author notes that this is not a causal test, because the growth in submissions, the reviewing rule and a trial of AI feedback on reviews coincide ([Gan, 2026](https://arxiv.org/abs/2607.20807)).
+
 No study has fitted queueing curves to AI review data.
 The criterion is untested.
 
-<details><summary>References (10)</summary>
+<details><summary>References (11)</summary>
 
 - J. F. C. Kingman. The single server queue in heavy traffic. Mathematical Proceedings of the Cambridge Philosophical Society, 1961. doi:10.1017/s0305004100036094. https://doi.org/10.1017/s0305004100036094
 - Stephen Monsell. Task switching. Trends in Cognitive Sciences, 2003. doi:10.1016/s1364-6613(03)00028-7. https://doi.org/10.1016/s1364-6613(03)00028-7
@@ -181,6 +186,7 @@ The criterion is untested.
 - Wilmers et al. How employment is changing at Anthropic. https://www.anthropic.com/research/employment-at-anthropic, 2026. https://www.anthropic.com/research/employment-at-anthropic
 - M Watanabe et al. On the Use of Agentic Coding: An Empirical Study of Pull Requests on GitHub. ACM Transactions on Software Engineering and Methodology, 2026. doi:10.1145/3798166. https://doi.org/10.1145/3798166
 - Faros AI. AI Engineering Report 2026: The Acceleration Whiplash. https://pages.faros.ai/hubfs/AI\_Engineering\_Report\_2026\_The\_Acceleration\_Whiplash\_Faros.pdf, 2026. URL https://pages.faros.ai/hubfs/AI\_Engineering\_Report\_2026\_The\_Acceleration\_Whiplash\_Faros.pdf. https://pages.faros.ai/hubfs/AI_Engineering_Report_2026_The_Acceleration_Whiplash_Faros.pdf
+- Li Gan. Execution and Evaluation: Task Content, Labor Demand, and the Evaluator Pipeline. arXiv:2607.20807, 2026. URL https://arxiv.org/abs/2607.20807. https://arxiv.org/abs/2607.20807
 
 </details>
 
@@ -265,7 +271,7 @@ The criterion is untested.
 
 </details>
 
-## Rarer errors, bigger failures
+## As errors grow rarer, failures grow bigger
 
 *Source of the limit: structural.*
 
@@ -330,8 +336,8 @@ And their source differs, as each entry states: structural, institutional, marke
 Of the 88 entries of the reasons, 60 are structural, 19 institutional, 4 market and 5 capability (the three claims about pay in Chapter [21](21-what-being-needed-is-worth.md) are counted apart); 7 carry the † in their title and four more in part of their text.
 The ranking below follows the evidence only in part, and is open to dispute.
 
-- **Load-bearing.** Checking (Chapter [9](09-a-check-needs-an-anchor-outside.md)), wherever no independent test exists: someone must judge the result. Structural, with the most direct cost evidence, from one benchmark scenario with 2025 models: review time, not inference, dominated the cost of AI work, though that scenario has an expert read every output. Accountability (Chapter [11](11-someone-must-answer-for-the-work.md)): load-bearing under duties of care and named-manager rules, where someone must answer for the result. Under strict liability and in driving for hire it has already given way to firms, and two of the atlas’s three met tests are there. A firm can answer, with people behind it as owners and principals (*Someone must own the bet*), so this reason keeps people at the edge of the work more surely than inside it. Purpose (Chapter [1](01-purpose-comes-from-people.md)) and the moving world (Chapter [2](02-the-world-keeps-moving.md)): structural; they make a human role likely at any level of capability, but not a large one, since one person can set goals for a great deal of work. The single pool of attention (*The reasons compete for the same few people*) and the hurdles that grow with activity (this chapter): structural if the measurements generalise, but so far measured in one firm and in software. The setting of caution (Chapter [3](03-decisions-no-data-can-settle.md), *One threshold for false alarms and misses cannot fit every use*), although its chapter is otherwise bounded: no data say what a miss costs against a false alarm, so someone must choose the balance for every use, not only for rare decisions; the right balance moves with crises, cycles and new evidence while a model’s moves only when its provider changes it, so it cannot be set once; and each new setting falls to the same few people who check and answer for the work.
-- **Real but bounded.** Decisions without data (Chapter [3](03-decisions-no-data-can-settle.md)) and the fragile human in the loop (Chapter [6](06-the-fragile-human-in-the-loop.md)): structural, but they bind mainly on rare, high-stakes work. The human role in decisions without data is largely that of accountability, with one addition: no track record lets the party who answers hand the decision on. Watching agents (Chapter [7](07-agents-must-be-watched.md)): partly structural, partly a matter of today’s security. Knowledge that never reaches the model (Chapter [4](04-knowledge-that-never-reaches-the-model.md)): partly institutional (data that may not be shared), partly capability-dependent, and open to redesign. The consent of those affected and the preference for people (Chapters [12](12-those-affected-set-the-limits.md)–[13](13-people-prefer-people.md)): institutional; strong where they apply, but they apply to part of the work and can change. Fit and upkeep (Chapters [8](08-the-slowest-part-sets-the-pace.md) and [10](10-systems-must-be-kept-working.md)): structural in form, but the most open to redesign.
+- **Load-bearing.** Checking (Chapter [9](09-trust-must-be-earned-outside-the.md)), wherever no independent test exists: someone must judge the result. Structural, with the most direct cost evidence, from one benchmark scenario with 2025 models: review time, not inference, dominated the cost of AI work, though that scenario has an expert read every output. Accountability (Chapter [11](11-accountability-stays-with-people.md)): load-bearing under duties of care and named-manager rules, where someone must answer for the result. Under strict liability and in driving for hire it has already given way to firms, and two of the atlas’s three met tests are there. A firm can answer, with people behind it as owners and principals (*Someone must own the risk of the venture*), so this reason keeps people at the edge of the work more surely than inside it. Purpose (Chapter [1](01-purpose-comes-from-people.md)) and the moving world (Chapter [2](02-the-world-keeps-moving.md)): structural; they make a human role likely at any level of capability, but not a large one, since one person can set goals for a great deal of work. The single pool of attention (*The hurdles compete for the same few people*) and the hurdles that grow with activity (this chapter): structural if the measurements generalise, but so far measured in one firm and in software. The setting of caution (Chapter [3](03-decisions-no-data-can-settle.md), *No single balance of false alarms and misses fits every use*), although its chapter is otherwise bounded: no data say what a miss costs against a false alarm, so someone must choose the balance for every use, not only for rare decisions; the right balance moves with crises, cycles and new evidence while a model’s moves only when its provider changes it, so it cannot be set once; and each new setting falls to the same few people who check and answer for the work.
+- **Real but bounded.** Decisions without data (Chapter [3](03-decisions-no-data-can-settle.md)) and the fragile human in the loop (Chapter [6](06-the-person-in-the-loop-is.md)): structural, but they bind mainly on rare, high-stakes work. The human role in decisions without data is largely that of accountability, with one addition: no track record lets the party who answers hand the decision on. Watching agents (Chapter [7](07-agents-must-be-watched.md)): partly structural, partly a matter of today’s security. Knowledge that never reaches the model (Chapter [4](04-knowledge-that-never-reaches-the-model.md)): partly institutional (data that may not be shared), partly capability-dependent, and open to redesign. The consent of those affected and the preference for people (Chapters [12](12-those-affected-set-the-limits.md)–[13](13-people-prefer-people.md)): institutional; strong where they apply, but they apply to part of the work and can change. Fit and upkeep (Chapters [8](08-the-slowest-part-sets-the-pace.md) and [10](10-systems-must-be-kept-working.md)): structural in form, but the most open to redesign.
 - **Delaying or warning.** Cost and adoption (Chapter [14](14-ai-is-not-free.md)): they slow automation and weaken as compute grows. Finite demand (Chapter [15](15-demand-is-finite.md)): it limits how much cheaper output is worth, not whether AI can produce it. Competition (Chapter [16](16-competition-pushes-automation-too-far-too.md)): it speeds automation rather than limiting it, and its limits show later as errors and reversals. Human work as raw material, shared models and dependence on a few providers (Chapters [5](05-human-work-is-ai-s-raw.md)–[18](18-dependence-on-a-few-providers-needs.md)): they say less that automation cannot happen than that it may not last, through thinning commons, correlated failures and fragile providers. 
  If the load-bearing reasons failed, the rest would delay a takeover but not prevent it. If only the minor ones failed, the argument would stand.
 
@@ -351,7 +357,7 @@ Where AI can take over, what remains for people and what that remaining work is 
 ## Where the chapter stands
 
 The joint requirement (*All the hurdles must be cleared at once*) and the queue (*Attention works like a queue*) remain untested: the joint prediction has not been tested at all, and for the queue the one firm-level idle share fits it but does not show it.
-The one-pool claim (*The reasons compete for the same few people*) now has a firm-level measurement at one AI developer: sessions idle most of the time, which fits agents waiting for people, and meta-work doubling.
+The one-pool claim (*The hurdles compete for the same few people*) now has a firm-level measurement at one AI developer: sessions idle most of the time, which fits agents waiting for people, and meta-work doubling.
 It also has a benchmark-level one: review time erases most of the inference saving.
 Neither sets the demand from one reason against the wait in another, so its test is untested, and the firm is Anthropic, studying its own staff.
 The growth claim (*Many hurdles grow with AI activity*) is supported by code-volume evidence and contested by one null trial on maintenance.
@@ -360,7 +366,7 @@ Redesign (*Work can be redesigned around a hurdle, but not around all of them*) 
 For driving for hire, a firm now answers in place of a person, so there a hurdle outside the process has given way in part.
 Driving is the counter-case to the joint requirement: in robotaxi areas the hand-back was designed away, a firm answers for the driving, a regulator accepts no named approver, and injury crashes fell, so several hurdles gave way together.
 It is the one domain where redesign and law beat the joint requirement, and it took about a decade.
-The newest hypothesis (*Rarer errors, bigger failures*), that the worst failures may grow costlier as errors grow rarer, has evidence for each of its links, from the record of automation and one study across model families, but the one measurement of confidence across model versions runs against it, on one benchmark, and no incident record yet sets the cost of failures against reach: its first test is met in part and its second untested.
+The newest hypothesis (*As errors grow rarer, failures grow bigger*), that the worst failures may grow costlier as errors grow rarer, has evidence for each of its links, from the record of automation and one study across model families, but the one measurement of confidence across model versions runs against it, on one benchmark, and no incident record yet sets the cost of failures against reach: its first test is met in part and its second untested.
 
 ## Where the ideas come from
 

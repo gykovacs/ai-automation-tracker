@@ -1,6 +1,6 @@
 ---
 id: checks-go-stale
-title: Checks go stale
+title: Checks go stale as the work changes
 source: structural
 ---
 Providers update and retire models on their own schedule, and a firm's own data, tools and instructions change too. A check holds only for the version and setting it was run on, so each change can break what was checked and working, and the checking has to be repeated. Pinning a version only delays this until the version is retired. The cost is highest where a firm builds many processes on one model. This entry covers revalidation after change, not why some decisions deserve a check at all.

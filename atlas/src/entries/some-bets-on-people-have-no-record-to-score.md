@@ -1,6 +1,6 @@
 ---
 id: some-bets-on-people-have-no-record-to-score
-title: Some bets on people have no record to score
+title: Some decisions about people have no record to learn from
 source: structural
 ---
 Where decisions about people are frequent and recorded, as in bail, lending and volume hiring, statistical rules match or beat human judges. Deciding whom to back as a founder, whom to hire at the top or whom to take as a partner is different: the cases are few, and the evidence is years of conduct, above all when keeping one's word was costly, much of it never written down. There no data set exists for any judge, and the decision stays with a person who holds the record and has a stake in the bet. Where the counterpart is anonymous and the deal is standard, the limit is small. This entry covers judgements of individuals from conduct that was never recorded, not slow outcomes in general.

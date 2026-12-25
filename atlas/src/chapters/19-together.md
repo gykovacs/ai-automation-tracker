@@ -1,6 +1,6 @@
 ---
 kind: chapter
-title: How the reasons act together
+title: How the hurdles act together
 labels:
 - sec:together
 ---

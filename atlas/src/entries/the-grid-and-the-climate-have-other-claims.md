@@ -1,6 +1,6 @@
 ---
 id: the-grid-and-the-climate-have-other-claims
-title: The grid and the climate have other claims
+title: AI competes for power and climate budgets with everything else
 source: institutional
 ---
 Running AI for much of the world's work takes electricity, water and land on a scale that competes with households, industry and decarbonisation for clean power. Where grids are tight, regulators and voters decide who is connected, on what terms and who pays, so energy and climate politics can cap how far automation goes, whatever AI can do. Against this, AI may help to decarbonise, and on some tasks it uses less energy than the people it replaces; where that holds and grids have room, the limit shrinks to a question of where and how fast data centres are built.

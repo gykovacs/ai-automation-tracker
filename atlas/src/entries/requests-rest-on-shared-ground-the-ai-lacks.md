@@ -1,6 +1,6 @@
 ---
 id: requests-rest-on-shared-ground-the-ai-lacks
-title: Requests rest on shared ground the AI lacks
+title: A request leans on context the AI does not share
 source: structural
 ---
 People say little and rely on what both sides already know: the history of the project, what was agreed last week, what goes without saying. An AI that lacks this shared ground must ask or guess, and today's models† ask too rarely and settle early on one reading. Asking costs the person's time; guessing costs errors. Either way, the share of meaning that lives only among people has to come from them. Where requests are standard, or the background is written down, the limit is small. This entry covers meaning that someone holds but did not say, not cases that nobody has decided or an agent's deliberate use of what was left unsaid.

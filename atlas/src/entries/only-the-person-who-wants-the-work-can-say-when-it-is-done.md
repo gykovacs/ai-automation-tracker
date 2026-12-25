@@ -1,6 +1,6 @@
 ---
 id: only-the-person-who-wants-the-work-can-say-when-it-is-done
-title: Only the person who wants the work can say when it is done
+title: Only the person who wants the work knows how good it must be
 source: structural
 ---
 Every instruction leaves open what counts as finished and good enough: how polished, how thorough, at what cost in time and money. That rule belongs to whoever wants the result, and often it forms only when they see a draft. An AI can guess it, and it can ask, but someone must still answer and accept the result. This entry covers the rule for stopping and accepting, not background the person holds but did not say, and not cases no rule has settled.

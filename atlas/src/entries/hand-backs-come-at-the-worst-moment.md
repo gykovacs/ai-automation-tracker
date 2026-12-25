@@ -1,6 +1,6 @@
 ---
 id: hand-backs-come-at-the-worst-moment
-title: Hand-backs come at the worst moment
+title: The AI hands control back at the worst moment
 source: structural
 ---
 An AI hands a case to a person when it cannot cope, which is when the case is hardest and the person has been out of it longest. The person needs time to understand what has happened, and in fast settings that time is not there. So a human fallback works only if the person stays involved before the hand-back, and that involvement is ongoing work.

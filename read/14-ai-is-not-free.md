@@ -12,7 +12,7 @@ AI costs money, energy and reorganisation, and on some work it costs more than a
 
 - [AI itself is costly†](#ai-itself-is-costly)
 - [Scarce compute goes where it earns most](#scarce-compute-goes-where-it-earns-most)
-- [The grid and the climate have other claims](#the-grid-and-the-climate-have-other-claims)
+- [AI competes for power and climate budgets with everything else](#ai-competes-for-power-and-climate-budgets-with-everything-else)
 - [Adoption costs come first, the gains later](#adoption-costs-come-first-the-gains-later)
 
 ## AI itself is costly†
@@ -121,7 +121,7 @@ The first criterion is not met and the other two are untested, but this limit pr
 
 </details>
 
-## The grid and the climate have other claims
+## AI competes for power and climate budgets with everything else
 
 *Source of the limit: institutional.*
 

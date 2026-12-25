@@ -1,4 +1,4 @@
-# 6. The fragile human in the loop
+# 6. The person in the loop is a fragile check
 
 *Part III. How?*
 
@@ -10,8 +10,8 @@ Where no outside anchor exists, the check is a person, and that check is fragile
 **Entries**
 
 - [Trusting a reliable AI weakens the watch](#trusting-a-reliable-ai-weakens-the-watch)
-- [Hand-backs come at the worst moment](#hand-backs-come-at-the-worst-moment)
-- [A button is not control](#a-button-is-not-control)
+- [The AI hands control back at the worst moment](#the-ai-hands-control-back-at-the-worst-moment)
+- [A stop button is not control](#a-stop-button-is-not-control)
 - [Automation erodes the skills needed to oversee it](#automation-erodes-the-skills-needed-to-oversee-it)
 
 ## Trusting a reliable AI weakens the watch
@@ -61,7 +61,7 @@ The entry stands; its cost, the human time for active checking, is unmeasured.
 
 </details>
 
-## Hand-backs come at the worst moment
+## The AI hands control back at the worst moment
 
 *Source of the limit: structural.*
 
@@ -100,7 +100,7 @@ There, keeping people involved before the hand-back is ongoing work.
 
 </details>
 
-## A button is not control
+## A stop button is not control
 
 *Source of the limit: structural.*
 
@@ -219,7 +219,7 @@ How many agents one person can steer, a separate limit, is taken up with the oth
 That automation makes human monitors worse is the classic irony of automation ([Bainbridge, 1983](https://doi.org/10.1016/0005-1098(83)90046-8)).
 
 That people monitoring a reliable system grow complacent and lose awareness of it is established in human factors ([Parasuraman et al., 2000](https://doi.org/10.1109/3468.844354); [Parasuraman and Manzey, 2010](https://doi.org/10.1177/0018720810376055); [Endsley and Kiris, 1995](https://doi.org/10.1518/001872095779064555)), and taking back control takes seconds to tens of seconds even when nothing is urgent ([Eriksson and Stanton, 2017](https://doi.org/10.1177/0018720816685832)).
-The loss of Air France flight 447, told under *Hand-backs come at the worst moment*, is the classic case ([BEA, 2012](https://bea.aero/docspa/2009/f-cp090601.en/pdf/f-cp090601.en.pdf)).
+The loss of Air France flight 447, told under *The AI hands control back at the worst moment*, is the classic case ([BEA, 2012](https://bea.aero/docspa/2009/f-cp090601.en/pdf/f-cp090601.en.pdf)).
 At a large customer-service operation, hand-overs from AI to people that came late, after customers had grown frustrated, did much worse than early ones ([Wang et al., 2026](https://arxiv.org/abs/2605.14830)).
 
 That a person nominally in the loop absorbs the blame while having little control is the moral crumple zone ([Elish, 2019](https://doi.org/10.17351/ests2019.260)).

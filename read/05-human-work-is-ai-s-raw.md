@@ -172,4 +172,4 @@ Settlements and European rules are putting a price on the supply of human work a
 
 ---
 
-[← 4. Knowledge that never reaches the model](04-knowledge-that-never-reaches-the-model.md) · [Contents](../README.md#contents) · [6. The fragile human in the loop →](06-the-fragile-human-in-the-loop.md)
+[← 4. Knowledge that never reaches the model](04-knowledge-that-never-reaches-the-model.md) · [Contents](../README.md#contents) · [6. The person in the loop is a fragile check →](06-the-person-in-the-loop-is.md)
