@@ -5,7 +5,7 @@
 > This part draws the consequences: where AI can take over and what remains for people, what being needed is worth, and the bets on capability that would change the picture.
 
 The atlas began with the premise that work is a fixed set of tasks and capability the only variable.
-The reasons replace that premise with a list of conditions.
+The limits replace that premise with a list of conditions.
 Where all of them hold, the takeover view is right; read the other way round, they say what remains for people.
 
 ## Where AI can take over
@@ -31,7 +31,7 @@ Work that lies in all the mirrors at once can run without people, and there the 
 - **Sameness, dependence and competition:** the standard answer is what is wanted, the firm can switch provider, another model can stand in, the providers’ business can carry its costs, and what the providers claim has been tested on the firm’s own work. 
  Much of what firms and people actually do is not like that.
 
-**AI can also take on what careers avoid.** An AI has no career, so it can be run on problems that research careers steer away from; Chapter [22](22-will-capability-itself-stall.md) weighs this under *New ways of framing a problem come from people*.
+**AI can also take on what careers avoid.** An AI has no career, so it can be run on problems that research careers steer away from; Chapter [22](22-will-capability-or-its-funding-stall.md) weighs this under *New ways of framing a problem come from people*.
 
 ## What remains for people
 
@@ -55,8 +55,8 @@ People remain needed:
 - to create the new work that AI learns from;
 - to authorise the use of force, where states require a person to;
 - and to decide, together and with the people affected, how far automation should go. 
- AI will take over parts of some of these roles, such as routine checking (Chapter [9](09-trust-must-be-earned-outside-the.md)) and, more slowly, physical work (Chapter [8](08-the-slowest-part-sets-the-pace.md)). The roles that rest on entries marked † may shrink as AI improves. The others are not lowered directly by better AI, though AI may take over parts of them, and several grow with AI use (Chapter [19](19-how-the-hurdles-act-together.md), *Many hurdles grow with AI activity*). This is not a promise that every job survives, nor that the work which remains is well paid or needs many people (Chapter [21](21-what-being-needed-is-worth.md)). It is a reason to expect that people keep a role in the work: at its edge, and, where checking and attention bind, inside it.
+ AI will take over parts of some of these roles, such as routine checking (Chapter [9](09-trust-must-be-earned-outside-the.md)) and, more slowly, physical work (Chapter [8](08-the-slowest-part-sets-the-pace.md)). The roles that rest on entries marked † may shrink as AI improves. The others are not lowered directly by better AI, though AI may take over parts of them, and several grow with AI use (Chapter [19](19-how-the-limits-act-together.md), *Many limits grow with AI activity*). This is not a promise that every job survives, nor that the work which remains is well paid or needs many people (Chapter [21](21-what-being-needed-is-worth.md)). It is a reason to expect that people keep a role in the work: at its edge, and, where checking and attention bind, inside it.
 
 ---
 
-[← 19. How the hurdles act together](19-how-the-hurdles-act-together.md) · [Contents](../README.md#contents) · [21. What being needed is worth →](21-what-being-needed-is-worth.md)
+[← 19. How the limits act together](19-how-the-limits-act-together.md) · [Contents](../README.md#contents) · [21. What being needed is worth →](21-what-being-needed-is-worth.md)

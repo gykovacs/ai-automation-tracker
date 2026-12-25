@@ -5,7 +5,7 @@ How it goes will depend on choices by firms, regulators, workers and users, and 
 Today that picture comes mostly from those who build and sell AI, who need their claims believed (Chapter [9](09-trust-must-be-earned-outside-the.md)), and from scenarios that start from a premise this atlas questions.
 This atlas maps the limits on the transition and tracks the evidence on each.
 Its thesis is that full automation could fall short for reasons that are easy to miss.
-For each reason it says what would settle the question and where it stood in December 2026, and the companion site follows the same questions as the evidence comes in.
+For each limit it says what would settle the question and where it stood in December 2026, and the companion site follows the same questions as the evidence comes in.
 
 A prominent view of AI and work is one of takeover.
 In its strongest form, every task, decision-making included, can be done with finite compute, compute grows without bound, wages are capped at the compute cost of replicating a worker, and labour’s share of income goes to zero ([Restrepo, 2025](https://www.nber.org/papers/w34423)).
@@ -19,17 +19,17 @@ This atlas does not rest on a ceiling for capability, and its main reasons do no
 
 Not all of these works assume the same.
 Some allow new tasks that reinstate human work ([Acemoğlu and Restrepo, 2019](https://doi.org/10.1257/jep.33.2.3)), work kept human by social choice ([Korinek and Suh, 2024](https://arxiv.org/abs/2403.12107)), or bottlenecks, regulation and preferences that slow the explosion ([Erdil and Besiroglu, 2023](https://arxiv.org/abs/2309.11690)).
-But the scenarios that end in full automation share a premise: the work to be done is a set of tasks with a target fixed in advance, each task falls once capability crosses its threshold, and the hurdles are taken one at a time.
+But the scenarios that end in full automation share a premise: the work to be done is a set of tasks with a target fixed in advance, each task falls once capability crosses its threshold, and the limits fall one at a time.
 This atlas questions that premise rather than the arithmetic built on it.
-Its central claim is that work runs without people only if it clears every hurdle that applies to it at once, and that AI activity raises many of these hurdles even as AI capability lowers others.
+Its central claim is that work runs without people only if it overcomes every limit that applies to it at once, and that AI activity raises many of these limits even as AI capability lowers others.
 
 What the atlas claims is that full automation of most of what firms and people do is held back not by one decisive limit but by several at once; that several of these limits do not fall as capability rises; and that people therefore keep a role in the work.
-Some reasons secure that role at the edge of the work: setting its purpose, answering for it and owning it.
+Some limits secure that role at the edge of the work: setting its purpose, answering for it and owning it.
 The strongest takeover models also leave that role to people, as owners and as those whose wants the economy serves, so on it this atlas and they agree.
 The disagreement is whether people stay inside the daily work.
-That rests on checking, wherever no independent test exists, and on reasons that are less certain, such as the human in the loop and the single pool of attention.
+That rests on checking, wherever no independent test exists, and on limits that are less certain, such as the human in the loop and the single pool of attention.
 The atlas does not claim that capability will stall, that any single limit settles the question, or that the limits are already proven.
-Nor does it claim that jobs, pay or the number of people needed are safe: the reasons protect a human role more surely than they protect its size or its pay (Chapter [21](21-what-being-needed-is-worth.md)).
+Nor does it claim that jobs, pay or the number of people needed are safe: the limits protect a human role more surely than they protect its size or its pay (Chapter [21](21-what-being-needed-is-worth.md)).
 
 The evidence is less settled than it looks.
 What is visible is mostly the part where AI does well: benchmarks are frozen, people hand AI the easy cases, and human steering happens out of sight.
@@ -40,20 +40,26 @@ The labour-market evidence is mixed.
 Effects on pay and hours are close to zero in AI-exposed occupations in Denmark ([Humlum and Vestergaard, 2025](https://doi.org/10.2139/ssrn.5219933)), and US employment shows no economy-wide disruption ([Gimbel et al., 2025](https://budgetlab.yale.edu/research/evaluating-impact-ai-labor-market-current-state-affairs)), while employment of young workers in exposed occupations has fallen behind ([Brynjolfsson et al., 2025](https://digitaleconomy.stanford.edu/publications/canaries-in-the-coal-mine); [Bhardwaj, 2026](https://arxiv.org/abs/2612.08082)).
 Most firms use AI, but few use it deeply ([Ferrando et al., 2026](https://doi.org/10.2866/6856108)).
 Small effects fit slow adoption as well as they fit the argument of this atlas.
+This atlas was researched and drafted with Claude, a model made by Anthropic.
+Some of its evidence was written by Anthropic or its staff, among it a study of Anthropic’s own employees, its filed accounts, reports on its models and the machine-checked proof of the Riemann hypothesis found with Claude.
+Anthropic has an interest in how capable its models are believed to be; wherever such a source bears on a test, the text names it.
 
 The atlas is ordered by six questions that any piece of work must answer before it can run without people. *Why?* Why are we doing this, and who decides (Part I)? *What?* What do we actually know (Part II)? *How?* How does it get done, and who is steering (Part III)? *Done?* Is it done, and does it stay done (Part IV)? *Who?* Who answers for it, and who has to agree (Part V)? *Worth it?* Is it worth it, and for whom (Part VI)?
-Why and who lie at the edge of the work and hold the reasons that secure a human role there; what, how and done lie inside it, where the dispute about the daily work turns; worth it lies around it, with reasons that mostly delay automation, make it go too fast, or show that what is automated may not last.
+Why and who lie at the edge of the work and hold the limits that secure a human role there; what, how and done lie inside it, where the dispute about the daily work turns; worth it lies around it, with limits that mostly delay automation, make it go too fast, or show that what is automated may not last.
 Each entry also names the level at which its need binds, from the work itself through the person, the organization, the market and the economy to society, and whether the need should grow as AI does more, stay fixed, or fall as AI gets better (Figure 1).
-Two further parts take the reasons together (Chapter [19](19-how-the-hurdles-act-together.md)) and draw the consequences (Chapters [20](20-where-ai-can-take-over-and.md)–[22](22-will-capability-itself-stall.md)).
+Two further parts take the limits together (Chapter [19](19-how-the-limits-act-together.md)) and draw the consequences (Chapters [20](20-where-ai-can-take-over-and.md)–[22](22-will-capability-or-its-funding-stall.md)).
 Each entry states a limit and says where it is small, gives an example, sets out *Tests* that would show the limit giving way, and reports the *Research so far*.
-Each of the 247 tests carries its status as of December 2026: 6 are met, 26 met in part, 82 not met and 133 untested.
+Each of the 245 tests carries its status as of December 2026: 6 are met, 26 met in part, 82 not met and 131 untested.
 A met test always counts against the atlas.
+Of the 78 tests of the limits that are not met, 40 are thresholds of present capability, marked †: a better model could meet them without any change in law, markets or behaviour, so they say that a limit holds today, not that it will.
+The other 38 are the firmer evidence.
+Driving is the one domain where several limits have given way together: robotaxis carry paying passengers with no person behind the wheel, which meets one test in full and four in part.
 The next section says how to read the statuses, the sources of the limits and the marks.
 
 Most of the mechanisms are known in some field, from organisation theory and economics to AI safety, reliability engineering, law and linguistics, and they are credited as such.
 The closest overall view treats AI as a normal technology, whose effects arrive over decades through diffusion and institutions, and in which human work shifts towards specifying and controlling AI ([Narayanan and Kapoor, 2025](https://knightcolumbia.org/content/ai-as-normal-technology)).
 Others doubt that current AI understands, reasons or generalises ([Marcus, 2018](https://arxiv.org/abs/1801.00631); [Chollet, 2019](https://arxiv.org/abs/1911.01547); [Mitchell, 2021](https://arxiv.org/abs/2104.12871); [Bender and Koller, 2020](https://doi.org/10.18653/v1/2020.acl-main.463)), or expect modest macroeconomic gains ([Acemoğlu, 2024](https://doi.org/10.1093/epolic/eiae042)).
-What this atlas adds is the collection, the tests, and three hypotheses (Chapter [19](19-how-the-hurdles-act-together.md)) that build on others’ work: the weak-link view of automation ([Gans and Goldfarb, 2026](https://www.nber.org/papers/w34639)), verification as the cost that does not fall ([Catalini et al., 2026](https://arxiv.org/abs/2602.20946); [Kolb and Caron, 2026](https://arxiv.org/abs/2608.11512)), and the span of evaluation for review and approval inside the firm ([Baumann and Wu, 2026](https://doi.org/10.2139/ssrn.7630858)), extended here to the other reasons.
+What this atlas adds is the collection, the tests, and three hypotheses (Chapter [19](19-how-the-limits-act-together.md)) that build on others’ work: that all the limits must be overcome at once, after the weak-link view of automation ([Gans and Goldfarb, 2026](https://www.nber.org/papers/w34639)); that they draw on the same few people, after the span of evaluation for review and approval inside the firm ([Baumann and Wu, 2026](https://doi.org/10.2139/ssrn.7630858)), extended here to the other limits; and that many of them grow with AI activity, after verification as the cost that does not fall ([Catalini et al., 2026](https://arxiv.org/abs/2602.20946); [Kolb and Caron, 2026](https://arxiv.org/abs/2608.11512)).
 
 <details><summary>References (37)</summary>
 
@@ -91,9 +97,9 @@ What this atlas adds is the collection, the tests, and three hypotheses (Chapter
 - Emily M. Bender and Alexander Koller. Climbing towards NLU: On Meaning, Form, and Understanding in the Age of Data. Proceedings of the conference - Association for Computational Linguistics. Meeting, 2020. doi:10.18653/v1/2020.acl-main.463. https://doi.org/10.18653/v1/2020.acl-main.463
 - Daron Acemoğlu. The simple macroeconomics of AI. Economic Policy, 2024. doi:10.1093/epolic/eiae042. https://doi.org/10.1093/epolic/eiae042
 - Gans and Goldfarb. O-Ring Automation. Technical Report w34639, National Bureau of Economic Research, 2026. URL https://www.nber.org/papers/w34639. https://www.nber.org/papers/w34639
+- Oliver Baumann and Brian Wu. The Agentic Organization: From Span of Control to Span of Evaluation. SSRN Electronic Journal, 2026. doi:10.2139/ssrn.7630858. https://doi.org/10.2139/ssrn.7630858
 - Christian Catalini, Xiang Hui, and Jane Wu. Some Simple Economics of AGI. arXiv:2602.20946, 2026. URL https://arxiv.org/abs/2602.20946. https://arxiv.org/abs/2602.20946
 - Christophe Kolb and Jim Caron. Cheap, Fallible Cognition and the Political Economy of Expertise. arXiv:2608.11512, 2026. URL https://arxiv.org/abs/2608.11512. https://arxiv.org/abs/2608.11512
-- Oliver Baumann and Brian Wu. The Agentic Organization: From Span of Control to Span of Evaluation. SSRN Electronic Journal, 2026. doi:10.2139/ssrn.7630858. https://doi.org/10.2139/ssrn.7630858
 
 </details>
 

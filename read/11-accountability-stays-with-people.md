@@ -3,7 +3,7 @@
 *Part V. Who?*
 
 > *Who answers for it, and who has to agree?* When work goes wrong, someone must answer for it and own the bet that it was worth doing, and work that runs without people still needs the consent of those it affects.
-> This part asks who can answer when AI did the work, who bears a loss too large for anyone else, where the people affected set the limits, and where people prefer people.
+> This part asks who can answer when AI did the work, where the people affected set the limits, and where people prefer people.
 
 Contracts, liability and the law need someone who can be held to account and someone who bears the risk.
 
@@ -15,7 +15,6 @@ Contracts, liability and the law need someone who can be held to account and som
 - [Licences reserve some decisions for qualified people](#licences-reserve-some-decisions-for-qualified-people)
 - [Unclear rules keep a person in the loop](#unclear-rules-keep-a-person-in-the-loop)
 - [The state must use its own judgement](#the-state-must-use-its-own-judgement)
-- [When many firms fail together, the public pays](#when-many-firms-fail-together-the-public-pays)
 
 ## Someone must answer for harm
 
@@ -311,49 +310,6 @@ Neither criterion is met, and no case of the second in force has been found.
 
 </details>
 
-## When many firms fail together, the public pays
-
-*Source of the limit: market.*
-
-Insurance works by pooling losses that do not strike at once.
-When many firms rely on the same few models, one failure upstream strikes them all together, and no premium can cover that maximum loss.
-What private markets cannot hold has in the past fallen on the state, and through it on taxpayers.
-So someone must decide in advance how much correlated AI risk the public will carry.
-This entry covers who ends up bearing a loss too large and too correlated for private cover, not the correlation itself or the cover firms can buy.
-
-**Example.** In 2022 the US Government Accountability Office found that private cyber insurance and the federal terrorism backstop were both “limited in their ability to cover potentially catastrophic losses from systemic cyberattacks”.
-Insurers were excluding cyber warfare and infrastructure outages, and the GAO asked the Treasury and the national cyber agency to assess whether a federal insurance response was needed ([U.S. Government Accountability Office, 2022](https://www.gao.gov/products/gao-22-104256)).
-Under the terrorism programme, once an insurer has paid its deductible, the government reimburses 80% of further losses, up to a cap of \$100 billion ([U.S. Government Accountability Office, 2022](https://www.gao.gov/products/gao-22-104256)).
-
-**Tests: what would show the limit giving way**
-
-- **11.7a** · untested · checked 2026-12 — By 2030 private capital takes on the risk of many firms failing together through one AI provider, without public support: a catastrophe bond or reinsurance pool with a published trigger tied to provider incidents is placed.
-- **11.7b** · untested · checked 2026-12 — A correlated AI failure causing losses of at least \$1 billion is borne by insurers and the firms hit, without government guarantees, liquidity facilities or statutory schemes.
-
-**Research so far.** The chain from shared models to public losses has each of its links documented, but not yet for AI as a whole.
-The Financial Stability Board warns that shocks to firms using the same models and data “could affect the segment as if it were a single institution” ([Financial Stability Board, 2024](https://www.fsb.org/2024/11/the-financial-stability-implications-of-artificial-intelligence/)).
-AI systems in finance see risk in the same way and are surprised in the same way, which amplifies booms and busts ([Daníelsson et al., 2021](https://doi.org/10.1016/j.jbankfin.2021.106290)).
-Correlated losses break insurability: in 994 cyber losses, interrelated losses were among the main obstacles to a sustainable market, and the state as insurer of last resort was discussed as a remedy for the lack of reinsurance ([Biener et al., 2014](https://doi.org/10.1057/gpp.2014.19)).
-For foundation models, loss independence and economic feasibility both fail for structural reasons; a public backstop is the structure that can hold the tail, but it is likely to come last ([Leung et al., 2026](https://arxiv.org/abs/2605.18784)).
-
-Where private markets could not hold such losses, the public did.
-The median direct fiscal cost of a systemic banking crisis is 6.7% of GDP in high-income countries, and guarantees are not counted in that figure.
-In March 2023 uninsured depositors at two failed US banks were fully protected, backed by a Treasury guarantee ([Laeven and Valencia, 2026](https://www.imf.org/-/media/files/publications/wp/2026/english/wpiea2026094-source-pdf.pdf)).
-
-How far from the criterion: untested; no AI loss has yet been carried by the public.
-The strongest counter is that the first responses are private: insurers cap and exclude aggregate AI risk, which leaves the loss with the firms hit rather than with the state, at least until a failure is large enough to force a rescue.
-
-<details><summary>References (6)</summary>
-
-- U.S. Government Accountability Office. Cyber Insurance: Action Needed to Assess Potential Federal Response to Catastrophic Attacks. GAO-22-104256, 2022. URL https://www.gao.gov/products/gao-22-104256. https://www.gao.gov/products/gao-22-104256
-- Financial Stability Board. The Financial Stability Implications of Artificial Intelligence. https://www.fsb.org/2024/11/the-financial-stability-implications-of-artificial-intelligence/, 2024. URL https://www.fsb.org/2024/11/the-financial-stability-implications-of-artificial-intelligence/. https://www.fsb.org/2024/11/the-financial-stability-implications-of-artificial-intelligence/
-- Jón Daníelsson, Robert Macrae, and Andreas Uthemann. Artificial intelligence and systemic risk. Journal of Banking & Finance, 2021. doi:10.1016/j.jbankfin.2021.106290. https://doi.org/10.1016/j.jbankfin.2021.106290
-- Christian Gottlob Biener, Martin Eling, and Jan Hendrik Wirfs. Insurability of Cyber Risk: An Empirical Analysis. The Geneva Papers on Risk and Insurance - Issues and Practice, 2014. doi:10.1057/gpp.2014.19. https://doi.org/10.1057/gpp.2014.19
-- Alex Leung et al. The Insurability Frontier of AI Risk: Mapping Threats to Affirmative Coverage, Silent Exposures, and Exclusions. arXiv:2605.18784, 2026. URL https://arxiv.org/abs/2605.18784. https://arxiv.org/abs/2605.18784
-- Luc Laeven and Fabián Valencia. Systemic Banking Crises Database: 1970-2025. IMF Working Paper WP/26/94, 2026. URL https://www.imf.org/-/media/files/publications/wp/2026/english/wpiea2026094-source-pdf.pdf. https://www.imf.org/-/media/files/publications/wp/2026/english/wpiea2026094-source-pdf.pdf
-
-</details>
-
 ## Where the chapter stands
 
 Where liability is strict, a firm is enough to answer, and the law has started to say so.
@@ -362,7 +318,6 @@ Ownership and risk stay with people as a legal fact.
 So a firm, not a person, can be the one who answers, with people behind it as owners and principals (*Someone must own the risk of the venture*).
 This is where the atlas’s limits have given way most clearly: two of the three met tests of the reasons are in this chapter.
 Answering for the work before anything goes wrong is untested for AI-made work; so far people understand code they generated with AI less well than code they wrote.
-And when many firms fail together through the same models, the loss can end with the public: no AI loss has yet been carried by the state, and the first responses are private caps and exclusions.
 
 ## Where the ideas come from
 

@@ -491,7 +491,7 @@
  },
  {
   "chapter": "Knowledge that never reaches the model",
-  "aspect": "Text captures only part of language",
+  "aspect": "Local language is the least written down",
   "index": 1,
   "test_start": "On dialect, low-resource language and culturally specific be",
   "status": "not met",
@@ -505,7 +505,7 @@
  },
  {
   "chapter": "Knowledge that never reaches the model",
-  "aspect": "Text captures only part of language",
+  "aspect": "Local language is the least written down",
   "index": 2,
   "test_start": "When rewriting workplace text, models preserve dialect and c",
   "status": "not met",
@@ -517,8 +517,8 @@
  },
  {
   "chapter": "Knowledge that never reaches the model",
-  "aspect": "Text captures only part of language",
-  "index": 3,
+  "aspect": "Text leaves out sound\\dag",
+  "index": 1,
   "test_start": "On phonology benchmarks such as syllable counting and rhyme ",
   "status": "not met",
   "reason": "Best model 55.3% vs 90.0% human on syllables; GPT-4 69.1%/46.1% vs 86.4%/60.4% on rhymes (early-2024 models).",
@@ -529,8 +529,8 @@
  },
  {
   "chapter": "Knowledge that never reaches the model",
-  "aspect": "Text captures only part of language",
-  "index": 4,
+  "aspect": "Text leaves out sound\\dag",
+  "index": 2,
   "test_start": "In blind tests with professional singers or lyricists, lyric",
   "status": "untested",
   "reason": "REFFLY is English-only and compared with baselines, not professionals, and no benchmark tests singability in low-resource languages against professional lyricists.",
@@ -1695,7 +1695,7 @@
   "index": 1,
   "test_start": "A jurisdiction lets an AI system hold property, contract in ",
   "status": "not met",
-  "reason": "No jurisdiction lets an AI hold property or contract in its own name; a US appeals court held that an AI cannot even be an author, and personhood exists only as proposals. At least four US states explicitly prohibit AI personhood, and Delaware is only exploring an AI-run LLC-like entity (Hoel, p. 1); by default AI systems are their makers' property (Salib, p. 6). Merged with the former test of 'Some hurdles do not fall as capability rises' (legal capacity to contract or bear liability without a human or corporate principal): No jurisdiction grants AI legal capacity without a principal. The counter-argument is that an algorithm can lawfully have exclusive control of an LLC (LoPucki 2018, p. 887), but the LLC is then itself the corporate principal. At least four US states prohibit AI personhood, and the Delaware and Argentine proposals are drafts that keep a human or LLC member (Hoel and Aguirre, pp. 1, 15).",
+  "reason": "No jurisdiction lets an AI hold property or contract in its own name; a US appeals court held that an AI cannot even be an author, and personhood exists only as proposals. At least four US states explicitly prohibit AI personhood, and Delaware is only exploring an AI-run LLC-like entity (Hoel, p. 1); by default AI systems are their makers' property (Salib, p. 6). Merged with the former test of 'Some limits do not fall as capability rises' (legal capacity to contract or bear liability without a human or corporate principal): No jurisdiction grants AI legal capacity without a principal. The counter-argument is that an algorithm can lawfully have exclusive control of an LLC (LoPucki 2018, p. 887), but the LLC is then itself the corporate principal. At least four US states prohibit AI personhood, and the Delaware and Argentine proposals are drafts that keep a human or LLC member (Hoel and Aguirre, pp. 1, 15).",
   "keys": [
    "hoel2026rights",
    "salib2024ai",
@@ -1799,26 +1799,6 @@
    "institute2026ndis"
   ],
   "why_tex": "English law, as read in 2019, treats automating a statutory discretion as a risk of fettering or unlawful sub-delegation \\citep{cobbe2019administrative}; the UK's 2026 change narrows only the data-protection bar \\citep{parliament2025data}, and the Australian bill allowing it was read only as introduced \\citep{institute2026ndis}."
- },
- {
-  "chapter": "Accountability stays with people",
-  "aspect": "When many firms fail together, the public pays",
-  "index": 1,
-  "test_start": "By 2030 private capital takes on the risk of many firms fail",
-  "status": "untested",
-  "reason": "No such placement exists. Coding the market in 2026, Leung et al. found no public-private solution and predicted private caps and exclusions, not a government programme (Leung et al., p. 11).",
-  "keys": [
-   "leung2026insurability"
-  ]
- },
- {
-  "chapter": "Accountability stays with people",
-  "aspect": "When many firms fail together, the public pays",
-  "index": 2,
-  "test_start": "A correlated AI failure causing losses of at least \\$1 billi",
-  "status": "untested",
-  "reason": "No AI failure has yet caused correlated losses on this scale.",
-  "keys": []
  },
  {
   "chapter": "Those affected set the limits",
@@ -1931,21 +1911,6 @@
    "jazeera2026nations"
   ],
   "why_tex": "Untested until the period the test names ends, in 2030; so far, the rolling text of June 2026 holds that human judgement and control are needed, though not constant direct control \\citep{systems2026rolling}, and US doctrine and NATO's principles ask for appropriate levels of human judgement \\citep{defense2023autonomy,nato2021summary}. The United States voted against the General Assembly resolution of 2025 and its successor in committee in 2026 \\citep{khoder2026western,association2026us}, but it has not dropped the requirement."
- },
- {
-  "chapter": "Those affected set the limits",
-  "aspect": "War and security keep a person in command",
-  "index": 3,
-  "test_start": "By 2030, the leading AI accelerators and the tools to make t",
-  "status": "untested",
-  "reason": "US: H200-class licences to China case-by-case with 50% cap from Jan 2026 (security2026revision, already cited). Netherlands: national licence for advanced DUV lithography exports outside EU since 1 Sep 2023, expanded 7 Sep 2024, case-by-case (government.nl). Japan: licence for 23 equipment types since 23 Jul 2023 (Hogan Lovells). Counter: relaxations and smuggling ($160m H100/H200 exported illegally Oct 2024-May 2025, DOJ Dec 2025).",
-  "keys": [
-   "security2026revision",
-   "netherlands2024netherlands",
-   "lovells2023japans",
-   "justice2025us"
-  ],
-  "why_tex": "Untested until the period the test names ends, in 2030; so far, since January 2026 US licences for H200-class chips to China are reviewed case by case under a cap \\citep{security2026revision}; the Netherlands has required licences for advanced lithography exports since 2023 \\citep{netherlands2024netherlands}, and Japan for 23 types of chipmaking equipment \\citep{lovells2023japans}. The controls leak: at least \\$160 million of H100 and H200 chips were smuggled in 2024--25 \\citep{justice2025us}."
  },
  {
   "chapter": "Those affected set the limits",
@@ -2578,6 +2543,26 @@
  },
  {
   "chapter": "Shared models make everyone alike",
+  "aspect": "When many firms fail together, the public pays",
+  "index": 1,
+  "test_start": "By 2030 private capital takes on the risk of many firms fail",
+  "status": "untested",
+  "reason": "No such placement exists. Coding the market in 2026, Leung et al. found no public-private solution and predicted private caps and exclusions, not a government programme (Leung et al., p. 11).",
+  "keys": [
+   "leung2026insurability"
+  ]
+ },
+ {
+  "chapter": "Shared models make everyone alike",
+  "aspect": "When many firms fail together, the public pays",
+  "index": 2,
+  "test_start": "A correlated AI failure causing losses of at least \\$1 billi",
+  "status": "untested",
+  "reason": "No AI failure has yet caused correlated losses on this scale.",
+  "keys": []
+ },
+ {
+  "chapter": "Shared models make everyone alike",
   "aspect": "An economy on shared models needs variety from people",
   "index": 1,
   "test_start": "Responses to open-ended prompts pooled across models are as ",
@@ -2613,82 +2598,7 @@
  },
  {
   "chapter": "Dependence on a few providers needs a fallback",
-  "aspect": "The providers' business may not last",
-  "index": 1,
-  "test_start": "A frontier provider earns back what it spends to stay at the",
-  "status": "not met",
-  "reason": "Merged from three former tests (four profitable quarters; research and training below 30% of revenue; outside estimates of cost recovery). Anthropic reported an operating profit in Q2 2026 but a loss in Q3, not four consecutive quarters. R&D took 58% of Anthropic's revenue in the first nine months of 2026. The outside estimate finds the GPT-5 bundle did not recover its research costs while it led. The Q3 loss of $567 million included $2.0 billion of non-cash charges.",
-  "keys": [
-   "anthropic2026anthropic",
-   "sevilla2026can"
-  ],
-  "why_tex": "Anthropic reported an operating profit of \\$974 million in the second quarter of 2026 but a loss of \\$567 million in the third, which included \\$2.0 billion of non-cash charges, and research and development took 58\\% of its revenue, against 30\\% \\citep{anthropic2026anthropic}; the one outside estimate finds that the OpenAI models around GPT-5 did not recover their research costs while they led \\citep{sevilla2026can}."
- },
- {
-  "chapter": "Dependence on a few providers needs a fallback",
-  "aspect": "The providers' business may not last",
-  "index": 2,
-  "test_start": "Compute commitments are matched to revenue: a frontier provi",
-  "status": "not met",
-  "reason": "Merged from three former tests (backlog against commitments; commitments under three years of revenue; idle-capacity and premium-compute quarters). Anthropic's revenue is primarily consumption-based and mostly not under long-term contract, against $452 billion of commitments before 2030; no backlog near half is reported. Remaining performance obligations are $13.8bn, about 75% due within 12 months (Anthropic prospectus, p. F-27), against $70.7bn of compute commitments due within 12 months alone (p. 178). Anthropic's $901 billion of commitments is about eleven years of its $81 billion run rate. In Q3 2026 Anthropic bought $5.0 billion of short-term compute at a premium.",
-  "keys": [
-   "anthropic2026anthropic",
-   "cnbc2026openai",
-   "gupta2026neoclouds"
-  ],
-  "why_tex": "Anthropic's remaining performance obligations are \\$13.8 billion, against \\$70.7 billion of compute commitments due within 12 months alone, its \\$901 billion of commitments is about eleven years of its \\$81 billion run rate, and in a quarter of fast growth it bought \\$5.0 billion of short-term compute at a premium \\citep{anthropic2026anthropic}; OpenAI plans about \\$600 billion of compute through 2030 on annualised revenue of about \\$50 billion \\citep{cnbc2026openai,gupta2026neoclouds}."
- },
- {
-  "chapter": "Dependence on a few providers needs a fallback",
-  "aspect": "The providers' business may not last",
-  "index": 3,
-  "test_start": "The main providers fund their compute from operating cash fl",
-  "status": "not met",
-  "reason": "Funding comes largely from supplier equity, vendor financing and debt, and hyperscaler capex exceeds operating cash flow in 2026. By November 2026 spending had turned cash flow negative at Alphabet, Meta and Amazon (Bloomberg News, 25 Nov 2026).",
-  "keys": [
-   "anthropic2026anthropic",
-   "frost2026circular",
-   "nieuwerburgh2026financing",
-   "lewrick2026who",
-   "aldasoro2026financing",
-   "system2026financial",
-   "news2026nasdaq"
-  ],
-  "why_tex": "Hyperscaler capital spending was expected to exceed operating cash flow for the first time in 2026 \\citep{nieuwerburgh2026financing}, and by November had turned it negative at Alphabet, Meta and Amazon \\citep{news2026nasdaq}. Seven suppliers bought \\$26 billion of Anthropic's shares \\citep{anthropic2026anthropic}; 55\\% of AI firms' 2021--2025 investment came from other AI firms \\citep{frost2026circular}; build-out debt exceeded \\$680 billion by October 2026 \\citep{system2026financial}; AI borrowers owed about \\$1.5 trillion by mid-2026 \\citep{lewrick2026who}, increasingly off the balance sheet \\citep{aldasoro2026financing}."
- },
- {
-  "chapter": "Dependence on a few providers needs a fallback",
-  "aspect": "The providers' business may not last",
-  "index": 4,
-  "test_start": "A fall of 30\\% or more in AI equity values, measured by the ",
-  "status": "untested",
-  "reason": "Untested, not triggered: the named index, the Nasdaq 100, was 20% below its early-October record by 25 November 2026 (Bloomberg News, 25 Nov 2026), short of the 30% the test needs, though single AI shares fell further (Nvidia 47.5% below its record on 21 November, Decrypt; CoreWeave and Oracle about 80% and 70%). No provider has failed or withdrawn a model so far; OpenAI tightened usage limits on its newest models, which it calls a billing correction (TechCrunch, 4 Dec 2026). Merged with the former credit-spread test of 'Dependence needs a fallback': A fall of 30% or more in some AI equities is under way (Bloomberg News, 25 Nov 2026; Decrypt, 21 Nov 2026). News summaries of Bloomberg and Reuters data report record CDS spreads for Oracle, Alphabet and CoreWeave, which points to not met, but these are secondary and cover compute providers and hyperscalers, not model labs, whose spreads are not observed; the status should be revisited once the primary reports are read.",
-  "keys": [
-   "committee2026financial",
-   "news2026nasdaq",
-   "lanz2026is",
-   "techcrunch2026openai",
-   "lewrick2026who",
-   "news2026coreweave",
-   "reuters2026cost"
-  ]
- },
- {
-  "chapter": "Dependence on a few providers needs a fallback",
-  "aspect": "The providers' business may not last",
-  "index": 5,
-  "test_start": "End-user spending on AI reaches the roughly \\$2 trillion a y",
-  "status": "untested",
-  "reason": "The deadline is 2030. Sizing exercises put the need at about $2 trillion a year (Bain); Anthropic's and OpenAI's revenues are a small fraction of that, so spending is far below its path, but the test is not yet due.",
-  "keys": [
-   "anthropic2026anthropic",
-   "gupta2026neoclouds",
-   "company2025trillion"
-  ]
- },
- {
-  "chapter": "Dependence on a few providers needs a fallback",
-  "aspect": "A firm must know more than it buys",
+  "aspect": "Dependence on AI needs a fallback",
   "index": 1,
   "test_start": "An open-weight model is within 3 months of the frontier on a",
   "status": "not met",
@@ -2702,7 +2612,7 @@
  },
  {
   "chapter": "Dependence on a few providers needs a fallback",
-  "aspect": "A firm must know more than it buys",
+  "aspect": "Dependence on AI needs a fallback",
   "index": 2,
   "test_start": "A firm runs its AI-dependent critical services through a ful",
   "status": "untested",
@@ -2715,7 +2625,7 @@
  {
   "chapter": "Dependence on a few providers needs a fallback",
   "aspect": "A firm must know more than it buys",
-  "index": 3,
+  "index": 1,
   "test_start": "Firms that outsource a whole function to AI for three or mor",
   "status": "untested",
   "reason": "No firm-level test of vendor-error detection after outsourcing a function to AI; shen2026ai shows deskilling only within individuals.",
@@ -2725,19 +2635,19 @@
   ]
  },
  {
-  "chapter": "How the hurdles act together",
-  "aspect": "All the hurdles must be cleared at once",
+  "chapter": "How the limits act together",
+  "aspect": "Full automation must overcome every limit at once",
   "index": 1,
   "test_start": "In cross-occupation data, the share of a task automated is p",
   "status": "untested",
-  "reason": "No study compares average and minimum hurdle scores across occupations.",
+  "reason": "No study compares average and minimum limit scores across occupations.",
   "keys": [
    "kremer1993o"
   ]
  },
  {
-  "chapter": "How the hurdles act together",
-  "aspect": "Work can be redesigned around a hurdle, but not around all of them",
+  "chapter": "How the limits act together",
+  "aspect": "Work can be redesigned around a limit, but not around all of them",
   "index": 1,
   "test_start": "In firm panels, firms that reorganise whole processes around",
   "status": "untested",
@@ -2747,10 +2657,10 @@
   ]
  },
  {
-  "chapter": "How the hurdles act together",
-  "aspect": "Work can be redesigned around a hurdle, but not around all of them",
+  "chapter": "How the limits act together",
+  "aspect": "Work can be redesigned around a limit, but not around all of them",
   "index": 2,
-  "test_start": "Redesigned processes run without a person for the hurdles th",
+  "test_start": "Redesigned processes run without a person for the limits tha",
   "status": "partly met",
   "reason": "Met in part, for driving for hire: under the UK Automated Vehicles Act 2024 an authorised self-driving entity, a firm, answers for the driving, and US robotaxis carry passengers with no named person approving each ride. Elsewhere it is not met: the EU AI Act requires oversight of high-risk systems by natural persons (Art. 14), and no court or regulator accepts a process with no answerable party at all.",
   "keys": [
@@ -2761,8 +2671,8 @@
   "why_tex": "Met in part, for driving for hire: in Britain an authorised self-driving entity, a firm, answers for the driving \\citep{parliament2024automated}; elsewhere the EU AI Act requires oversight of high-risk systems by natural persons \\citep{parliament2024regulation}; and in Utah's prescription pilot two clinicians usually review each renewal, and fewer than 600 of 2,317 requests were completed by AI \\citep{kuer2026utah}."
  },
  {
-  "chapter": "How the hurdles act together",
-  "aspect": "The hurdles compete for the same few people",
+  "chapter": "How the limits act together",
+  "aspect": "The limits compete for the same few people",
   "index": 1,
   "test_start": "When one reason adds demand on a firm's reviewers and approv",
   "status": "untested",
@@ -2772,7 +2682,7 @@
   ]
  },
  {
-  "chapter": "How the hurdles act together",
+  "chapter": "How the limits act together",
   "aspect": "Attention works like a queue",
   "index": 1,
   "test_start": "In code-review or approval data, waiting time does not rise ",
@@ -2784,8 +2694,8 @@
   ]
  },
  {
-  "chapter": "How the hurdles act together",
-  "aspect": "Many hurdles grow with AI activity",
+  "chapter": "How the limits act together",
+  "aspect": "Many limits grow with AI activity",
   "index": 1,
   "test_start": "Human checking effort per accepted unit of output falls by a",
   "status": "untested",
@@ -2797,8 +2707,8 @@
   ]
  },
  {
-  "chapter": "How the hurdles act together",
-  "aspect": "Many hurdles grow with AI activity",
+  "chapter": "How the limits act together",
+  "aspect": "Many limits grow with AI activity",
   "index": 2,
   "test_start": "Self-feeding stocks (trust, trained experts, fresh human wor",
   "status": "untested",
@@ -2806,8 +2716,8 @@
   "keys": []
  },
  {
-  "chapter": "How the hurdles act together",
-  "aspect": "Some hurdles do not fall as capability rises",
+  "chapter": "How the limits act together",
+  "aspect": "Some limits do not fall as capability rises",
   "index": 1,
   "test_start": "Within three years of a capability or safety record meeting ",
   "status": "untested",
@@ -2819,7 +2729,7 @@
   ]
  },
  {
-  "chapter": "How the hurdles act together",
+  "chapter": "How the limits act together",
   "aspect": "As errors grow rarer, failures grow bigger",
   "index": 1,
   "test_start": "Across at least three successive versions of one model famil",
@@ -2831,7 +2741,7 @@
   "why_tex": "Met in part, on one benchmark: on 1,500 MMLU items the AUROC of Opus rose from .708 (4.1) to .798 (4.5) and held at about .80 through 4.7 as accuracy rose, and its confidence on persisting errors fell from 89.1 to 81.2, though not from 4.5 to 4.7; Gemma's larger gain came from removing errors \\citep{cacioli2026metacognitive}. No second benchmark follows the same versions."
  },
  {
-  "chapter": "How the hurdles act together",
+  "chapter": "How the limits act together",
   "aspect": "As errors grow rarer, failures grow bigger",
   "index": 2,
   "test_start": "In incident records that count both exposure (miles, decisio",
@@ -2887,17 +2797,6 @@
   "chapter": "What being needed is worth",
   "aspect": "A bottleneck that cannot be copied gains value as the rest gets cheaper",
   "index": 3,
-  "test_start": "Firms adopting the same frontier model sustain higher margin",
-  "status": "untested",
-  "reason": "No study of margins of firms adopting the same frontier model; algorithmic pricing in German fuel (higher margins via softer competition) is a different technology and not a close proxy.",
-  "keys": [
-   "assad2023algorithmic"
-  ]
- },
- {
-  "chapter": "What being needed is worth",
-  "aspect": "A bottleneck that cannot be copied gains value as the rest gets cheaper",
-  "index": 4,
   "test_start": "Wage premia for people who direct agents and answer for resu",
   "status": "untested",
   "reason": "A premium for directing agents specifically has not been measured. The nearest proxy, wage premia for AI skills in ten million US vacancies, rose after 2022.",
@@ -2928,7 +2827,7 @@
   ]
  },
  {
-  "chapter": "Will capability itself stall?",
+  "chapter": "Will capability or its funding stall?",
   "aspect": "Every exponential bends",
   "index": 1,
   "test_start": "The METR 50\\% time horizon of the best public model grows by",
@@ -2941,7 +2840,7 @@
   "why_tex": "Met, so capability continues: the 50\\% time horizon is doubling every 3.6 months (95\\% CI 2.1--4.9), and every 1.65 months on verifiable tasks \\citep{kinniment2026ai}, after doubling about every seven months from 2019 to 2025 \\citep{kwa2025measuring}; both are far faster than the twofold-a-year rate the test requires."
  },
  {
-  "chapter": "Will capability itself stall?",
+  "chapter": "Will capability or its funding stall?",
   "aspect": "Every exponential bends",
   "index": 2,
   "test_start": "On a held-out benchmark refreshed each year, the gain per te",
@@ -2953,7 +2852,7 @@
   ]
  },
  {
-  "chapter": "Will capability itself stall?",
+  "chapter": "Will capability or its funding stall?",
   "aspect": "Every exponential bends",
   "index": 3,
   "test_start": "The time horizon passes 1,000 hours on verifiable tasks by 2",
@@ -2965,7 +2864,7 @@
   "why_tex": "Untested until the period the test names ends, in 2029; so far, the doubling-time leg holds: 3.6 months overall and 1.65 on verifiable tasks, under six. The horizon leg does not yet: about 40 hours against 1,000, and the suites' longest task is 200 hours, so 1,000 cannot be measured on them \\citep{kinniment2026ai}."
  },
  {
-  "chapter": "Will capability itself stall?",
+  "chapter": "Will capability or its funding stall?",
   "aspect": "New ways of framing a problem come from people",
   "index": 1,
   "test_start": "An AI system, without a human choosing the direction, propos",
@@ -2982,7 +2881,7 @@
   "why_tex": "Untested: adoption within two years cannot yet be counted for any candidate; so far, in the Lean proof of the Riemann hypothesis \\citep{banks2026alpoge}, the hardest checked case, a proxy dependency analysis found every one of 58 examined steps uses an earlier technique \\citep{askianakis2026recombining}; the unit-distance disproof ``relies crucially on'' three earlier lines of work \\citep{alon2026remarks}; DeepMind's authors credit manipulation or retrieval, not creativity \\citep{feng2026towards}. OpenAI's claimed Poincar\\'e disproof works in existing frameworks \\citep{openai2026exotic} and was unchecked by 7 December 2026 \\citep{web2026openai}; adoption cannot yet be counted."
  },
  {
-  "chapter": "Will capability itself stall?",
+  "chapter": "Will capability or its funding stall?",
   "aspect": "New ways of framing a problem come from people",
   "index": 2,
   "test_start": "Dependency analyses of the five most-cited AI-originated res",
@@ -2995,7 +2894,7 @@
   ]
  },
  {
-  "chapter": "Will capability itself stall?",
+  "chapter": "Will capability or its funding stall?",
   "aspect": "New ways of framing a problem come from people",
   "index": 3,
   "test_start": "Depth, operationalised: on problems whose solutions require ",
@@ -3010,7 +2909,7 @@
   ]
  },
  {
-  "chapter": "Will capability itself stall?",
+  "chapter": "Will capability or its funding stall?",
   "aspect": "AI still needs far more examples than people do",
   "index": 1,
   "test_start": "On a fresh, private few-shot benchmark released after the mo",
@@ -3025,7 +2924,7 @@
   "why_tex": "On ARC-AGI-3, launched with humans at 100\\% and frontier systems below 1\\% \\citep{foundation2026arcb}, the panel's 100\\% is reached only with providers' memory features at about \\$13,000 per evaluation, far above \\$1 a task; under the compute limit the best entry scores 72.6\\% \\citep{foundation2026arc}. ARC-AGI-2's compute-limited winner reached 91.25\\%, below the panel \\citep{foundation2026arcc}, up from 24\\% at \\$0.20 per task in 2025 \\citep{chollet2026arc}."
  },
  {
-  "chapter": "Will capability itself stall?",
+  "chapter": "Will capability or its funding stall?",
   "aspect": "AI still needs far more examples than people do",
   "index": 2,
   "test_start": "A deployed model learns a firm-specific concept from fewer t",
@@ -3036,7 +2935,7 @@
   ]
  },
  {
-  "chapter": "Will capability itself stall?",
+  "chapter": "Will capability or its funding stall?",
   "aspect": "AI still needs far more examples than people do",
   "index": 3,
   "test_start": "On each new benchmark generation, frontier scores at the com",
@@ -3050,7 +2949,7 @@
   "why_tex": "Met, so capability continues: ARC-AGI-3 launched in March 2026 with frontier systems below 1\\% \\citep{foundation2026arcb}; within nine months a compute-limited entry scored 72.6\\%, above half the human panel's 100\\% \\citep{foundation2026arc}, and on ARC-AGI-2 four compute-limited teams passed 85\\%, the winner 91.25\\% \\citep{foundation2026arcc}."
  },
  {
-  "chapter": "Will capability itself stall?",
+  "chapter": "Will capability or its funding stall?",
   "aspect": "The brain is efficient, and its units are rich",
   "index": 1,
   "test_start": "A model at or below 10$^{14}$ parameters (the synapse count)",
@@ -3065,7 +2964,7 @@
   "why_tex": "Two of three legs hold: GPT-5.2 Pro beat or tied experts on 74.1\\% of GDPval comparisons, on the lab's own grading \\citep{openai2025introducing}, at an estimated 639 billion parameters, far below 10$^{14}$ \\citep{li2026incompressible}; the energy budget of about 1.35 kWh per task is unmeasured \\citep{patwardhan2025gdpval}, since the 0.24 Wh of a median Gemini text prompt says nothing of a long tool-using run \\citep{elsworth2025measuring}."
  },
  {
-  "chapter": "Will capability itself stall?",
+  "chapter": "Will capability or its funding stall?",
   "aspect": "The brain is efficient, and its units are rich",
   "index": 2,
   "test_start": "Frontier gains continue without parameter counts and energy ",
@@ -3079,7 +2978,7 @@
   "why_tex": "Met, so capability continues: after GPT-4, estimated at 1.8 trillion parameters, frontier models shrank to a few hundred billion \\citep{erdil2024frontier} and the GPT-5 series is estimated at about 0.6--5 trillion \\citep{li2026incompressible}, while GDPval wins or ties rose from 38.8\\% to 70.9\\% \\citep{openai2025introducing}. Energy is unmeasured."
  },
  {
-  "chapter": "Will capability itself stall?",
+  "chapter": "Will capability or its funding stall?",
   "aspect": "A model is not a brain",
   "index": 1,
   "test_start": "A model's internal activity predicts brain responses at the ",
@@ -3093,7 +2992,7 @@
   "why_tex": "Met for language comprehension: the best transformer models predict nearly 100\\% of the explainable variance in brain responses to sentences \\citep{schrimpf2021neural}. Not measured beyond it in the works read; on the same kind of data, brain similarity rises with word prediction and then falls for the best models \\citep{caucheteux2022brains}, and in the brain, language and thought run on separate networks \\citep{mahowald2024dissociating}."
  },
  {
-  "chapter": "Will capability itself stall?",
+  "chapter": "Will capability or its funding stall?",
   "aspect": "A model is not a brain",
   "index": 2,
   "test_start": "On a battery built to cover the functions that benchmarks ra",
@@ -3105,7 +3004,7 @@
   "why_tex": "No such battery exists; the functions are under-represented in the evaluation suites of the leading labs, and building one is proposed, not done \\citep{mineault2026cognitive}."
  },
  {
-  "chapter": "Will capability itself stall?",
+  "chapter": "Will capability or its funding stall?",
   "aspect": "A model is not a brain",
   "index": 3,
   "test_start": "A preregistered, multi-site replication of the xenon nuclear",
@@ -3117,7 +3016,7 @@
   "why_tex": "Not replicated since 2018 \\citep{li2018nuclear}."
  },
  {
-  "chapter": "Will capability itself stall?",
+  "chapter": "Will capability or its funding stall?",
   "aspect": "A model is not a brain",
   "index": 4,
   "test_start": "Experiments rule out objective reduction of the kind that or",
@@ -3129,5 +3028,80 @@
    "hameroff2013consciousness"
   ],
   "why_tex": "Untested: only the simplest version has been ruled out. An underground experiment has ruled out the simplest version of the collapse mechanism \\citep{donadi2020underground,arnquist2022search}; the version Orch OR needs has not been tested, and its proponents put such tests several years away \\citep{hameroff2013consciousness}."
+ },
+ {
+  "chapter": "Will capability or its funding stall?",
+  "aspect": "The providers' business may not last",
+  "index": 1,
+  "test_start": "A frontier provider earns back what it spends to stay at the",
+  "status": "not met",
+  "reason": "Merged from three former tests (four profitable quarters; research and training below 30% of revenue; outside estimates of cost recovery). Anthropic reported an operating profit in Q2 2026 but a loss in Q3, not four consecutive quarters. R&D took 58% of Anthropic's revenue in the first nine months of 2026. The outside estimate finds the GPT-5 bundle did not recover its research costs while it led. The Q3 loss of $567 million included $2.0 billion of non-cash charges.",
+  "keys": [
+   "anthropic2026anthropic",
+   "sevilla2026can"
+  ],
+  "why_tex": "Anthropic reported an operating profit of \\$974 million in the second quarter of 2026 but a loss of \\$567 million in the third, which included \\$2.0 billion of non-cash charges, and research and development took 58\\% of its revenue, against 30\\% \\citep{anthropic2026anthropic}; the one outside estimate finds that the OpenAI models around GPT-5 did not recover their research costs while they led \\citep{sevilla2026can}."
+ },
+ {
+  "chapter": "Will capability or its funding stall?",
+  "aspect": "The providers' business may not last",
+  "index": 2,
+  "test_start": "Compute commitments are matched to revenue: a frontier provi",
+  "status": "not met",
+  "reason": "Merged from three former tests (backlog against commitments; commitments under three years of revenue; idle-capacity and premium-compute quarters). Anthropic's revenue is primarily consumption-based and mostly not under long-term contract, against $452 billion of commitments before 2030; no backlog near half is reported. Remaining performance obligations are $13.8bn, about 75% due within 12 months (Anthropic prospectus, p. F-27), against $70.7bn of compute commitments due within 12 months alone (p. 178). Anthropic's $901 billion of commitments is about eleven years of its $81 billion run rate. In Q3 2026 Anthropic bought $5.0 billion of short-term compute at a premium.",
+  "keys": [
+   "anthropic2026anthropic",
+   "cnbc2026openai",
+   "gupta2026neoclouds"
+  ],
+  "why_tex": "Anthropic's remaining performance obligations are \\$13.8 billion, against \\$70.7 billion of compute commitments due within 12 months alone, its \\$901 billion of commitments is about eleven years of its \\$81 billion run rate, and in a quarter of fast growth it bought \\$5.0 billion of short-term compute at a premium \\citep{anthropic2026anthropic}; OpenAI plans about \\$600 billion of compute through 2030 on annualised revenue of about \\$50 billion \\citep{cnbc2026openai,gupta2026neoclouds}."
+ },
+ {
+  "chapter": "Will capability or its funding stall?",
+  "aspect": "The providers' business may not last",
+  "index": 3,
+  "test_start": "The main providers fund their compute from operating cash fl",
+  "status": "not met",
+  "reason": "Funding comes largely from supplier equity, vendor financing and debt, and hyperscaler capex exceeds operating cash flow in 2026. By November 2026 spending had turned cash flow negative at Alphabet, Meta and Amazon (Bloomberg News, 25 Nov 2026).",
+  "keys": [
+   "anthropic2026anthropic",
+   "frost2026circular",
+   "nieuwerburgh2026financing",
+   "lewrick2026who",
+   "aldasoro2026financing",
+   "system2026financial",
+   "news2026nasdaq"
+  ],
+  "why_tex": "Hyperscaler capital spending was expected to exceed operating cash flow for the first time in 2026 \\citep{nieuwerburgh2026financing}, and by November had turned it negative at Alphabet, Meta and Amazon \\citep{news2026nasdaq}. Seven suppliers bought \\$26 billion of Anthropic's shares \\citep{anthropic2026anthropic}; 55\\% of AI firms' 2021--2025 investment came from other AI firms \\citep{frost2026circular}; build-out debt exceeded \\$680 billion by October 2026 \\citep{system2026financial}; AI borrowers owed about \\$1.5 trillion by mid-2026 \\citep{lewrick2026who}, increasingly off the balance sheet \\citep{aldasoro2026financing}."
+ },
+ {
+  "chapter": "Will capability or its funding stall?",
+  "aspect": "The providers' business may not last",
+  "index": 4,
+  "test_start": "A fall of 30\\% or more in AI equity values, measured by the ",
+  "status": "untested",
+  "reason": "Untested, not triggered: the named index, the Nasdaq 100, was 20% below its early-October record by 25 November 2026 (Bloomberg News, 25 Nov 2026), short of the 30% the test needs, though single AI shares fell further (Nvidia 47.5% below its record on 21 November, Decrypt; CoreWeave and Oracle about 80% and 70%). No provider has failed or withdrawn a model so far; OpenAI tightened usage limits on its newest models, which it calls a billing correction (TechCrunch, 4 Dec 2026). Merged with the former credit-spread test of 'Dependence needs a fallback': A fall of 30% or more in some AI equities is under way (Bloomberg News, 25 Nov 2026; Decrypt, 21 Nov 2026). News summaries of Bloomberg and Reuters data report record CDS spreads for Oracle, Alphabet and CoreWeave, which points to not met, but these are secondary and cover compute providers and hyperscalers, not model labs, whose spreads are not observed; the status should be revisited once the primary reports are read.",
+  "keys": [
+   "committee2026financial",
+   "news2026nasdaq",
+   "lanz2026is",
+   "techcrunch2026openai",
+   "lewrick2026who",
+   "news2026coreweave",
+   "reuters2026cost"
+  ]
+ },
+ {
+  "chapter": "Will capability or its funding stall?",
+  "aspect": "The providers' business may not last",
+  "index": 5,
+  "test_start": "End-user spending on AI reaches the roughly \\$2 trillion a y",
+  "status": "untested",
+  "reason": "The deadline is 2030. Sizing exercises put the need at about $2 trillion a year (Bain); Anthropic's and OpenAI's revenues are a small fraction of that, so spending is far below its path, but the test is not yet due.",
+  "keys": [
+   "anthropic2026anthropic",
+   "gupta2026neoclouds",
+   "company2025trillion"
+  ]
  }
 ]

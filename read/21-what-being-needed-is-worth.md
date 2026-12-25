@@ -70,13 +70,11 @@ The criteria are untested: AI-intensive occupations are too recent for five-year
 *Source of the limit: structural.*
 
 When the rest of the work becomes cheap, the part that cannot be made cheaper takes a rising share of what is spent.
-This is Baumol’s cost disease ([Baumol, 1967](https://www.jstor.org/stable/1812111)), and it applies to the hurdles in this atlas: if checking, answering and deciding stay human while producing becomes nearly free, spending flows towards them.
+This is Baumol’s cost disease ([Baumol, 1967](https://www.jstor.org/stable/1812111)), and it applies to the limits in this atlas: if checking, answering and deciding stay human while producing becomes nearly free, spending flows towards them.
 A small share of essential human tasks is enough to set the pace of the whole economy ([Jones and Tonetti, 2026](https://www.nber.org/papers/w36050)).
 Whether the bottleneck’s value reaches the people who staff it depends on how many can do it.
 If the scarce skill is common, its pay is competed down even as its share of the work rises; if it is rare and takes years to build, it earns a premium.
-Competition between firms adds a second route.
-When every firm can buy the same AI, its gains are competed away to customers, and lasting advantage moves to own data, own customers and own people.
-Every firm then competes for the same few people who can decide, steer agents and answer for the result, and their price rises.
+When every firm can buy the same AI, firms compete for the same few people who can decide, steer agents and answer for the result, and their price rises.
 That price is a cost of automation and a reward for the skills that remain human.
 The value may also go to owners rather than workers.
 This entry covers the pay and share of spending of the bottleneck, not how it sets the pace of a process.
@@ -90,8 +88,7 @@ In some ten million US postings from 2018 to 2025, the share asking for AI skill
 
 - **21.2a** · untested · checked 2026-12 — The share of spending on human review, approval and oversight falls, not rises, in firms whose AI output grows, measured in firm accounts or time-use data.
 - **21.2b** · untested · checked 2026-12 — The wage premium for roles that judge, approve or answer for AI output does not rise relative to roles that produce, in job-posting or payroll data, over the years of AI adoption.
-- **21.2c** · untested · checked 2026-12 — Firms adopting the same frontier model sustain higher margins than non-adopters for three or more years, without own data or people as the source.
-- **21.2d** · untested · checked 2026-12 — Wage premia for people who direct agents and answer for results stay flat or fall as agent use grows, in vacancy or payroll data.
+- **21.2c** · untested · checked 2026-12 — Wage premia for people who direct agents and answer for results stay flat or fall as agent use grows, in vacancy or payroll data.
 
 **Research so far.** The first test counts spending, not the hours behind it.
 In theory, verified output is limited task by task by the lesser of machine output and skilled verification capacity, so cheaper answers can make verification bind, and junior tasks that build judgement feed the supply of verifiers ([Kolb and Caron, 2026](https://arxiv.org/abs/2608.11512)).
@@ -102,11 +99,10 @@ Historically, new work pays a premium partly as a return to scarce expertise: in
 Time moves towards the bottleneck: at one AI developer, the share of work sessions spent on meta-work, mostly managing agents, more than doubled ([Wilmers et al., 2026](https://www.anthropic.com/research/employment-at-anthropic)).
 AI vacancies also offer more non-wage benefits ([Castaneda et al., 2025](https://arxiv.org/abs/2507.20410)).
 No study measures the pay of oversight roles, or a premium for directing agents.
-Price compression from shared AI is predicted by theory ([Turegeldinova et al., 2025](https://arxiv.org/abs/2510.08337)), but shared tools can also raise margins rather than compete them away: in German fuel markets, algorithmic pricing softened competition ([Assad et al., 2023](https://doi.org/10.1086/726906)).
 The criteria are untested.
-The strongest counter is that shared algorithms can sustain higher margins.
+The strongest counter is that the skill is common enough for its pay to be competed down.
 
-<details><summary>References (11)</summary>
+<details><summary>References (9)</summary>
 
 - William J. Baumol. Macroeconomics of Unbalanced Growth: The Anatomy of Urban Crisis. American Economic Review, 57 (3): 415–426, 1967. URL https://www.jstor.org/stable/1812111. https://www.jstor.org/stable/1812111
 - Charles I. Jones and Christopher Tonetti. Past Automation and Future AI: How Weak Links Tame the Growth Explosion. Technical Report w36050, National Bureau of Economic Research, 2026. URL https://www.nber.org/papers/w36050. https://www.nber.org/papers/w36050
@@ -116,8 +112,6 @@ The strongest counter is that shared algorithms can sustain higher margins.
 - Barbara Weber, Olaf Zimmermann, and Marco Franceschetti. When Code Gets Cheap, Evaluation Gets Scarce: An Experience Report on AI-Assisted Agile Software Engineering. arXiv:2610.30916, 2026. URL https://arxiv.org/abs/2610.30916. https://arxiv.org/abs/2610.30916
 - David H. Autor et al. What Makes New Work Different from More Work? Annual Review of Economics, 2026. doi:10.1146/annurev-economics-092325-041649. https://doi.org/10.1146/annurev-economics-092325-041649
 - Wilmers et al. How employment is changing at Anthropic. https://www.anthropic.com/research/employment-at-anthropic, 2026. https://www.anthropic.com/research/employment-at-anthropic
-- Aliya Turegeldinova et al. AI as a Centripetal Technology: Price Compression, Homogenization, and Entry. arXiv:2510.08337, 2025. URL https://arxiv.org/abs/2510.08337. https://arxiv.org/abs/2510.08337
-- Stephanie Assad et al. Algorithmic Pricing and Competition: Empirical Evidence from the German Retail Gasoline Market. Journal of Political Economy, 2023. doi:10.1086/726906. https://doi.org/10.1086/726906
 - Tom Davidson. Could Advanced AI Drive Explosive Economic Growth? Open Philanthropy report, 25 June 2021, 2021. URL https://www.openphilanthropy.org/research/could-advanced-ai-drive-explosive-economic-growth/. https://www.openphilanthropy.org/research/could-advanced-ai-drive-explosive-economic-growth/
 
 </details>
@@ -126,7 +120,7 @@ The strongest counter is that shared algorithms can sustain higher margins.
 
 *Source of the limit: institutional.*
 
-The hurdles keep people inside the work, but one person can answer for a great deal of it.
+The limits keep people inside the work, but one person can answer for a great deal of it.
 Span of control can grow: one remote assistant for every 15–20 driverless cars ([CNBC, 2023](https://www.cnbc.com/2023/11/06/cruise-confirms-robotaxis-rely-on-human-assistance-every-4-to-5-miles.html)), six agent hours per human hour at Anthropic, whose model helped draft this atlas ([Wilmers et al., 2026](https://www.anthropic.com/research/employment-at-anthropic)).
 If the human role is to steer, judge and answer, the number of people needed may be far smaller than the number employed now, and the gains may go to those who own the systems and to those already expert, while the entry jobs that train the next experts thin out.
 History offers comfort and a warning.
@@ -202,4 +196,4 @@ The theoretical positions are clear and conflict; the decisive measurement, of p
 
 ---
 
-[← 20. Where AI can take over, and what remains for people](20-where-ai-can-take-over-and.md) · [Contents](../README.md#contents) · [22. Will capability itself stall? →](22-will-capability-itself-stall.md)
+[← 20. Where AI can take over, and what remains for people](20-where-ai-can-take-over-and.md) · [Contents](../README.md#contents) · [22. Will capability or its funding stall? →](22-will-capability-or-its-funding-stall.md)

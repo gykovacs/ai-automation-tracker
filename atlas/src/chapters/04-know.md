@@ -10,6 +10,8 @@ Where data exist, they often do not reach the model. The knowledge that matters 
 
 {{entry language-is-not-one-thing-and-text-leaves-out-its-sound}}
 
+{{entry text-leaves-out-sound}}
+
 {{entry tacit-knowledge-reaches-ai-only-through-its-holders-time}}
 
 {{entry some-data-cannot-be-shared}}

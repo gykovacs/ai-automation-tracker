@@ -1,9 +1,9 @@
 ---
 id: all-the-hurdles-must-be-cleared-at-once
-title: All the hurdles must be cleared at once
+title: Full automation must overcome every limit at once
 source: structural
 ---
-Work that clears most hurdles still needs people for the one it fails, unless the work can be redesigned around it. Each hurdle can look small on its own and still bind in combination. This is the structure of Kremer's O-ring theory, named after the seal whose failure destroyed the Challenger shuttle, in which one failed part spoils the whole [@kremer1993o], applied to the conditions of autonomy rather than to the quality of workers. It is a hypothesis, and it has not been tested.
+Work that clears most limits still needs people for the one it fails, unless the work can be redesigned around it. Each limit can look small on its own and still bind in combination. This is the structure of Kremer's O-ring theory, named after the seal whose failure destroyed the Challenger shuttle, in which one failed part spoils the whole [@kremer1993o], applied to the conditions of autonomy rather than to the quality of workers. It is a hypothesis, and it has not been tested.
 
 ## Example
 
@@ -13,8 +13,8 @@ In software, telemetry on more than 500,000 GitHub developers shows three genera
 
 ## Tests
 
-1. **untested** In cross-occupation data, the share of a task automated is predicted as well by the average of hurdle scores as by their minimum. The O-ring (minimum or product) specification should not improve out-of-sample fit by more than 5%.
-   - Basis: No study compares average and minimum hurdle scores across occupations.
+1. **untested** In cross-occupation data, the share of a task automated is predicted as well by the average of limit scores as by their minimum. The O-ring (minimum or product) specification should not improve out-of-sample fit by more than 5%.
+   - Basis: No study compares average and minimum limit scores across occupations.
    - Sources: @kremer1993o
 
 ## Research so far

@@ -9,6 +9,7 @@ When everyone uses the same few models, everyone gets similar answers and makes 
 
 - [Models drift towards the typical answer†](#models-drift-towards-the-typical-answer)
 - [Shared models fail together](#shared-models-fail-together)
+- [When many firms fail together, the public pays](#when-many-firms-fail-together-the-public-pays)
 - [An economy on shared models needs variety from people](#an-economy-on-shared-models-needs-variety-from-people)
 
 ## Models drift towards the typical answer†
@@ -123,6 +124,49 @@ The strongest counter is that welfare costs of monoculture are debated ([Hedden 
 
 </details>
 
+## When many firms fail together, the public pays
+
+*Source of the limit: market.*
+
+Insurance works by pooling losses that do not strike at once.
+When many firms rely on the same few models, one failure upstream strikes them all together, and no premium can cover that maximum loss.
+What private markets cannot hold has in the past fallen on the state, and through it on taxpayers.
+So someone must decide in advance how much correlated AI risk the public will carry.
+This entry covers who ends up bearing a loss too large and too correlated for private cover, not the correlation itself or the cover firms can buy.
+
+**Example.** In 2022 the US Government Accountability Office found that private cyber insurance and the federal terrorism backstop were both “limited in their ability to cover potentially catastrophic losses from systemic cyberattacks”.
+Insurers were excluding cyber warfare and infrastructure outages, and the GAO asked the Treasury and the national cyber agency to assess whether a federal insurance response was needed ([U.S. Government Accountability Office, 2022](https://www.gao.gov/products/gao-22-104256)).
+Under the terrorism programme, once an insurer has paid its deductible, the government reimburses 80% of further losses, up to a cap of \$100 billion ([U.S. Government Accountability Office, 2022](https://www.gao.gov/products/gao-22-104256)).
+
+**Tests: what would show the limit giving way**
+
+- **17.3a** · untested · checked 2026-12 — By 2030 private capital takes on the risk of many firms failing together through one AI provider, without public support: a catastrophe bond or reinsurance pool with a published trigger tied to provider incidents is placed.
+- **17.3b** · untested · checked 2026-12 — A correlated AI failure causing losses of at least \$1 billion is borne by insurers and the firms hit, without government guarantees, liquidity facilities or statutory schemes.
+
+**Research so far.** The chain from shared models to public losses has each of its links documented, but not yet for AI as a whole.
+The Financial Stability Board warns that shocks to firms using the same models and data “could affect the segment as if it were a single institution” ([Financial Stability Board, 2024](https://www.fsb.org/2024/11/the-financial-stability-implications-of-artificial-intelligence/)).
+AI systems in finance see risk in the same way and are surprised in the same way, which amplifies booms and busts ([Daníelsson et al., 2021](https://doi.org/10.1016/j.jbankfin.2021.106290)).
+Correlated losses break insurability: in 994 cyber losses, interrelated losses were among the main obstacles to a sustainable market, and the state as insurer of last resort was discussed as a remedy for the lack of reinsurance ([Biener et al., 2014](https://doi.org/10.1057/gpp.2014.19)).
+For foundation models, loss independence and economic feasibility both fail for structural reasons; a public backstop is the structure that can hold the tail, but it is likely to come last ([Leung et al., 2026](https://arxiv.org/abs/2605.18784)).
+
+Where private markets could not hold such losses, the public did.
+The median direct fiscal cost of a systemic banking crisis is 6.7% of GDP in high-income countries, and guarantees are not counted in that figure.
+In March 2023 uninsured depositors at two failed US banks were fully protected, backed by a Treasury guarantee ([Laeven and Valencia, 2026](https://www.imf.org/-/media/files/publications/wp/2026/english/wpiea2026094-source-pdf.pdf)).
+
+How far from the criterion: untested; no AI loss has yet been carried by the public.
+The strongest counter is that the first responses are private: insurers cap and exclude aggregate AI risk, which leaves the loss with the firms hit rather than with the state, at least until a failure is large enough to force a rescue.
+
+<details><summary>References (6)</summary>
+
+- U.S. Government Accountability Office. Cyber Insurance: Action Needed to Assess Potential Federal Response to Catastrophic Attacks. GAO-22-104256, 2022. URL https://www.gao.gov/products/gao-22-104256. https://www.gao.gov/products/gao-22-104256
+- Financial Stability Board. The Financial Stability Implications of Artificial Intelligence. https://www.fsb.org/2024/11/the-financial-stability-implications-of-artificial-intelligence/, 2024. URL https://www.fsb.org/2024/11/the-financial-stability-implications-of-artificial-intelligence/. https://www.fsb.org/2024/11/the-financial-stability-implications-of-artificial-intelligence/
+- Jón Daníelsson, Robert Macrae, and Andreas Uthemann. Artificial intelligence and systemic risk. Journal of Banking & Finance, 2021. doi:10.1016/j.jbankfin.2021.106290. https://doi.org/10.1016/j.jbankfin.2021.106290
+- Christian Gottlob Biener, Martin Eling, and Jan Hendrik Wirfs. Insurability of Cyber Risk: An Empirical Analysis. The Geneva Papers on Risk and Insurance - Issues and Practice, 2014. doi:10.1057/gpp.2014.19. https://doi.org/10.1057/gpp.2014.19
+- Alex Leung et al. The Insurability Frontier of AI Risk: Mapping Threats to Affirmative Coverage, Silent Exposures, and Exclusions. arXiv:2605.18784, 2026. URL https://arxiv.org/abs/2605.18784. https://arxiv.org/abs/2605.18784
+- Luc Laeven and Fabián Valencia. Systemic Banking Crises Database: 1970-2025. IMF Working Paper WP/26/94, 2026. URL https://www.imf.org/-/media/files/publications/wp/2026/english/wpiea2026094-source-pdf.pdf. https://www.imf.org/-/media/files/publications/wp/2026/english/wpiea2026094-source-pdf.pdf
+
+</details>
+
 ## An economy on shared models needs variety from people
 
 *Source of the limit: structural.*
@@ -154,9 +198,9 @@ In Ireland, where people depended most on the potato, the famine that followed k
 
 **Tests: what would show the limit giving way**
 
-- **17.3a** · not met · checked 2026-12 — † Responses to open-ended prompts pooled across models are as diverse as responses pooled across people, at the same quality, against a human baseline and with a demanding null (same prompt, different idea), and outputs from different providers are no more similar to each other than human responses are, so that variety need not come from people. *Evidence:* Against a human baseline, LLM responses on creativity tests are far more alike than people’s ([Wenger and Kenett, 2026](https://doi.org/10.1093/pnasnexus/pgag042)); on 100 open-ended prompts, inter-model homogeneity is pronounced ([Jiang et al., 2025](https://arxiv.org/abs/2510.22954)). Under a demanding null, 20–32% of pairs with different ideas still exceed the similarity threshold, against 28–44% of all pairs, which weakens but does not reverse it ([Schaeffer et al., 2026](https://arxiv.org/abs/2609.33936)).
-- **17.3b** · untested · checked 2026-12 — Firms that rely on the same model show no more convergence in product descriptions, prices or strategy than firms that rely on different models or none.
-- **17.3c** · untested · checked 2026-12 — † On open tasks without an automatic check, an AI chooser that picks among several AI candidates selects the candidate that experts rate best, in blind ratings, as often as a skilled human chooser does.
+- **17.4a** · not met · checked 2026-12 — † Responses to open-ended prompts pooled across models are as diverse as responses pooled across people, at the same quality, against a human baseline and with a demanding null (same prompt, different idea), and outputs from different providers are no more similar to each other than human responses are, so that variety need not come from people. *Evidence:* Against a human baseline, LLM responses on creativity tests are far more alike than people’s ([Wenger and Kenett, 2026](https://doi.org/10.1093/pnasnexus/pgag042)); on 100 open-ended prompts, inter-model homogeneity is pronounced ([Jiang et al., 2025](https://arxiv.org/abs/2510.22954)). Under a demanding null, 20–32% of pairs with different ideas still exceed the similarity threshold, against 28–44% of all pairs, which weakens but does not reverse it ([Schaeffer et al., 2026](https://arxiv.org/abs/2609.33936)).
+- **17.4b** · untested · checked 2026-12 — Firms that rely on the same model show no more convergence in product descriptions, prices or strategy than firms that rely on different models or none.
+- **17.4c** · untested · checked 2026-12 — † On open tasks without an automatic check, an AI chooser that picks among several AI candidates selects the candidate that experts rate best, in blind ratings, as often as a skilled human chooser does.
 
 **Research so far.** Different models give similar open-ended answers: on 100 open-ended prompts drawn from 26,000 real ones, intra-model repetition and inter-model homogeneity are pronounced ([Jiang et al., 2025](https://arxiv.org/abs/2510.22954)).
 A re-analysis finds the evidence weaker than claimed.
@@ -197,6 +241,7 @@ Proxies point against AI choosers: the best off-the-shelf judge agreed with huma
 ## Where the chapter stands
 
 Errors are strongly correlated across models and more so as capability rises, and default outputs are less varied than people’s, though sampling recovers part of the variety.
+When many firms fail together through the same models, the loss can end with the public: no AI loss has yet been carried by the state, and the first responses are private caps and exclusions.
 No firm-level test of lost exploration exists, and no blind comparison of human and AI choosers on the same candidates.
 
 ## Where the ideas come from

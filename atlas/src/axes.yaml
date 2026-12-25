@@ -39,7 +39,8 @@ entries:
   some-bets-on-people-have-no-record-to-score: {question: what, level: person, trend: fixed}
   one-threshold-for-false-alarms-and-misses-cannot-fit-every: {question: what, level: work, trend: fixed}
   the-repetitions-in-the-niche-happen-to-people: {question: what, level: org, trend: fixed}
-  language-is-not-one-thing-and-text-leaves-out-its-sound: {question: what, level: work, trend: falls}
+  language-is-not-one-thing-and-text-leaves-out-its-sound: {question: what, level: org, trend: fixed}
+  text-leaves-out-sound: {question: what, level: work, trend: falls}
   tacit-knowledge-reaches-ai-only-through-its-holders-time: {question: what, level: person, trend: fixed}
   some-data-cannot-be-shared: {question: what, level: org, trend: fixed}
   what-the-model-sees-must-be-chosen: {question: what, level: work, trend: falls}
@@ -83,19 +84,19 @@ entries:
   the-law-may-restrict-what-ai-learns-from: {question: what, level: society, trend: fixed}
   models-lean-towards-the-typical: {question: worth, level: work, trend: falls}
   shared-models-fail-together: {question: worth, level: market, trend: grows}
-  when-many-firms-fail-together-the-public-pays: {question: who, level: economy, trend: grows}
+  when-many-firms-fail-together-the-public-pays: {question: worth, level: economy, trend: grows}
   an-economy-on-shared-models-needs-variety-from-people-or-a: {question: worth, level: economy, trend: grows}
-  the-providers-business-may-not-last: {question: worth, level: market, trend: fixed}
   dependence-needs-a-fallback-and-a-firm-must-know-more-than: {question: worth, level: org, trend: grows}
+  a-firm-must-know-more-than-it-buys: {question: worth, level: org, trend: grows}
   automating-the-written-process-stops-the-unwritten: {question: done, level: org, trend: fixed}
   layers-lose-information: {question: done, level: org, trend: grows}
   a-small-centre-cannot-answer-every-disturbance: {question: done, level: org, trend: fixed}
   old-systems-must-keep-running-while-they-are-replaced: {question: done, level: org, trend: fixed}
   what-ai-builds-must-be-maintained: {question: done, level: org, trend: grows}
   checks-go-stale: {question: done, level: org, trend: grows}
-  the-reasons-compete-for-the-same-few-people: {question: done, level: person, trend: grows}
-  attention-works-like-a-queue: {question: done, level: org, trend: grows}
-  rarer-errors-bigger-failures: {question: done, level: work, trend: grows}
+  the-reasons-compete-for-the-same-few-people: {kind: hypothesis}
+  attention-works-like-a-queue: {kind: hypothesis}
+  rarer-errors-bigger-failures: {kind: hypothesis}
   all-the-hurdles-must-be-cleared-at-once: {kind: hypothesis}
   work-can-be-redesigned-around-a-hurdle-but-not-around-all-of: {kind: hypothesis}
   many-hurdles-grow-with-ai-activity: {kind: hypothesis}
@@ -108,6 +109,7 @@ entries:
   learning-from-a-handful-of-examples: {kind: bet}
   the-brain-is-efficient-and-its-units-are-rich: {kind: bet}
   a-model-is-not-a-brain: {kind: bet}
+  the-providers-business-may-not-last: {kind: bet}
 
 # Ideas for new entries, not yet researched or written. Shown dashed on the site, left out of the PDF.
 ideas:

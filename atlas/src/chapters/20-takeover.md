@@ -4,7 +4,7 @@ title: Where AI can take over, and what remains for people
 labels:
 - ch:takeover
 ---
-The atlas began with the premise that work is a fixed set of tasks and capability the only variable. The reasons replace that premise with a list of conditions. Where all of them hold, the takeover view is right; read the other way round, they say what remains for people.
+The atlas began with the premise that work is a fixed set of tasks and capability the only variable. The limits replace that premise with a list of conditions. Where all of them hold, the takeover view is right; read the other way round, they say what remains for people.
 
 ## Where AI can take over
 

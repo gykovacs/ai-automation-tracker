@@ -4,7 +4,7 @@ title: Few people may be needed, and the gains may be unequal
 source: institutional
 tests_heading: the claim wrong
 ---
-The hurdles keep people inside the work, but one person can answer for a great deal of it. Span of control can grow: one remote assistant for every 15–20 driverless cars [@cnbc2023cruise], six agent hours per human hour at Anthropic, whose model helped draft this atlas [@wilmers2026employment]. If the human role is to steer, judge and answer, the number of people needed may be far smaller than the number employed now, and the gains may go to those who own the systems and to those already expert, while the entry jobs that train the next experts thin out. History offers comfort and a warning. New work has repeatedly replaced the old, but recently it has not kept pace with displacement. Whether it does again depends on choices of policy and firms, not only on technology.
+The limits keep people inside the work, but one person can answer for a great deal of it. Span of control can grow: one remote assistant for every 15–20 driverless cars [@cnbc2023cruise], six agent hours per human hour at Anthropic, whose model helped draft this atlas [@wilmers2026employment]. If the human role is to steer, judge and answer, the number of people needed may be far smaller than the number employed now, and the gains may go to those who own the systems and to those already expert, while the entry jobs that train the next experts thin out. History offers comfort and a warning. New work has repeatedly replaced the old, but recently it has not kept pace with displacement. Whether it does again depends on choices of policy and firms, not only on technology.
 
 ## Example
 

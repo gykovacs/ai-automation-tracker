@@ -8,92 +8,10 @@ So a firm whose work runs on AI needs a fallback: another model first, and in th
 
 **Entries**
 
-- [The providers’ business may not last](#the-providers-business-may-not-last)
+- [Dependence on AI needs a fallback](#dependence-on-ai-needs-a-fallback)
 - [A firm must know more than it buys](#a-firm-must-know-more-than-it-buys)
 
-## The providers’ business may not last
-
-*Source of the limit: market.*
-
-Serving a model to paying customers now earns a high margin over the cost of the chips that run it, but the margin is spent again on the next model, because a model’s revenue falls quickly once newer rivals arrive.
-Compute is bought for years, often before it arrives, and must be paid for whether or not it is used, while most revenue is paid by the token or by the month and can stop at short notice.
-Much of the money for the build-out comes from the firms that sell the providers chips and cloud capacity, and increasingly from debt.
-The business works only if use keeps growing about as fast as the commitments and leads last long enough to earn back each model.
-If it does not, investors lose first; the buildings and chips mostly survive, as railway lines survived the mania of the 1840s, and compute may then become cheaper.
-But the firms, their models and their terms need not survive, and a firm that relies on one provider then faces a change it cannot control.
-The bet does not require that AI replace most work: it requires very large use.
-Where revenue is under long contracts and a provider serves models that are good enough, the limit is small.
-
-**Example.** Anthropic’s prospectus, filed when it went public in November 2026, gives the first audited annual accounts of a frontier lab (2023–2025), with unaudited figures for 2026.
-In the first nine months of 2026 its revenue was \$33.2 billion and the cost of serving it about \$4.8 billion, but research and development took \$19.2 billion, 58% of revenue, and the operating result was a loss of \$1.3 billion.
-It had committed about \$901 billion to compute and infrastructure, against a revenue run rate, by its own measure, of about \$81 billion a year ([Anthropic, 2026](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm)).
-
-An outside estimate for OpenAI shows the same race within one model’s life.
-The bundle of models around GPT-5 brought in about \$6 billion in its four months as OpenAI’s lead model, from August to December 2025, at a gross margin of about 30%; the gross profit of about \$2 billion fell short of the roughly \$5 billion spent on research in the four months before its launch ([Sevilla et al., 2026](https://epoch.ai/gradient-updates/can-ai-companies-become-profitable)).
-
-**Tests: what would show the limit giving way**
-
-- **18.1a** · not met · checked 2026-12 — A frontier provider earns back what it spends to stay at the frontier: it reports an operating profit, after research and training, for four consecutive quarters while it keeps a model among the top three on an independent capability index; or its research and training spending falls below 30% of revenue; or outside estimates find that a frontier model recovers its development cost before it loses the lead. *Evidence:* Anthropic reported an operating profit of \$974 million in the second quarter of 2026 but a loss of \$567 million in the third, which included \$2.0 billion of non-cash charges, and research and development took 58% of its revenue, against 30% ([Anthropic, 2026](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm)); the one outside estimate finds that the OpenAI models around GPT-5 did not recover their research costs while they led ([Sevilla et al., 2026](https://epoch.ai/gradient-updates/can-ai-companies-become-profitable)).
-- **18.1b** · not met · checked 2026-12 — Compute commitments are matched to revenue: a frontier provider’s contracted revenue backlog covers at least half of its compute commitments falling due in the next three years; or commitments fall below three years of revenue at the main providers; or a quarter in which demand grows more slowly than expected passes without charges for idle capacity, and a quarter of fast growth without buying compute at a premium. *Evidence:* Anthropic’s remaining performance obligations are \$13.8 billion, against \$70.7 billion of compute commitments due within 12 months alone, its \$901 billion of commitments is about eleven years of its \$81 billion run rate, and in a quarter of fast growth it bought \$5.0 billion of short-term compute at a premium ([Anthropic, 2026](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm)); OpenAI plans about \$600 billion of compute through 2030 on annualised revenue of about \$50 billion ([CNBC, 2026](https://www.cnbc.com/2026/02/20/openai-resets-spend-expectations-targets-around-600-billion-by-2030.html); [Gupta, 2026](https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html)).
-- **18.1c** · not met · checked 2026-12 — The main providers fund their compute from operating cash flow, rather than from supplier equity, vendor financing or debt, for two years. *Evidence:* Hyperscaler capital spending was expected to exceed operating cash flow for the first time in 2026 ([Van Nieuwerburgh, 2026](https://www.nber.org/papers/w35865)), and by November had turned it negative at Alphabet, Meta and Amazon ([Bloomberg News, 2026](https://www.fa-mag.com/news/nasdaq-100-set-for-bear-market-as-ai-trade-unravels-at-the-seams-89357.html)). Seven suppliers bought \$26 billion of Anthropic’s shares ([Anthropic, 2026](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm)); 55% of AI firms’ 2021–2025 investment came from other AI firms ([Frost et al., 2026](https://www.bis.org/publications/bulletin-137-circular-relationships-among-ai-firms)); build-out debt exceeded \$680 billion by October 2026 ([Board of Governors of the Federal Reserve System, 2026](https://www.federalreserve.gov/publications/files/financial-stability-report-20261113.pdf)); AI borrowers owed about \$1.5 trillion by mid-2026 ([Lewrick et al., 2026](https://www.bis.org/publications/bulletin-143-who-funding-ai-build-out-and-who-bears-risk.pdf)), increasingly off the balance sheet ([Aldasoro et al., 2026](https://www.bis.org/publ/bisbull120.htm)).
-- **18.1d** · untested · checked 2026-12 — A fall of 30% or more in AI equity values, measured by the Nasdaq 100 from its peak, passes without a provider failing, withdrawing models or changing its terms materially, and with the providers’ credit spreads stable.
-- **18.1e** · untested · checked 2026-12 — End-user spending on AI reaches the roughly \$2 trillion a year that sizing exercises say the build-out needs by 2030.
-
-**Research so far.** Margins: The serving margin implied by Anthropic’s filed accounts rose from negative in 2024 to about 40% in 2025 and about 85% in the first nine months of 2026; this overstates it, because compute for free users and fees paid to channel partners are booked under sales and marketing, while the 44% of revenue sold through cloud marketplaces is booked gross.
-Its net loss of about \$104 billion in the first nine months of 2026 is mostly a non-cash revaluation of convertible instruments, and its operating cash flow was positive ([Anthropic, 2026](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm)).
-The outside estimate for OpenAI in the example still judges profitability “very possible” ([Sevilla et al., 2026](https://epoch.ai/gradient-updates/can-ai-companies-become-profitable)).
-On one inference marketplace, a frontier model’s share of revenue halves in about twelve weeks ([Zhang et al., 2026](https://arxiv.org/abs/2601.12339)), and open-weight models trailed the closed frontier by about four months in 2026 ([Edwards and Emberson, 2026](https://epoch.ai/data-insights/open-closed-eci-gap)).
-On the first criterion, the four-quarter leg came closest: Anthropic reported an operating profit of \$974 million in the second quarter of 2026, followed by a loss of \$567 million in the third, which included \$2.0 billion of non-cash charges ([Anthropic, 2026](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm)).
-So the miss turns on non-cash items: without those charges, the third quarter would have shown an operating profit.
-
-Commitments: of the \$901 billion, \$452 billion falls due before the end of 2030 and \$70.7 billion within a year, not counting payments of \$150–175 billion with no fixed amount, and Anthropic describes its revenue as primarily consumption-based, much of it not subject to long-term contractual commitments ([Anthropic, 2026](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm)).
-In the third quarter of 2026 Anthropic bought \$5.0 billion of short-term compute at a premium, and its revenue per dollar of compute and infrastructure expense, computed here from its quarterly accounts, fell from 2.08 in the second quarter to 1.72 ([Anthropic, 2026](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm)).
-OpenAI cut its compute plan to about \$600 billion through 2030, against a revenue target for 2030 of about \$280 billion ([CNBC, 2026](https://www.cnbc.com/2026/02/20/openai-resets-spend-expectations-targets-around-600-billion-by-2030.html)); by December 2026 its annualised revenue was reported at about \$50 billion at the end of November, roughly unchanged since September and nearly 20% below its internal target ([Gupta, 2026](https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html)).
-
-Financing: seven chip and cloud suppliers bought \$26 billion of Anthropic’s shares at its offering, at the same price as the public.
-Broadcom leases it equipment for about \$125 billion over five years, part of which Anthropic may, if needed, finance with convertible notes, and further share purchases by Amazon and AMD depend on milestones for compute capacity and GPU delivery ([Anthropic, 2026](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm)).
-The telecom equipment makers of the late 1990s lent to the operators who bought their equipment in the same way, and lost both the loans and the sales.
-Between 2021 and 2025, 55% of the investment received by AI firms came from other AI firms ([Frost et al., 2026](https://www.bis.org/publications/bulletin-137-circular-relationships-among-ai-firms)).
-Capital spending by the largest United States cloud providers was expected to exceed their operating cash flow in 2026 for the first time ([Van Nieuwerburgh, 2026](https://www.nber.org/papers/w35865)), and by November spending had turned cash flow negative at Alphabet, Meta and Amazon ([Bloomberg News, 2026](https://www.fa-mag.com/news/nasdaq-100-set-for-bear-market-as-ai-trade-unravels-at-the-seams-89357.html)); debt issuance linked to the build-out exceeded \$680 billion by October 2026 ([Board of Governors of the Federal Reserve System, 2026](https://www.federalreserve.gov/publications/files/financial-stability-report-20261113.pdf)), and AI borrowers owed about \$1.5 trillion by mid-2026, and more than a sixth of their debt at the end of 2025 could not be traced to a holder ([Lewrick et al., 2026](https://www.bis.org/publications/bulletin-143-who-funding-ai-build-out-and-who-bears-risk.pdf)).
-Sizing exercises of the revenue AI must earn range from \$600 billion a year ([Cahn, 2024](https://sequoiacap.com/article/ais-600b-question/)) to \$2 trillion by 2030 ([Bain & Company, 2025](https://www.bain.com/about/media-center/press-releases/20252/$2-trillion-in-new-revenue-needed-to-fund-ais-scaling-trend---bain--companys-6th-annual-global-technology-report/)) and \$6 trillion by 2031 ([Bain & Company, 2026](https://www.bain.com/insights/new-innovation-is-required-to-fund-ais-6-trillion-buildout-technology-report-2026/)).
-By a rough count, \$2 trillion is a few per cent of what knowledge workers earn, so the financing needs very large use, not the replacement of most work.
-The 2026 record cuts both ways.
-Anthropic’s offering raised about \$79 billion in new money and its shares closed 17% above the offer on the first day ([Fortune, 2026](https://fortune.com/2026/11/19/anthropic-ipo-first-day-trading-nasdaq-record-valuation/)), while OpenAI’s next round was reported cut in size and valuation ([CoinDesk, 2026](https://www.coindesk.com/markets/2026/12/01/openai-struggles-to-close-usd20-billion-round-after-cutting-valuation)) and the Nasdaq 100 fell about 13% from its October peak ([Bank of England Financial Policy Committee, 2026](https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026)).
-The fall then deepened.
-By 25 November 2026 the Nasdaq 100 was 20% below its early-October record, more than \$8.5 trillion of value had been erased, and Anthropic’s shares had fallen below their \$83 offer price ([Bloomberg News, 2026](https://www.fa-mag.com/news/nasdaq-100-set-for-bear-market-as-ai-trade-unravels-at-the-seams-89357.html)); Nvidia closed on 21 November 47.5% below its October record, and CoreWeave and Oracle were about 80% and 70% below their highs ([Lanz, 2026](https://decrypt.co/383754/ai-bubble-finally-popping-nvidia-crashes-48-wall-street-alarm)).
-No provider had failed or withdrawn a model by mid-December; OpenAI told subscribers they would reach usage limits 25% to 40% faster on its newest models, which it put down to correcting a billing mistake ([TechCrunch, 2026](https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/)).
-
-None of the five criteria is met.
-Three are not met.
-The test of a correction names the Nasdaq 100 so that it can be checked: that index fell 20%, not 30%, so the test has not been triggered, though single AI shares fell much further and no provider had failed.
-The test of spending by 2030 is not yet due, though spending is far below its path.
-
-<details><summary>References (20)</summary>
-
-- Anthropic. Anthropic, PBC: Prospectus (Form 424B4). https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm, 2026. https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm
-- Sevilla, Petrovic, and Ho. Can AI companies become profitable? https://epoch.ai/gradient-updates/can-ai-companies-become-profitable, 2026. https://epoch.ai/gradient-updates/can-ai-companies-become-profitable
-- CNBC. OpenAI resets spending expectations, tells investors compute target is around \$600 billion by 2030. https://www.cnbc.com/2026/02/20/openai-resets-spend-expectations-targets-around-600-billion-by-2030.html, 2026. https://www.cnbc.com/2026/02/20/openai-resets-spend-expectations-targets-around-600-billion-by-2030.html
-- Gupta. Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness. https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html, 2026. https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html
-- Stijn Van Nieuwerburgh. Financing the AI Buildout. NBER Working Paper w35865, National Bureau of Economic Research, 2026. URL https://www.nber.org/papers/w35865. https://www.nber.org/papers/w35865
-- Bloomberg News. Nasdaq 100 Set For Bear Market As AI Trade Unravels At The Seams. https://www.fa-mag.com/news/nasdaq-100-set-for-bear-market-as-ai-trade-unravels-at-the-seams-89357.html, 2026. URL https://www.fa-mag.com/news/nasdaq-100-set-for-bear-market-as-ai-trade-unravels-at-the-seams-89357.html. https://www.fa-mag.com/news/nasdaq-100-set-for-bear-market-as-ai-trade-unravels-at-the-seams-89357.html
-- Jon Frost et al. Circular relationships among AI firms (BIS Bulletin 137). https://www.bis.org/publications/bulletin-137-circular-relationships-among-ai-firms, 2026. https://www.bis.org/publications/bulletin-137-circular-relationships-among-ai-firms
-- Board of Governors of the Federal Reserve System. Financial Stability Report, November 2026. https://www.federalreserve.gov/publications/files/financial-stability-report-20261113.pdf, 2026. https://www.federalreserve.gov/publications/files/financial-stability-report-20261113.pdf
-- Ulf Lewrick, Christian Schmieder, and Tomas Stastny. Who is funding the AI build-out and who bears the risk? (BIS Bulletin 143). https://www.bis.org/publications/bulletin-143-who-funding-ai-build-out-and-who-bears-risk.pdf, 2026. https://www.bis.org/publications/bulletin-143-who-funding-ai-build-out-and-who-bears-risk.pdf
-- Iñaki Aldasoro, Sebastian Doerr, and Daniel Rees. Financing the AI boom: from cash flows to debt (BIS Bulletin 120). https://www.bis.org/publ/bisbull120.htm, 2026. https://www.bis.org/publ/bisbull120.htm
-- Yukun Zhang, Tianyang Zhang, and Qiqi Xu. The Economic Depreciation of Artificial Intelligence Capital. arXiv:2601.12339, 2026. URL https://arxiv.org/abs/2601.12339. https://arxiv.org/abs/2601.12339
-- Edwards and Emberson. Open models lag state-of-the-art closed models by 4 months. https://epoch.ai/data-insights/open-closed-eci-gap, 2026. https://epoch.ai/data-insights/open-closed-eci-gap
-- Cahn. AI's \$600B Question. https://sequoiacap.com/article/ais-600b-question/, 2024. https://sequoiacap.com/article/ais-600b-question/
-- Bain & Company. \$2 trillion in new revenue needed to fund AI's scaling trend (Global Technology Report 2025). https://www.bain.com/about/media-center/press-releases/20252/\$2-trillion-in-new-revenue-needed-to-fund-ais-scaling-trend—bain–companys-6th-annual-global-technology-report/, 2025. https://www.bain.com/about/media-center/press-releases/20252/$2-trillion-in-new-revenue-needed-to-fund-ais-scaling-trend---bain--companys-6th-annual-global-technology-report/
-- Bain & Company. New Innovation Is Required to Fund AI's \$6 Trillion Buildout (Technology Report 2026). https://www.bain.com/insights/new-innovation-is-required-to-fund-ais-6-trillion-buildout-technology-report-2026/, 2026. https://www.bain.com/insights/new-innovation-is-required-to-fund-ais-6-trillion-buildout-technology-report-2026/
-- Fortune. Anthropic IPO first day of trading on Nasdaq at record valuation. https://fortune.com/2026/11/19/anthropic-ipo-first-day-trading-nasdaq-record-valuation/, 2026. https://fortune.com/2026/11/19/anthropic-ipo-first-day-trading-nasdaq-record-valuation/
-- CoinDesk. OpenAI cuts funding target and delays IPO after Anthropic's debut. https://www.coindesk.com/markets/2026/12/01/openai-struggles-to-close-usd20-billion-round-after-cutting-valuation, 2026. https://www.coindesk.com/markets/2026/12/01/openai-struggles-to-close-usd20-billion-round-after-cutting-valuation
-- Bank of England Financial Policy Committee. Financial Stability Report, November 2026. https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026, 2026. https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026
-- Lanz. Is the AI Bubble Finally Popping? Nvidia Crashes 48% as Wall Street Experts Sound the Alarm. https://decrypt.co/383754/ai-bubble-finally-popping-nvidia-crashes-48-wall-street-alarm, 2026. URL https://decrypt.co/383754/ai-bubble-finally-popping-nvidia-crashes-48-wall-street-alarm. https://decrypt.co/383754/ai-bubble-finally-popping-nvidia-crashes-48-wall-street-alarm
-- TechCrunch. OpenAI's annualized revenue reportedly hovers at \$50B. https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/, 2026. URL https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/. https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/
-
-</details>
-
-## A firm must know more than it buys
+## Dependence on AI needs a fallback
 
 *Source of the limit: structural.*
 
@@ -101,23 +19,14 @@ A firm that cannot run without its AI is exposed to everything that can stop it:
 The first fallback is another model, and in 2026 open-weight models trailed the frontier by only a few months.
 Where no permitted model is good enough, or the work must go on when all of them stop, the fallback is people who can still do the work and keep it in practice.
 Regulators already require such fallbacks in finance and aviation.
-The last fallback, and the means to judge what is bought, is knowledge inside the firm.
-To judge, adapt and combine work bought from outside, a firm needs people who understand that work; firms that outsource production keep engineers for this reason.
-A firm that hands a whole function to AI loses, over time, the knowledge it needs to tell good output from bad and to change course.
-This is the firm-level side of skills that erode with automation.
 
 **Example.** In June 2025 Anthropic cut nearly all of the coding-tool firm Windsurf’s first-party capacity for its Claude 3.x models with less than five days’ notice, after reports that a rival was buying Windsurf.
 Windsurf had to find other inference providers for those models at short notice, and for the newer Claude 4 models it could offer only a costlier option in which users brought their own Anthropic keys ([TechCrunch, 2025](https://techcrunch.com/2025/06/03/windsurf-says-anthropic-is-limiting-its-direct-access-to-claude-ai-models)).
 
-The knowledge side has a well-known case in aircraft making.
-For the 787 Dreamliner, Boeing bought about 65% of the airframe from suppliers and left them much of the design work.
-By January 2011 the programme was nearly three years behind schedule; in 2009 Boeing had paid \$580 million for the South Carolina operations of Vought, a supplier that worked on the rear fuselage, and in 2011 its commercial chief said that the outsourcing strategy had backfired ([Peterson and Hepher, 2011](https://www.nbcnews.com/id/wbna41175764); [Assembly Magazine, 2011](https://assemblymag.com/articles/88615-boeing-chief-outsourcing-strategy-was-a-mistake)).
-
 **Tests: what would show the limit giving way**
 
-- **18.2a** · not met · checked 2026-12 — † An open-weight model is within 3 months of the frontier on agentic benchmarks, and firms switch providers within a week with less than 5% loss in task acceptance. *Evidence:* Open-weight models trail the frontier by about four months on Epoch’s capability index ([Edwards and Emberson, 2026](https://epoch.ai/data-insights/open-closed-eci-gap)) and by four to seven months on agentic cyber ranges ([UK AI Security Institute, 2026](https://aisi.gov.uk/blog/how-far-behind-the-frontier-are-leading-open-weight-models-on-cyber)), above the three-month threshold. In early 2025 they caught up on one benchmark within about three months, yet closed models still took about 80% of tokens on one platform ([Nagle and Yue, 2025](https://doi.org/10.2139/ssrn.5767103)); switching within a week with under 5% loss has not been measured.
-- **18.2b** · untested · checked 2026-12 — A firm runs its AI-dependent critical services through a full outage of its primary provider (24 hours or more) on a second model, with no manual fallback.
-- **18.2c** · untested · checked 2026-12 — Firms that outsource a whole function to AI for three or more years detect vendor errors and switch vendors as well as firms that kept in-house staff, measured by error-detection rates on audited samples.
+- **18.1a** · not met · checked 2026-12 — † An open-weight model is within 3 months of the frontier on agentic benchmarks, and firms switch providers within a week with less than 5% loss in task acceptance. *Evidence:* Open-weight models trail the frontier by about four months on Epoch’s capability index ([Edwards and Emberson, 2026](https://epoch.ai/data-insights/open-closed-eci-gap)) and by four to seven months on agentic cyber ranges ([UK AI Security Institute, 2026](https://aisi.gov.uk/blog/how-far-behind-the-frontier-are-leading-open-weight-models-on-cyber)), above the three-month threshold. In early 2025 they caught up on one benchmark within about three months, yet closed models still took about 80% of tokens on one platform ([Nagle and Yue, 2025](https://doi.org/10.2139/ssrn.5767103)); switching within a week with under 5% loss has not been measured.
+- **18.1b** · untested · checked 2026-12 — A firm runs its AI-dependent critical services through a full outage of its primary provider (24 hours or more) on a second model, with no manual fallback.
 
 **Research so far.** Outages: on 19–20 October 2025, a race condition in DynamoDB DNS automation disrupted services in AWS’s N. Virginia (us-east-1) region for about 14.5 hours, with DynamoDB itself failing for about three hours ([Amazon Web Services, 2025](https://aws.amazon.com/message/101925/)).
 On 3 September 2026 ChatGPT, Claude and Grok failed at the same time, possibly through a shared dependency on one cloud region, and users who switched to the services still running added to their load ([Computing, 2026](https://www.computing.co.uk/news/2026/azure-failure-likely-brought-down-chatgpt-claude-and-grok)).
@@ -137,16 +46,9 @@ Yet users keep choosing closed models even when open ones are cheaper and better
 So the natural fallback for a model is another model, and people are the fallback only where no permitted model is good enough, or where all fail together.
 The strongest counter is the shrinking open-weight lag.
 
-Knowledge: beyond the Dreamliner of the example, the classic evidence is from manufacturing: firms keep knowledge beyond what they make to integrate what they buy ([Brusoni et al., 2001](https://doi.org/10.2307/3094825); [Cohen and Levinthal, 1990](https://doi.org/10.2307/2393553)).
-For AI, deskilling trials show the mechanism within a person: developers who used AI while learning a new programming library scored about 15% lower on a later quiz, most of all on debugging ([Shen and Tamkin, 2026](https://arxiv.org/abs/2601.20245)).
-No firm-level test has been found.
-The strongest counter is that AI can itself judge vendor output, but correlated errors limit that.
-
-<details><summary>References (16)</summary>
+<details><summary>References (11)</summary>
 
 - TechCrunch. Windsurf says Anthropic is limiting its direct access to Claude AI models. https://techcrunch.com/2025/06/03/windsurf-says-anthropic-is-limiting-its-direct-access-to-claude-ai-models, 2025. https://techcrunch.com/2025/06/03/windsurf-says-anthropic-is-limiting-its-direct-access-to-claude-ai-models
-- Peterson and Hepher. A wing and a prayer: outsourcing at Boeing. https://www.nbcnews.com/id/wbna41175764, 2011. https://www.nbcnews.com/id/wbna41175764
-- Assembly Magazine. Boeing chief: outsourcing strategy was a mistake. https://assemblymag.com/articles/88615-boeing-chief-outsourcing-strategy-was-a-mistake, 2011. https://assemblymag.com/articles/88615-boeing-chief-outsourcing-strategy-was-a-mistake
 - Edwards and Emberson. Open models lag state-of-the-art closed models by 4 months. https://epoch.ai/data-insights/open-closed-eci-gap, 2026. https://epoch.ai/data-insights/open-closed-eci-gap
 - UK AI Security Institute. How Far Behind the Frontier are Leading Open Weight Models on Cyber? https://aisi.gov.uk/blog/how-far-behind-the-frontier-are-leading-open-weight-models-on-cyber, 2026. https://aisi.gov.uk/blog/how-far-behind-the-frontier-are-leading-open-weight-models-on-cyber
 - Frank Nagle and Daniel Yue. The Latent Role of Open Models in the AI Economy. SSRN Electronic Journal, 2025. doi:10.2139/ssrn.5767103. https://doi.org/10.2139/ssrn.5767103
@@ -157,6 +59,33 @@ The strongest counter is that AI can itself judge vendor output, but correlated 
 - Jonathan Shelby. The AI Resilience Gap: Bringing Artificial Intelligence Inside the Operational Resilience Perimeter. arXiv:2607.07359, 2026. URL https://arxiv.org/abs/2607.07359. https://arxiv.org/abs/2607.07359
 - Bureau of Industry and Security. Revision to License Review Policy for Advanced Computing Commodities (Final rule, 91 FR 1684, FR Doc. 2026-00789). https://www.govinfo.gov/content/pkg/FR-2026-01-15/html/2026-00789.htm, 2026. https://www.govinfo.gov/content/pkg/FR-2026-01-15/html/2026-00789.htm
 - Jingwen Liu and Jyh-An Lee. Strategic Stalemates: The Paradox of Export Controls in the U.S.-China AI Race. arXiv:2605.23475, 2026. URL https://arxiv.org/abs/2605.23475. https://arxiv.org/abs/2605.23475
+
+</details>
+
+## A firm must know more than it buys
+
+*Source of the limit: structural.*
+
+To judge, adapt and combine work bought from outside, a firm needs people who understand that work; firms that outsource production keep engineers for this reason.
+A firm that hands a whole function to AI loses, over time, the knowledge it needs to tell good output from bad, to switch vendors and to change course.
+This is the firm-level side of skills that erode with automation.
+
+**Example.** For the 787 Dreamliner, Boeing bought about 65% of the airframe from suppliers and left them much of the design work.
+By January 2011 the programme was nearly three years behind schedule; in 2009 Boeing had paid \$580 million for the South Carolina operations of Vought, a supplier that worked on the rear fuselage, and in 2011 its commercial chief said that the outsourcing strategy had backfired ([Peterson and Hepher, 2011](https://www.nbcnews.com/id/wbna41175764); [Assembly Magazine, 2011](https://assemblymag.com/articles/88615-boeing-chief-outsourcing-strategy-was-a-mistake)).
+
+**Tests: what would show the limit giving way**
+
+- **18.2a** · untested · checked 2026-12 — Firms that outsource a whole function to AI for three or more years detect vendor errors and switch vendors as well as firms that kept in-house staff, measured by error-detection rates on audited samples.
+
+**Research so far.** The classic evidence is from manufacturing: firms keep knowledge beyond what they make to integrate what they buy ([Brusoni et al., 2001](https://doi.org/10.2307/3094825); [Cohen and Levinthal, 1990](https://doi.org/10.2307/2393553)).
+For AI, deskilling trials show the mechanism within a person: developers who used AI while learning a new programming library scored about 15% lower on a later quiz, most of all on debugging ([Shen and Tamkin, 2026](https://arxiv.org/abs/2601.20245)).
+No firm-level test has been found.
+The strongest counter is that AI can itself judge vendor output, but correlated errors limit that.
+
+<details><summary>References (5)</summary>
+
+- Peterson and Hepher. A wing and a prayer: outsourcing at Boeing. https://www.nbcnews.com/id/wbna41175764, 2011. https://www.nbcnews.com/id/wbna41175764
+- Assembly Magazine. Boeing chief: outsourcing strategy was a mistake. https://assemblymag.com/articles/88615-boeing-chief-outsourcing-strategy-was-a-mistake, 2011. https://assemblymag.com/articles/88615-boeing-chief-outsourcing-strategy-was-a-mistake
 - Stefano Brusoni, Andrea Prencipe, and Keith Pavitt. Knowledge Specialization, Organizational Coupling, and the Boundaries of the Firm: Why Do Firms Know More than They Make? Administrative Science Quarterly, 2001. doi:10.2307/3094825. https://doi.org/10.2307/3094825
 - Wesley M. Cohen and Daniel A. Levinthal. Absorptive Capacity: A New Perspective on Learning and Innovation. Administrative Science Quarterly, 1990. doi:10.2307/2393553. https://doi.org/10.2307/2393553
 - Judy Hanwen Shen and Alex Tamkin. How AI Impacts Skill Formation. arXiv:2601.20245, 2026. URL https://arxiv.org/abs/2601.20245. https://arxiv.org/abs/2601.20245
@@ -166,7 +95,7 @@ The strongest counter is that AI can itself judge vendor output, but correlated 
 ## Where the chapter stands
 
 Serving models pays, but in 2026 staying at the frontier still cost more than half of revenue at the one lab that files its accounts (the 2026 figures are unaudited); compute is committed for years while revenue can stop within months; and much of the money comes from suppliers and debt.
-None of the five tests of the providers’ business is met.
+Whether that business lasts is counted among the bets on capability (Chapter [22](22-will-capability-or-its-funding-stall.md)).
 For a firm that builds on AI, the practical answer is a fallback: another model first, which open-weight models now nearly provide, and people where no permitted model is good enough or all fail together.
 Whether firms that hand a function to AI keep the knowledge to judge it has not been tested.
 
@@ -255,4 +184,4 @@ Nobody has measured that last link.
 
 ---
 
-[← 17. Shared models make everyone alike](17-shared-models-make-everyone-alike.md) · [Contents](../README.md#contents) · [19. How the hurdles act together →](19-how-the-hurdles-act-together.md)
+[← 17. Shared models make everyone alike](17-shared-models-make-everyone-alike.md) · [Contents](../README.md#contents) · [19. How the limits act together →](19-how-the-limits-act-together.md)

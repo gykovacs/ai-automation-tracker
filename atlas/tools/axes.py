@@ -88,7 +88,7 @@ def main():
     needs = [e for e in E if e['type'] == 'need']
     empty = [f'{r[1]} × {l[1]}' for r in ROWS for l in LEVELS
              if not any(e['q6'] == r[0] and e['level6'] == l[0] for e in needs)]
-    print(f'{OUT}: {len(needs)} needs ({", ".join(f"{sum(e["trend"] == t for e in needs)} {t}" for t in TRENDS)}), '
+    print(f'{OUT}: {len(needs)} limits ({", ".join(f"{sum(e["trend"] == t for e in needs)} {t}" for t in TRENDS)}), '
           f'{sum(e["type"] == "candidate" for e in E)} ideas; cells without an entry: {", ".join(empty) or "none"}')
 
 

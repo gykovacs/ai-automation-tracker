@@ -1,10 +1,11 @@
-# 22. Will capability itself stall?
+# 22. Will capability or its funding stall?
 
 *Part VIII. What follows*
 
 The main reasons do not depend on a ceiling for capability, though the entries marked † rest partly on present capability, and many tests elsewhere are, for now, thresholds of capability.
 The following are claims that capability itself may stall or stay uneven.
-Their tests carry no †, because every one of them is a test of capability.
+One bet is not about capability: whether the providers’ business can pay for the frontier; there a met test means the supply of AI continues.
+The tests carry no †, because every one of them is a test of capability or of its supply.
 They are contested, and the argument does not need them: if they hold, they strengthen the argument; if they fail, it still stands.
 The 2026 evidence below moved against most of them.
 
@@ -15,6 +16,7 @@ The 2026 evidence below moved against most of them.
 - [AI still needs far more examples than people do](#ai-still-needs-far-more-examples-than-people-do)
 - [The brain is efficient, and its units are rich](#the-brain-is-efficient-and-its-units-are-rich)
 - [A model is not a brain](#a-model-is-not-a-brain)
+- [The providers’ business may not last](#the-providers-business-may-not-last)
 
 ## Every exponential bends
 
@@ -353,6 +355,88 @@ The strongest counter is the pace of the record: a different mechanism has not s
 - Christian Matthias Kerskens and David López Pérez. Experimental indications of non-classical brain functions. Journal of Physics Communications, 2022. doi:10.1088/2399-6528/ac94be. https://doi.org/10.1088/2399-6528/ac94be
 - Warren S. Warren. Comment on: `Experimental indications of non-classical brain function' 2022 Journal of Physics Communications 6 105001. Journal of Physics Communications, 2023. doi:10.1088/2399-6528/acc4a8. https://doi.org/10.1088/2399-6528/acc4a8
 - Michael C Wiest. A quantum microtubule substrate of consciousness is experimentally supported and solves the binding and epiphenomenalism problems. Neuroscience of Consciousness, 2025. doi:10.1093/nc/niaf011. https://doi.org/10.1093/nc/niaf011
+
+</details>
+
+## The providers’ business may not last
+
+*Source of the limit: market.*
+
+Serving a model to paying customers now earns a high margin over the cost of the chips that run it, but the margin is spent again on the next model, because a model’s revenue falls quickly once newer rivals arrive.
+Compute is bought for years, often before it arrives, and must be paid for whether or not it is used, while most revenue is paid by the token or by the month and can stop at short notice.
+Much of the money for the build-out comes from the firms that sell the providers chips and cloud capacity, and increasingly from debt.
+The business works only if use keeps growing about as fast as the commitments and leads last long enough to earn back each model.
+If it does not, investors lose first; the buildings and chips mostly survive, as railway lines survived the mania of the 1840s, and compute may then become cheaper.
+But the firms, their models and their terms need not survive, and a firm that relies on one provider then faces a change it cannot control.
+The bet does not require that AI replace most work: it requires very large use.
+Where revenue is under long contracts and a provider serves models that are good enough, the limit is small.
+
+**Example.** Anthropic’s prospectus, filed when it went public in November 2026, gives the first audited annual accounts of a frontier lab (2023–2025), with unaudited figures for 2026.
+In the first nine months of 2026 its revenue was \$33.2 billion and the cost of serving it about \$4.8 billion, but research and development took \$19.2 billion, 58% of revenue, and the operating result was a loss of \$1.3 billion.
+It had committed about \$901 billion to compute and infrastructure, against a revenue run rate, by its own measure, of about \$81 billion a year ([Anthropic, 2026](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm)).
+
+An outside estimate for OpenAI shows the same race within one model’s life.
+The bundle of models around GPT-5 brought in about \$6 billion in its four months as OpenAI’s lead model, from August to December 2025, at a gross margin of about 30%; the gross profit of about \$2 billion fell short of the roughly \$5 billion spent on research in the four months before its launch ([Sevilla et al., 2026](https://epoch.ai/gradient-updates/can-ai-companies-become-profitable)).
+
+**Tests: what would show the limit giving way**
+
+- **22.6a** · not met · checked 2026-12 — A frontier provider earns back what it spends to stay at the frontier: it reports an operating profit, after research and training, for four consecutive quarters while it keeps a model among the top three on an independent capability index; or its research and training spending falls below 30% of revenue; or outside estimates find that a frontier model recovers its development cost before it loses the lead. *Evidence:* Anthropic reported an operating profit of \$974 million in the second quarter of 2026 but a loss of \$567 million in the third, which included \$2.0 billion of non-cash charges, and research and development took 58% of its revenue, against 30% ([Anthropic, 2026](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm)); the one outside estimate finds that the OpenAI models around GPT-5 did not recover their research costs while they led ([Sevilla et al., 2026](https://epoch.ai/gradient-updates/can-ai-companies-become-profitable)).
+- **22.6b** · not met · checked 2026-12 — Compute commitments are matched to revenue: a frontier provider’s contracted revenue backlog covers at least half of its compute commitments falling due in the next three years; or commitments fall below three years of revenue at the main providers; or a quarter in which demand grows more slowly than expected passes without charges for idle capacity, and a quarter of fast growth without buying compute at a premium. *Evidence:* Anthropic’s remaining performance obligations are \$13.8 billion, against \$70.7 billion of compute commitments due within 12 months alone, its \$901 billion of commitments is about eleven years of its \$81 billion run rate, and in a quarter of fast growth it bought \$5.0 billion of short-term compute at a premium ([Anthropic, 2026](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm)); OpenAI plans about \$600 billion of compute through 2030 on annualised revenue of about \$50 billion ([CNBC, 2026](https://www.cnbc.com/2026/02/20/openai-resets-spend-expectations-targets-around-600-billion-by-2030.html); [Gupta, 2026](https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html)).
+- **22.6c** · not met · checked 2026-12 — The main providers fund their compute from operating cash flow, rather than from supplier equity, vendor financing or debt, for two years. *Evidence:* Hyperscaler capital spending was expected to exceed operating cash flow for the first time in 2026 ([Van Nieuwerburgh, 2026](https://www.nber.org/papers/w35865)), and by November had turned it negative at Alphabet, Meta and Amazon ([Bloomberg News, 2026](https://www.fa-mag.com/news/nasdaq-100-set-for-bear-market-as-ai-trade-unravels-at-the-seams-89357.html)). Seven suppliers bought \$26 billion of Anthropic’s shares ([Anthropic, 2026](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm)); 55% of AI firms’ 2021–2025 investment came from other AI firms ([Frost et al., 2026](https://www.bis.org/publications/bulletin-137-circular-relationships-among-ai-firms)); build-out debt exceeded \$680 billion by October 2026 ([Board of Governors of the Federal Reserve System, 2026](https://www.federalreserve.gov/publications/files/financial-stability-report-20261113.pdf)); AI borrowers owed about \$1.5 trillion by mid-2026 ([Lewrick et al., 2026](https://www.bis.org/publications/bulletin-143-who-funding-ai-build-out-and-who-bears-risk.pdf)), increasingly off the balance sheet ([Aldasoro et al., 2026](https://www.bis.org/publ/bisbull120.htm)).
+- **22.6d** · untested · checked 2026-12 — A fall of 30% or more in AI equity values, measured by the Nasdaq 100 from its peak, passes without a provider failing, withdrawing models or changing its terms materially, and with the providers’ credit spreads stable.
+- **22.6e** · untested · checked 2026-12 — End-user spending on AI reaches the roughly \$2 trillion a year that sizing exercises say the build-out needs by 2030.
+
+**Research so far.** Margins: The serving margin implied by Anthropic’s filed accounts rose from negative in 2024 to about 40% in 2025 and about 85% in the first nine months of 2026; this overstates it, because compute for free users and fees paid to channel partners are booked under sales and marketing, while the 44% of revenue sold through cloud marketplaces is booked gross.
+Its net loss of about \$104 billion in the first nine months of 2026 is mostly a non-cash revaluation of convertible instruments, and its operating cash flow was positive ([Anthropic, 2026](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm)).
+The outside estimate for OpenAI in the example still judges profitability “very possible” ([Sevilla et al., 2026](https://epoch.ai/gradient-updates/can-ai-companies-become-profitable)).
+On one inference marketplace, a frontier model’s share of revenue halves in about twelve weeks ([Zhang et al., 2026](https://arxiv.org/abs/2601.12339)), and open-weight models trailed the closed frontier by about four months in 2026 ([Edwards and Emberson, 2026](https://epoch.ai/data-insights/open-closed-eci-gap)).
+On the first criterion, the four-quarter leg came closest: Anthropic reported an operating profit of \$974 million in the second quarter of 2026, followed by a loss of \$567 million in the third, which included \$2.0 billion of non-cash charges ([Anthropic, 2026](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm)).
+So the miss turns on non-cash items: without those charges, the third quarter would have shown an operating profit.
+
+Commitments: of the \$901 billion, \$452 billion falls due before the end of 2030 and \$70.7 billion within a year, not counting payments of \$150–175 billion with no fixed amount, and Anthropic describes its revenue as primarily consumption-based, much of it not subject to long-term contractual commitments ([Anthropic, 2026](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm)).
+In the third quarter of 2026 Anthropic bought \$5.0 billion of short-term compute at a premium, and its revenue per dollar of compute and infrastructure expense, computed here from its quarterly accounts, fell from 2.08 in the second quarter to 1.72 ([Anthropic, 2026](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm)).
+OpenAI cut its compute plan to about \$600 billion through 2030, against a revenue target for 2030 of about \$280 billion ([CNBC, 2026](https://www.cnbc.com/2026/02/20/openai-resets-spend-expectations-targets-around-600-billion-by-2030.html)); by December 2026 its annualised revenue was reported at about \$50 billion at the end of November, roughly unchanged since September and nearly 20% below its internal target ([Gupta, 2026](https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html)).
+
+Financing: seven chip and cloud suppliers bought \$26 billion of Anthropic’s shares at its offering, at the same price as the public.
+Broadcom leases it equipment for about \$125 billion over five years, part of which Anthropic may, if needed, finance with convertible notes, and further share purchases by Amazon and AMD depend on milestones for compute capacity and GPU delivery ([Anthropic, 2026](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm)).
+The telecom equipment makers of the late 1990s lent to the operators who bought their equipment in the same way, and lost both the loans and the sales.
+Between 2021 and 2025, 55% of the investment received by AI firms came from other AI firms ([Frost et al., 2026](https://www.bis.org/publications/bulletin-137-circular-relationships-among-ai-firms)).
+Capital spending by the largest United States cloud providers was expected to exceed their operating cash flow in 2026 for the first time ([Van Nieuwerburgh, 2026](https://www.nber.org/papers/w35865)), and by November spending had turned cash flow negative at Alphabet, Meta and Amazon ([Bloomberg News, 2026](https://www.fa-mag.com/news/nasdaq-100-set-for-bear-market-as-ai-trade-unravels-at-the-seams-89357.html)); debt issuance linked to the build-out exceeded \$680 billion by October 2026 ([Board of Governors of the Federal Reserve System, 2026](https://www.federalreserve.gov/publications/files/financial-stability-report-20261113.pdf)), and AI borrowers owed about \$1.5 trillion by mid-2026, and more than a sixth of their debt at the end of 2025 could not be traced to a holder ([Lewrick et al., 2026](https://www.bis.org/publications/bulletin-143-who-funding-ai-build-out-and-who-bears-risk.pdf)).
+Sizing exercises of the revenue AI must earn range from \$600 billion a year ([Cahn, 2024](https://sequoiacap.com/article/ais-600b-question/)) to \$2 trillion by 2030 ([Bain & Company, 2025](https://www.bain.com/about/media-center/press-releases/20252/$2-trillion-in-new-revenue-needed-to-fund-ais-scaling-trend---bain--companys-6th-annual-global-technology-report/)) and \$6 trillion by 2031 ([Bain & Company, 2026](https://www.bain.com/insights/new-innovation-is-required-to-fund-ais-6-trillion-buildout-technology-report-2026/)).
+By a rough count, \$2 trillion is a few per cent of what knowledge workers earn, so the financing needs very large use, not the replacement of most work.
+The 2026 record cuts both ways.
+Anthropic’s offering raised about \$79 billion in new money and its shares closed 17% above the offer on the first day ([Fortune, 2026](https://fortune.com/2026/11/19/anthropic-ipo-first-day-trading-nasdaq-record-valuation/)), while OpenAI’s next round was reported cut in size and valuation ([CoinDesk, 2026](https://www.coindesk.com/markets/2026/12/01/openai-struggles-to-close-usd20-billion-round-after-cutting-valuation)) and the Nasdaq 100 fell about 13% from its October peak ([Bank of England Financial Policy Committee, 2026](https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026)).
+The fall then deepened.
+By 25 November 2026 the Nasdaq 100 was 20% below its early-October record, more than \$8.5 trillion of value had been erased, and Anthropic’s shares had fallen below their \$83 offer price ([Bloomberg News, 2026](https://www.fa-mag.com/news/nasdaq-100-set-for-bear-market-as-ai-trade-unravels-at-the-seams-89357.html)); Nvidia closed on 21 November 47.5% below its October record, and CoreWeave and Oracle were about 80% and 70% below their highs ([Lanz, 2026](https://decrypt.co/383754/ai-bubble-finally-popping-nvidia-crashes-48-wall-street-alarm)).
+No provider had failed or withdrawn a model by mid-December; OpenAI told subscribers they would reach usage limits 25% to 40% faster on its newest models, which it put down to correcting a billing mistake ([TechCrunch, 2026](https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/)).
+
+None of the five criteria is met.
+Three are not met.
+The test of a correction names the Nasdaq 100 so that it can be checked: that index fell 20%, not 30%, so the test has not been triggered, though single AI shares fell much further and no provider had failed.
+The test of spending by 2030 is not yet due, though spending is far below its path.
+
+<details><summary>References (20)</summary>
+
+- Anthropic. Anthropic, PBC: Prospectus (Form 424B4). https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm, 2026. https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm
+- Sevilla, Petrovic, and Ho. Can AI companies become profitable? https://epoch.ai/gradient-updates/can-ai-companies-become-profitable, 2026. https://epoch.ai/gradient-updates/can-ai-companies-become-profitable
+- CNBC. OpenAI resets spending expectations, tells investors compute target is around \$600 billion by 2030. https://www.cnbc.com/2026/02/20/openai-resets-spend-expectations-targets-around-600-billion-by-2030.html, 2026. https://www.cnbc.com/2026/02/20/openai-resets-spend-expectations-targets-around-600-billion-by-2030.html
+- Gupta. Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness. https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html, 2026. https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html
+- Stijn Van Nieuwerburgh. Financing the AI Buildout. NBER Working Paper w35865, National Bureau of Economic Research, 2026. URL https://www.nber.org/papers/w35865. https://www.nber.org/papers/w35865
+- Bloomberg News. Nasdaq 100 Set For Bear Market As AI Trade Unravels At The Seams. https://www.fa-mag.com/news/nasdaq-100-set-for-bear-market-as-ai-trade-unravels-at-the-seams-89357.html, 2026. URL https://www.fa-mag.com/news/nasdaq-100-set-for-bear-market-as-ai-trade-unravels-at-the-seams-89357.html. https://www.fa-mag.com/news/nasdaq-100-set-for-bear-market-as-ai-trade-unravels-at-the-seams-89357.html
+- Jon Frost et al. Circular relationships among AI firms (BIS Bulletin 137). https://www.bis.org/publications/bulletin-137-circular-relationships-among-ai-firms, 2026. https://www.bis.org/publications/bulletin-137-circular-relationships-among-ai-firms
+- Board of Governors of the Federal Reserve System. Financial Stability Report, November 2026. https://www.federalreserve.gov/publications/files/financial-stability-report-20261113.pdf, 2026. https://www.federalreserve.gov/publications/files/financial-stability-report-20261113.pdf
+- Ulf Lewrick, Christian Schmieder, and Tomas Stastny. Who is funding the AI build-out and who bears the risk? (BIS Bulletin 143). https://www.bis.org/publications/bulletin-143-who-funding-ai-build-out-and-who-bears-risk.pdf, 2026. https://www.bis.org/publications/bulletin-143-who-funding-ai-build-out-and-who-bears-risk.pdf
+- Iñaki Aldasoro, Sebastian Doerr, and Daniel Rees. Financing the AI boom: from cash flows to debt (BIS Bulletin 120). https://www.bis.org/publ/bisbull120.htm, 2026. https://www.bis.org/publ/bisbull120.htm
+- Yukun Zhang, Tianyang Zhang, and Qiqi Xu. The Economic Depreciation of Artificial Intelligence Capital. arXiv:2601.12339, 2026. URL https://arxiv.org/abs/2601.12339. https://arxiv.org/abs/2601.12339
+- Edwards and Emberson. Open models lag state-of-the-art closed models by 4 months. https://epoch.ai/data-insights/open-closed-eci-gap, 2026. https://epoch.ai/data-insights/open-closed-eci-gap
+- Cahn. AI's \$600B Question. https://sequoiacap.com/article/ais-600b-question/, 2024. https://sequoiacap.com/article/ais-600b-question/
+- Bain & Company. \$2 trillion in new revenue needed to fund AI's scaling trend (Global Technology Report 2025). https://www.bain.com/about/media-center/press-releases/20252/\$2-trillion-in-new-revenue-needed-to-fund-ais-scaling-trend—bain–companys-6th-annual-global-technology-report/, 2025. https://www.bain.com/about/media-center/press-releases/20252/$2-trillion-in-new-revenue-needed-to-fund-ais-scaling-trend---bain--companys-6th-annual-global-technology-report/
+- Bain & Company. New Innovation Is Required to Fund AI's \$6 Trillion Buildout (Technology Report 2026). https://www.bain.com/insights/new-innovation-is-required-to-fund-ais-6-trillion-buildout-technology-report-2026/, 2026. https://www.bain.com/insights/new-innovation-is-required-to-fund-ais-6-trillion-buildout-technology-report-2026/
+- Fortune. Anthropic IPO first day of trading on Nasdaq at record valuation. https://fortune.com/2026/11/19/anthropic-ipo-first-day-trading-nasdaq-record-valuation/, 2026. https://fortune.com/2026/11/19/anthropic-ipo-first-day-trading-nasdaq-record-valuation/
+- CoinDesk. OpenAI cuts funding target and delays IPO after Anthropic's debut. https://www.coindesk.com/markets/2026/12/01/openai-struggles-to-close-usd20-billion-round-after-cutting-valuation, 2026. https://www.coindesk.com/markets/2026/12/01/openai-struggles-to-close-usd20-billion-round-after-cutting-valuation
+- Bank of England Financial Policy Committee. Financial Stability Report, November 2026. https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026, 2026. https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026
+- Lanz. Is the AI Bubble Finally Popping? Nvidia Crashes 48% as Wall Street Experts Sound the Alarm. https://decrypt.co/383754/ai-bubble-finally-popping-nvidia-crashes-48-wall-street-alarm, 2026. URL https://decrypt.co/383754/ai-bubble-finally-popping-nvidia-crashes-48-wall-street-alarm. https://decrypt.co/383754/ai-bubble-finally-popping-nvidia-crashes-48-wall-street-alarm
+- TechCrunch. OpenAI's annualized revenue reportedly hovers at \$50B. https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/, 2026. URL https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/. https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/
 
 </details>
 

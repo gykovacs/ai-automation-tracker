@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>AI Automation Tracker</title>
 <meta name="description" content="Someone Has to Check: why full automation by AI could fall short. An atlas and an evidence tracker: the reasons, the tests that would show each limit giving way, and the research so far.">
-<meta name="claude:search" content="An evidence tracker for an atlas of why full automation by AI could fall short. The centrepiece is a grid: the six questions any work must answer are rows, the levels where a need binds are columns, and each entry is a card with its number, a badge saying whether better AI will remove its need, and one square per test showing its status. Readers can list and filter the entries and all tests, download the atlas as a PDF, and read each entry with its example, tests and the research so far, with author-year citations that open their reference. Neutral white and grey surfaces, serif headings, light and dark mode.">
+<meta name="claude:search" content="An evidence tracker for an atlas of why full automation by AI could fall short. The centrepiece is a grid: the six questions any work must answer are rows, the levels where a limit binds are columns, and each entry is a card with its number, a badge saying whether better AI will remove it, and one square per test showing its status. Readers can list and filter the entries and all tests, download the atlas as a PDF, and read each entry with its example, tests and the research so far, with author-year citations that open their reference. Neutral white and grey surfaces, serif headings, light and dark mode.">
 <style>
 :root{color-scheme:light dark;
 --paper:light-dark(#ffffff,#0f141d);--paper2:light-dark(#f3f4f6,#151c28);--card:light-dark(#ffffff,#1a2230);
@@ -925,8 +925,8 @@ function homeView() {
   </section>
   ${updates()}${sigPanel()}</div>
   <section class="mapsec" aria-labelledby="mh"><div class="wrap wide">
-    <div class="head"><div><div class="kick">The grid</div><h2 id="mh">Every need, and where its tests stand</h2>
-      <p>Each row is one of the six questions, each column the level where a need binds. Each need shows its number, a badge for whether better AI should remove it, and one square per test. Point at one to see it; select it to read it.</p></div>
+    <div class="head"><div><div class="kick">The grid</div><h2 id="mh">Every limit, and where its tests stand</h2>
+      <p>Each row is one of the six questions, each column the level where a limit binds. Each limit shows its number, a badge for whether better AI should remove it, and one square per test. Point at one to see it; select it to read it.</p></div>
       <a class="btn" href="#axes">Full grid, with titles</a></div>
     <div id="homemap"></div></div></section>
   <div class="wrap">
@@ -1108,7 +1108,7 @@ const G6Q = [
   ['worth', 'Worth it?', 'Is it worth it, and for whom?', 'Around the work']];
 const G6L = [['work', 'The work', 'the task itself'], ['person', 'The person', 'time, skill, trust'], ['org', 'The organization', 'the firm and its processes'],
   ['market', 'The market', 'rivals, buyers, suppliers'], ['economy', 'The economy', 'jobs, prices, the tax base'], ['society', 'Society', 'law, the state, the public']];
-const AXT = {grows: ['↑', 'Grows with AI', 'more or better AI makes the need larger'], fixed: ['→', 'Fixed', 'better AI does not remove it'], falls: ['↓', 'Falls with capability', 'better AI should remove it']};
+const AXT = {grows: ['↑', 'Grows with AI', 'more or better AI makes the limit larger'], fixed: ['→', 'Fixed', 'better AI does not remove it'], falls: ['↓', 'Falls with capability', 'better AI should remove it']};
 const AXW = {'Load-bearing': 'load-bearing', 'Real but bounded': 'real but bounded', 'Delaying or warning': 'delaying or warning'};
 const hexIco = (t, cand, g) => `<i class="hxi tr-${t}${cand ? ' cand' : ''}" aria-hidden="true">${g || AXT[t][0]}</i>`;
 function bindAxCard(E) {
@@ -1124,9 +1124,9 @@ function bindAxCard(E) {
   addEventListener('scroll', hide, {passive: true}); CLEAN.push(() => removeEventListener('scroll', hide));
 }
 const sqs = st => `<span class="sqs" aria-hidden="true">${[...st].sort((a, b) => STK.indexOf(stKey(a)) - STK.indexOf(stKey(b))).map(t => `<span class="tq s-${SCL[stKey(t)]}"></span>`).join('')}</span>`;
-const statusKey = needs => { const st = needs.flatMap(e => e.status); return `<span class="g6sl g6slh">The ${st.length} tests of these ${needs.length} needs:</span>` + STK.map(k => `<span class="g6sl"><span class="tq s-${SCL[k]}"></span><b>${st.filter(t => t === k).length}</b> ${esc(SLAB[k])}</span>`).join(''); };
+const statusKey = needs => { const st = needs.flatMap(e => e.status); return `<span class="g6sl g6slh">The ${st.length} tests of these ${needs.length} limits:</span>` + STK.map(k => `<span class="g6sl"><span class="tq s-${SCL[k]}"></span><b>${st.filter(t => t === k).length}</b> ${esc(SLAB[k])}</span>`).join(''); };
 const stLabel = st => STK.map(k => [k, st.filter(t => t === k).length]).filter(x => x[1]).map(([k, c]) => `${c} ${k}`).join(', ') || 'no tests';
-// the grid: six questions by six levels; each need a card with its number, trend badge, title and one square per test
+// the grid: six questions by six levels; each limit a card with its number, trend badge, title and one square per test
 function cardGrid(all, needs, compact) {
   const tc = xs => Object.keys(AXT).map(t => [t, xs.filter(e => e.trend === t).length]);
   const bar = xs => `<div class="g6bar" role="img" aria-label="${tc(xs).map(([t, k]) => `${k} ${AXT[t][1].toLowerCase()}`).join(', ')}">${tc(xs).filter(x => x[1]).map(([t, k]) => `<span class="tr-${t}" style="flex:${k}"></span>`).join('')}</div>`;
@@ -1141,7 +1141,7 @@ function cardGrid(all, needs, compact) {
   const foot = `<div class="g6c g6q g6tot"><b style="font-size:16px">All levels</b></div>` + G6L.map(([lv]) => { const xs = needs.filter(e => e.level6 === lv); return `<div class="g6c g6tot">${bar(xs)}<em>${xs.length} needs</em></div>`; }).join('');
   return `<div class="g6${compact ? ' compact' : ''}">${head}${rows}${foot}</div>`;
 }
-const EMPTYNOTE = '<p class="g6empty"><b>Two cells are empty.</b> <i>Why? × The market</i> is empty by design: a market has no purpose of its own. Its direction is the sum of what buyers want and what firms choose, and both already sit in the same row, under the person and the organization. <i>Done? × The economy</i> is empty because the evidence does not support an entry: the published work, read in December 2026, shows the output to be checked outgrowing the checkers only in scientific publishing, and there the number of reviews kept pace while their depth fell.</p>';
+const EMPTYNOTE = '<p class="g6empty"><b>Four cells are empty.</b> <i>Why? × The market</i> is empty by design: a market has no purpose of its own. Its direction is the sum of what buyers want and what firms choose, and both already sit in the same row, under the person and the organization. <i>Done? × The economy</i> is empty because the evidence does not support an entry: the published work, read in December 2026, shows the output to be checked outgrowing the checkers only in scientific publishing, and there the number of reviews kept pace while their depth fell. <i>Done? × The person</i> is empty because what a single checker can manage, and how alert and trusting a person stays, sits under How?; the competition for the few people who check is one of the hypotheses below the grid. <i>Who? × The economy</i> is empty because, at that level, the one who answers is the state, whose entries sit under society; losses that fall on the public are counted under Worth it?.</p>';
 async function axesView() {
   if (!AX) { const r = await fetch('axes-draft.json', {cache: 'no-cache'}); AX = await r.json(); }
   if (VIEW !== 'axes') return;
@@ -1153,8 +1153,8 @@ async function axesView() {
   app.innerHTML = `<div class="wrap"><section class="pg g6pg">
     <div class="kick">The atlas at a glance · Figure 1 of the PDF</div>
     <h1>Six questions any work must answer</h1>
-    <p class="intro">Before work can run without people, someone has to say why it is done, know what is true, steer how it gets done, confirm it is done, answer for it, and judge whether it was worth it. Each entry of the atlas is one thing the work still needs from people, placed by its <b>question</b> and by the <b>level</b> where it binds, from the task itself to society. Its badge says whether better AI should remove the need, and the squares beneath show where its tests stand.</p>
-    <div class="g6sum"><div>${big}<div class="g6leg">${tc(needs).map(([t, k]) => `<span>${hexIco(t)}<b>${k}</b> ${{grows: 'grow with AI', fixed: 'are fixed', falls: 'fall with capability'}[t]}</span>`).join('')}</div></div><p>Of the atlas’s ${needs.length} needs, only ${needs.filter(e => e.trend === 'falls').length} should fall as AI gets better. ${needs.filter(e => e.trend === 'grows').length} grow as AI does more.</p></div>
+    <p class="intro">Before work can run without people, someone has to say why it is done, know what is true, steer how it gets done, confirm it is done, answer for it, and judge whether it was worth it. Each entry of the atlas is one thing the work still needs from people, placed by its <b>question</b> and by the <b>level</b> where it binds, from the task itself to society. Its badge says whether better AI should remove the limit, and the squares beneath show where its tests stand.</p>
+    <div class="g6sum"><div>${big}<div class="g6leg">${tc(needs).map(([t, k]) => `<span>${hexIco(t)}<b>${k}</b> ${{grows: 'grow with AI', fixed: 'are fixed', falls: 'fall with capability'}[t]}</span>`).join('')}</div></div><p>Of the atlas’s ${needs.length} limits, only ${needs.filter(e => e.trend === 'falls').length} should fall as AI gets better. ${needs.filter(e => e.trend === 'grows').length} grow as AI does more.</p></div>
     <div class="ax-key" role="group" aria-label="Pick out one trend">${Object.entries(AXT).map(([t, [ar, n, g]]) => `<button type="button" data-t="${t}" aria-pressed="false" title="${esc(g)}">${hexIco(t)}${n}</button>`).join('')}
       <button type="button" data-t="cand" aria-pressed="false">${hexIco('fixed', true, '+')}Ideas for new entries · ${cands.length}</button>
       <span class="sp"></span><button type="button" id="axtb" aria-pressed="false">Show as a table</button></div>
@@ -1164,7 +1164,7 @@ async function axesView() {
     ${EMPTYNOTE}
     <p class="g6note">Dashed entries are ideas for new entries: candidates to research, not part of the atlas. Point at any entry to read it.</p>
     <h2 class="g6h2">Outside the grid</h2>
-    <div class="ax-out">${out('hypothesis', 'The frame', 'The atlas’s hypotheses about how the needs combine. They sit above the grid, not in it.')}${out('consequence', 'Consequences', 'What follows for jobs and pay if the needs hold.')}${out('bet', 'Capability bets', 'Where the case rests on what models cannot yet do.')}</div>
+    <div class="ax-out">${out('hypothesis', 'The frame', 'The atlas’s hypotheses about how the limits combine. They sit above the grid, not in it.')}${out('consequence', 'Consequences', 'What follows for jobs and pay if the limits hold.')}${out('bet', 'Capability bets', 'Where the case rests on what models cannot yet do.')}</div>
   </section></div>`;
   bindAxCard(E);
   let sel = null;

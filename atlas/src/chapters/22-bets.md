@@ -1,11 +1,11 @@
 ---
 kind: chapter
-title: Will capability itself stall?
+title: Will capability or its funding stall?
 labels:
 - ch:bets
 - sec:bets
 ---
-The main reasons do not depend on a ceiling for capability, though the entries marked † rest partly on present capability, and many tests elsewhere are, for now, thresholds of capability. The following are claims that capability itself may stall or stay uneven. Their tests carry no †, because every one of them is a test of capability. They are contested, and the argument does not need them: if they hold, they strengthen the argument; if they fail, it still stands. The 2026 evidence below moved against most of them.
+The main reasons do not depend on a ceiling for capability, though the entries marked † rest partly on present capability, and many tests elsewhere are, for now, thresholds of capability. The following are claims that capability itself may stall or stay uneven. One bet is not about capability: whether the providers' business can pay for the frontier; there a met test means the supply of AI continues. The tests carry no †, because every one of them is a test of capability or of its supply. They are contested, and the argument does not need them: if they hold, they strengthen the argument; if they fail, it still stands. The 2026 evidence below moved against most of them.
 
 {{entry every-exponential-bends}}
 
@@ -16,6 +16,8 @@ The main reasons do not depend on a ceiling for capability, though the entries m
 {{entry the-brain-is-efficient-and-its-units-are-rich}}
 
 {{entry a-model-is-not-a-brain}}
+
+{{entry the-providers-business-may-not-last}}
 
 ## Where the chapter stands
 

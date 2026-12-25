@@ -292,15 +292,15 @@
   source: news
   kind: regulation
   sector: general
-  chapters: [12]
-  entry: war-and-security-keep-a-person-in-command
-  test: 12.4c
+  chapters: [18]
+  entry: dependence-needs-a-fallback-and-a-firm-must-know-more-than
+  test: null
   direction: holding
   summary: The House passed 331-0 a package, already backed unanimously by the Senate, that codifies bans on top
     AI chip exports to adversaries, lets Congress block licences, curbs chipmaking-tool sales to adversary firms
     and requires anti-diversion mechanisms.
-  why: Security controls on accelerators and tools are being tightened, not lifted, against the test's condition
-    of free export to every major market.
+  why: Security controls on accelerators and tools are being tightened, not lifted, so an export rule can bar a
+    model or its chips in one country; a firm that relies on AI needs a fallback.
 
 - date: '2026-12-15'
   title: UK research network re-reviews AI-triaged grant proposals with people, and most decisions flip

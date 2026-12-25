@@ -1,6 +1,6 @@
 ---
 id: some-hurdles-do-not-fall-as-capability-rises
-title: Some hurdles do not fall as capability rises
+title: Some limits do not fall as capability rises
 source: institutional
 ---
 Whose goals count, who answers for a decision, what the law reserves, what society chooses, and the unpredictable part of change are not lowered directly by better AI. They move only if laws, norms or ownership change, which capability and accumulated evidence can influence but do not decide, and such changes take years. The entries marked † are the opposite case: they rest partly on present capability, and they will weaken as it improves.

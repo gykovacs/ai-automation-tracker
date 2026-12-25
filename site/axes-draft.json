@@ -316,14 +316,29 @@
   {
    "n": "4.2",
    "id": "language-is-not-one-thing-and-text-leaves-out-its-sound",
-   "title": "Text captures only part of language",
+   "title": "Local language is the least written down",
    "summary": "Language varies by time, region, profession, firm and team, and the local varieties are the least written down, so a model trained mostly on public text fits them worst.",
    "href": "#chapter-4/a2",
    "weight": "Real but bounded",
    "dag": false,
    "status": [
     "not met",
-    "not met",
+    "not met"
+   ],
+   "type": "need",
+   "q6": "what",
+   "level6": "org",
+   "trend": "fixed"
+  },
+  {
+   "n": "4.3",
+   "id": "text-leaves-out-sound",
+   "title": "Text leaves out sound",
+   "summary": "Text models see tokens, not syllables, stress or tone. Their tokens often cut across syllable boundaries, and words cut that way are encoded worse for syllable counting and rhyme (Liao and Shi, 2026); models also lag well behind people at counting syllables and finding rhymes.",
+   "href": "#chapter-4/a3",
+   "weight": "Real but bounded",
+   "dag": true,
+   "status": [
     "not met",
     "untested"
    ],
@@ -333,11 +348,11 @@
    "trend": "falls"
   },
   {
-   "n": "4.3",
+   "n": "4.4",
    "id": "tacit-knowledge-reaches-ai-only-through-its-holders-time",
    "title": "Tacit knowledge reaches AI only through its holders’ time",
    "summary": "Which supplier can be trusted, what a customer meant last time: much of this is never written down, and some of it cannot be, because people know more than they can say.",
-   "href": "#chapter-4/a3",
+   "href": "#chapter-4/a4",
    "weight": "Real but bounded",
    "dag": false,
    "status": [
@@ -350,11 +365,11 @@
    "trend": "fixed"
   },
   {
-   "n": "4.4",
+   "n": "4.5",
    "id": "some-data-cannot-be-shared",
    "title": "Some data cannot be shared",
    "summary": "Privacy law, trade secrets, confidentiality agreements and rules against exchanging information with rivals keep much of a firm’s information away from outside models.",
-   "href": "#chapter-4/a4",
+   "href": "#chapter-4/a5",
    "weight": "Real but bounded",
    "dag": false,
    "status": [
@@ -367,11 +382,11 @@
    "trend": "fixed"
   },
   {
-   "n": "4.5",
+   "n": "4.6",
    "id": "what-the-model-sees-must-be-chosen",
    "title": "Someone must choose what the model sees",
    "summary": "A model sees only what is put before it at each step, and today it uses long inputs less reliably than short ones†: facts in the middle of a long input are often missed.",
-   "href": "#chapter-4/a5",
+   "href": "#chapter-4/a6",
    "weight": "Real but bounded",
    "dag": false,
    "status": [
@@ -1046,23 +1061,6 @@
    "trend": "fixed"
   },
   {
-   "n": "11.7",
-   "id": "when-many-firms-fail-together-the-public-pays",
-   "title": "When many firms fail together, the public pays",
-   "summary": "Insurance works by pooling losses that do not strike at once. When many firms rely on the same few models, one failure upstream strikes them all together, and no premium can cover that maximum loss.",
-   "href": "#chapter-11/a7",
-   "weight": "Load-bearing",
-   "dag": false,
-   "status": [
-    "untested",
-    "untested"
-   ],
-   "type": "need",
-   "q6": "who",
-   "level6": "economy",
-   "trend": "grows"
-  },
-  {
    "n": "12.1",
    "id": "a-decision-about-a-persons-rights-needs-a-person",
    "title": "A decision about a person’s rights needs a person",
@@ -1451,10 +1449,27 @@
   },
   {
    "n": "17.3",
+   "id": "when-many-firms-fail-together-the-public-pays",
+   "title": "When many firms fail together, the public pays",
+   "summary": "Insurance works by pooling losses that do not strike at once. When many firms rely on the same few models, one failure upstream strikes them all together, and no premium can cover that maximum loss.",
+   "href": "#chapter-17/a3",
+   "weight": "Delaying or warning",
+   "dag": false,
+   "status": [
+    "untested",
+    "untested"
+   ],
+   "type": "need",
+   "q6": "worth",
+   "level6": "economy",
+   "trend": "grows"
+  },
+  {
+   "n": "17.4",
    "id": "an-economy-on-shared-models-needs-variety-from-people-or-a",
    "title": "An economy on shared models needs variety from people",
    "summary": "An economy adapts by selection among firms that do things differently. If all firms use the same models trained on the same text, they see the same opportunities and drift towards the same strategies, products and prices, and an economy with little variation has little to select from when…",
-   "href": "#chapter-17/a3",
+   "href": "#chapter-17/a4",
    "weight": "Delaying or warning",
    "dag": false,
    "status": [
@@ -1469,35 +1484,30 @@
   },
   {
    "n": "18.1",
-   "id": "the-providers-business-may-not-last",
-   "title": "The providers’ business may not last",
-   "summary": "Serving a model to paying customers now earns a high margin over the cost of the chips that run it, but the margin is spent again on the next model, because a model’s revenue falls quickly once newer rivals arrive.",
+   "id": "dependence-needs-a-fallback-and-a-firm-must-know-more-than",
+   "title": "Dependence on AI needs a fallback",
+   "summary": "A firm that cannot run without its AI is exposed to everything that can stop it: an outage, a provider that changes prices or terms or withdraws a model, a provider whose debt-financed build-out fails when expectations fall, an export rule that bars the model in one country.",
    "href": "#chapter-18/a1",
    "weight": "Delaying or warning",
    "dag": false,
    "status": [
     "not met",
-    "not met",
-    "not met",
-    "untested",
     "untested"
    ],
    "type": "need",
    "q6": "worth",
-   "level6": "market",
-   "trend": "fixed"
+   "level6": "org",
+   "trend": "grows"
   },
   {
    "n": "18.2",
-   "id": "dependence-needs-a-fallback-and-a-firm-must-know-more-than",
+   "id": "a-firm-must-know-more-than-it-buys",
    "title": "A firm must know more than it buys",
-   "summary": "A firm that cannot run without its AI is exposed to everything that can stop it: an outage, a provider that changes prices or terms or withdraws a model, a provider whose debt-financed build-out fails when expectations fall, an export rule that bars the model in one country.",
+   "summary": "To judge, adapt and combine work bought from outside, a firm needs people who understand that work; firms that outsource production keep engineers for this reason.",
    "href": "#chapter-18/a2",
    "weight": "Delaying or warning",
    "dag": false,
    "status": [
-    "not met",
-    "untested",
     "untested"
    ],
    "type": "need",
@@ -1508,8 +1518,8 @@
   {
    "n": "19.1",
    "id": "all-the-hurdles-must-be-cleared-at-once",
-   "title": "All the hurdles must be cleared at once",
-   "summary": "Work that clears most hurdles still needs people for the one it fails, unless the work can be redesigned around it.",
+   "title": "Full automation must overcome every limit at once",
+   "summary": "Work that clears most limits still needs people for the one it fails, unless the work can be redesigned around it.",
    "href": "#chapter-19/a1",
    "weight": "Real but bounded",
    "dag": false,
@@ -1524,8 +1534,8 @@
   {
    "n": "19.2",
    "id": "work-can-be-redesigned-around-a-hurdle-but-not-around-all-of",
-   "title": "Work can be redesigned around a hurdle, but not around all of them",
-   "summary": "The strongest answer to the joint requirement is that work is not fixed. A firm need not clear a hurdle if it can rebuild the work so that the hurdle no longer applies: make the output checkable, split coupled work, standardise what was local, or drop the part of the service that needed a person.",
+   "title": "Work can be redesigned around a limit, but not around all of them",
+   "summary": "The strongest answer to the joint requirement is that work is not fixed. A firm need not overcome a limit if it can rebuild the work so that the limit no longer applies: make the output checkable, split coupled work, standardise what was local, or drop the part of the service that needed a person.",
    "href": "#chapter-19/a2",
    "weight": "Real but bounded",
    "dag": false,
@@ -1541,7 +1551,7 @@
   {
    "n": "19.3",
    "id": "the-reasons-compete-for-the-same-few-people",
-   "title": "The hurdles compete for the same few people",
+   "title": "The limits compete for the same few people",
    "summary": "Most of the reasons draw on the same scarce resource: the time and attention of people who can judge, decide and answer.",
    "href": "#chapter-19/a3",
    "weight": "Load-bearing",
@@ -1549,10 +1559,10 @@
    "status": [
     "untested"
    ],
-   "type": "need",
-   "q6": "done",
-   "level6": "person",
-   "trend": "grows"
+   "type": "hypothesis",
+   "q6": null,
+   "level6": null,
+   "trend": null
   },
   {
    "n": "19.4",
@@ -1565,15 +1575,15 @@
    "status": [
     "untested"
    ],
-   "type": "need",
-   "q6": "done",
-   "level6": "org",
-   "trend": "grows"
+   "type": "hypothesis",
+   "q6": null,
+   "level6": null,
+   "trend": null
   },
   {
    "n": "19.5",
    "id": "many-hurdles-grow-with-ai-activity",
-   "title": "Many hurdles grow with AI activity",
+   "title": "Many limits grow with AI activity",
    "summary": "More AI activity produces more decisions, more collisions, more output to check, more artefacts to maintain and a faster-moving world, and replacing juniors with AI shrinks the supply of trained experts and fresh human works.",
    "href": "#chapter-19/a5",
    "weight": "Load-bearing",
@@ -1590,7 +1600,7 @@
   {
    "n": "19.6",
    "id": "some-hurdles-do-not-fall-as-capability-rises",
-   "title": "Some hurdles do not fall as capability rises",
+   "title": "Some limits do not fall as capability rises",
    "summary": "Whose goals count, who answers for a decision, what the law reserves, what society chooses, and the unpredictable part of change are not lowered directly by better AI.",
    "href": "#chapter-19/a6",
    "weight": "Real but bounded",
@@ -1615,10 +1625,10 @@
     "partly met",
     "untested"
    ],
-   "type": "need",
-   "q6": "done",
-   "level6": "work",
-   "trend": "grows"
+   "type": "hypothesis",
+   "q6": null,
+   "level6": null,
+   "trend": null
   },
   {
    "n": "21.1",
@@ -1660,7 +1670,7 @@
    "n": "21.3",
    "id": "the-pool-can-be-small-and-its-gains-unequal",
    "title": "Few people may be needed, and the gains may be unequal",
-   "summary": "The hurdles keep people inside the work, but one person can answer for a great deal of it.",
+   "summary": "The limits keep people inside the work, but one person can answer for a great deal of it. Span of control can grow: one remote assistant for every 15–20 driverless cars (CNBC, 2023), six agent hours per human hour at Anthropic, whose model helped draft this atlas (Wilmers et al., 2026).",
    "href": "#chapter-21/a3",
    "weight": "Counted apart",
    "dag": false,
@@ -1755,6 +1765,26 @@
    "status": [
     "partly met",
     "untested",
+    "untested",
+    "untested"
+   ],
+   "type": "bet",
+   "q6": null,
+   "level6": null,
+   "trend": null
+  },
+  {
+   "n": "22.6",
+   "id": "the-providers-business-may-not-last",
+   "title": "The providers’ business may not last",
+   "summary": "Serving a model to paying customers now earns a high margin over the cost of the chips that run it, but the margin is spent again on the next model, because a model’s revenue falls quickly once newer rivals arrive.",
+   "href": "#chapter-22/a6",
+   "weight": "Counted apart",
+   "dag": false,
+   "status": [
+    "not met",
+    "not met",
+    "not met",
     "untested",
     "untested"
    ],

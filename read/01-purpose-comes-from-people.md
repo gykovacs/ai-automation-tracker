@@ -183,7 +183,7 @@ The strongest counter is agents that learn a person’s standards over many task
 A firm serves owners, customers, employees, regulators and the public.
 Where their goals conflict, any plan serves them in some proportion, and no data say what the proportion should be: choosing it is a value choice, not a calculation.
 AI can lay out the options and their costs; the choice stays with those who govern the firm and must defend it to those who lose.
-Where goals agree, this hurdle disappears.
+Where goals agree, this limit disappears.
 This entry covers the weighting of interested parties, not contested norms that bind all of them or the balance between two kinds of error within one use.
 
 **Example.** In June 2020 Danone’s shareholders, with more than 99% support, made it the first listed company to write social and environmental goals into its articles as an “entreprise à mission”.

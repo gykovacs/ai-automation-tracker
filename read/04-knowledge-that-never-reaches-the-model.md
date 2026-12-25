@@ -9,7 +9,8 @@ Much of this never reaches it.
 **Entries**
 
 - [In a niche, the experience builds up in people, not in data](#in-a-niche-the-experience-builds-up-in-people-not-in-data)
-- [Text captures only part of language](#text-captures-only-part-of-language)
+- [Local language is the least written down](#local-language-is-the-least-written-down)
+- [Text leaves out sound†](#text-leaves-out-sound)
 - [Tacit knowledge reaches AI only through its holders’ time](#tacit-knowledge-reaches-ai-only-through-its-holders-time)
 - [Some data cannot be shared](#some-data-cannot-be-shared)
 - [Someone must choose what the model sees](#someone-must-choose-what-the-model-sees)
@@ -57,7 +58,7 @@ The in-vivo criterion is untested: the surgical system worked on eight gallbladd
 
 </details>
 
-## Text captures only part of language
+## Local language is the least written down
 
 *Source of the limit: structural.*
 
@@ -66,7 +67,37 @@ Intent reaches the AI through language, so misreading what “urgent” or “do
 Only the people who use a local variety can tell the AI what its words mean there.
 Whether communities also drift away from AI’s style on purpose, which would keep the gap open, is contested.
 
-Text also leaves out sound†: text models see tokens, not syllables, stress or tone.
+**Example.** In 2017 a Palestinian construction worker posted a photo of himself by a bulldozer captioned, in colloquial Arabic, “good morning”.
+Facebook’s machine translation rendered it “hurt them” in English and “attack them” in Hebrew, and Israeli police arrested and questioned him for hours; no Arabic-speaking officer had read the post ([Hern, 2017](https://www.theguardian.com/technology/2017/oct/24/facebook-palestine-israel-translates-good-morning-attack-them-arrest)).
+
+**Tests: what would show the limit giving way**
+
+- **4.2a** · not met · checked 2026-12 — † On dialect, low-resource language and culturally specific benchmarks, such as VALUE, EnDive and Global-MMLU’s culturally sensitive subset, the gap between the best model’s scores on standard and on non-standard or low-resource varieties falls below 2 points. *Evidence:* Gaps exceed 2 points: Claude 3.5 Sonnet scored 88.45% on standard and 67.18% on Jamaican English Winograd items ([Gupta et al., 2025](https://arxiv.org/abs/2504.07100)); GPT-4o scored 0.832 against 0.716 on AAVE ([Lin et al., 2024](https://arxiv.org/abs/2410.11005)), and the VALUE benchmark documents dialect gaps ([Ziems et al., 2022](https://arxiv.org/abs/2204.03031)).
+- **4.2b** · not met · checked 2026-12 — † When rewriting workplace text, models preserve dialect and cultural markers at the rate human editors do, with an identity erasure rate near zero. *Evidence:* When professionalising Indian, Singaporean and Nigerian English, models erased 10.26% of cultural markers on average (3.5–20.5% by model), far from near zero; no human-editor rate has been reported ([Navneet et al., 2026](https://arxiv.org/abs/2602.22145)).
+
+**Research so far.** Gaps on dialects are documented ([Ziems et al., 2022](https://arxiv.org/abs/2204.03031); [Lin et al., 2024](https://arxiv.org/abs/2410.11005); [Gupta et al., 2025](https://arxiv.org/abs/2504.07100)), and so is the Western tilt of evaluation itself. 28% of MMLU questions need culturally sensitive knowledge, and 84.9% of its geographic questions concern North America or Europe ([Singh et al., 2024](https://arxiv.org/abs/2412.03304)).
+When models “professionalise” text written in Indian, Singaporean and Nigerian English, they erase 10.26% of cultural markers on average (3.5% to 20.5% by model), while keeping the meaning ([Navneet et al., 2026](https://arxiv.org/abs/2602.22145)).
+Rewriting by language models reduces the variance of writing complexity by 21–50% ([Sourati et al., 2025](https://arxiv.org/abs/2502.11266)).
+These results measure how far models fit public varieties.
+No benchmark tests firm- or team-specific usage, which is the entry’s core case.
+
+<details><summary>References (7)</summary>
+
+- Hern. Facebook translates 'good morning' into 'attack them', leading to arrest. https://www.theguardian.com/technology/2017/oct/24/facebook-palestine-israel-translates-good-morning-attack-them-arrest, 2017. https://www.theguardian.com/technology/2017/oct/24/facebook-palestine-israel-translates-good-morning-attack-them-arrest
+- Abhay Gupta et al. EnDive: A Cross-Dialect Benchmark for Fairness and Performance in Large Language Models. arXiv:2504.07100, 2025. URL https://arxiv.org/abs/2504.07100. https://arxiv.org/abs/2504.07100
+- Fangru Lin et al. Assessing Dialect Fairness and Robustness of Large Language Models in Reasoning Tasks. arXiv:2410.11005, 2024. URL https://arxiv.org/abs/2410.11005. https://arxiv.org/abs/2410.11005
+- Caleb Ziems et al. VALUE: Understanding Dialect Disparity in NLU. arXiv:2204.03031, 2022. URL https://arxiv.org/abs/2204.03031. https://arxiv.org/abs/2204.03031
+- Satyam Kumar Navneet, Joydeep Chandra, and Yong Zhang. When AI Writes, Whose Voice Remains? Quantifying Cultural Marker Erasure Across World English Varieties in Large Language Models. arXiv:2602.22145, 2026. URL https://arxiv.org/abs/2602.22145. https://arxiv.org/abs/2602.22145
+- Shivalika Singh et al. Global MMLU: Understanding and Addressing Cultural and Linguistic Biases in Multilingual Evaluation. arXiv:2412.03304, 2024. URL https://arxiv.org/abs/2412.03304. https://arxiv.org/abs/2412.03304
+- Zhivar Sourati et al. The Shrinking Landscape of Linguistic Diversity in the Age of Large Language Models. arXiv:2502.11266, 2025. URL https://arxiv.org/abs/2502.11266. https://arxiv.org/abs/2502.11266
+
+</details>
+
+## Text leaves out sound†
+
+*Source of the limit: capability.*
+
+Text models see tokens, not syllables, stress or tone.
 Their tokens often cut across syllable boundaries, and words cut that way are encoded worse for syllable counting and rhyme ([Liao and Shi, 2026](https://doi.org/10.18653/v1/2026.acl-long.634)); models also lag well behind people at counting syllables and finding rhymes.
 Where meaning rides on sound, as in lyrics, verse and speech, the check that matters is hearing the result.
 Models translating songs miss the syllable counts on most lines even when they are given them ([Cho et al., 2025](https://arxiv.org/abs/2505.18614)).
@@ -75,28 +106,16 @@ Its stress falls on the first syllable of every word ([Goedemans and van der Hul
 It is also split more finely: the GPT-4 tokenizer needs 2.15 times as many tokens as English for the same text in Hungarian, against 1.64 in Italian ([Petrov et al., 2023](https://arxiv.org/abs/2305.15425)).
 A singer hears the misfit at once.
 Models that work on bytes or audio, or that check their output with a syllable counter, narrow this gap ([Belouadi and Eger, 2022](https://arxiv.org/abs/2212.10474); [Cho et al., 2025](https://arxiv.org/abs/2505.18614); [Chiu et al., 2026](https://doi.org/10.18653/2026.findings-emnlp.1174)), so it is partly one of design, not of principle.
-Where the meaning is all in the text, the limit does not apply.
+Where the meaning is all in the text, this limit does not apply.
 
-**Example.** In 2017 a Palestinian construction worker posted a photo of himself by a bulldozer captioned, in colloquial Arabic, “good morning”.
-Facebook’s machine translation rendered it “hurt them” in English and “attack them” in Hebrew, and Israeli police arrested and questioned him for hours; no Arabic-speaking officer had read the post ([Hern, 2017](https://www.theguardian.com/technology/2017/oct/24/facebook-palestine-israel-translates-good-morning-attack-them-arrest)).
-
-Where meaning rides on sound, the misfit can be counted.
-When GPT-4o translated songs from animated films into Spanish, French, Korean and Japanese, it missed the syllable count of the original on 68–94% of lines even when it was given the counts, against 35–61% for the professional dubbed versions ([Cho et al., 2025](https://arxiv.org/abs/2505.18614)).
+**Example.** When GPT-4o translated songs from animated films into Spanish, French, Korean and Japanese, it missed the syllable count of the original on 68–94% of lines even when it was given the counts, against 35–61% for the professional dubbed versions ([Cho et al., 2025](https://arxiv.org/abs/2505.18614)).
 
 **Tests: what would show the limit giving way**
 
-- **4.2a** · not met · checked 2026-12 — † On dialect, low-resource language and culturally specific benchmarks, such as VALUE, EnDive and Global-MMLU’s culturally sensitive subset, the gap between the best model’s scores on standard and on non-standard or low-resource varieties falls below 2 points. *Evidence:* Gaps exceed 2 points: Claude 3.5 Sonnet scored 88.45% on standard and 67.18% on Jamaican English Winograd items ([Gupta et al., 2025](https://arxiv.org/abs/2504.07100)); GPT-4o scored 0.832 against 0.716 on AAVE ([Lin et al., 2024](https://arxiv.org/abs/2410.11005)), and the VALUE benchmark documents dialect gaps ([Ziems et al., 2022](https://arxiv.org/abs/2204.03031)).
-- **4.2b** · not met · checked 2026-12 — † When rewriting workplace text, models preserve dialect and cultural markers at the rate human editors do, with an identity erasure rate near zero. *Evidence:* When professionalising Indian, Singaporean and Nigerian English, models erased 10.26% of cultural markers on average (3.5–20.5% by model), far from near zero; no human-editor rate has been reported ([Navneet et al., 2026](https://arxiv.org/abs/2602.22145)).
-- **4.2c** · not met · checked 2026-12 — † On phonology benchmarks such as syllable counting and rhyme generation, text models reach the accuracy of people, on rare words as well as common ones. *Evidence:* The best model counted syllables correctly 55.3% of the time against 90.0% for people, and GPT-4 found rhymes for 69.1% of common and 46.1% of rare words against 86.4% and 60.4%; these are early-2024 models ([Suvarna et al., 2024](https://arxiv.org/abs/2404.02456)).
-- **4.2d** · untested · checked 2026-12 — † In blind tests with professional singers or lyricists, lyrics that models write or translate to fit a given melody, including in languages with fixed initial stress such as Hungarian, are judged as singable as professional work.
+- **4.3a** · not met · checked 2026-12 — † On phonology benchmarks such as syllable counting and rhyme generation, text models reach the accuracy of people, on rare words as well as common ones. *Evidence:* The best model counted syllables correctly 55.3% of the time against 90.0% for people, and GPT-4 found rhymes for 69.1% of common and 46.1% of rare words against 86.4% and 60.4%; these are early-2024 models ([Suvarna et al., 2024](https://arxiv.org/abs/2404.02456)).
+- **4.3b** · untested · checked 2026-12 — † In blind tests with professional singers or lyricists, lyrics that models write or translate to fit a given melody, including in languages with fixed initial stress such as Hungarian, are judged as singable as professional work.
 
-**Research so far.** Gaps on dialects are documented ([Ziems et al., 2022](https://arxiv.org/abs/2204.03031); [Lin et al., 2024](https://arxiv.org/abs/2410.11005); [Gupta et al., 2025](https://arxiv.org/abs/2504.07100)), and so is the Western tilt of evaluation itself. 28% of MMLU questions need culturally sensitive knowledge, and 84.9% of its geographic questions concern North America or Europe ([Singh et al., 2024](https://arxiv.org/abs/2412.03304)).
-When models “professionalise” text written in Indian, Singaporean and Nigerian English, they erase 10.26% of cultural markers on average (3.5% to 20.5% by model), while keeping the meaning ([Navneet et al., 2026](https://arxiv.org/abs/2602.22145)).
-Rewriting by language models reduces the variance of writing complexity by 21–50% ([Sourati et al., 2025](https://arxiv.org/abs/2502.11266)).
-These results measure how far models fit public varieties.
-No benchmark tests firm- or team-specific usage, which is the entry’s core case.
-
-On sound, the best language model counted syllables correctly 55% of the time on a benchmark of English phonology, against 90% for people, and GPT-4 found rhymes for 69.1% of common and 46.1% of rare words, against 86.4% and 60.4% for people; the models were tested in early 2024, before reasoning models ([Suvarna et al., 2024](https://arxiv.org/abs/2404.02456)).
+**Research so far.** The best language model counted syllables correctly 55% of the time on a benchmark of English phonology, against 90% for people, and GPT-4 found rhymes for 69.1% of common and 46.1% of rare words, against 86.4% and 60.4% for people; the models were tested in early 2024, before reasoning models ([Suvarna et al., 2024](https://arxiv.org/abs/2404.02456)).
 GPT-4 misaligns prominent words with prominent notes and drops syllables when fitting lyrics to a melody.
 A dedicated revision model beat GPT-4 by 25% in musicality and text quality ([Zhao et al., 2024](https://arxiv.org/abs/2409.00292)).
 This is English-only and judged against baselines rather than professionals.
@@ -110,11 +129,11 @@ In listeners’ ratings of sung translations, the syllable-count distance did no
 So counting can be fixed by tools; what remains is stress and sound.
 None of these studies measures whether stressed syllables fall on strong beats, and none covers Hungarian; for Czech, which also stresses the first syllable, GPT-4 is reported to struggle with the structure of strophes, though without numbers ([Chudoba and Rosa, 2024](https://arxiv.org/abs/2407.12790)).
 
-How far from the criteria on sound: the third is not met for the models tested, and the fourth is untested.
+How far from the criteria: the first is not met for the models tested, and the second is untested.
 The strongest counter is design: token-free and speech-native models narrow the gap, and a syllable counter in the loop nearly removes counting errors, so the limit is partly one of how text models are built and used.
 It holds most firmly for stress and for how the result sounds.
 
-<details><summary>References (19)</summary>
+<details><summary>References (12)</summary>
 
 - Disen Liao and Freda Shi. How Tokenization Limits Phonological Knowledge Representation in Language Models and How to Improve Them. Proceedings of the 64th Annual Meeting of the ACL (Volume 1: Long Papers), pp. 13921-13938, 2026. doi:10.18653/v1/2026.acl-long.634. https://doi.org/10.18653/v1/2026.acl-long.634
 - Woohyun Cho et al. MAVL: A Multilingual Audio-Video Lyrics Dataset for Animated Song Translation. arXiv:2505.18614, 2025. URL https://arxiv.org/abs/2505.18614. https://arxiv.org/abs/2505.18614
@@ -123,14 +142,7 @@ It holds most firmly for stress and for how the result sounds.
 - Aleksandar Petrov et al. Language Model Tokenizers Introduce Unfairness Between Languages. arXiv:2305.15425, 2023. URL https://arxiv.org/abs/2305.15425. https://arxiv.org/abs/2305.15425
 - Jonas Belouadi and Steffen Eger. ByGPT5: End-to-End Style-conditioned Poetry Generation with Token-free Language Models. arXiv:2212.10474, 2022. URL https://arxiv.org/abs/2212.10474. https://arxiv.org/abs/2212.10474
 - Guan-Ming Chiu, Chiao-Chih Cheng, and Kuan-Wei Lee. IPA-Verified Singable Lyrics Translation with LLM Agents. Findings of the Association for Computational Linguistics: EMNLP 2026, pp. 24826-24841, 2026. doi:10.18653/2026.findings-emnlp.1174. https://doi.org/10.18653/2026.findings-emnlp.1174
-- Hern. Facebook translates 'good morning' into 'attack them', leading to arrest. https://www.theguardian.com/technology/2017/oct/24/facebook-palestine-israel-translates-good-morning-attack-them-arrest, 2017. https://www.theguardian.com/technology/2017/oct/24/facebook-palestine-israel-translates-good-morning-attack-them-arrest
-- Abhay Gupta et al. EnDive: A Cross-Dialect Benchmark for Fairness and Performance in Large Language Models. arXiv:2504.07100, 2025. URL https://arxiv.org/abs/2504.07100. https://arxiv.org/abs/2504.07100
-- Fangru Lin et al. Assessing Dialect Fairness and Robustness of Large Language Models in Reasoning Tasks. arXiv:2410.11005, 2024. URL https://arxiv.org/abs/2410.11005. https://arxiv.org/abs/2410.11005
-- Caleb Ziems et al. VALUE: Understanding Dialect Disparity in NLU. arXiv:2204.03031, 2022. URL https://arxiv.org/abs/2204.03031. https://arxiv.org/abs/2204.03031
-- Satyam Kumar Navneet, Joydeep Chandra, and Yong Zhang. When AI Writes, Whose Voice Remains? Quantifying Cultural Marker Erasure Across World English Varieties in Large Language Models. arXiv:2602.22145, 2026. URL https://arxiv.org/abs/2602.22145. https://arxiv.org/abs/2602.22145
 - Ashima Suvarna, Harshita Khandelwal, and Nanyun Peng. PhonologyBench: Evaluating Phonological Skills of Large Language Models. arXiv:2404.02456, 2024. URL https://arxiv.org/abs/2404.02456. https://arxiv.org/abs/2404.02456
-- Shivalika Singh et al. Global MMLU: Understanding and Addressing Cultural and Linguistic Biases in Multilingual Evaluation. arXiv:2412.03304, 2024. URL https://arxiv.org/abs/2412.03304. https://arxiv.org/abs/2412.03304
-- Zhivar Sourati et al. The Shrinking Landscape of Linguistic Diversity in the Age of Large Language Models. arXiv:2502.11266, 2025. URL https://arxiv.org/abs/2502.11266. https://arxiv.org/abs/2502.11266
 - Songyan Zhao et al. REFFLY: Melody-Constrained Lyrics Editing Model. arXiv:2409.00292, 2024. URL https://arxiv.org/abs/2409.00292. https://arxiv.org/abs/2409.00292
 - Alexandre Défossez et al. Moshi: a speech-text foundation model for real-time dialogue. arXiv:2410.00037, 2024. URL https://arxiv.org/abs/2410.00037. https://arxiv.org/abs/2410.00037
 - Hanze Liu, Yusuke Sakai, and Taro Watanabe. Towards Singable Lyrics Translation Using Large Language Models. Proceedings of the 19th Conference of the European Chapter of the ACL (Volume 4: Student Research Workshop), pp. 544-554, 2026. doi:10.18653/v1/2026.eacl-srw.42. https://doi.org/10.18653/v1/2026.eacl-srw.42
@@ -158,8 +170,8 @@ Gibbons and Henderson trace such failures to practices that cannot be specified 
 
 **Tests: what would show the limit giving way**
 
-- **4.3a** · untested · checked 2026-12 — † AI-led interviews capture the tacit knowledge of experts so well that an AI using the transcripts performs the experts’ task, such as supplier choice or troubleshooting, as well as the experts. The interviews should take less expert time than writing the knowledge down.
-- **4.3b** · untested · checked 2026-12 — In live meetings and negotiations, multimodal agents read tone, pauses and mood well enough that human participants rate their reading as accurate as a skilled human participant’s, and they build trust at a comparable rate. Trust could be measured by repeat business or agreement rates.
+- **4.4a** · untested · checked 2026-12 — † AI-led interviews capture the tacit knowledge of experts so well that an AI using the transcripts performs the experts’ task, such as supplier choice or troubleshooting, as well as the experts. The interviews should take less expert time than writing the knowledge down.
+- **4.4b** · untested · checked 2026-12 — In live meetings and negotiations, multimodal agents read tone, pauses and mood well enough that human participants rate their reading as accurate as a skilled human participant’s, and they build trust at a comparable rate. Trust could be measured by repeat business or agreement rates.
 
 **Research so far.** AI can draw out what people have not written down, such as their reasons and views, but only by taking their time.
 AI-led qualitative interviews were graded by trained sociologists as “approaching the performance of human experts”, and respondents wrote 142% more words than in open text fields ([Geiecke and Jaravel, 2025](https://conference.nber.org/conf_papers/f221279.pdf)).
@@ -198,8 +210,8 @@ Data the trust held for patients’ care could reach an outside developer only o
 
 **Tests: what would show the limit giving way**
 
-- **4.4a** · not met · checked 2026-12 — † Models trained with formal privacy guarantees, such as differential privacy (a bound on how much any one record can change the model; a smaller *ε* is stricter) with *ε* *≤* 2, or federated across firms, perform within 2 points of non-private models of the same size and vintage on standard and domain benchmarks. *Evidence:* VaultGemma (*ε ≤ 2*) scored 11.24 against 39.75 for the non-private Gemma3 1B on TriviaQA and 26.45 against 38.31 on ARC-C, gaps of about 12–29 points against the 2 allowed ([Sinha et al., 2025](https://arxiv.org/abs/2510.15001)).
-- **4.4b** · untested · checked 2026-12 — In regulated sectors, AI tasks that need confidential data run from start to finish with no insider who prepares the data, adapts the model or answers for its use, and regulators accept them.
+- **4.5a** · not met · checked 2026-12 — † Models trained with formal privacy guarantees, such as differential privacy (a bound on how much any one record can change the model; a smaller *ε* is stricter) with *ε* *≤* 2, or federated across firms, perform within 2 points of non-private models of the same size and vintage on standard and domain benchmarks. *Evidence:* VaultGemma (*ε ≤ 2*) scored 11.24 against 39.75 for the non-private Gemma3 1B on TriviaQA and 26.45 against 38.31 on ARC-C, gaps of about 12–29 points against the 2 allowed ([Sinha et al., 2025](https://arxiv.org/abs/2510.15001)).
+- **4.5b** · untested · checked 2026-12 — In regulated sectors, AI tasks that need confidential data run from start to finish with no insider who prepares the data, adapts the model or answers for its use, and regulators accept them.
 
 **Research so far.** Private training works, but at a large cost in capability.
 VaultGemma, a 1-billion-parameter model trained from scratch with sequence-level differential privacy (*ε* *≤* 2.0), performs about like non-private models of five years earlier ([Sinha et al., 2025](https://arxiv.org/abs/2510.15001)).
@@ -237,9 +249,9 @@ The leading retriever on a standard benchmark scored 59.0 there but 18.3 on real
 
 **Tests: what would show the limit giving way**
 
-- **4.5a** · not met · checked 2026-12 — † Size: on non-literal long-context tests such as NoLiMa, models keep at least 90% of their short-context score at 128,000 tokens and more, and their effective context equals the claimed one. *Evidence:* On NoLiMa, GPT-4o fell from 99.3% to 69.7% already at 32,000 tokens, about 70% of its short-context score against the 90% required ([Modarressi et al., 2025](https://arxiv.org/abs/2502.05167)); of models claiming at least 32,000 tokens, only half held up at that length ([Hsieh et al., 2024](https://arxiv.org/abs/2404.06654)); and a 2026 benchmark of 46 models still found effective context shorter than claimed, though its top model was nearly length-insensitive on natural documents ([Chen et al., 2026](https://arxiv.org/abs/2601.02872)).
-- **4.5b** · not met · checked 2026-12 — † Relevance: on reasoning-intensive retrieval, where relevance depends on the need and not on surface similarity, retrievers reach the scores they reach on ordinary retrieval (about 0.6 nDCG@10, a standard score from 0 to 1 for the quality of the top ten results). Context compacted for one question still serves the questions that come later, better than random deletion. *Evidence:* On BRIGHT the leading retriever scored 18.3 nDCG@10 against 59.0 on a standard benchmark ([Su et al., 2024](https://arxiv.org/abs/2407.12883)), and the best 2026 pipeline reached 46.8, still short of about 0.6 ([Sun et al., 2025](https://arxiv.org/abs/2508.07995)); compacted context served later questions no better than random deletion on text corpora ([Yao et al., 2026](https://arxiv.org/abs/2610.27301)).
-- **4.5c** · untested · checked 2026-12 — † Over a realistic sample of firm tasks, the share of tasks that fail for lack of context falls below 5% without people curating the context. Business deployment reports would show this as context no longer constraining use.
+- **4.6a** · not met · checked 2026-12 — † Size: on non-literal long-context tests such as NoLiMa, models keep at least 90% of their short-context score at 128,000 tokens and more, and their effective context equals the claimed one. *Evidence:* On NoLiMa, GPT-4o fell from 99.3% to 69.7% already at 32,000 tokens, about 70% of its short-context score against the 90% required ([Modarressi et al., 2025](https://arxiv.org/abs/2502.05167)); of models claiming at least 32,000 tokens, only half held up at that length ([Hsieh et al., 2024](https://arxiv.org/abs/2404.06654)); and a 2026 benchmark of 46 models still found effective context shorter than claimed, though its top model was nearly length-insensitive on natural documents ([Chen et al., 2026](https://arxiv.org/abs/2601.02872)).
+- **4.6b** · not met · checked 2026-12 — † Relevance: on reasoning-intensive retrieval, where relevance depends on the need and not on surface similarity, retrievers reach the scores they reach on ordinary retrieval (about 0.6 nDCG@10, a standard score from 0 to 1 for the quality of the top ten results). Context compacted for one question still serves the questions that come later, better than random deletion. *Evidence:* On BRIGHT the leading retriever scored 18.3 nDCG@10 against 59.0 on a standard benchmark ([Su et al., 2024](https://arxiv.org/abs/2407.12883)), and the best 2026 pipeline reached 46.8, still short of about 0.6 ([Sun et al., 2025](https://arxiv.org/abs/2508.07995)); compacted context served later questions no better than random deletion on text corpora ([Yao et al., 2026](https://arxiv.org/abs/2610.27301)).
+- **4.6c** · untested · checked 2026-12 — † Over a realistic sample of firm tasks, the share of tasks that fail for lack of context falls below 5% without people curating the context. Business deployment reports would show this as context no longer constraining use.
 
 **Research so far.** Size is improving but not solved.
 Of models claiming at least 32,000 tokens, only half held up at 32,000 ([Hsieh et al., 2024](https://arxiv.org/abs/2404.06654)).

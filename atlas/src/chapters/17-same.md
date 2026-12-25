@@ -10,11 +10,13 @@ Shared models make their users alike. When everyone uses the same few models, ev
 
 {{entry shared-models-fail-together}}
 
+{{entry when-many-firms-fail-together-the-public-pays}}
+
 {{entry an-economy-on-shared-models-needs-variety-from-people-or-a}}
 
 ## Where the chapter stands
 
-Errors are strongly correlated across models and more so as capability rises, and default outputs are less varied than people's, though sampling recovers part of the variety. No firm-level test of lost exploration exists, and no blind comparison of human and AI choosers on the same candidates.
+Errors are strongly correlated across models and more so as capability rises, and default outputs are less varied than people's, though sampling recovers part of the variety. When many firms fail together through the same models, the loss can end with the public: no AI loss has yet been carried by the state, and the first responses are private caps and exclusions. No firm-level test of lost exploration exists, and no blind comparison of human and AI choosers on the same candidates.
 
 ## Where the ideas come from
 

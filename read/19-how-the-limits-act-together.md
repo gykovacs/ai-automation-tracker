@@ -1,4 +1,4 @@
-# 19. How the hurdles act together
+# 19. How the limits act together
 
 *Part VII. Taken together*
 
@@ -6,26 +6,27 @@
 > This part asks how they act together, which of them carry the weight, and what the strongest answer to them, redesigning the work, can and cannot do.
 
 Each chapter so far made one argument.
-Taken together, the reasons do more than add up: work must clear all of them at once, most of them draw on the same few people, and several grow as AI does more.
-This chapter sets out how they interact, weighs the strongest answer, which is that work can be redesigned, and ranks the reasons by weight.
-The first, third and fifth entries are the three hypotheses of the introduction; the second is the answer of redesign, the fourth the mechanism of the pool, the sixth the hurdles that capability does not lower, and the seventh a limit that may grow with it.
+Taken together, the limits do more than add up: work must clear all of them at once, most of them draw on the same few people, and several grow as AI does more.
+This chapter sets out how they interact, weighs the strongest answer, which is that work can be redesigned, and ranks the limits by weight.
+All seven entries are hypotheses about how the limits combine, and they sit off the grid of Figure 1.
+The first, third and fifth are the three hypotheses of the introduction; the second weighs the answer of redesign, the fourth is the mechanism of the pool, the sixth names the limits that capability does not lower, and the seventh a limit that may grow with it.
 
 **Entries**
 
-- [All the hurdles must be cleared at once](#all-the-hurdles-must-be-cleared-at-once)
-- [Work can be redesigned around a hurdle, but not around all of them](#work-can-be-redesigned-around-a-hurdle-but-not-around-all-of-them)
-- [The hurdles compete for the same few people](#the-hurdles-compete-for-the-same-few-people)
+- [Full automation must overcome every limit at once](#full-automation-must-overcome-every-limit-at-once)
+- [Work can be redesigned around a limit, but not around all of them](#work-can-be-redesigned-around-a-limit-but-not-around-all-of-them)
+- [The limits compete for the same few people](#the-limits-compete-for-the-same-few-people)
 - [Attention works like a queue](#attention-works-like-a-queue)
-- [Many hurdles grow with AI activity](#many-hurdles-grow-with-ai-activity)
-- [Some hurdles do not fall as capability rises](#some-hurdles-do-not-fall-as-capability-rises)
+- [Many limits grow with AI activity](#many-limits-grow-with-ai-activity)
+- [Some limits do not fall as capability rises](#some-limits-do-not-fall-as-capability-rises)
 - [As errors grow rarer, failures grow bigger](#as-errors-grow-rarer-failures-grow-bigger)
 
-## All the hurdles must be cleared at once
+## Full automation must overcome every limit at once
 
 *Source of the limit: structural.*
 
-Work that clears most hurdles still needs people for the one it fails, unless the work can be redesigned around it.
-Each hurdle can look small on its own and still bind in combination.
+Work that clears most limits still needs people for the one it fails, unless the work can be redesigned around it.
+Each limit can look small on its own and still bind in combination.
 This is the structure of Kremer’s O-ring theory, named after the seal whose failure destroyed the Challenger shuttle, in which one failed part spoils the whole ([Kremer, 1993](https://doi.org/10.2307/2118400)), applied to the conditions of autonomy rather than to the quality of workers.
 It is a hypothesis, and it has not been tested.
 
@@ -36,7 +37,7 @@ The authors read this as weak links, with an elasticity of substitution between 
 
 **Tests: what would show the limit giving way**
 
-- **19.1a** · untested · checked 2026-12 — In cross-occupation data, the share of a task automated is predicted as well by the average of hurdle scores as by their minimum. The O-ring (minimum or product) specification should not improve out-of-sample fit by more than 5%.
+- **19.1a** · untested · checked 2026-12 — In cross-occupation data, the share of a task automated is predicted as well by the average of limit scores as by their minimum. The O-ring (minimum or product) specification should not improve out-of-sample fit by more than 5%.
 
 **Research so far.** The O-ring structure is classic ([Kremer, 1993](https://doi.org/10.2307/2118400)).
 Weak links are argued to tame explosive growth ([Jones and Tonetti, 2026](https://www.nber.org/papers/w36050)).
@@ -52,22 +53,22 @@ The criterion is untested.
 
 </details>
 
-## Work can be redesigned around a hurdle, but not around all of them
+## Work can be redesigned around a limit, but not around all of them
 
 *Source of the limit: structural.*
 
 The strongest answer to the joint requirement is that work is not fixed.
-A firm need not clear a hurdle if it can rebuild the work so that the hurdle no longer applies: make the output checkable, split coupled work, standardise what was local, or drop the part of the service that needed a person.
+A firm need not overcome a limit if it can rebuild the work so that the limit no longer applies: make the output checkable, split coupled work, standardise what was local, or drop the part of the service that needed a person.
 This is how general-purpose technologies have paid off before, and it is why counting today’s tasks understates what AI can take over.
 But redesign has limits of its own.
 It costs time and investment before it pays, it works on the whole cluster of practices at once rather than on one of them, and it often creates a new check or a new role where it removes an old one.
-Some hurdles can be designed away: those of pace, coupling, checkability, cost and much of local knowledge.
+Some limits can be designed away: those of pace, coupling, checkability, cost and much of local knowledge.
 Others cannot, because they are not features of the process: whose goals count, who answers for the result, what the law reserves, and a world that keeps moving.
-Redesign moves the human share; it does not remove the hurdles that lie outside the process.
+Redesign moves the human share; it does not remove the limits that lie outside the process.
 
 **Example.** In one AI-assisted software project, built by one developer who wrote no code by hand, the coding assistant ran past review checkpoints that existed only as conventions.
 The process was redesigned so that the checkpoints became enforced gates.
-That removed the hurdle of trusting the assistant to follow the process, but evaluation, needed at every iteration, stayed the binding constraint, even though the developer was also the user and domain expert ([Weber et al., 2026](https://arxiv.org/abs/2610.30916)).
+That removed the limit of trusting the assistant to follow the process, but evaluation, needed at every iteration, stayed the binding constraint, even though the developer was also the user and domain expert ([Weber et al., 2026](https://arxiv.org/abs/2610.30916)).
 
 Computers paid off in large US firms that changed organisation and skills with them.
 A firm high on information technology, decentralised work organisation and human capital at once had about 7% higher predicted productivity than a firm at the mean on all three, while the mixed combinations did worse than the mean in almost all cases ([Bresnahan et al., 2002](https://doi.org/10.1162/003355302753399526)).
@@ -76,7 +77,7 @@ Redesign worked on the cluster, not on the machine alone.
 **Tests: what would show the limit giving way**
 
 - **19.2a** · untested · checked 2026-12 — In firm panels, firms that reorganise whole processes around AI cut human hours per unit of output for the whole process, not only for single tasks, by more than half within five years, and the cut is not offset by new checking, coordination or accountability roles.
-- **19.2b** · partly met · checked 2026-12 — Redesigned processes run without a person for the hurdles that lie outside the process (an answerable owner, a legally reserved decision, a changed goal), and this is accepted by courts, regulators and customers. *Evidence:* Met in part, for driving for hire: in Britain an authorised self-driving entity, a firm, answers for the driving ([UK Parliament, 2024](https://www.legislation.gov.uk/ukpga/2024/10)); elsewhere the EU AI Act requires oversight of high-risk systems by natural persons ([European Parliament and Council of the European Union, 2024](https://eur-lex.europa.eu/eli/reg/2024/1689/oj)); and in Utah’s prescription pilot two clinicians usually review each renewal, and fewer than 600 of 2,317 requests were completed by AI ([KUER, 2026](https://www.kuer.org/health/2026-10-22/utah-ai-prescription-pilot-doctronics)).
+- **19.2b** · partly met · checked 2026-12 — Redesigned processes run without a person for the limits that lie outside the process (an answerable owner, a legally reserved decision, a changed goal), and this is accepted by courts, regulators and customers. *Evidence:* Met in part, for driving for hire: in Britain an authorised self-driving entity, a firm, answers for the driving ([UK Parliament, 2024](https://www.legislation.gov.uk/ukpga/2024/10)); elsewhere the EU AI Act requires oversight of high-risk systems by natural persons ([European Parliament and Council of the European Union, 2024](https://eur-lex.europa.eu/eli/reg/2024/1689/oj)); and in Utah’s prescription pilot two clinicians usually review each renewal, and fewer than 600 of 2,317 requests were completed by AI ([KUER, 2026](https://www.kuer.org/health/2026-10-22/utah-ai-prescription-pilot-doctronics)).
 
 **Research so far.** Redesign is how earlier general-purpose technologies paid off: electric power raised factory productivity only after factories were rebuilt around it ([David, 1990](https://ideas.repec.org/a/aea/aecrev/v80y1990i2p355-61.html)), and computers paid off in the firms of the example ([Bresnahan et al., 2002](https://doi.org/10.1162/003355302753399526)).
 The investment in such redesign is largely unmeasured, so measured productivity first understates and later overstates the gain; for software, with an intangible multiplier of \$10, adjusted productivity was estimated at 18.2% above the measured level at the start of 2017 ([Brynjolfsson et al., 2020](https://doi.org/10.1257/mac.20180386)).
@@ -100,7 +101,7 @@ Elsewhere it is not met: the EU AI Act requires oversight of high-risk systems b
 
 </details>
 
-## The hurdles compete for the same few people
+## The limits compete for the same few people
 
 *Source of the limit: structural.*
 
@@ -185,15 +186,15 @@ The criterion is untested.
 
 </details>
 
-## Many hurdles grow with AI activity
+## Many limits grow with AI activity
 
 *Source of the limit: structural.*
 
 More AI activity produces more decisions, more collisions, more output to check, more artefacts to maintain and a faster-moving world, and replacing juniors with AI shrinks the supply of trained experts and fresh human works.
 The attention needed per unit of output falls, but where output grows faster, the total rises: Jevons’ paradox, applied to human attention.
 After AI coding tools, far more code was written ([He et al., 2025](https://arxiv.org/abs/2511.04427)), and in a telemetry study of GitHub developers, interactive coding agents raised lines of code by 958% but releases by only 20%, while developers deleted 12.2 times as many lines as before and added 7.0 times as many: AI lets them try far more, and human review filters most of it out ([Demirer et al., 2026](https://www.nber.org/papers/w35275)); scientists using language models post more papers whose polish says less about their quality ([Kusumegi et al., 2025](https://doi.org/10.1126/science.adw3000)).
-Capability wears some hurdles down while activity builds others up, and keeping agents under control may grow with capability itself.
-Hurdles that rest on a stock that feeds itself, such as trust, the supply of trained experts or the flow of fresh human work, may hold for a while and then give way quickly once activity has run them down.
+Capability wears some limits down while activity builds others up, and keeping agents under control may grow with capability itself.
+Limits that rest on a stock that feeds itself, such as trust, the supply of trained experts or the flow of fresh human work, may hold for a while and then give way quickly once activity has run them down.
 The result is a race, not a march.
 This entry covers how the total demand on human attention scales with output.
 
@@ -226,7 +227,7 @@ No threshold for a self-feeding stock has been measured, so the second criterion
 
 </details>
 
-## Some hurdles do not fall as capability rises
+## Some limits do not fall as capability rises
 
 *Source of the limit: institutional.*
 
@@ -328,39 +329,39 @@ So far the hypothesis rests on its parts: the record of automation and one cross
 The chapters are not equally strong, and they do not limit the same thing.
 Some limit *whether* work can run without people, some *how much* human work remains, some *how fast* automation comes, and some *how well* it goes.
 And their source differs, as each entry states: structural, institutional, market or capability (the section on how to read the atlas defines them).
-Of the 93 entries of the reasons, 64 are structural, 19 institutional, 5 market and 5 capability (the three claims about pay in Chapter [21](21-what-being-needed-is-worth.md) are counted apart); 7 carry the † in their title and four more in part of their text.
+Of the 94 entries of the limits, 65 are structural, 19 institutional, 4 market and 6 capability (the three claims about pay in Chapter [21](21-what-being-needed-is-worth.md) are counted apart); 8 carry the † in their title and three more in part of their text.
 The ranking below follows the evidence only in part, and is open to dispute.
 
-- **Load-bearing.** Checking (Chapter [9](09-trust-must-be-earned-outside-the.md)), wherever no independent test exists: someone must judge the result. Structural, with the most direct cost evidence, from one benchmark scenario with 2025 models: review time, not inference, dominated the cost of AI work, though that scenario has an expert read every output. Accountability (Chapter [11](11-accountability-stays-with-people.md)): load-bearing under duties of care and named-manager rules, where someone must answer for the result. Under strict liability and in driving for hire it has already given way to firms, and two of the atlas’s three met tests are there. A firm can answer, with people behind it as owners and principals (*Someone must own the risk of the venture*), so this reason keeps people at the edge of the work more surely than inside it. Purpose (Chapter [1](01-purpose-comes-from-people.md)) and the moving world (Chapter [2](02-the-world-keeps-moving.md)): structural; they make a human role likely at any level of capability, but not a large one, since one person can set goals for a great deal of work. The single pool of attention (*The hurdles compete for the same few people*) and the hurdles that grow with activity (this chapter): structural if the measurements generalise, but so far measured in one firm and in software. The setting of caution (Chapter [3](03-decisions-no-data-can-settle.md), *No single balance of false alarms and misses fits every use*), although its chapter is otherwise bounded: no data say what a miss costs against a false alarm, so someone must choose the balance for every use, not only for rare decisions; the right balance moves with crises, cycles and new evidence while a model’s moves only when its provider changes it, so it cannot be set once; and each new setting falls to the same few people who check and answer for the work.
+- **Load-bearing.** Checking (Chapter [9](09-trust-must-be-earned-outside-the.md)), wherever no independent test exists: someone must judge the result. Structural, with the most direct cost evidence, from one benchmark scenario with 2025 models: review time, not inference, dominated the cost of AI work, though that scenario has an expert read every output. Accountability (Chapter [11](11-accountability-stays-with-people.md)): load-bearing under duties of care and named-manager rules, where someone must answer for the result. Under strict liability and in driving for hire it has already given way to firms, and two of the atlas’s three met tests are there. A firm can answer, with people behind it as owners and principals (*Someone must own the risk of the venture*), so this limit keeps people at the edge of the work more surely than inside it. Purpose (Chapter [1](01-purpose-comes-from-people.md)) and the moving world (Chapter [2](02-the-world-keeps-moving.md)): structural; they make a human role likely at any level of capability, but not a large one, since one person can set goals for a great deal of work. The single pool of attention (*The limits compete for the same few people*) and the limits that grow with activity (this chapter): structural if the measurements generalise, but so far measured in one firm and in software. The setting of caution (Chapter [3](03-decisions-no-data-can-settle.md), *No single balance of false alarms and misses fits every use*), although its chapter is otherwise bounded: no data say what a miss costs against a false alarm, so someone must choose the balance for every use, not only for rare decisions; the right balance moves with crises, cycles and new evidence while a model’s moves only when its provider changes it, so it cannot be set once; and each new setting falls to the same few people who check and answer for the work.
 - **Real but bounded.** Decisions without data (Chapter [3](03-decisions-no-data-can-settle.md)) and the fragile human in the loop (Chapter [6](06-the-person-in-the-loop-is.md)): structural, but they bind mainly on rare, high-stakes work. The human role in decisions without data is largely that of accountability, with one addition: no track record lets the party who answers hand the decision on. Watching agents (Chapter [7](07-agents-must-be-watched.md)): partly structural, partly a matter of today’s security. Knowledge that never reaches the model (Chapter [4](04-knowledge-that-never-reaches-the-model.md)): partly institutional (data that may not be shared), partly capability-dependent, and open to redesign. The consent of those affected and the preference for people (Chapters [12](12-those-affected-set-the-limits.md)–[13](13-people-prefer-people.md)): institutional; strong where they apply, but they apply to part of the work and can change. Fit and upkeep (Chapters [8](08-the-slowest-part-sets-the-pace.md) and [10](10-systems-must-be-kept-working.md)): structural in form, but the most open to redesign.
 - **Delaying or warning.** Cost and adoption (Chapter [14](14-ai-is-not-free.md)): they slow automation and weaken as compute grows. Finite demand (Chapter [15](15-demand-is-finite.md)): it limits how much cheaper output is worth, not whether AI can produce it. Competition (Chapter [16](16-competition-pushes-automation-too-far-too.md)): it speeds automation rather than limiting it, and its limits show later as errors and reversals. Human work as raw material, shared models and dependence on a few providers (Chapters [5](05-human-work-is-ai-s-raw.md), [17](17-shared-models-make-everyone-alike.md) and [18](18-dependence-on-a-few-providers-needs.md)): they say less that automation cannot happen than that it may not last, through thinning commons, correlated failures and fragile providers. 
- If the load-bearing reasons failed, the rest would delay a takeover but not prevent it. If only the minor ones failed, the argument would stand.
+ If the load-bearing limits failed, the rest would delay a takeover but not prevent it. If only the minor ones failed, the argument would stand.
 
 &lt;table class="status">&lt;caption>Status of the tests by part, December 2026.
-The tests of what being needed is worth and of the bets on capability are counted apart: in the first a met test means a claim about pay is wrong, in the second that capability continues.
-Of the 224 tests of the reasons, 79 (marked † in the text) are thresholds of present capability: 40 of those not met, 7 of those met in part and 32 of those untested.
-A test is untested until the period it names has ended.&lt;/caption>&lt;thead>&lt;tr>&lt;th>Question&lt;/th>&lt;th>met&lt;/th>&lt;th>in part&lt;/th>&lt;th>not met&lt;/th>&lt;th>untested&lt;/th>&lt;th>total&lt;/th>&lt;/tr>&lt;/thead>&lt;tbody>&lt;tr>&lt;td>Why?&lt;/td>&lt;td>0&lt;/td>&lt;td>0&lt;/td>&lt;td>4&lt;/td>&lt;td>13&lt;/td>&lt;td>17&lt;/td>&lt;/tr>&lt;tr>&lt;td>What?&lt;/td>&lt;td>0&lt;/td>&lt;td>3&lt;/td>&lt;td>16&lt;/td>&lt;td>21&lt;/td>&lt;td>40&lt;/td>&lt;/tr>&lt;tr>&lt;td>How?&lt;/td>&lt;td>0&lt;/td>&lt;td>6&lt;/td>&lt;td>22&lt;/td>&lt;td>11&lt;/td>&lt;td>39&lt;/td>&lt;/tr>&lt;tr>&lt;td>Done?&lt;/td>&lt;td>1&lt;/td>&lt;td>4&lt;/td>&lt;td>12&lt;/td>&lt;td>17&lt;/td>&lt;td>34&lt;/td>&lt;/tr>&lt;tr>&lt;td>Who?&lt;/td>&lt;td>2&lt;/td>&lt;td>5&lt;/td>&lt;td>9&lt;/td>&lt;td>23&lt;/td>&lt;td>39&lt;/td>&lt;/tr>&lt;tr>&lt;td>Worth it?&lt;/td>&lt;td>0&lt;/td>&lt;td>4&lt;/td>&lt;td>18&lt;/td>&lt;td>23&lt;/td>&lt;td>45&lt;/td>&lt;/tr>&lt;tr>&lt;td>Taken together&lt;/td>&lt;td>0&lt;/td>&lt;td>2&lt;/td>&lt;td>0&lt;/td>&lt;td>8&lt;/td>&lt;td>10&lt;/td>&lt;/tr>&lt;tr>&lt;td>All reasons&lt;/td>&lt;td>3&lt;/td>&lt;td>24&lt;/td>&lt;td>81&lt;/td>&lt;td>116&lt;/td>&lt;td>224&lt;/td>&lt;/tr>&lt;tr>&lt;td>What being needed is worth&lt;/td>&lt;td>0&lt;/td>&lt;td>0&lt;/td>&lt;td>0&lt;/td>&lt;td>8&lt;/td>&lt;td>8&lt;/td>&lt;/tr>&lt;tr>&lt;td>Will capability itself stall?&lt;/td>&lt;td>3&lt;/td>&lt;td>2&lt;/td>&lt;td>1&lt;/td>&lt;td>9&lt;/td>&lt;td>15&lt;/td>&lt;/tr>&lt;/tbody>&lt;/table>
+The tests of what being needed is worth and of the bets are counted apart: in the first a met test means a claim about pay is wrong, in the second that capability, or the business that pays for it, continues.
+Of the 218 tests of the limits, 79 (marked † in the text) are thresholds of present capability: 40 of those not met, 7 of those met in part and 32 of those untested.
+A test is untested until the period it names has ended.&lt;/caption>&lt;thead>&lt;tr>&lt;th>Question&lt;/th>&lt;th>met&lt;/th>&lt;th>in part&lt;/th>&lt;th>not met&lt;/th>&lt;th>untested&lt;/th>&lt;th>total&lt;/th>&lt;/tr>&lt;/thead>&lt;tbody>&lt;tr>&lt;td>Why?&lt;/td>&lt;td>0&lt;/td>&lt;td>0&lt;/td>&lt;td>4&lt;/td>&lt;td>13&lt;/td>&lt;td>17&lt;/td>&lt;/tr>&lt;tr>&lt;td>What?&lt;/td>&lt;td>0&lt;/td>&lt;td>3&lt;/td>&lt;td>16&lt;/td>&lt;td>21&lt;/td>&lt;td>40&lt;/td>&lt;/tr>&lt;tr>&lt;td>How?&lt;/td>&lt;td>0&lt;/td>&lt;td>6&lt;/td>&lt;td>22&lt;/td>&lt;td>11&lt;/td>&lt;td>39&lt;/td>&lt;/tr>&lt;tr>&lt;td>Done?&lt;/td>&lt;td>1&lt;/td>&lt;td>4&lt;/td>&lt;td>12&lt;/td>&lt;td>17&lt;/td>&lt;td>34&lt;/td>&lt;/tr>&lt;tr>&lt;td>Who?&lt;/td>&lt;td>2&lt;/td>&lt;td>5&lt;/td>&lt;td>9&lt;/td>&lt;td>20&lt;/td>&lt;td>36&lt;/td>&lt;/tr>&lt;tr>&lt;td>Worth it?&lt;/td>&lt;td>0&lt;/td>&lt;td>4&lt;/td>&lt;td>15&lt;/td>&lt;td>23&lt;/td>&lt;td>42&lt;/td>&lt;/tr>&lt;tr>&lt;td>Taken together&lt;/td>&lt;td>0&lt;/td>&lt;td>2&lt;/td>&lt;td>0&lt;/td>&lt;td>8&lt;/td>&lt;td>10&lt;/td>&lt;/tr>&lt;tr>&lt;td>All limits&lt;/td>&lt;td>3&lt;/td>&lt;td>24&lt;/td>&lt;td>78&lt;/td>&lt;td>113&lt;/td>&lt;td>218&lt;/td>&lt;/tr>&lt;tr>&lt;td>What being needed is worth&lt;/td>&lt;td>0&lt;/td>&lt;td>0&lt;/td>&lt;td>0&lt;/td>&lt;td>7&lt;/td>&lt;td>7&lt;/td>&lt;/tr>&lt;tr>&lt;td>Will capability or its funding stall?&lt;/td>&lt;td>3&lt;/td>&lt;td>2&lt;/td>&lt;td>4&lt;/td>&lt;td>11&lt;/td>&lt;td>20&lt;/td>&lt;/tr>&lt;/tbody>&lt;/table>
 
-The questions that would decide the matter are those of the load-bearing reasons, and most of them are open.
+The questions that would decide the matter are those of the load-bearing limits, and most of them are open.
 Checking falls if an AI judge from a different model family agrees with outcome-based grades as well as two independent experts agree with each other (untested), or if a certified procedure can hand at least 90% of agent work to an AI judge while staying within the error of human graders (not met).
 Accountability falls if, under negligence, a court holds a firm liable for an AI decision that no named person approved (untested: robotaxi claims are settled by insurers, not decided in court, though the related test for licensed activities is met for driving for hire in the United States).
-The single pool falls if added demand from one reason does not lengthen the wait in another that draws on the same people (untested: the one firm with telemetry reports session shares and meeting time, not waits), and the growth of the hurdles if review hours per accepted change stay flat as output doubles (untested).
-The joint requirement falls if the share of a task that is automated is predicted as well by the average of its hurdles as by the weakest (untested).
+The single pool falls if added demand from one limit does not lengthen the wait in another that draws on the same people (untested: the one firm with telemetry reports session shares and meeting time, not waits), and the growth of the limits if review hours per accepted change stay flat as output doubles (untested).
+The joint requirement falls if the share of a task that is automated is predicted as well by the average of its limits as by the weakest (untested).
 And redesign defeats the argument if firms that rebuild whole processes around AI cut their human hours per unit of output without new checking, coordination or accountability roles taking them up (untested).
 These are the questions to watch.
 Where AI can take over, what remains for people and what that remaining work is worth follow in Part VIII (Chapters [20](20-where-ai-can-take-over-and.md) and [21](21-what-being-needed-is-worth.md)).
 
 ## Where the chapter stands
 
-The joint requirement (*All the hurdles must be cleared at once*) and the queue (*Attention works like a queue*) remain untested: the joint prediction has not been tested at all, and for the queue the one firm-level idle share fits it but does not show it.
-The one-pool claim (*The hurdles compete for the same few people*) now has a firm-level measurement at one AI developer: sessions idle most of the time, which fits agents waiting for people, and meta-work doubling.
+The joint requirement (*Full automation must overcome every limit at once*) and the queue (*Attention works like a queue*) remain untested: the joint prediction has not been tested at all, and for the queue the one firm-level idle share fits it but does not show it.
+The one-pool claim (*The limits compete for the same few people*) now has a firm-level measurement at one AI developer: sessions idle most of the time, which fits agents waiting for people, and meta-work doubling.
 It also has a benchmark-level one: review time erases most of the inference saving.
-Neither sets the demand from one reason against the wait in another, so its test is untested, and the firm is Anthropic, studying its own staff.
-The growth claim (*Many hurdles grow with AI activity*) is supported by code-volume evidence and contested by one null trial on maintenance.
-The institutional claim (*Some hurdles do not fall as capability rises*) held in part in 2026: the year’s changes to copyright and trade came through courts and rule-making, while driving rules moved over years, partly ahead of the largest safety record.
-Redesign (*Work can be redesigned around a hurdle, but not around all of them*) is the strongest counter to the joint requirement; it has paid off for earlier technologies, but the one documented AI case moved the constraint rather than removing it.
-For driving for hire, a firm now answers in place of a person, so there a hurdle outside the process has given way in part.
-Driving is the counter-case to the joint requirement: in robotaxi areas the hand-back was designed away, a firm answers for the driving, a regulator accepts no named approver, and injury crashes fell, so several hurdles gave way together.
+Neither sets the demand from one limit against the wait in another, so its test is untested, and the firm is Anthropic, studying its own staff.
+The growth claim (*Many limits grow with AI activity*) is supported by code-volume evidence and contested by one null trial on maintenance.
+The institutional claim (*Some limits do not fall as capability rises*) held in part in 2026: the year’s changes to copyright and trade came through courts and rule-making, while driving rules moved over years, partly ahead of the largest safety record.
+Redesign (*Work can be redesigned around a limit, but not around all of them*) is the strongest counter to the joint requirement; it has paid off for earlier technologies, but the one documented AI case moved the constraint rather than removing it.
+For driving for hire, a firm now answers in place of a person, so there a limit outside the process has given way in part.
+Driving is the counter-case to the joint requirement: in robotaxi areas the hand-back was designed away, a firm answers for the driving, a regulator accepts no named approver, and injury crashes fell, so several limits gave way together.
 It is the one domain where redesign and law beat the joint requirement, and it took about a decade.
 The newest hypothesis (*As errors grow rarer, failures grow bigger*), that the worst failures may grow costlier as errors grow rarer, has evidence for each of its links, from the record of automation and one study across model families, but the one measurement of confidence across model versions runs against it, on one benchmark, and no incident record yet sets the cost of failures against reach: its first test is met in part and its second untested.
 

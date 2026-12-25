@@ -3,7 +3,7 @@ id: a-decision-about-a-persons-rights-needs-a-person
 title: A decision about a person's rights needs a person
 source: institutional
 ---
-Where decisions touch people's rights, as in credit, benefits, hiring, dismissal or sentencing, law and custom often give them a right to a human decision, an appeal to a person or an explanation they can contest. There a human decision is worth more than its accuracy alone suggests. Elsewhere people often accept, or even prefer, decisions by algorithm, so this hurdle binds by domain, not everywhere. This entry covers the person affected by one decision, not collective restrictions on automation.
+Where decisions touch people's rights, as in credit, benefits, hiring, dismissal or sentencing, law and custom often give them a right to a human decision, an appeal to a person or an explanation they can contest. There a human decision is worth more than its accuracy alone suggests. Elsewhere people often accept, or even prefer, decisions by algorithm, so this limit binds by domain, not everywhere. This entry covers the person affected by one decision, not collective restrictions on automation.
 
 ## Example
 

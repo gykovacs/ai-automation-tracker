@@ -6,13 +6,13 @@ labels:
 ---
 Correlated failure is one risk of relying on a few models; relying on a few firms is another. Firms that build on AI depend on a few providers, whose prices, terms and survival they do not control, and whose own business may not last. So a firm whose work runs on AI needs a fallback: another model first, and in the end people who still know the work well enough to judge what they buy and to do it themselves.
 
-{{entry the-providers-business-may-not-last}}
-
 {{entry dependence-needs-a-fallback-and-a-firm-must-know-more-than}}
+
+{{entry a-firm-must-know-more-than-it-buys}}
 
 ## Where the chapter stands
 
-Serving models pays, but in 2026 staying at the frontier still cost more than half of revenue at the one lab that files its accounts (the 2026 figures are unaudited); compute is committed for years while revenue can stop within months; and much of the money comes from suppliers and debt. None of the five tests of the providers' business is met. For a firm that builds on AI, the practical answer is a fallback: another model first, which open-weight models now nearly provide, and people where no permitted model is good enough or all fail together. Whether firms that hand a function to AI keep the knowledge to judge it has not been tested.
+Serving models pays, but in 2026 staying at the frontier still cost more than half of revenue at the one lab that files its accounts (the 2026 figures are unaudited); compute is committed for years while revenue can stop within months; and much of the money comes from suppliers and debt. Whether that business lasts is counted among the bets on capability (Chapter [[ch:bets]]). For a firm that builds on AI, the practical answer is a fallback: another model first, which open-weight models now nearly provide, and people where no permitted model is good enough or all fail together. Whether firms that hand a function to AI keep the knowledge to judge it has not been tested.
 
 ## Where the ideas come from
 

@@ -23,17 +23,17 @@
 
 It is an **atlas and a tracker**. Each of its **101 entries** names one limit on handing work to AI, gives real
 cases, sets out the **tests** that would show the limit giving way, and reports the **research so far**, including
-the strongest evidence against it. Each of the **247 tests** carries its status as research stands, and the atlas is
+the strongest evidence against it. Each of the **245 tests** carries its status as research stands, and the atlas is
 meant to change as the evidence does.
 
 <!-- updates:start (written by atlas/tools/updates.py from atlas/src/updates.yaml) -->
 ### Latest updates
 
+- **25 December 2026** · Structure. Every entry is now called a limit. The seven entries of Part VII are all hypotheses and sit off the grid. "The providers’ business may not last" joins the bets in Chapter 22, now "Will capability or its funding stall?". "When many firms fail together, the public pays" moves next to "Shared models fail together". Two bundled entries are split (*Text leaves out sound†* (Chapter 4), *A firm must know more than it buys* (Chapter 18)), and two lose a second claim. The introduction now says that the atlas was drafted with Claude, and how much of the evidence rests on present capability and on driving. Some chapter numbers and test ids have changed.
 - **25 December 2026** · Status change. A review of every test applied the atlas’s own rules more strictly. Tests whose period has not ended, and tests decided only by a proxy or by the absence of evidence, are now untested; two move to met in part. Sources not read in full were removed. The tests now stand at 6 met, 26 met in part, 82 not met and 133 untested.
 - **25 December 2026** · New evidence. *Attention works like a queue* (Chapter 19) gains ICLR’s review data: reviews per paper kept pace with submissions while reviews grew shorter and less confident. No test changes status.
-- **25 December 2026** · Design. The grid now lists every need by number and title, with a badge for its trend and one square per test, in Figure 1 of the PDF and on the site; the hexagon grids are retired. Many entry titles were reworded to state their claim plainly; entry ids and links are unchanged.
 
-All 15 updates are listed [on the site](https://gykovacs.github.io/ai-automation-tracker/) and at the front of the [PDF](site/pdf/someone-has-to-check.pdf).
+All 16 updates are listed [on the site](https://gykovacs.github.io/ai-automation-tracker/) and at the front of the [PDF](site/pdf/someone-has-to-check.pdf).
 <!-- updates:end -->
 
 ## Contents
@@ -62,7 +62,7 @@ Every citation links to the work itself.
 </details>
 
 <details>
-<summary><b>Part II. What?</b> · 4 chapters, 16 entries</summary>
+<summary><b>Part II. What?</b> · 4 chapters, 17 entries</summary>
 
 - [2. The world keeps moving](read/02-the-world-keeps-moving.md)
   - [Using AI changes the world it learned from](read/02-the-world-keeps-moving.md#using-ai-changes-the-world-it-learned-from)
@@ -77,7 +77,8 @@ Every citation links to the work itself.
   - [Nobody can yet measure what AI does to the economy](read/03-decisions-no-data-can-settle.md#nobody-can-yet-measure-what-ai-does-to-the-economy)
 - [4. Knowledge that never reaches the model](read/04-knowledge-that-never-reaches-the-model.md)
   - [In a niche, the experience builds up in people, not in data](read/04-knowledge-that-never-reaches-the-model.md#in-a-niche-the-experience-builds-up-in-people-not-in-data)
-  - [Text captures only part of language](read/04-knowledge-that-never-reaches-the-model.md#text-captures-only-part-of-language)
+  - [Local language is the least written down](read/04-knowledge-that-never-reaches-the-model.md#local-language-is-the-least-written-down)
+  - [Text leaves out sound†](read/04-knowledge-that-never-reaches-the-model.md#text-leaves-out-sound)
   - [Tacit knowledge reaches AI only through its holders’ time](read/04-knowledge-that-never-reaches-the-model.md#tacit-knowledge-reaches-ai-only-through-its-holders-time)
   - [Some data cannot be shared](read/04-knowledge-that-never-reaches-the-model.md#some-data-cannot-be-shared)
   - [Someone must choose what the model sees](read/04-knowledge-that-never-reaches-the-model.md#someone-must-choose-what-the-model-sees)
@@ -135,7 +136,7 @@ Every citation links to the work itself.
 </details>
 
 <details>
-<summary><b>Part V. Who?</b> · 3 chapters, 16 entries</summary>
+<summary><b>Part V. Who?</b> · 3 chapters, 15 entries</summary>
 
 - [11. Accountability stays with people](read/11-accountability-stays-with-people.md)
   - [Someone must answer for harm](read/11-accountability-stays-with-people.md#someone-must-answer-for-harm)
@@ -144,7 +145,6 @@ Every citation links to the work itself.
   - [Licences reserve some decisions for qualified people](read/11-accountability-stays-with-people.md#licences-reserve-some-decisions-for-qualified-people)
   - [Unclear rules keep a person in the loop](read/11-accountability-stays-with-people.md#unclear-rules-keep-a-person-in-the-loop)
   - [The state must use its own judgement](read/11-accountability-stays-with-people.md#the-state-must-use-its-own-judgement)
-  - [When many firms fail together, the public pays](read/11-accountability-stays-with-people.md#when-many-firms-fail-together-the-public-pays)
 - [12. Those affected set the limits](read/12-those-affected-set-the-limits.md)
   - [A decision about a person’s rights needs a person](read/12-those-affected-set-the-limits.md#a-decision-about-a-persons-rights-needs-a-person)
   - [Workers have a say inside the firm](read/12-those-affected-set-the-limits.md#workers-have-a-say-inside-the-firm)
@@ -160,7 +160,7 @@ Every citation links to the work itself.
 </details>
 
 <details>
-<summary><b>Part VI. Worth it?</b> · 5 chapters, 16 entries</summary>
+<summary><b>Part VI. Worth it?</b> · 5 chapters, 17 entries</summary>
 
 - [14. AI is not free](read/14-ai-is-not-free.md)
   - [AI itself is costly†](read/14-ai-is-not-free.md#ai-itself-is-costly)
@@ -179,9 +179,10 @@ Every citation links to the work itself.
 - [17. Shared models make everyone alike](read/17-shared-models-make-everyone-alike.md)
   - [Models drift towards the typical answer†](read/17-shared-models-make-everyone-alike.md#models-drift-towards-the-typical-answer)
   - [Shared models fail together](read/17-shared-models-make-everyone-alike.md#shared-models-fail-together)
+  - [When many firms fail together, the public pays](read/17-shared-models-make-everyone-alike.md#when-many-firms-fail-together-the-public-pays)
   - [An economy on shared models needs variety from people](read/17-shared-models-make-everyone-alike.md#an-economy-on-shared-models-needs-variety-from-people)
 - [18. Dependence on a few providers needs a fallback](read/18-dependence-on-a-few-providers-needs.md)
-  - [The providers’ business may not last](read/18-dependence-on-a-few-providers-needs.md#the-providers-business-may-not-last)
+  - [Dependence on AI needs a fallback](read/18-dependence-on-a-few-providers-needs.md#dependence-on-ai-needs-a-fallback)
   - [A firm must know more than it buys](read/18-dependence-on-a-few-providers-needs.md#a-firm-must-know-more-than-it-buys)
 
 </details>
@@ -189,31 +190,32 @@ Every citation links to the work itself.
 <details>
 <summary><b>Part VII. Taken together</b> · 1 chapter, 7 entries</summary>
 
-- [19. How the hurdles act together](read/19-how-the-hurdles-act-together.md)
-  - [All the hurdles must be cleared at once](read/19-how-the-hurdles-act-together.md#all-the-hurdles-must-be-cleared-at-once)
-  - [Work can be redesigned around a hurdle, but not around all of them](read/19-how-the-hurdles-act-together.md#work-can-be-redesigned-around-a-hurdle-but-not-around-all-of-them)
-  - [The hurdles compete for the same few people](read/19-how-the-hurdles-act-together.md#the-hurdles-compete-for-the-same-few-people)
-  - [Attention works like a queue](read/19-how-the-hurdles-act-together.md#attention-works-like-a-queue)
-  - [Many hurdles grow with AI activity](read/19-how-the-hurdles-act-together.md#many-hurdles-grow-with-ai-activity)
-  - [Some hurdles do not fall as capability rises](read/19-how-the-hurdles-act-together.md#some-hurdles-do-not-fall-as-capability-rises)
-  - [As errors grow rarer, failures grow bigger](read/19-how-the-hurdles-act-together.md#as-errors-grow-rarer-failures-grow-bigger)
+- [19. How the limits act together](read/19-how-the-limits-act-together.md)
+  - [Full automation must overcome every limit at once](read/19-how-the-limits-act-together.md#full-automation-must-overcome-every-limit-at-once)
+  - [Work can be redesigned around a limit, but not around all of them](read/19-how-the-limits-act-together.md#work-can-be-redesigned-around-a-limit-but-not-around-all-of-them)
+  - [The limits compete for the same few people](read/19-how-the-limits-act-together.md#the-limits-compete-for-the-same-few-people)
+  - [Attention works like a queue](read/19-how-the-limits-act-together.md#attention-works-like-a-queue)
+  - [Many limits grow with AI activity](read/19-how-the-limits-act-together.md#many-limits-grow-with-ai-activity)
+  - [Some limits do not fall as capability rises](read/19-how-the-limits-act-together.md#some-limits-do-not-fall-as-capability-rises)
+  - [As errors grow rarer, failures grow bigger](read/19-how-the-limits-act-together.md#as-errors-grow-rarer-failures-grow-bigger)
 
 </details>
 
 <details>
-<summary><b>Part VIII. What follows</b> · 3 chapters, 8 entries</summary>
+<summary><b>Part VIII. What follows</b> · 3 chapters, 9 entries</summary>
 
 - [20. Where AI can take over, and what remains for people](read/20-where-ai-can-take-over-and.md)
 - [21. What being needed is worth](read/21-what-being-needed-is-worth.md)
   - [Being needed is not being well paid](read/21-what-being-needed-is-worth.md#being-needed-is-not-being-well-paid)
   - [A bottleneck that cannot be copied gains value as the rest gets cheaper](read/21-what-being-needed-is-worth.md#a-bottleneck-that-cannot-be-copied-gains-value-as-the-rest-gets-cheaper)
   - [Few people may be needed, and the gains may be unequal](read/21-what-being-needed-is-worth.md#few-people-may-be-needed-and-the-gains-may-be-unequal)
-- [22. Will capability itself stall?](read/22-will-capability-itself-stall.md)
-  - [Every exponential bends](read/22-will-capability-itself-stall.md#every-exponential-bends)
-  - [New ways of framing a problem come from people](read/22-will-capability-itself-stall.md#new-ways-of-framing-a-problem-come-from-people)
-  - [AI still needs far more examples than people do](read/22-will-capability-itself-stall.md#ai-still-needs-far-more-examples-than-people-do)
-  - [The brain is efficient, and its units are rich](read/22-will-capability-itself-stall.md#the-brain-is-efficient-and-its-units-are-rich)
-  - [A model is not a brain](read/22-will-capability-itself-stall.md#a-model-is-not-a-brain)
+- [22. Will capability or its funding stall?](read/22-will-capability-or-its-funding-stall.md)
+  - [Every exponential bends](read/22-will-capability-or-its-funding-stall.md#every-exponential-bends)
+  - [New ways of framing a problem come from people](read/22-will-capability-or-its-funding-stall.md#new-ways-of-framing-a-problem-come-from-people)
+  - [AI still needs far more examples than people do](read/22-will-capability-or-its-funding-stall.md#ai-still-needs-far-more-examples-than-people-do)
+  - [The brain is efficient, and its units are rich](read/22-will-capability-or-its-funding-stall.md#the-brain-is-efficient-and-its-units-are-rich)
+  - [A model is not a brain](read/22-will-capability-or-its-funding-stall.md#a-model-is-not-a-brain)
+  - [The providers’ business may not last](read/22-will-capability-or-its-funding-stall.md#the-providers-business-may-not-last)
 
 </details>
 
@@ -252,7 +254,7 @@ and society, and has a **trend**: it grows with AI activity, stays fixed, or fal
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/tests-dark.svg">
-  <img src="docs/tests-light.svg" alt="Every test as one square, a row per chapter, coloured by status: 6 met, 26 partly met, 82 not met, 133 untested" width="100%">
+  <img src="docs/tests-light.svg" alt="Every test as one square, a row per chapter, coloured by status: 6 met, 26 partly met, 82 not met, 131 untested" width="100%">
 </picture>
 
 **Met always means the limit gives way**, so every met test counts *against* the atlas. Most of the tests that would
@@ -286,7 +288,7 @@ budget in 17.5% of resamples.
 
 On the [website](https://gykovacs.github.io/ai-automation-tracker/#axes) every card opens its entry. Show the
 trend or the status of the tests, pick out one trend, or go straight to the
-[list of all 247 tests](https://gykovacs.github.io/ai-automation-tracker/#tests).
+[list of all 245 tests](https://gykovacs.github.io/ai-automation-tracker/#tests).
 
 ## Help improve it
 
