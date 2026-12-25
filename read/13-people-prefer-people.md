@@ -93,7 +93,6 @@ Baidu then reported that its ride volume was “temporarily affected by operatio
 - **13.2c** · untested · checked 2026-12 — Regulators and courts treat an AI’s error like the same error by a qualified person, without extra sanctions or suspensions.
 
 **Research so far.** The lab evidence is replicated: after seeing it err, participants chose an algorithm less often than an inferior human forecaster, although the humans made 15–29% more error than the model in one task ([Dietvorst et al., 2015](https://doi.org/10.1037/xge0000033)).
-Automation-caused crashes draw more blame ([Liu and Du, 2021](https://doi.org/10.1111/risa.13674)), and people tolerate less risk from self-driving cars than from human drivers ([Liu et al., 2018](https://doi.org/10.1111/risa.13116)); only the abstracts of these two studies could be read, so no numbers are given from them.
 Against the entry, people often prefer algorithmic advice before they have seen it err ([Logg et al., 2019](https://doi.org/10.1016/j.obhdp.2018.12.005)).
 Letting people adjust an algorithm even slightly removes much of the aversion ([Dietvorst et al., 2016](https://doi.org/10.1287/mnsc.2016.2643)).
 In two hypothetical scenarios with 1,199 participants the harsher judgement of algorithmic errors shrank or vanished when the algorithm was described as the usual decision-maker, and people then recommended the erring algorithm more often than the erring human (30.7% against 7.2%) ([Tariq et al., 2025](https://doi.org/10.1017/jdm.2025.8)).
@@ -108,15 +107,13 @@ Waymo’s weekly paid rides went the other way, from over 250,000 in April 2025 
 In November 2026 California barred Waymo’s driverless cars from its freeways as “an imminent hazard to public safety” after its cars entered active construction zones, incidents Waymo says caused no injuries or collisions ([LAist, 2026](https://laist.com/news/transportation/dmv-suspends-waymos-from-california-freeways-citing-imminent-public-safety-hazards)).
 No study compares how regulators treat the same error by an AI and by a person.
 
-<details><summary>References (15)</summary>
+<details><summary>References (13)</summary>
 
 - Philip Koopman. Anatomy of a Robotaxi Crash: Lessons from the Cruise Pedestrian Dragging Mishap. arXiv:2402.06046, 2024. URL https://arxiv.org/abs/2402.06046. https://arxiv.org/abs/2402.06046
 - Semafor. China slows robotaxi rollout after system failure. https://www.semafor.com/article/04/29/2026/china-slows-robotaxi-rollout-after-system-failure, 2026. URL https://www.semafor.com/article/04/29/2026/china-slows-robotaxi-rollout-after-system-failure. https://www.semafor.com/article/04/29/2026/china-slows-robotaxi-rollout-after-system-failure
 - Baidu. Baidu (BIDU) Q2 2026 Earnings Call Transcript. https://www.webull.com/news/15426688205497344, 2026. URL https://www.webull.com/news/15426688205497344. https://www.webull.com/news/15426688205497344
 - Berkeley J. Dietvorst, Joseph P. Simmons, and Cade Massey. Algorithm aversion: People erroneously avoid algorithms after seeing them err. Journal of Experimental Psychology: General, 2015. doi:10.1037/xge0000033. https://doi.org/10.1037/xge0000033
 - Hamza Tariq, Jonathan Albert Fugelsang, and Derek J. Koehler. Using conventional framing to offset bias against algorithmic errors. Judgment and Decision Making, 2025. doi:10.1017/jdm.2025.8. https://doi.org/10.1017/jdm.2025.8
-- Peng Liu and Yong Liang Du. Blame Attribution Asymmetry in Human–Automation Cooperation. Risk Analysis, 2021. doi:10.1111/risa.13674. https://doi.org/10.1111/risa.13674
-- Peng Liu, Yang Run, and Zhigang Xu. How Safe Is Safe Enough for Self-Driving Vehicles? Risk Analysis, 2018. doi:10.1111/risa.13116. https://doi.org/10.1111/risa.13116
 - Jennifer Marie Logg, Julia Alexandra Minson, and Don A. Moore. Algorithm appreciation: People prefer algorithmic to human judgment. Organizational Behavior and Human Decision Processes, 2019. doi:10.1016/j.obhdp.2018.12.005. https://doi.org/10.1016/j.obhdp.2018.12.005
 - Berkeley J. Dietvorst, Joseph P. Simmons, and Cade Massey. Overcoming Algorithm Aversion: People Will Use Imperfect Algorithms If They Can (Even Slightly) Modify Them. Management Science, 2016. doi:10.1287/mnsc.2016.2643. https://doi.org/10.1287/mnsc.2016.2643
 - Kristofer D. Kusano et al. Comparison of Waymo Rider-Only crash rates by crash type to human benchmarks at 56.7 million miles. Traffic Injury Prevention, 2025. doi:10.1080/15389588.2025.2499887. https://doi.org/10.1080/15389588.2025.2499887
@@ -201,10 +198,11 @@ But people follow unethical instructions more readily from human than from AI su
 No direct test has been found of whether people commit less to a plan presented by an AI than to one presented by a person who stands behind it.
 People judge other people more harshly after talking to bots ([Tey et al., 2024](https://doi.org/10.1093/pnasnexus/pgae397)), which suggests that AI may reshape what people expect of colleagues; the evidence is thin.
 
-On errors, people avoid algorithms after seeing them err, even when they have seen them outperform a person ([Dietvorst et al., 2015](https://doi.org/10.1037/xge0000033)); they ascribe more blame to automation for the same crash ([Liu and Du, 2021](https://doi.org/10.1111/risa.13674)), demand that self-driving cars be several times safer than human drivers ([Liu et al., 2018](https://doi.org/10.1111/risa.13116)), and resist algorithms most on tasks that seem subjective ([Castelo et al., 2019](https://doi.org/10.1177/0022243719851788)).
-Before any error is seen, lay people follow advice more when told it comes from an algorithm, though experienced professionals do not ([Logg et al., 2019](https://doi.org/10.1016/j.obhdp.2018.12.005)), and a little control over the algorithm restores its use ([Dietvorst et al., 2016](https://doi.org/10.1287/mnsc.2016.2643)). *Status:* the asymmetry is known from experiments and surveys; how large a margin the market demands, and how long one public error delays adoption, has not been measured.
+On errors, people avoid algorithms after seeing them err, even when they have seen them outperform a person ([Dietvorst et al., 2015](https://doi.org/10.1037/xge0000033)), and they resist algorithms most on tasks that seem subjective ([Castelo et al., 2019](https://doi.org/10.1177/0022243719851788)).
+Before any error is seen, lay people follow advice more when told it comes from an algorithm, though experienced professionals do not ([Logg et al., 2019](https://doi.org/10.1016/j.obhdp.2018.12.005)), and a little control over the algorithm restores its use ([Dietvorst et al., 2016](https://doi.org/10.1287/mnsc.2016.2643)).
+The asymmetry is known from experiments and surveys; how large a margin the market demands, and how long one public error delays adoption, has not been measured.
 
-<details><summary>References (30)</summary>
+<details><summary>References (28)</summary>
 
 - Armin Granulo, Christoph Fuchs, and Stefano Puntoni. Preference for Human (vs. Robotic) Labor is Stronger in Symbolic Consumption Contexts. Journal of Consumer Psychology, 2020. doi:10.1002/jcpy.1181. https://doi.org/10.1002/jcpy.1181
 - David J Deming. The Growing Importance of Social Skills in the Labor Market. The Quarterly Journal of Economics, 2017. doi:10.1093/qje/qjx022. https://doi.org/10.1093/qje/qjx022
@@ -231,8 +229,6 @@ Before any error is seen, lay people follow advice more when told it comes from 
 - Siliang Tong et al. The Janus face of artificial intelligence feedback: Deployment versus disclosure effects on employee performance. Strategic Management Journal, 2021. doi:10.1002/smj.3322. https://doi.org/10.1002/smj.3322
 - Kian Siong Tey et al. People judge others more harshly after talking to bots. PNAS Nexus, 2024. doi:10.1093/pnasnexus/pgae397. https://doi.org/10.1093/pnasnexus/pgae397
 - Berkeley J. Dietvorst, Joseph P. Simmons, and Cade Massey. Algorithm aversion: People erroneously avoid algorithms after seeing them err. Journal of Experimental Psychology: General, 2015. doi:10.1037/xge0000033. https://doi.org/10.1037/xge0000033
-- Peng Liu and Yong Liang Du. Blame Attribution Asymmetry in Human–Automation Cooperation. Risk Analysis, 2021. doi:10.1111/risa.13674. https://doi.org/10.1111/risa.13674
-- Peng Liu, Yang Run, and Zhigang Xu. How Safe Is Safe Enough for Self-Driving Vehicles? Risk Analysis, 2018. doi:10.1111/risa.13116. https://doi.org/10.1111/risa.13116
 - Noah Castelo, Maarten W. Bos, and Donald R. Lehmann. Task-Dependent Algorithm Aversion. Springer eBooks, 2019. doi:10.1177/0022243719851788. https://doi.org/10.1177/0022243719851788
 - Jennifer Marie Logg, Julia Alexandra Minson, and Don A. Moore. Algorithm appreciation: People prefer algorithmic to human judgment. Organizational Behavior and Human Decision Processes, 2019. doi:10.1016/j.obhdp.2018.12.005. https://doi.org/10.1016/j.obhdp.2018.12.005
 - Berkeley J. Dietvorst, Joseph P. Simmons, and Cade Massey. Overcoming Algorithm Aversion: People Will Use Imperfect Algorithms If They Can (Even Slightly) Modify Them. Management Science, 2016. doi:10.1287/mnsc.2016.2643. https://doi.org/10.1287/mnsc.2016.2643

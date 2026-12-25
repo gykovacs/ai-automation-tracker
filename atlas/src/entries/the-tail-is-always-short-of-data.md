@@ -22,8 +22,7 @@ The pattern is not peculiar to weather. Language models whose arithmetic is near
 2. **untested** † In finance or safety, AI-designed defences, such as buffers, stress scenarios or redundancy, perform at least as well as human-designed ones in a historical or simulated crisis that the training data did not include.
    - Basis: No study compares AI-designed and human-designed defences in an unseen crisis.
 
-In 2019-era models, calibration degraded across 80 shifted variants of CIFAR-10 and ImageNet [@ovadia2019can].
-
 ## Research so far
 
 The best evidence is from weather, and it gives the entry exactly its scope. GenCast beats the leading operational ensemble on 97.4% of 1,320 targets and predicts extreme weather and tropical cyclones better [@price2024probabilistic]. AI does well on extremes that have precedents in its data. But the FourCastNet of the example, trained without Category 3–5 tropical cyclones, could not forecast Category 5 storms. Versions that lacked such storms in only one basin showed some, reduced, skill there, matching the full model on only 3 of 13 Western Pacific storms [@sun2025can]. So the first criterion fails where no precedent exists anywhere in the data, which is the entry's case. A regional record can look like extrapolation without being one: GraphCast forecast the April 2024 Dubai storm, with nearly twice the highest rainfall for that region in its training data, 8 days ahead, but the authors trace this to stronger, similar storms elsewhere in the training data and find no evidence of extrapolation [@sun2025predicting]. People do not predict such events better. The human role argued here is the design of defences and the authority to decide, and no study measures AI against people on that.
+ Models also struggle to tell when they are outside their data: in 2019-era models, calibration degraded across 80 shifted variants of CIFAR-10 and ImageNet [@ovadia2019can].

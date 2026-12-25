@@ -9,6 +9,20 @@
 # To find status changes since a commit or tag: python3 tools/updates.py --since <ref>
 
 - date: 2026-12-25
+  kind: Status change
+  text: >-
+    A review of every test applied the atlas's own rules more strictly. Tests whose period has not
+    ended, and tests decided only by a proxy or by the absence of evidence, are now untested; two
+    move to met in part. Sources not read in full were removed. The tests now stand at 6 met, 26
+    met in part, 82 not met and 133 untested.
+
+- date: 2026-12-25
+  kind: New evidence
+  text: >-
+    [[attention-works-like-a-queue]] gains ICLR's review data: reviews per paper kept pace with
+    submissions while reviews grew shorter and less confident. No test changes status.
+
+- date: 2026-12-25
   kind: Design
   text: >-
     The grid now lists every need by number and title, with a badge for its trend and one square per

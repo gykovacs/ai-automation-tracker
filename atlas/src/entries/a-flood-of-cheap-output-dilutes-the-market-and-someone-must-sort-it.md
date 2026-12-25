@@ -14,12 +14,15 @@ Illustration shows the same pressure with a cleaner comparison. After the NovelA
 ## Tests
 
 1. **not met** After a flood of AI output, attention or revenue per human-made work in the exposed segment falls no more than in comparable unexposed segments.
+   - Evidence: After Pixiv allowed AI images in October 2022, bookmarks of illustrators who did not adopt AI fell 28.5% to 32.4% against comics, and their uploads about 10% [@kim2026does]; on Amazon, revenue per book without AI fell in seven of eight genres [@chakrabarty2026generative].
    - Basis: Pixiv, difference-in-differences against comics: bookmarks of non-adopting illustrators fell 28.5% to 32.4% and uploads about 10% after the October 2022 launch (kim2026does, pp. 16, 20). Amazon books, associational: revenue per no-AI book fell in seven of eight genres, and books with no AI text held about 63% of top-25 places in the genres most exposed to AI, against about 88% in the least exposed (chakrabarty2026generative, pp. 3, 7).
    - Sources: @kim2026does, @chakrabarty2026generative
 2. **partly met** † A platform sorts a flood of AI output automatically, without self-reported labels, user reports or limits set by people, and overall engagement does not fall.
+   - Evidence: On Kuaishou's local-life channel the recommender gave AI-made videos less exposure while overall engagement did not fall, but the AI videos were identified from the platform's own tool metadata, not detected [@shi2026scale]; Pixiv's flag rests on self-report [@kim2026does].
    - Basis: On Kuaishou's local-life channel the recommender gave AI-made videos less exposure (median difference −59, p. 7) while overall engagement did not fall (elasticities 0.026 and 0.025, not significant, p. 32), but AI videos were identified from the platform's own tool metadata, not detected, and the study is observational, on one channel, with platform co-authors (shi2026scale). Pixiv's AI flag rests on self-report, checked by a detector and by user reports (kim2026does, pp. 7–8).
    - Sources: @shi2026scale, @kim2026does
 3. **not met** Buyers sort a flooded market themselves: work they suspect is AI-made loses sales or rank against comparable work, without platform filtering.
+   - Evidence: Among 78 bestselling books, those whose reviews flagged AI authorship ranked no lower than the others (median rank 5.5 against 7.0, p = 0.604), on one snapshot with no sales data [@dibia2026is].
    - Basis: Close proxy, rank among bestsellers: in 1,577 Amazon reviews of 78 bestselling books, 4.4% of critical reviews flagged AI authorship, and flagged books ranked no lower than unflagged ones (median 5.5 against 7.0, p = 0.604) (dibia2026is, pp. 6, 8–9). One snapshot of bestsellers only, with no sales data.
    - Sources: @dibia2026is
 4. **untested** After a flood, the share of sales or attention going to established or verified producers does not rise.

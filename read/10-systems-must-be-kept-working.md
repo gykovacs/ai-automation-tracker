@@ -2,8 +2,8 @@
 
 *Part IV. Done?*
 
-What lasts must first be kept working, and the gaps of an automated process show only over time, after the adjustments people made have stopped.
-Someone has to make the parts fit and keep them working.
+A result that is done must also stay done, and the gaps of an automated process show only over time, after the adjustments people made have stopped.
+Someone has to keep it working.
 The real process differs from the written one, information is lost between layers, a small centre cannot answer every disturbance, what AI builds must be maintained, and the checks on it go stale as the models beneath it change.
 
 **Entries**
@@ -142,9 +142,9 @@ When the load was very high, operators stopped attending to every robot: they pl
 Errors were correlated even across model families, because hard cases are hard for all ([Zavattari et al., 2026](https://arxiv.org/abs/2607.28317)).
 Targeted human review of cases a monitor had flagged raised detection ([Kale et al., 2025](https://arxiv.org/abs/2508.19461)), the second route working at small scale.
 In production, people still evaluate most agents and step in within ten steps for most of them ([Pan et al., 2025](https://arxiv.org/abs/2512.04123)).
-The first route is starting in code: at one software firm, automated review overtook human review in coverage within months, in the same entry ([He et al., 2026](https://arxiv.org/abs/2607.01904)).
+The first route is starting in code: at one software firm, automated review overtook human review in coverage within months ([He et al., 2026](https://arxiv.org/abs/2607.01904)).
 
-So the qualified entry holds, though the direct test is still to be run.
+So the entry holds, though the direct test is still to be run.
 How far agents can absorb variety depends on how well their work can be checked, and on that the evidence is mixed.
 Neither criterion is met for work without automatic checks.
 
@@ -183,7 +183,7 @@ It received 225,492 complaints, paid £32.7 million in redress and was fined £2
 
 **Tests: what would show the limit giving way**
 
-- **10.4a** · not met · checked 2026-12 — A large bank, insurer or government agency replaces a core system at least 20 years old by 2030 through a migration in which AI writes most of the new code, taking under two years from start to full cutover and causing no outage that a regulator or auditor reports as major. *Evidence:* Not met in the cases read: the US defence contract-payment system built in 1964 has reached only a proof of concept for automated code translation, without funding to start the work in 2025, and of the ten critical federal systems named in 2019 three had been modernised by February 2025 ([U.S. Government Accountability Office, 2025](https://www.gao.gov/products/gao-25-107795)). The Commonwealth Bank moved its core to the cloud in 18 months with three hours offline, but the core dated from about 2010 and no use of AI was reported ([of Australia, 2026](https://www.commbank.com.au/articles/newsroom/2026/03/commonwealth-bank-core-banking-cloud-migration-case-study.html)).
+- **10.4a** · untested · checked 2026-12 — A large bank, insurer or government agency replaces a core system at least 20 years old by 2030 through a migration in which AI writes most of the new code, taking under two years from start to full cutover and causing no outage that a regulator or auditor reports as major.
 - **10.4b** · partly met · checked 2026-12 — † In published industrial studies, AI-led migrations of production code pass the existing tests and land with at least 80% of the changed code written by the AI, both in modern languages and in legacy ones such as COBOL, PL/I or assembler. *Evidence:* Met for modern code at Google: in one migration 80% of the code in landed changes was written by AI, and in another 87% of the AI’s code was committed unchanged ([Nikolov et al., 2025](https://arxiv.org/abs/2501.06972)), though in a third set the model made 69% of the edits ([Ziftci et al., 2025](https://arxiv.org/abs/2504.09691)). Untested for legacy languages: no field study reports such shares, and IBM’s COBOL assistant has a developer approve each translated method ([Froimovich et al., 2025](https://arxiv.org/abs/2507.23356)).
 - **10.4c** · met · checked 2026-12 — In Eurostat’s survey, fewer than half of the EU enterprises that have considered AI cite incompatibility with existing equipment, software or systems as a reason for not using it, fewer than half cite difficulties with data, and neither is the reason cited most often. *Evidence:* Met: in 2026, 42.6% of EU enterprises that had considered AI cited incompatibility with existing systems and 40.5% difficulties with data, behind lack of expertise (67.4%), privacy (55.0%) and legal uncertainty (54.4%) ([Eurostat, 2026](https://ec.europa.eu/eurostat/databrowser/view/isoc_e_airnus/default/table)).
 
@@ -198,7 +198,7 @@ Nevada’s systems, replaced between 2010 and 2015, crashed when claims rose fro
 The six states that were replacing their systems planned two to seven years and \$35 to \$85 million each, and the two that had finished took about six years (p. 18); Delaware’s data sat in about ten systems, and it hired a vendor to gather and clean them (p. 57) ([U.S. Government Accountability Office, 2023](https://www.gao.gov/products/gao-23-105478)).
 The switch is a risk of its own.
 The Commonwealth Bank of Australia replaced its core banking system in five years, to 2012, at a cost of more than A\$1 billion ([Winterford, 2012](https://www.itnews.com.au/news/commbank-declares-core-bank-overhaul-complete-321165)).
-In 2025 it moved that core, which serves 16 million active accounts, to the cloud in 18 months, with five dress rehearsals instead of the three planned and three hours offline; the bank reports no use of AI in the migration ([of Australia, 2026](https://www.commbank.com.au/articles/newsroom/2026/03/commonwealth-bank-core-banking-cloud-migration-case-study.html)).
+In 2025 it moved that core, which serves 16 million active accounts, to the cloud in 18 months, with five dress rehearsals instead of the three planned and three hours offline; the bank reports no use of AI in the migration ([Commonwealth Bank of Australia, 2026](https://www.commbank.com.au/articles/newsroom/2026/03/commonwealth-bank-core-banking-cloud-migration-case-study.html)).
 So a large core can move in under two years, but the case says nothing about AI.
 
 The counter-evidence is strong where the code is modern and well tested.
@@ -222,7 +222,6 @@ Old systems slow automation where they carry the core of a business and the swit
 - U.S. Government Accountability Office. Information Technology: Agencies Need to Plan for Modernizing Critical Decades-Old Legacy Systems (GAO-25-107795). https://www.gao.gov/products/gao-25-107795, 2025. URL https://www.gao.gov/products/gao-25-107795. https://www.gao.gov/products/gao-25-107795
 - Slaughter and May. An Independent Review Following TSB's Migration onto a New IT Platform in April 2018. https://www.tsb.co.uk/content/dam/tsb-public/documents/media-centre/Slaughter-and-May-final-report.pdf, 2019. URL https://www.tsb.co.uk/content/dam/tsb-public/documents/media-centre/Slaughter-and-May-final-report.pdf. https://www.tsb.co.uk/content/dam/tsb-public/documents/media-centre/Slaughter-and-May-final-report.pdf
 - Financial Conduct Authority. Final Notice: TSB Bank plc. https://www.fca.org.uk/publication/final-notices/tsb-bank-plc-2022.pdf, 2022. URL https://www.fca.org.uk/publication/final-notices/tsb-bank-plc-2022.pdf. https://www.fca.org.uk/publication/final-notices/tsb-bank-plc-2022.pdf
-- Commonwealth Bank of Australia. Align, focus and believe: Lessons from Commonwealth Bank's core banking transformation. https://www.commbank.com.au/articles/newsroom/2026/03/commonwealth-bank-core-banking-cloud-migration-case-study.html, 2026. URL https://www.commbank.com.au/articles/newsroom/2026/03/commonwealth-bank-core-banking-cloud-migration-case-study.html. https://www.commbank.com.au/articles/newsroom/2026/03/commonwealth-bank-core-banking-cloud-migration-case-study.html
 - Stoyan Nikolov et al. How is Google using AI for internal code migrations? arXiv:2501.06972, 2025. URL https://arxiv.org/abs/2501.06972. https://arxiv.org/abs/2501.06972
 - Celal Ziftci et al. Migrating Code At Scale With LLMs At Google. arXiv:2504.09691, 2025. URL https://arxiv.org/abs/2504.09691. https://arxiv.org/abs/2504.09691
 - Shmulik Froimovich et al. Quality Evaluation of COBOL to Java Code Transformation. arXiv:2507.23356, 2025. URL https://arxiv.org/abs/2507.23356. https://arxiv.org/abs/2507.23356
@@ -230,6 +229,7 @@ Old systems slow automation where they carry the core of a business and the swit
 - U.S. Government Accountability Office. Unemployment Insurance: DOL Needs to Further Help States Overcome IT Modernization Challenges (GAO-23-105478). https://www.gao.gov/products/gao-23-105478, 2023. URL https://www.gao.gov/products/gao-23-105478. https://www.gao.gov/products/gao-23-105478
 - Rafter. Cobol Programmers Answer Call to Shore Up Unemployment Benefits Systems. https://spectrum.ieee.org/cobol-programmers-answer-call-unemployment-benefits-systems, 2020. URL https://spectrum.ieee.org/cobol-programmers-answer-call-unemployment-benefits-systems. https://spectrum.ieee.org/cobol-programmers-answer-call-unemployment-benefits-systems
 - Winterford. CommBank declares core bank overhaul complete. https://www.itnews.com.au/news/commbank-declares-core-bank-overhaul-complete-321165, 2012. URL https://www.itnews.com.au/news/commbank-declares-core-bank-overhaul-complete-321165. https://www.itnews.com.au/news/commbank-declares-core-bank-overhaul-complete-321165
+- Commonwealth Bank of Australia. Align, focus and believe: Lessons from Commonwealth Bank's core banking transformation. https://www.commbank.com.au/articles/newsroom/2026/03/commonwealth-bank-core-banking-cloud-migration-case-study.html, 2026. URL https://www.commbank.com.au/articles/newsroom/2026/03/commonwealth-bank-core-banking-cloud-migration-case-study.html. https://www.commbank.com.au/articles/newsroom/2026/03/commonwealth-bank-core-banking-cloud-migration-case-study.html
 - Anh T. V. Dau et al. COBOL-Coder: Domain-Adapted Large Language Models for COBOL Code Generation and Translation. arXiv:2604.03986, 2026. URL https://arxiv.org/abs/2604.03986. https://arxiv.org/abs/2604.03986
 
 </details>
@@ -325,7 +325,8 @@ A partial counter is that the parallel run can itself be largely automated; then
 The human work shifts to keeping the system in step: doing the unrecorded part of the process, carrying information across layers, answering disturbances no rule foresaw, keeping old systems running while they are replaced, and maintaining what AI builds.
 Old systems cut both ways: AI already writes most of the code in some migrations of modern code, but in the cases read, people still review the changes, find the funding and decide when to switch over.
 Checks go stale too: providers give no contractual guarantee of behaviour across model updates, and cheap revalidation has not been shown.
-Most tests are unmet or untested; automatic faithfulness raters meet their test in part, when each claim is checked against a short passage, and the one trial on maintenance found no penalty, but over one session rather than the year its test asks.
+Fewer than half of the EU firms that considered AI cite incompatible old systems as a reason not to use it, so that test is met: old systems slow adoption less than expertise, privacy and legal doubt do.
+Most other tests are unmet or untested; automatic faithfulness raters meet their test in part, when each claim is checked against a short passage, and the one trial on maintenance found no penalty, but over one session rather than the year its test asks.
 
 ## Where the ideas come from
 

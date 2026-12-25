@@ -182,7 +182,8 @@ The same work shows that jobs kept human by social choice can keep wages rising,
 That a falling labour share can raise wages is formalised and estimated across twelve countries ([Autor and Kausik, 2026](https://arxiv.org/abs/2601.06343)).
 That essential, unimprovable tasks absorb a rising share of spending is Baumol’s ([Baumol, 1967](https://www.jstor.org/stable/1812111)), and a recent calibration finds that a few such tasks cap growth ([Jones and Tonetti, 2026](https://www.nber.org/papers/w36050)).
 The displacement and reinstatement accounting is [Acemoğlu and Restrepo (2019)](https://doi.org/10.1257/jep.33.2.3); the origins and premium of new work are [Autor et al. (2024)](https://doi.org/10.1093/qje/qjae008) and [Autor et al. (2026)](https://doi.org/10.1146/annurev-economics-092325-041649); the reallocation to superstar firms is [Autor et al. (2020)](https://doi.org/10.1093/qje/qjaa004); verification as the scarce input is [Kolb and Caron (2026)](https://arxiv.org/abs/2608.11512).
-Whether the roles this atlas identifies are paid as scarce expertise or as common labour has not been studied. *Status:* the theoretical positions are clear and conflict; the decisive measurement, of pay in the roles that remain, does not yet exist.
+Whether the roles this atlas identifies are paid as scarce expertise or as common labour has not been studied.
+The theoretical positions are clear and conflict; the decisive measurement, of pay in the roles that remain, does not yet exist.
 
 <details><summary>References (10)</summary>
 

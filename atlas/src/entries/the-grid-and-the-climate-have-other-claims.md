@@ -13,8 +13,8 @@ Singapore paused new data centres in 2019 over the supply of electricity and lan
 
 ## Tests
 
-1. **not met** In the main AI markets, new data-centre load from 2024 to 2027 is connected without waiting years for the grid, and more than half of it is met by new low-carbon generation.
-   - Evidence: Not met on either leg: waits for a grid connection can reach five to ten years in many jurisdictions, and about a fifth of the data-centre capacity planned to 2030 is at risk of grid delay [@agency2026key; @agency2025energy]. Renewables meet nearly half of the added demand to 2030 and gas and coal over 40%; in the United States gas adds more (130 TWh) than renewables (110 TWh) [@agency2025energy].
+1. **untested** In the main AI markets, new data-centre load from 2024 to 2027 is connected without waiting years for the grid, and more than half of it is met by new low-carbon generation.
+   - Evidence: Untested until the period the test names ends, in 2027; so far, waits for a grid connection can reach five to ten years in many jurisdictions, and about a fifth of the data-centre capacity planned to 2030 is at risk of grid delay [@agency2026key; @agency2025energy]. Renewables meet nearly half of the added demand to 2030 and gas and coal over 40%; in the United States gas adds more (130 TWh) than renewables (110 TWh) [@agency2025energy].
    - Basis: Grid waits of 5-10 years in many jurisdictions (IEA 2026 Key Questions p.21); about 20% of planned data-centre capacity to 2030 at risk of grid delay, Dublin connections paused until 2030 (IEA 2025 Energy and AI pp.94, 96); renewables meet nearly half of added demand to 2030, gas and coal over 40%, US gas adds 130 TWh vs renewables 110 TWh (IEA 2025 p.87); gas generation for data centres more than doubles to ~340 TWh by 2030 (IEA 2026 pp.49-50). Projections, but the delays are present.
    - Sources: @agency2026key, @agency2025energy
 2. **not met** No major data-centre market caps, pauses or attaches conditions to new data-centre grid connections for reasons of energy supply or climate.

@@ -14,7 +14,7 @@ What a model knows was true of the world it learned from, and that world does no
 
 ## Where the chapter stands
 
-None of the tests is met, and most have not been run. Models lose accuracy as the world moves past their data; performance falls on data from new places and times; and deployed models still learn little on the job. The target also moves because of AI itself, which no benchmark tests end to end.
+None of the tests is met, and half have not been run. Models lose accuracy as the world moves past their data; performance falls on data from new places and times; and deployed models still learn little on the job. The target also moves because of AI itself, which no benchmark tests end to end.
 
 ## Where the ideas come from
 

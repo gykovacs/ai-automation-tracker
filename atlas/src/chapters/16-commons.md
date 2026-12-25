@@ -4,7 +4,7 @@ title: Human work is AI's raw material
 labels:
 - ch:commons
 ---
-A system can be kept working and still lose what feeds it. AI learns from human work and then competes with it, so its supply of fresh knowledge depends on people continuing to produce it.
+Knowledge can be lost at its source. AI learns from human work and then competes with it, so its supply of fresh knowledge depends on people continuing to produce it.
 
 {{entry ai-needs-the-human-work-it-displaces}}
 

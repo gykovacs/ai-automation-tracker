@@ -5,7 +5,7 @@
 > *How does it get done, and who’s steering?* A person kept in the loop is meant to catch what the AI gets wrong, agents that act must be watched, and the work moves only as fast as its slowest part.
 > This part asks why the human in the loop is a fragile check, what agents must be watched for, and what the slowest step, coupled work and the physical world do to the gain.
 
-Where no outside anchor exists, the check is a person, and that check is fragile: the arrangement itself wears the person down: attention fades, skills fade, and the person may be left with the blame but not the control.
+A person kept in the loop is meant to catch what the AI gets wrong, and that check is fragile, because the arrangement itself wears the person down: attention fades, skills fade, and the person may be left with the blame but not the control.
 
 **Entries**
 
@@ -170,8 +170,6 @@ Three of six ways of using the assistant went with high quiz scores; all three i
 In an EEG study, 83% of students who wrote essays with a chatbot (15 of 18) could not correctly quote their own essay minutes later, against 11% (2 of 18) of those who wrote with search or unaided ([Kosmyna et al., 2025](https://arxiv.org/abs/2506.08872)).
 The endoscopy study in the example is observational, a before-and-after comparison over a few months.
 A prospective trial in Norway with 13 endoscopists and 5,013 colonoscopies found no deskilling once the AI was removed: the share of colonoscopies in which the less experienced doctors found a polyp of 5 mm or more went from 31.9% before exposure to 36.3% after (odds ratio 1.03, 95% interval 0.79 to 1.34), with no change for the experienced; its authors note that it measured detection after removal rather than alongside AI use, as the Polish study did, and that it may be underpowered ([Pedersen et al., 2026](https://doi.org/10.1055/a-2858-7084)).
-Longer records point the other way.
-At a Japanese centre where half the rooms had AI from 2021 to 2023, the detection rate in procedures done without it was maintained and did not decline over the three years, in 4,712 matched patients ([Okumura et al., 2025](https://doi.org/10.1055/a-2661-2624)).
 Doctors trained with AI from the start may even do better without it: in a retrospective comparison of three such trainees with three trained conventionally, in 6,000 patients, the AI-trained group’s later unaided adenoma detection rate was 35.5% against 30.3% ([Orzeszko et al., 2025](https://doi.org/10.1007/s00464-025-11890-3)).
 Both are single-centre observational studies, and the second has only six doctors.
 
@@ -191,14 +189,13 @@ The strongest counter-evidence is that the loss depends on how AI is used: engag
 And AI tutoring designed for learning beat active learning in class ([Kestin et al., 2025](https://doi.org/10.1038/s41598-025-97652-6)).
 So deskilling depends largely on how AI is used, which firms can design against, though at a cost in speed.
 
-<details><summary>References (12)</summary>
+<details><summary>References (11)</summary>
 
 - Krzysztof Budzyń et al. Endoscopist deskilling risk after exposure to artificial intelligence in colonoscopy: a multicentre, observational study. The Lancet. Gastroenterology & hepatology, 2025. doi:10.1016/S2468-1253(25)00133-5. https://doi.org/10.1016/S2468-1253(25)00133-5
 - Judy Hanwen Shen and Alex Tamkin. How AI Impacts Skill Formation. arXiv:2601.20245, 2026. URL https://arxiv.org/abs/2601.20245. https://arxiv.org/abs/2601.20245
 - Hamsa Bastani et al. Generative AI without guardrails can harm learning: Evidence from high school mathematics. Proceedings of the National Academy of Sciences, 2025. doi:10.1073/pnas.2422633122. https://doi.org/10.1073/pnas.2422633122
 - Nataliya Kosmyna et al. Your Brain on ChatGPT: Accumulation of Cognitive Debt when Using an AI Assistant for Essay Writing Task. arXiv:2506.08872, 2025. URL https://arxiv.org/abs/2506.08872. https://arxiv.org/abs/2506.08872
 - Tom Andre Pedersen et al. Learning and deskilling effects of artificial intelligence in colonoscopy among endoscopists with different levels of experience: a pragmatic, prospective trial. Endoscopy, 2026. doi:10.1055/a-2858-7084. https://doi.org/10.1055/a-2858-7084
-- Taishi Okumura et al. Long-term impact of computer-aided adenoma detection: a prospective observational study. Endoscopy, 2025. doi:10.1055/a-2661-2624. https://doi.org/10.1055/a-2661-2624
 - Zofia Orzeszko et al. The implementation of computer-aided detection in an initial endoscopy training improves the quality measures of trainees' future colonoscopies: a retrospective cohort study. Surgical Endoscopy, 2025. doi:10.1007/s00464-025-11890-3. https://doi.org/10.1007/s00464-025-11890-3
 - Elena Hayoung Lee et al. Relying on AI at work reduces self-efficacy, ownership, and meaning while active collaboration mitigates the effects. Scientific Reports, 2026. doi:10.1038/s41598-026-42312-6. https://doi.org/10.1038/s41598-026-42312-6
 - Suqing Wu et al. Human-generative AI collaboration enhances task performance but undermines human's intrinsic motivation. Scientific Reports, 2025. doi:10.1038/s41598-025-98385-2. https://doi.org/10.1038/s41598-025-98385-2

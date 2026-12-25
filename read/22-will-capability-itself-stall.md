@@ -35,7 +35,7 @@ US yields of corn, soybeans, cotton and wheat have grown at about 1.5% a year si
 
 - **22.1a** · met · checked 2026-12 — The METR 50% time horizon of the best public model grows by at least a factor of two in at least one of any two successive 12-month periods, on a fixed task suite. *Evidence:* Met, so capability continues: the 50% time horizon is doubling every 3.6 months (95% CI 2.1–4.9), and every 1.65 months on verifiable tasks ([Kinniment et al., 2026](https://metr.org/blog/2026-11-20-q4-2026-capability-update/)), after doubling about every seven months from 2019 to 2025 ([Kwa et al., 2025](https://arxiv.org/abs/2503.14499)); both are far faster than the twofold-a-year rate the test requires.
 - **22.1b** · untested · checked 2026-12 — On a held-out benchmark refreshed each year, the gain per tenfold increase in training plus inference compute does not halve over two successive model generations.
-- **22.1c** · partly met · checked 2026-12 — The time horizon passes 1,000 hours on verifiable tasks by 2029 with doubling times under six months. *Evidence:* The doubling-time leg holds: 3.6 months overall and 1.65 on verifiable tasks, under six. The horizon leg does not yet: about 40 hours against 1,000, and the suites’ longest task is 200 hours, so 1,000 cannot be measured on them ([Kinniment et al., 2026](https://metr.org/blog/2026-11-20-q4-2026-capability-update/)).
+- **22.1c** · untested · checked 2026-12 — The time horizon passes 1,000 hours on verifiable tasks by 2029 with doubling times under six months.
 
 **Research so far.** Pretraining loss falls as a power law of compute, so each doubling buys less in absolute terms ([Kaplan et al., 2020](https://arxiv.org/abs/2001.08361); [Hoffmann et al., 2022](https://arxiv.org/abs/2203.15556)).
 Public human text will be fully used between 2026 and 2032 ([Villalobos et al., 2022](https://arxiv.org/abs/2211.04325)).
@@ -48,7 +48,7 @@ Measured against time rather than compute, three of four capability indices are 
 METR notes, though, that agents have worse judgement than experts on tasks without clear feedback, and that easy-to-run evaluations may overstate real-world capability ([Kinniment et al., 2026](https://metr.org/blog/2026-11-20-q4-2026-capability-update/)).
 Horizons at 80% reliability are four to six times shorter than at 50% ([Kwa et al., 2025](https://arxiv.org/abs/2503.14499)).
 
-How far from settling: the first test is met, and the third is met on its doubling leg, so the trend currently runs against the bet.
+How far from settling: the first test is met, and the third, untested until 2029, holds so far on its doubling leg, so the trend currently runs against the bet.
 The strongest counter-evidence is the shortened doubling time.
 The strongest support is METR’s own caveat on tasks without feedback.
 
@@ -85,12 +85,12 @@ Ideas crossed fields; the problem, and the choice to try it, came from people.
 
 **Tests: what would show capability continuing**
 
-- **22.2a** · not met · checked 2026-12 — An AI system, without a human choosing the direction, proposes a framework that expert panels judge new (not traceable to prior work in a dependency analysis like Askianakis’s) and that is adopted in at least ten independent papers within two years. *Evidence:* In the Lean proof of the Riemann hypothesis ([Banks, 2026](https://arxiv.org/abs/2612.09198)), the hardest checked case, a proxy dependency analysis found every one of 58 examined steps uses an earlier technique ([Askianakis, 2026](https://arxiv.org/abs/2612.00887)); the unit-distance disproof “relies crucially on” three earlier lines of work ([Alon et al., 2026](https://arxiv.org/abs/2605.20695)); DeepMind’s authors credit manipulation or retrieval, not creativity ([Feng et al., 2026b](https://arxiv.org/abs/2602.10177)). OpenAI’s claimed Poincaré disproof works in existing frameworks ([OpenAI, 2026a](https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026)) and was unchecked by 7 December 2026 ([The Next Web, 2026](https://thenextweb.com/news/openai-smooth-4d-poincare-conjecture-disproof)); adoption cannot yet be counted.
+- **22.2a** · untested · checked 2026-12 — An AI system, without a human choosing the direction, proposes a framework that expert panels judge new (not traceable to prior work in a dependency analysis like Askianakis’s) and that is adopted in at least ten independent papers within two years.
 - **22.2b** · untested · checked 2026-12 — Dependency analyses of the five most-cited AI-originated results of 2025–2027 find that 80% or fewer of their steps reuse a complete earlier argument.
 - **22.2c** · untested · checked 2026-12 — Depth, operationalised: on problems whose solutions require concepts absent from pre-cut-off literature (dated, held-out), AI success reaches at least 10% where human experts reach more than 30%.
 
 **Research so far.** AI now proves major theorems inside existing frames.
-The clearest case is the machine-certified Lean proof of the Riemann hypothesis, found with Claude in November 2026 ([Banks, 2026](https://arxiv.org/abs/2612.09198)).
+The clearest case is the machine-certified Lean proof of the Riemann hypothesis, found by Levent Alpöge with Claude in November 2026 ([Alpöge, 2026](https://alpo.ge/remark.pdf); [Lean FRO and Mathlib Initiative, 2026](https://leanprover-community.github.io/blog/posts/riemann-hypothesis/)).
 A dependency analysis of 58 steps, chosen afterwards, found that each uses at least one technique documented earlier, that in 48 an earlier argument performs the complete inference for a comparable purpose, and that in seven of the other ten earlier techniques combine to give the local conclusion; most of the 807,003 formal declarations were not classified ([Askianakis, 2026](https://arxiv.org/abs/2612.00887)).
 The analysis also shows where judgement still mattered: finding one auxiliary object that serves two arguments at once.
 An end-to-end reconstruction from earlier work remains conditional on one shared estimate, which the earlier sources do not supply at full strength ([Askianakis, 2026](https://arxiv.org/abs/2612.00887)).
@@ -127,7 +127,7 @@ None of these isolates problems that need new concepts, and none reports human e
 
 How far from settling: the RH proof and the claimed Poincaré disproof are the hardest test cases so far.
 The analysis of the first supports “recombination at scale”, not a new frame; the second had not been checked by December.
-The strongest counter is the sheer reach of recombination: if the proof stands, it solved a problem open for 167 years.
+The strongest counter is the sheer reach of recombination: the machine-checked proof settled a problem open for 167 years.
 If recombination at this scale suffices for the hardest open problems, the distinction may matter less economically than the bet assumes.
 
 <details><summary>References (17)</summary>
@@ -136,17 +136,17 @@ If recombination at this scale suffices for the hardest open problems, the disti
 - OpenAI. An OpenAI model has disproved a central conjecture in discrete geometry. https://openai.com/index/model-disproves-discrete-geometry-conjecture/, 2026b. https://openai.com/index/model-disproves-discrete-geometry-conjecture/
 - Noga Alon et al. Remarks on the disproof of the unit distance conjecture. arXiv:2605.20695, 2026. URL https://arxiv.org/abs/2605.20695. https://arxiv.org/abs/2605.20695
 - Kakaes. Why the Legendary Erdős Problems Are Falling to AI. https://www.quantamagazine.org/how-ai-tore-through-a-mathematical-community-20260803/, 2026. https://www.quantamagazine.org/how-ai-tore-through-a-mathematical-community-20260803/
-- William D. Banks. The Alpöge-Claude proof of the Riemann hypothesis. arXiv:2612.09198, 2026. URL https://arxiv.org/abs/2612.09198. https://arxiv.org/abs/2612.09198
+- Levent Alpöge. Remark on a proof of the Riemann Hypothesis with Claude. Author's web page, 20 November 2026 (four-page note, untitled), 2026. URL https://alpo.ge/remark.pdf. https://alpo.ge/remark.pdf
+- Lean FRO and Mathlib Initiative. Lean verification of the Riemann Hypothesis. Lean community blog, 21 November 2026, 2026. URL https://leanprover-community.github.io/blog/posts/riemann-hypothesis/. https://leanprover-community.github.io/blog/posts/riemann-hypothesis/
 - Leonidas Askianakis. Recombining earlier mathematics in an AI-assisted proof: The Alpöge-Claude Lean proof of the Riemann hypothesis. arXiv:2612.00887, 2026. URL https://arxiv.org/abs/2612.00887. https://arxiv.org/abs/2612.00887
-- Tony Feng et al. Towards Autonomous Mathematics Research. arXiv:2602.10177, 2026b. URL https://arxiv.org/abs/2602.10177. https://arxiv.org/abs/2602.10177
-- OpenAI. Exotic four-spheres detected by Khovanov homology (and five companion manuscripts with Lean formalisation). https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026, 2026a. URL https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026. https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026
-- The Next Web. OpenAI says its AI disproved the smooth 4D Poincare conjecture. https://thenextweb.com/news/openai-smooth-4d-poincare-conjecture-disproof, 2026. URL https://thenextweb.com/news/openai-smooth-4d-poincare-conjecture-disproof. https://thenextweb.com/news/openai-smooth-4d-poincare-conjecture-disproof
 - Paul E. Smaldino and Richard L. McElreath. The natural selection of bad science. Royal Society Open Science, 2016. doi:10.1098/rsos.160384. https://doi.org/10.1098/rsos.160384
 - Pierre Azoulay, Joshua Graff Zivin, and Gustavo Manso. Incentives and creativity: evidence from the academic life sciences. The RAND Journal of Economics, 2011. doi:10.1111/j.1756-2171.2011.00140.x. https://doi.org/10.1111/j.1756-2171.2011.00140.x
-- Levent Alpöge. Remark on a proof of the Riemann Hypothesis with Claude. Author's web page, 20 November 2026 (four-page note, untitled), 2026. URL https://alpo.ge/remark.pdf. https://alpo.ge/remark.pdf
 - W. T. Gowers and Michael A. Nielsen. Massively collaborative mathematics. Nature, 2009. doi:10.1038/461879a. https://doi.org/10.1038/461879a
 - Alexander Novikov et al. AlphaEvolve: A coding agent for scientific and algorithmic discovery. arXiv:2506.13131, 2025. URL https://arxiv.org/abs/2506.13131. https://arxiv.org/abs/2506.13131
 - Tony Feng et al. Semi-Autonomous Mathematics Discovery with Gemini: A Case Study on the Erdős Problems. arXiv:2601.22401, 2026a. URL https://arxiv.org/abs/2601.22401. https://arxiv.org/abs/2601.22401
+- Tony Feng et al. Towards Autonomous Mathematics Research. arXiv:2602.10177, 2026b. URL https://arxiv.org/abs/2602.10177. https://arxiv.org/abs/2602.10177
+- OpenAI. Exotic four-spheres detected by Khovanov homology (and five companion manuscripts with Lean formalisation). https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026, 2026a. URL https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026. https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026
+- The Next Web. OpenAI says its AI disproved the smooth 4D Poincare conjecture. https://thenextweb.com/news/openai-smooth-4d-poincare-conjecture-disproof, 2026. URL https://thenextweb.com/news/openai-smooth-4d-poincare-conjecture-disproof. https://thenextweb.com/news/openai-smooth-4d-poincare-conjecture-disproof
 - Simons Institute. AI Systems Solve Many, But Not All, Research-Level Math Problems in Rigorous New Benchmark. https://simons.berkeley.edu/news/ai-systems-solve-many-not-all-research-level-math-problems-rigorous-new-benchmark, 2026. URL https://simons.berkeley.edu/news/ai-systems-solve-many-not-all-research-level-math-problems-rigorous-new-benchmark. https://simons.berkeley.edu/news/ai-systems-solve-many-not-all-research-level-math-problems-rigorous-new-benchmark
 - Epoch AI. FrontierMath: Open Problems. https://epoch.ai/frontiermath/open-problems, 2026. URL https://epoch.ai/frontiermath/open-problems. https://epoch.ai/frontiermath/open-problems
 
@@ -279,7 +279,7 @@ The task that the model failed did not look harder to the people doing it; nothi
 - **22.5a** · partly met · checked 2026-12 — A model’s internal activity predicts brain responses at the noise ceiling both for language comprehension and for at least one function outside the language network, such as reasoning, social inference or planning. *Evidence:* Met for language comprehension: the best transformer models predict nearly 100% of the explainable variance in brain responses to sentences ([Schrimpf et al., 2021](https://doi.org/10.1073/pnas.2105646118)). Not measured beyond it in the works read; on the same kind of data, brain similarity rises with word prediction and then falls for the best models ([Caucheteux and King, 2022](https://doi.org/10.1038/s42003-022-03036-1)), and in the brain, language and thought run on separate networks ([Mahowald et al., 2024](https://doi.org/10.1016/j.tics.2024.01.011)).
 - **22.5b** · untested · checked 2026-12 — On a battery built to cover the functions that benchmarks rarely measure (cognitive flexibility, metacognition, lifelong learning, theory of mind, emotional intelligence), a frontier model reaches the median adult on every function.
 - **22.5c** · untested · checked 2026-12 — A preregistered, multi-site replication of the xenon nuclear-spin experiment, with mass-matched comparisons and blinded gas coding, finds no difference in potency between isotopes with and without nuclear spin.
-- **22.5d** · partly met · checked 2026-12 — Experiments rule out objective reduction of the kind that orchestrated objective reduction (Orch OR) needs in the brain. *Evidence:* An underground experiment has ruled out the simplest version of the collapse mechanism ([Donadi et al., 2020](https://doi.org/10.1038/s41567-020-1008-4); [Arnquist et al., 2022](https://doi.org/10.1103/physrevlett.129.080401)); the version Orch OR needs has not been tested, and its proponents put such tests several years away ([Hameroff and Penrose, 2013](https://doi.org/10.1016/j.plrev.2013.08.002)).
+- **22.5d** · untested · checked 2026-12 — Experiments rule out objective reduction of the kind that orchestrated objective reduction (Orch OR) needs in the brain.
 
 **Research so far.** The differences are well documented.
 Language models get about four to five orders of magnitude more language than children, and at least three more than the most literate adults ([Frank, 2023](https://doi.org/10.1016/j.tics.2023.08.007)).
@@ -317,15 +317,12 @@ The case for a quantum substrate is made in full by [Wiest (2025)](https://doi.o
 How far from settling: the convergence test is met for language and open beyond it; the battery of rarely measured functions does not exist; the physics tests are open, with the xenon replication the one most within reach of existing laboratories.
 The strongest counter is the pace of the record: a different mechanism has not stopped models from reaching, one after another, capabilities once thought to need a brain.
 
-<details><summary>References (36)</summary>
+<details><summary>References (34)</summary>
 
 - Fabrizio Dell'Acqua et al. Navigating the Jagged Technological Frontier: Field Experimental Evidence of the Effects of Artificial Intelligence on Knowledge Worker Productivity and Quality. Organization Science, 2026. doi:10.1287/orsc.2025.21838. https://doi.org/10.1287/orsc.2025.21838
 - Martin Schrimpf et al. The neural architecture of language: Integrative modeling converges on predictive processing. Proceedings of the National Academy of Sciences, 2021. doi:10.1073/pnas.2105646118. https://doi.org/10.1073/pnas.2105646118
 - Charlotte Caucheteux and Jean-Rémi King. Brains and algorithms partially converge in natural language processing. Communications Biology, 2022. doi:10.1038/s42003-022-03036-1. https://doi.org/10.1038/s42003-022-03036-1
 - Kyle Mahowald et al. Dissociating language and thought in large language models. Trends in Cognitive Sciences, 2024. doi:10.1016/j.tics.2024.01.011. https://doi.org/10.1016/j.tics.2024.01.011
-- Sandro Donadi et al. Underground test of gravity-related wave function collapse. Nature Physics, 2020. doi:10.1038/s41567-020-1008-4. https://doi.org/10.1038/s41567-020-1008-4
-- Isaac J. Arnquist et al. Search for Spontaneous Radiation from Wave Function Collapse in the Majorana Demonstrator. Physical Review Letters, 2022. doi:10.1103/physrevlett.129.080401. https://doi.org/10.1103/physrevlett.129.080401
-- Stuart R. Hameroff and Roger Penrose. Consciousness in the universe: A review of the 'Orch OR' theory. Physics of Life Reviews, 2013. doi:10.1016/j.plrev.2013.08.002. https://doi.org/10.1016/j.plrev.2013.08.002
 - Michael C. Frank. Bridging the data gap between children and large language models. Trends in Cognitive Sciences, 2023. doi:10.1016/j.tics.2023.08.007. https://doi.org/10.1016/j.tics.2023.08.007
 - Anthony M. Zador. A critique of pure learning and what artificial neural networks can learn from animal brains. Nature Communications, 2019. doi:10.1038/s41467-019-11786-6. https://doi.org/10.1038/s41467-019-11786-6
 - James Kirkpatrick et al. Overcoming catastrophic forgetting in neural networks. Proceedings of the National Academy of Sciences, 2017. doi:10.1073/pnas.1611835114. https://doi.org/10.1073/pnas.1611835114
@@ -334,6 +331,7 @@ The strongest counter is the pace of the record: a different mechanism has not s
 - Joshua Gans. A Model of Artificial Jagged Intelligence. arXiv:2601.07573, 2026. URL https://arxiv.org/abs/2601.07573. https://arxiv.org/abs/2601.07573
 - Jens Lehmann, Andrei Aioanei, and Sahar Vahdati. Tycho: Active Abstraction with Programmatic World Models for ARC-AGI-3. arXiv:2607.28287, 2026. URL https://arxiv.org/abs/2607.28287. https://arxiv.org/abs/2607.28287
 - David Elieser Deutsch. Quantum theory, the Church–Turing principle and the universal quantum computer. Proceedings of the Royal Society of London A Mathematical and Physical Sciences, 1985. doi:10.1098/rspa.1985.0070. https://doi.org/10.1098/rspa.1985.0070
+- Stuart R. Hameroff and Roger Penrose. Consciousness in the universe: A review of the 'Orch OR' theory. Physics of Life Reviews, 2013. doi:10.1016/j.plrev.2013.08.002. https://doi.org/10.1016/j.plrev.2013.08.002
 - Scott Aaronson. The Ghost in the Quantum Turing Machine. arXiv:1306.0159, 2013. URL https://arxiv.org/abs/1306.0159. https://arxiv.org/abs/1306.0159
 - Max Tegmark. Importance of quantum decoherence in brain processes. Physical review. E, Statistical physics, plasmas, fluids, and related interdisciplinary topics, 2000. doi:10.1103/physreve.61.4194. https://doi.org/10.1103/physreve.61.4194
 - S. Hagan, Stuart R. Hameroff, and Jack A. Tuszyński. Quantum computation in brain microtubules: Decoherence and biological feasibility. Physical review. E, Statistical physics, plasmas, fluids, and related interdisciplinary topics, 2002. doi:10.1103/physreve.65.061901. https://doi.org/10.1103/physreve.65.061901
@@ -393,7 +391,8 @@ Puzzles that need only the knowledge people are born with, which most people can
 
 On the brain, the energy budget ([Raichle and Gusnard, 2002](https://doi.org/10.1073/pnas.172399499)), neuron counts ([Herculano-Houzel, 2009](https://doi.org/10.3389/neuro.09.031.2009)) and synapse counts ([Tang et al., 2001](https://doi.org/10.1002/syn.1083)) are measured.
 A single cortical neuron’s input–output behaviour needs a deep network of several layers to reproduce ([Beniaguev et al., 2021](https://doi.org/10.1016/j.neuron.2021.07.002)), and neurons are slow enough that a fast recognition allows only about a hundred serial steps ([Feldman and Ballard, 1982](https://doi.org/10.1207/s15516709cog0603_1)).
-Parameter counts of frontier models are not disclosed; estimates from what they know put them at about 0.6 to 5 trillion ([Li, 2026](https://arxiv.org/abs/2604.24827)). *Status:* each bet is open.
+Parameter counts of frontier models are not disclosed; estimates from what they know put them at about 0.6 to 5 trillion ([Li, 2026](https://arxiv.org/abs/2604.24827)).
+Each bet is open.
 The first is the central disagreement about AI today; the frame claim has test cases but no decisive one; the evidence on few-shot puzzles has turned against the third bet within a year.
 
 <details><summary>References (35)</summary>

@@ -23,17 +23,17 @@
 
 It is an **atlas and a tracker**. Each of its **101 entries** names one limit on handing work to AI, gives real
 cases, sets out the **tests** that would show the limit giving way, and reports the **research so far**, including
-the strongest evidence against it. Each of the **248 tests** carries its status as research stands, and the atlas is
+the strongest evidence against it. Each of the **247 tests** carries its status as research stands, and the atlas is
 meant to change as the evidence does.
 
 <!-- updates:start (written by atlas/tools/updates.py from atlas/src/updates.yaml) -->
 ### Latest updates
 
+- **25 December 2026** · Status change. A review of every test applied the atlas’s own rules more strictly. Tests whose period has not ended, and tests decided only by a proxy or by the absence of evidence, are now untested; two move to met in part. Sources not read in full were removed. The tests now stand at 6 met, 26 met in part, 82 not met and 133 untested.
+- **25 December 2026** · New evidence. *Attention works like a queue* (Chapter 19) gains ICLR’s review data: reviews per paper kept pace with submissions while reviews grew shorter and less confident. No test changes status.
 - **25 December 2026** · Design. The grid now lists every need by number and title, with a badge for its trend and one square per test, in Figure 1 of the PDF and on the site; the hexagon grids are retired. Many entry titles were reworded to state their claim plainly; entry ids and links are unchanged.
-- **25 December 2026** · New entry. *Nobody can yet measure what AI does to the economy* (Chapter 3) fills the grid’s cell for What? at the level of the economy. The lag of the statistics moves there from the entry on adoption costs, with two new tests, both not met.
-- **24 December 2026** · Structure. The atlas is now built on the six questions: its parts are Why?, What?, How?, Done?, Who? and Worth it?, the grid is its main view, and the map is retired. Chapters are renumbered, so test ids and chapter links have changed; entries and their tests are unchanged.
 
-All 13 updates are listed [on the site](https://gykovacs.github.io/ai-automation-tracker/) and at the front of the [PDF](site/pdf/someone-has-to-check.pdf).
+All 15 updates are listed [on the site](https://gykovacs.github.io/ai-automation-tracker/) and at the front of the [PDF](site/pdf/someone-has-to-check.pdf).
 <!-- updates:end -->
 
 ## Contents
@@ -252,7 +252,7 @@ and society, and has a **trend**: it grows with AI activity, stays fixed, or fal
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/tests-dark.svg">
-  <img src="docs/tests-light.svg" alt="Every test as one square, a row per chapter, coloured by status: 6 met, 27 partly met, 94 not met, 119 untested" width="100%">
+  <img src="docs/tests-light.svg" alt="Every test as one square, a row per chapter, coloured by status: 6 met, 26 partly met, 82 not met, 133 untested" width="100%">
 </picture>
 
 **Met always means the limit gives way**, so every met test counts *against* the atlas. Most of the tests that would
@@ -286,7 +286,7 @@ budget in 17.5% of resamples.
 
 On the [website](https://gykovacs.github.io/ai-automation-tracker/#axes) every card opens its entry. Show the
 trend or the status of the tests, pick out one trend, or go straight to the
-[list of all 248 tests](https://gykovacs.github.io/ai-automation-tracker/#tests).
+[list of all 247 tests](https://gykovacs.github.io/ai-automation-tracker/#tests).
 
 ## Help improve it
 

@@ -202,7 +202,7 @@
    "status": [
     "untested",
     "untested",
-    "not met"
+    "untested"
    ],
    "type": "need",
    "q6": "what",
@@ -289,7 +289,6 @@
    "weight": "Real but bounded",
    "dag": false,
    "status": [
-    "not met",
     "not met",
     "untested"
    ],
@@ -396,7 +395,7 @@
    "status": [
     "untested",
     "partly met",
-    "not met"
+    "partly met"
    ],
    "type": "need",
    "q6": "what",
@@ -412,7 +411,7 @@
    "weight": "Delaying or warning",
    "dag": false,
    "status": [
-    "not met"
+    "untested"
    ],
    "type": "need",
    "q6": "what",
@@ -513,7 +512,7 @@
    "weight": "Real but bounded",
    "dag": false,
    "status": [
-    "not met",
+    "untested",
     "not met",
     "not met"
    ],
@@ -830,7 +829,7 @@
    "weight": "Load-bearing",
    "dag": false,
    "status": [
-    "not met",
+    "partly met",
     "not met",
     "untested"
    ],
@@ -899,7 +898,7 @@
    "weight": "Real but bounded",
    "dag": false,
    "status": [
-    "not met",
+    "untested",
     "partly met",
     "met"
    ],
@@ -948,7 +947,7 @@
    "title": "Someone must answer for harm",
    "summary": "Contracts, liability and insurance need a party that can be held to account. An AI cannot be sanctioned; a firm can, through its assets, and where liability is strict, that is enough.",
    "href": "#chapter-11/a1",
-   "weight": "Delaying or warning",
+   "weight": "Load-bearing",
    "dag": false,
    "status": [
     "met",
@@ -966,7 +965,7 @@
    "title": "Everything made needs someone who can explain why it is so",
    "summary": "Code, reports and models are relied on, changed and audited only if someone can be asked why they are as they are.",
    "href": "#chapter-11/a2",
-   "weight": "Delaying or warning",
+   "weight": "Load-bearing",
    "dag": false,
    "status": [
     "untested",
@@ -1001,7 +1000,7 @@
    "title": "Licences reserve some decisions for qualified people",
    "summary": "Licensing, mandatory oversight and sector rules in medicine, law, finance and transport assign decisions to qualified people, whatever the machine can do.",
    "href": "#chapter-11/a4",
-   "weight": "Delaying or warning",
+   "weight": "Load-bearing",
    "dag": false,
    "status": [
     "met",
@@ -1018,7 +1017,7 @@
    "title": "Unclear rules keep a person in the loop",
    "summary": "Where it is not yet clear who is liable for an AI’s decision, firms keep a person to sign off, as a defence, even where the AI is more accurate.",
    "href": "#chapter-11/a5",
-   "weight": "Delaying or warning",
+   "weight": "Load-bearing",
    "dag": false,
    "status": [
     "not met",
@@ -1035,7 +1034,7 @@
    "title": "The state must use its own judgement",
    "summary": "Public bodies must decide lawfully, give reasons and allow review, and where the law grants discretion, an official must actually exercise it.",
    "href": "#chapter-11/a6",
-   "weight": "Delaying or warning",
+   "weight": "Load-bearing",
    "dag": false,
    "status": [
     "untested",
@@ -1052,7 +1051,7 @@
    "title": "When many firms fail together, the public pays",
    "summary": "Insurance works by pooling losses that do not strike at once. When many firms rely on the same few models, one failure upstream strikes them all together, and no premium can cover that maximum loss.",
    "href": "#chapter-11/a7",
-   "weight": "Delaying or warning",
+   "weight": "Load-bearing",
    "dag": false,
    "status": [
     "untested",
@@ -1123,9 +1122,9 @@
    "weight": "Real but bounded",
    "dag": false,
    "status": [
-    "not met",
-    "not met",
-    "not met"
+    "untested",
+    "untested",
+    "untested"
    ],
    "type": "need",
    "q6": "who",
@@ -1231,7 +1230,7 @@
    "dag": true,
    "status": [
     "partly met",
-    "not met",
+    "untested",
     "not met"
    ],
    "type": "need",
@@ -1266,7 +1265,7 @@
    "weight": "Delaying or warning",
    "dag": false,
    "status": [
-    "not met",
+    "untested",
     "not met",
     "untested"
    ],
@@ -1387,8 +1386,8 @@
    "weight": "Delaying or warning",
    "dag": false,
    "status": [
-    "not met",
-    "partly met",
+    "untested",
+    "untested",
     "not met"
    ],
    "type": "need",
@@ -1685,7 +1684,7 @@
    "status": [
     "met",
     "untested",
-    "partly met"
+    "untested"
    ],
    "type": "bet",
    "q6": null,
@@ -1701,7 +1700,7 @@
    "weight": "Counted apart",
    "dag": false,
    "status": [
-    "not met",
+    "untested",
     "untested",
     "untested"
    ],
@@ -1757,7 +1756,7 @@
     "partly met",
     "untested",
     "untested",
-    "partly met"
+    "untested"
    ],
    "type": "bet",
    "q6": null,

@@ -190,7 +190,7 @@ The time went on selection panels, legal challenges from unsuccessful suppliers,
 
 Insilico Medicine’s AI found a new target for lung fibrosis and designed a molecule against it: the preclinical candidate took 18 months, and the first trials in people were complete within 30 months of starting (p. 2603) ([Xu et al., 2025](https://doi.org/10.1038/s41591-025-03743-2)).
 Its phase 2a trial ran from July 2023 to June 2024 at 21 hospitals in China (Methods).
-The phase III trial announced in July 2026 is to enrol 320 patients at 47 centres for 52 weeks of treatment, and the drug is approved nowhere ([Medicine, 2026](https://insilico.com/news/xmjsn4l091-insilico-initiates-phase-iii-clinical-tr)).
+The phase III trial announced in July 2026 is to enrol 320 patients at 47 centres for 52 weeks of treatment, and the drug is approved nowhere ([Insilico Medicine, 2026](https://insilico.com/news/xmjsn4l091-insilico-initiates-phase-iii-clinical-tr)).
 The design took a year and a half; recruiting patients, running trials and winning approval take the rest.
 
 **Tests: what would show the limit giving way**

@@ -22,8 +22,8 @@ In a preregistered experiment with 758 consultants of the Boston Consulting Grou
    - Evidence: Not replicated since 2018 [@li2018nuclear].
    - Note: Met here means the physics gap gives way: no non-classical effect in anaesthesia.
    - Sources: @li2018nuclear
-4. **partly met** Experiments rule out objective reduction of the kind that orchestrated objective reduction (Orch OR) needs in the brain.
-   - Evidence: An underground experiment has ruled out the simplest version of the collapse mechanism [@donadi2020underground; @arnquist2022search]; the version Orch OR needs has not been tested, and its proponents put such tests several years away [@hameroff2013consciousness].
+4. **untested** Experiments rule out objective reduction of the kind that orchestrated objective reduction (Orch OR) needs in the brain.
+   - Evidence: Untested: only the simplest version has been ruled out. An underground experiment has ruled out the simplest version of the collapse mechanism [@donadi2020underground; @arnquist2022search]; the version Orch OR needs has not been tested, and its proponents put such tests several years away [@hameroff2013consciousness].
    - Sources: @donadi2020underground, @arnquist2022search, @hameroff2013consciousness
 
 ## Research so far

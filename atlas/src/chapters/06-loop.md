@@ -4,7 +4,7 @@ title: The person in the loop is a fragile check
 labels:
 - ch:loop
 ---
-Where no outside anchor exists, the check is a person, and that check is fragile: the arrangement itself wears the person down: attention fades, skills fade, and the person may be left with the blame but not the control.
+A person kept in the loop is meant to catch what the AI gets wrong, and that check is fragile, because the arrangement itself wears the person down: attention fades, skills fade, and the person may be left with the blame but not the control.
 
 {{entry trusting-a-reliable-ai-weakens-the-watch}}
 

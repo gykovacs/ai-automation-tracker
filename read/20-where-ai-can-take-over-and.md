@@ -17,17 +17,17 @@ Work that lies in all the mirrors at once can run without people, and there the 
 - **A moving world:** the goal is stable, or it changes only in ways that can be foreseen; the local data resemble the general case and do not drift; and the model under the work does not change.
 - **Decisions without data:** the decision is frequent and recorded, feedback comes fast, and no rare event dominates the outcome.
 - **Knowledge:** the data can be shared, what matters is written down, and what the model needs fits in what it can use.
-- **Checking:** the result can be checked by an independent automatic test, and errors are cheap and reversible.
+- **Human work as raw material:** the knowledge needed can be checked automatically, so AI can learn without fresh human work.
 - **The human in the loop:** no person has to stay alert to catch the rare error, or to take over at short notice.
 - **Control:** the agent reads only trusted inputs, its goal can be measured as it is meant, its actions cannot harm a market, it acts only inside its owner’s systems or where counterparties accept it, and the parties already trust the channel they deal through.
+- **Pace:** the work splits into independent parts and is done on screens.
+- **Checking:** the result can be checked by an independent automatic test, and errors are cheap and reversible.
+- **Keeping it working:** the written process is the real process, and what is built need not be maintained for long.
 - **Accountability:** the law reserves nothing, liability is strict or clear, and someone is willing to own the result.
 - **Consent:** no one affected has a right to a human decision, neither workers nor voters object, and the standards the work needs already exist.
 - **Preference for people:** no one values the person behind the work, nobody has to be persuaded to commit, and an error by the machine is private, rare or easily undone.
-- **Pace:** the work splits into independent parts and is done on screens.
 - **Cost:** a run costs less than a person, compute is plentiful relative to demand, and adoption has already been paid for.
 - **Demand:** cheaper output does not raise demand for the human work around it.
-- **Keeping it working:** the written process is the real process, and what is built need not be maintained for long.
-- **Human work as raw material:** the knowledge needed can be checked automatically, so AI can learn without fresh human work.
 - **Sameness, dependence and competition:** the standard answer is what is wanted, the firm can switch provider, another model can stand in, the providers’ business can carry its costs, and what the providers claim has been tested on the firm’s own work. 
  Much of what firms and people actually do is not like that.
 

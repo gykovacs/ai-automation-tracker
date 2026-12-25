@@ -313,7 +313,7 @@
   "aspect": "A vision is a bet against the data",
   "index": 3,
   "test_start": "AI systems that are given only a broad area, and no specific",
-  "status": "not met",
+  "status": "untested",
   "reason": "On a close proxy, AI-chosen research ideas lose to human-chosen ones once executed with matched effort: 43 experts executed LLM or human ideas on 7 NLP topics (93.7-112.6 h each), and blind reviewers scored AI ideas lower on excitement, effectiveness, soundness and overall (p=0.01 each; novelty p=0.21) (Si et al., Tables 1-3, pp. 3-6; ranking flip Table 4, p. 7). The proxy: topics set and scoped to prompting projects by people, expert review scores instead of acceptance or citations. Kosmos and Co-Scientist take objectives from people, and the AI Scientist workshop paper came from broad prompts aligned with the workshop scope (Yamada et al., p. 9). Merged with the vision test on research or product lines started with no human-set objective, which no system has met: every open-ended research system takes its objective from people.",
   "keys": [
    "si2025ideation",
@@ -321,7 +321,7 @@
    "gottweis2025accelerating",
    "yamada2025ai"
   ],
-  "why_tex": "On a close proxy with topics set by people, blind reviewers scored AI ideas, executed by experts in about 100 hours, below human ideas on excitement, effectiveness, soundness and overall, though not on novelty \\citep{si2025ideation}. No fully AI-generated paper went to a main track, and one of three passed a workshop threshold \\citep{yamada2025ai}; Kosmos starts from an objective and dataset that people supply \\citep{mitchener2025kosmos}, and Co-Scientist from a goal stated by scientists \\citep{gottweis2025accelerating}."
+  "why_tex": "Untested: no study gives AI only a broad area; the nearest proxy, with topics set by people, does not decide it. On a close proxy with topics set by people, blind reviewers scored AI ideas, executed by experts in about 100 hours, below human ideas on excitement, effectiveness, soundness and overall, though not on novelty \\citep{si2025ideation}. No fully AI-generated paper went to a main track, and one of three passed a workshop threshold \\citep{yamada2025ai}; Kosmos starts from an objective and dataset that people supply \\citep{mitchener2025kosmos}, and Co-Scientist from a goal stated by scientists \\citep{gottweis2025accelerating}."
  },
  {
   "chapter": "Decisions no data can settle",
@@ -461,18 +461,6 @@
   "chapter": "Decisions no data can settle",
   "aspect": "Nobody can yet measure what AI does to the economy",
   "index": 1,
-  "test_start": "Within two years of wide adoption, administrative data detec",
-  "status": "not met",
-  "reason": "Difference-in-differences estimates are precise zeros that rule out effects larger than 1% (Humlum and Vestergaard, abstract and p. 2).",
-  "keys": [
-   "humlum2025large"
-  ],
-  "why_tex": "In Danish registers covering 25,000 workers in 11 exposed occupations, the effects on earnings and recorded hours are precisely estimated zeros, with confidence intervals ruling out average effects larger than 1\\% \\citep{humlum2025large}."
- },
- {
-  "chapter": "Decisions no data can settle",
-  "aspect": "Nobody can yet measure what AI does to the economy",
-  "index": 2,
   "test_start": "Published forecasts of AI's effect on productivity growth ov",
   "status": "not met",
   "reason": "Acemoglu's own estimate is about 0.07% a year (p. 4); the forecasts he cites are 1.5% a year for US productivity growth and 100% GDP growth over ten years (p. 1 and note 1), a spread of more than twentyfold.",
@@ -484,7 +472,7 @@
  {
   "chapter": "Decisions no data can settle",
   "aspect": "Nobody can yet measure what AI does to the economy",
-  "index": 3,
+  "index": 2,
   "test_start": "The statistics see AI's gains as they happen: a national sta",
   "status": "untested",
   "reason": "No statistical office yet capitalises AI-related intangible investment, so the size of the revisions is unknown.",
@@ -660,7 +648,7 @@
   "aspect": "AI needs the human work it displaces",
   "index": 3,
   "test_start": "Public contributions to knowledge platforms stabilise while ",
-  "status": "not met",
+  "status": "partly met",
   "reason": "Stack Overflow posts fell about 25% against comparison platforms within six months of ChatGPT (Rio-Chanona et al., pp. 1, 4); ChatGPT sped up a decline already under way (Helic and Santos, p. 1); weekly posts kept falling, more slowly, from 60,000 in May 2022 to 30,000 in May 2024 (Rio-Chanona et al., p. 7). On Wikipedia, popular new articles similar to ChatGPT output lost views, with weaker, not statistically significant signs of fewer edits (Lyu et al., pp. 1--2), but aggregate engagement across twelve editions did not fall in the first period studied (Reeves et al., p. 1), and Reddit's developer communities showed no detectable decline (Burtch et al., Results).",
   "keys": [
    "riochanona2024large",
@@ -669,14 +657,14 @@
    "reeves2024exploring",
    "burtch2024consequences"
   ],
-  "why_tex": "Stack Overflow activity fell by about a quarter against comparison platforms within six months of ChatGPT, and weekly posts kept falling, from about 60,000 in May 2022 to 30,000 in May 2024 \\citep{riochanona2024large}; ChatGPT sped up a decline already under way \\citep{helic2025stack}; popular new Wikipedia articles close to ChatGPT output lost views, with weaker, not significant signs of fewer edits \\citep{lyu2025wikipedia}. Against this, Wikipedia's aggregate engagement did not fall, though it grew less \\citep{reeves2024exploring}, and Reddit's developer communities showed no decline \\citep{burtch2024consequences}."
+  "why_tex": "Partly met: contributions fell on one platform and held on others. Stack Overflow activity fell by about a quarter against comparison platforms within six months of ChatGPT, and weekly posts kept falling, from about 60,000 in May 2022 to 30,000 in May 2024 \\citep{riochanona2024large}; ChatGPT sped up a decline already under way \\citep{helic2025stack}; popular new Wikipedia articles close to ChatGPT output lost views, with weaker, not significant signs of fewer edits \\citep{lyu2025wikipedia}. Against this, Wikipedia's aggregate engagement did not fall, though it grew less \\citep{reeves2024exploring}, and Reddit's developer communities showed no decline \\citep{burtch2024consequences}."
  },
  {
   "chapter": "Human work is AI's raw material",
   "aspect": "The law may restrict what AI learns from",
   "index": 1,
   "test_start": "Appellate courts in the United States and the EU hold that t",
-  "status": "not met",
+  "status": "untested",
   "reason": "No appellate court has held generative training non-infringing; the only US appellate ruling (non-generative ROSS) went against fair use. In the EU, the Hamburg Higher Regional Court held dataset building lawful under the TDM exception without deciding on training (CMS tracker on Kneschke v LAION), and an Advocate General proposed declaring the training questions in C-250/25 inadmissible, while reading the exception as covering training in principle (points 101-102, 113, pp. 39-41; point 240, p. 84). Licence prices are unmeasured.",
   "keys": [
    "circuit2026thomson",
@@ -686,7 +674,7 @@
    "union2026opinion",
    "web2026anthropic"
   ],
-  "why_tex": "No appellate court has held generative training non-infringing: the only US appellate ruling, on non-generative ROSS, rejected fair use \\citep{circuit2026thomson}; in the EU, Hamburg's court held dataset building lawful without deciding on training \\citep{hamburg2025kneschke}, and an Advocate General proposed the training questions be declared inadmissible \\citep{union2026opinion}. Two trial courts found training on books fair use, below appellate level \\citep{office2025bartz,office2025kadrey}. Licence prices are unmeasured; Anthropic's \\$1.5 billion settlement paid for pirated acquisition \\citep{web2026anthropic}."
+  "why_tex": "Untested: no appellate court has yet ruled on generative training, and licence prices are unmeasured. No appellate court has held generative training non-infringing: the only US appellate ruling, on non-generative ROSS, rejected fair use \\citep{circuit2026thomson}; in the EU, Hamburg's court held dataset building lawful without deciding on training \\citep{hamburg2025kneschke}, and an Advocate General proposed the training questions be declared inadmissible \\citep{union2026opinion}. Two trial courts found training on books fair use, below appellate level \\citep{office2025bartz,office2025kadrey}. Licence prices are unmeasured; Anthropic's \\$1.5 billion settlement paid for pirated acquisition \\citep{web2026anthropic}."
  },
  {
   "chapter": "The person in the loop is a fragile check",
@@ -770,11 +758,10 @@
   "index": 2,
   "test_start": "In clinical field data, practitioners' unaided detection rat",
   "status": "untested",
-  "reason": "Untested: no study read in full covers two years or more of routine AI assistance. Budzyn et al. compare unaided detection in the months before and after AI arrived at four Polish centres (28.4% to 22.4%), and Pedersen et al.'s Norwegian trial measures detection after a single period of AI use within the trial (no deskilling, OR 1.03, 0.79-1.34, possibly underpowered); both cover far less than two years. Okumura et al. (abstract only; PDF not read) report the ADR without CADe maintained over 2021-2023 at one Japanese centre, which would point to met once read. Merged from the twin test under the vigilance entry, which had marked the proxy 'partly met'.",
+  "reason": "Untested: no study read in full covers two years or more of routine AI assistance. Budzyn et al. compare unaided detection in the months before and after AI arrived at four Polish centres (28.4% to 22.4%), and Pedersen et al.'s Norwegian trial measures detection after a single period of AI use within the trial (no deskilling, OR 1.03, 0.79-1.34, possibly underpowered); both cover far less than two years. Merged from the twin test under the vigilance entry, which had marked the proxy 'partly met'.",
   "keys": [
    "budzyn2025endoscopist",
-   "pedersen2026learning",
-   "okumura2025long"
+   "pedersen2026learning"
   ]
  },
  {
@@ -821,14 +808,14 @@
   "aspect": "Cheaper attacks leave defence and recovery to people",
   "index": 1,
   "test_start": "For vulnerabilities known to be exploited, the median time f",
-  "status": "not met",
+  "status": "untested",
   "reason": "Verizon DBIR 2025 p.31: median time to full remediation 38 days for CISA KEV, 32 days for edge-device subset; median time from CVE publication to KEV listing (proxy for mass exploitation) 5 days, 0 days for edge (9 of 17 listed on or before CVE day); p.10: only ~54% of edge vulns fully remediated in the year. Mandiant TTE 2023 (blog, 'Time-to-Exploit' section): average TTE 63 days (2018-19), 44, 32, 5 days in 2023 (47 with outliers); 70% exploited as zero-days. M-Trends 2026 blog ('Edge Devices, Zero-Days' section): mean TTE an estimated -7 days in 2025. VulnCheck 1H-2026: 23.43% of KEVs exploited on or before CVE day; median CVE-to-KEV 80 days (different metric).",
   "keys": [
    "verizon2025data",
    "charrier2024how",
    "kutscher2026mtrends"
   ],
-  "why_tex": "Not met: for exploited flaws in CISA's catalogue, firms took a median of 38 days to remediate fully, 32 for edge devices, against a median of 5 days to mass exploitation, and 0 for edge devices \\citep{verizon2025data}; Mandiant estimates that in 2025 exploitation began on average 7 days before a patch existed \\citep{kutscher2026mtrends}."
+  "why_tex": "Untested until the period the test names ends, in 2028; so far, for exploited flaws in CISA's catalogue, firms took a median of 38 days to remediate fully, 32 for edge devices, against a median of 5 days to mass exploitation, and 0 for edge devices \\citep{verizon2025data}; Mandiant estimates that in 2025 exploitation began on average 7 days before a patch existed \\citep{kutscher2026mtrends}."
  },
  {
   "chapter": "Agents must be watched",
@@ -1423,7 +1410,7 @@
   "aspect": "Capability claims come from those who need them believed",
   "index": 1,
   "test_start": "For the headline results of a provider's launch, an evaluato",
-  "status": "not met",
+  "status": "partly met",
   "reason": "In the cases read the sold model did not reproduce the headline: the o3 sold is a different model from the o3-preview ARC verified, and scored 41% and 53% on ARC-AGI-1 against 75.7% and 87.5% (ARC Prize, 22 Apr 2025); the IMO gold went to an unreleased Deep Think, the sold 'variation' reaches 'Bronze-level' by Google's internal evaluations (Google, 1 Aug 2025), and the only outside test of it was 'commissioned by Google' (Burnham, 9 Oct 2025). ARC Prize verifies sold models (Opus 4.5 at 37.6% on ARC-AGI-2) but takes donations from xAI, Google and others and suspects ARC-AGI-1 and -2 are overfitted. Counter-work: on GPQA Diamond, Epoch AI's own runs of 8 sold models from 8 developers came within -2.7 to +2.8 points of the developers' self-reports, inside its 4-6 point 90% margin (Lee and Edelman, Epoch AI, 19 Sep 2025); but GPQA is public, not held out, only one model per developer was checked, and Epoch has been funded by OpenAI for FrontierMath (besiroglu2025clarifying), so the test's conditions are not met. No systematic count on held-out tasks across launches.",
   "keys": [
    "foundation2025analyzing",
@@ -1436,7 +1423,7 @@
    "lee2025ai",
    "besiroglu2025clarifying"
   ],
-  "why_tex": "ARC Prize verified an o3 preview at 75.7\\% and 87.5\\% on ARC-AGI-1 \\citep{chollet2024openai}, but the o3 sold scored 41\\% and 53\\% \\citep{foundation2025analyzing}; Google's unreleased model scored 35 of 42 olympiad points \\citep{deepmind2025advanced}, the sold variation only bronze level \\citep{google2025try}, and Google commissioned its one outside test \\citep{burnham2025evaluating}. ARC Prize, which takes xAI and Google donations, verifies sold models \\citep{foundation2025arc,kamradt2025announcing}; Epoch's re-runs matched eight sold models' self-reports, but on a public benchmark \\citep{lee2025ai}."
+  "why_tex": "Partly met: an independent evaluator reproduced sold models' scores, but only on a public benchmark, not on held-out tasks. ARC Prize verified an o3 preview at 75.7\\% and 87.5\\% on ARC-AGI-1 \\citep{chollet2024openai}, but the o3 sold scored 41\\% and 53\\% \\citep{foundation2025analyzing}; Google's unreleased model scored 35 of 42 olympiad points \\citep{deepmind2025advanced}, the sold variation only bronze level \\citep{google2025try}, and Google commissioned its one outside test \\citep{burnham2025evaluating}. ARC Prize, which takes xAI and Google donations, verifies sold models \\citep{foundation2025arc,kamradt2025announcing}; Epoch's re-runs matched eight sold models' self-reports, but on a public benchmark \\citep{lee2025ai}."
  },
  {
   "chapter": "Trust must be earned outside the AI",
@@ -1544,13 +1531,13 @@
   "aspect": "Old systems must keep running while they are replaced",
   "index": 1,
   "test_start": "A large bank, insurer or government agency replaces a core s",
-  "status": "not met",
+  "status": "untested",
   "reason": "GAO-25-107795 pp.49-50: DOD System 3 (built 1964, COBOL/assembler, 13,322 users), retirement announced for Oct 2002 missed, developers' average age >60, Sept 2024 study recommended automated code translation, proof of concept begun, no funding for FY2025, no modernisation plan. GAO-25 p.16: 3 of 10 critical 2019 systems modernised by Feb 2025, one due end FY2035, one no date. CBA newsroom (19 Mar 2026): 2025 move of SAP core (installed c.2010) to AWS in 18 months, 3 hours offline, no AI reported. TSB 2018 (S&M p.3; FCA pp.1-3) shows cutover risk. No AI-led core replacement documented in sources read; vendor-reported cases (e.g. Danske Bank at AWS re:Invent 2025) not read and not used.",
   "keys": [
    "office2025information",
    "australia2026align"
   ],
-  "why_tex": "Not met in the cases read: the US defence contract-payment system built in 1964 has reached only a proof of concept for automated code translation, without funding to start the work in 2025, and of the ten critical federal systems named in 2019 three had been modernised by February 2025 \\citep{office2025information}. The Commonwealth Bank moved its core to the cloud in 18 months with three hours offline, but the core dated from about 2010 and no use of AI was reported \\citep{australia2026align}."
+  "why_tex": "Untested until the period the test names ends, in 2030; so far, the US defence contract-payment system built in 1964 has reached only a proof of concept for automated code translation, without funding to start the work in 2025, and of the ten critical federal systems named in 2019 three had been modernised by February 2025 \\citep{office2025information}. The Commonwealth Bank moved its core to the cloud in 18 months with three hours offline, but the core dated from about 2010 and no use of AI was reported \\citep{australia2026align}."
  },
  {
   "chapter": "Systems must be kept working",
@@ -1917,7 +1904,7 @@
   "aspect": "War and security keep a person in command",
   "index": 1,
   "test_start": "By 2030, a major military power fields, as standard practice",
-  "status": "not met",
+  "status": "untested",
   "reason": "Ukraine: engagement decisions 'remain squarely in the human domain'; 10,000 AI drones bought of ~2m built in 2024; no full autonomy (Bondar 2025, CSIS, key findings). Maven Smart System: person selects AI-detected target and orders strike (Mande & Allen 2026, CSIS, Q1-Q2). DoDD 3000.09 requires senior approval for AWS outside local defence (s.1.2.c-d, pp.4-5); no weapon required to undergo review as of 2019 (Harvard/HRW 2023 p.3). ICRC 2021: almost all AWS supervised in real time, none anti-personnel known (pp.5-6). Evidence limited by military secrecy.",
   "keys": [
    "bondar2025ukraine",
@@ -1926,14 +1913,14 @@
    "clinic2023review",
    "cross2021icrc"
   ],
-  "why_tex": "Not met on the record available: in Ukraine engagement decisions ``remain squarely in the human domain'' \\citep{bondar2025ukraine}; in the Maven Smart System a person orders each strike \\citep{mande2026what}; and US doctrine requires senior approval for autonomous weapons beyond local defence, which in 2019 no weapon had needed \\citep{defense2023autonomy,clinic2023review}. Militaries disclose little, so the record is thin."
+  "why_tex": "Untested until the period the test names ends, in 2030; so far, in Ukraine engagement decisions ``remain squarely in the human domain'' \\citep{bondar2025ukraine}; in the Maven Smart System a person orders each strike \\citep{mande2026what}; and US doctrine requires senior approval for autonomous weapons beyond local defence, which in 2019 no weapon had needed \\citep{defense2023autonomy,clinic2023review}. Militaries disclose little, so the record is thin."
  },
  {
   "chapter": "Those affected set the limits",
   "aspect": "War and security keep a person in command",
   "index": 2,
   "test_start": "By 2030, the texts agreed among states on autonomous weapons",
-  "status": "not met",
+  "status": "untested",
   "reason": "CCW GGE rolling text 5 June 2026 para 12: human judgement and control needed, not constant direct control; paras 4, 18 responsibility with states and persons. DoDD 3000.09 s.1.2.a (p.3) 'appropriate levels of human judgment'. NATO 2021 principles: appropriate judgment and care, clear human responsibility. Counter: US voted against UNGA 80/57 (164-6-7, Dec 2025; Khoder 2026) and the 2026 First Committee resolution (ACA Dec 2026); Review Conference Nov 2026 only mandated 'elaboration' 2027-28 (Al Jazeera; ASIL).",
   "keys": [
    "systems2026rolling",
@@ -1943,14 +1930,14 @@
    "association2026us",
    "jazeera2026nations"
   ],
-  "why_tex": "Not met: the rolling text of June 2026 holds that human judgement and control are needed, though not constant direct control \\citep{systems2026rolling}, and US doctrine and NATO's principles ask for appropriate levels of human judgement \\citep{defense2023autonomy,nato2021summary}. The United States voted against the General Assembly resolution of 2025 and its successor in committee in 2026 \\citep{khoder2026western,association2026us}, but it has not dropped the requirement."
+  "why_tex": "Untested until the period the test names ends, in 2030; so far, the rolling text of June 2026 holds that human judgement and control are needed, though not constant direct control \\citep{systems2026rolling}, and US doctrine and NATO's principles ask for appropriate levels of human judgement \\citep{defense2023autonomy,nato2021summary}. The United States voted against the General Assembly resolution of 2025 and its successor in committee in 2026 \\citep{khoder2026western,association2026us}, but it has not dropped the requirement."
  },
  {
   "chapter": "Those affected set the limits",
   "aspect": "War and security keep a person in command",
   "index": 3,
   "test_start": "By 2030, the leading AI accelerators and the tools to make t",
-  "status": "not met",
+  "status": "untested",
   "reason": "US: H200-class licences to China case-by-case with 50% cap from Jan 2026 (security2026revision, already cited). Netherlands: national licence for advanced DUV lithography exports outside EU since 1 Sep 2023, expanded 7 Sep 2024, case-by-case (government.nl). Japan: licence for 23 equipment types since 23 Jul 2023 (Hogan Lovells). Counter: relaxations and smuggling ($160m H100/H200 exported illegally Oct 2024-May 2025, DOJ Dec 2025).",
   "keys": [
    "security2026revision",
@@ -1958,7 +1945,7 @@
    "lovells2023japans",
    "justice2025us"
   ],
-  "why_tex": "Not met: since January 2026 US licences for H200-class chips to China are reviewed case by case under a cap \\citep{security2026revision}; the Netherlands has required licences for advanced lithography exports since 2023 \\citep{netherlands2024netherlands}, and Japan for 23 types of chipmaking equipment \\citep{lovells2023japans}. The controls leak: at least \\$160 million of H100 and H200 chips were smuggled in 2024--25 \\citep{justice2025us}."
+  "why_tex": "Untested until the period the test names ends, in 2030; so far, since January 2026 US licences for H200-class chips to China are reviewed case by case under a cap \\citep{security2026revision}; the Netherlands has required licences for advanced lithography exports since 2023 \\citep{netherlands2024netherlands}, and Japan for 23 types of chipmaking equipment \\citep{lovells2023japans}. The controls leak: at least \\$160 million of H100 and H200 chips were smuggled in 2024--25 \\citep{justice2025us}."
  },
  {
   "chapter": "Those affected set the limits",
@@ -2125,12 +2112,11 @@
   "index": 2,
   "test_start": "Employees follow lawful instructions from an AI supervisor a",
   "status": "untested",
-  "reason": "The only direct test uses unethical instructions, where people obeyed an AI supervisor less. Closer proxies are mixed and short: workers assigned a task by an algorithm were less satisfied and put in less effort (Margalit and Raviv, p. 14), while over three rounds an AI manager cut pay by 40% without lowering motivation or perceived fairness (Dong et al. 2025). The closest study found is a field experiment in a warehouse comparing algorithmic with human work assignment (Bai et al., MSOM 2022), whose abstract reports higher perceived fairness and productivity under the algorithm; it is read in abstract only and its duration and effects over time await the full text. None read in full measures lawful instructions over weeks.",
+  "reason": "The only direct test uses unethical instructions, where people obeyed an AI supervisor less. Closer proxies are mixed and short: workers assigned a task by an algorithm were less satisfied and put in less effort (Margalit and Raviv, p. 14), while over three rounds an AI manager cut pay by 40% without lowering motivation or perceived fairness (Dong et al. 2025). None read in full measures lawful instructions over weeks.",
   "keys": [
    "lanz2023employees",
    "margalit2026politics",
-   "dong2025experimental",
-   "bai2022impacts"
+   "dong2025experimental"
   ]
  },
  {
@@ -2163,14 +2149,13 @@
   "aspect": "AI itself is costly\\dag",
   "index": 2,
   "test_start": "On long agentic tasks (more than 8 human hours), the cost of",
-  "status": "not met",
-  "reason": "Acceptance rates are nowhere near matched: on real freelance projects (mean 28.9 h) the best agent completed 2.5% at commissioned quality, 15.8% in the 2026 update, and 41.25% for the best model on the expert-graded leaderboard in December 2026, so most projects still fail. Run cost is not the obstacle: a deliverable cost $2.34 on average and never more than $30, against a mean project price of $632.6 (Mazeika et al., Fig. 4 p. 5, Fig. 12 p. 20); but cost at matched acceptance cannot be computed while most projects fail at any budget.",
+  "status": "untested",
+  "reason": "Compute per accepted deliverable is a few dollars against a mean price of \\$632.6, but no study measures the human review time of sorting accepted from failed runs.",
   "keys": [
    "mazeika2025remote",
-   "safety2026significant",
    "ai2026remote"
   ],
-  "why_tex": "Acceptance is not matched: on real freelance projects the best agent completed 2.5\\% at commissioned quality, 15.8\\% in 2026 and 41.25\\% on the December 2026 leaderboard \\citep{mazeika2025remote,safety2026significant,ai2026remote}, though a run cost \\$2.34 on average against a \\$632.6 mean project price."
+  "why_tex": "The compute is not the obstacle: on real freelance projects a run cost \\$2.34 on average against a \\$632.6 mean project price, and the best agent's deliverables were accepted 41.25\\% of the time on the December 2026 leaderboard \\citep{mazeika2025remote,ai2026remote}. The review needed to find the accepted ones is not measured, so the test is open."
  },
  {
   "chapter": "AI is not free",
@@ -2228,13 +2213,13 @@
   "aspect": "AI competes for power and climate budgets with everything else",
   "index": 1,
   "test_start": "In the main AI markets, new data-centre load from 2024 to 20",
-  "status": "not met",
+  "status": "untested",
   "reason": "Grid waits of 5-10 years in many jurisdictions (IEA 2026 Key Questions p.21); about 20% of planned data-centre capacity to 2030 at risk of grid delay, Dublin connections paused until 2030 (IEA 2025 Energy and AI pp.94, 96); renewables meet nearly half of added demand to 2030, gas and coal over 40%, US gas adds 130 TWh vs renewables 110 TWh (IEA 2025 p.87); gas generation for data centres more than doubles to ~340 TWh by 2030 (IEA 2026 pp.49-50). Projections, but the delays are present.",
   "keys": [
    "agency2026key",
    "agency2025energy"
   ],
-  "why_tex": "Not met on either leg: waits for a grid connection can reach five to ten years in many jurisdictions, and about a fifth of the data-centre capacity planned to 2030 is at risk of grid delay \\citep{agency2026key,agency2025energy}. Renewables meet nearly half of the added demand to 2030 and gas and coal over 40\\%; in the United States gas adds more (130 TWh) than renewables (110 TWh) \\citep{agency2025energy}."
+  "why_tex": "Untested until the period the test names ends, in 2027; so far, waits for a grid connection can reach five to ten years in many jurisdictions, and about a fifth of the data-centre capacity planned to 2030 is at risk of grid delay \\citep{agency2026key,agency2025energy}. Renewables meet nearly half of the added demand to 2030 and gas and coal over 40\\%; in the United States gas adds more (130 TWh) than renewables (110 TWh) \\citep{agency2025energy}."
  },
  {
   "chapter": "AI is not free",
@@ -2442,25 +2427,25 @@
   "aspect": "When both sides automate, the contest absorbs the gain",
   "index": 1,
   "test_start": "By 2028, the share of entry-level hires made through online ",
-  "status": "not met",
+  "status": "untested",
   "reason": "Ramani & Zhang (Adversarial Hiring, Dec 2026 JMP): online-application share of hires (Glassdoor) fell 72% to 59% since 2023 (p.1, Fig.1b); defensive screening index +0.28 SD by 2026 for entry-level roles per SD lower occupational legibility; traditional-source share and difficulty rise significantly, human rounds do not (pp.3-4, 32). Evidence runs to 2026, away from the 2022 levels the test asks for.",
   "keys": [
    "ramani2026adversarial"
   ],
-  "why_tex": "Since 2023 the share of hires from online applications has fallen from 72\\% to 59\\%, and in entry-level roles more exposed to AI-written applications, firms screened harder, by 0.28 standard deviations by 2026 \\citep{ramani2026adversarial}."
+  "why_tex": "Untested until the period the test names ends, in 2028; so far: Since 2023 the share of hires from online applications has fallen from 72\\% to 59\\%, and in entry-level roles more exposed to AI-written applications, firms screened harder, by 0.28 standard deviations by 2026 \\citep{ramani2026adversarial}."
  },
  {
   "chapter": "Competition pushes automation too far, too fast",
   "aspect": "When both sides automate, the contest absorbs the gain",
   "index": 2,
   "test_start": "By 2027, payment-fraud losses as a share of transaction valu",
-  "status": "partly met",
+  "status": "untested",
   "reason": "UK Finance Annual Fraud Report 2026: card fraud-to-turnover ratio 0.060 (2022), 0.058 (2023), 0.060 (2024), 0.057 (2025), 0.084 in 2016 (p.23); unauthorised cases +11% to 3.81m, losses -5% (pp.14-15, 21); card cases 44% above 2018 with losses 11% lower (p.15); APP losses £576.4m, +19% in 2025 (p.14); no APP rate per transaction value is given. EBA-ECB 2025 report: overall fraud ~0.002% of value 2022-24 (p.10); from 2023 to 2024 rates fell for cards and e-money and rose for credit transfers (p.11); card fraud rate 0.033% in 2024 (p.6). Card leg met; push-payment leg not (UK losses rising, EEA credit-transfer rates up). AI use by criminals is asserted in the report (p.11, vendor contribution), measured for spam by Hao et al.",
   "keys": [
    "finance2026annual",
    "authority2025report"
   ],
-  "why_tex": "Card fraud fell to 5.7p per £100 of UK card spending in 2025, from 6.0p in 2022, and card fraud rates fell in Europe from 2023 to 2024; but UK losses to scams in which customers authorise the payment rose 19\\% in 2025, and European fraud rates for credit transfers rose \\citep{finance2026annual,authority2025report}."
+  "why_tex": "Untested until the period the test names ends, in 2027; so far: Card fraud fell to 5.7p per £100 of UK card spending in 2025, from 6.0p in 2022, and card fraud rates fell in Europe from 2023 to 2024; but UK losses to scams in which customers authorise the payment rose 19\\% in 2025, and European fraud rates for credit transfers rose \\citep{finance2026annual,authority2025report}."
  },
  {
   "chapter": "Competition pushes automation too far, too fast",
@@ -2484,7 +2469,8 @@
   "keys": [
    "kim2026does",
    "chakrabarty2026generative"
-  ]
+  ],
+  "why_tex": "After Pixiv allowed AI images in October 2022, bookmarks of illustrators who did not adopt AI fell 28.5\\% to 32.4\\% against comics, and their uploads about 10\\% \\citep{kim2026does}; on Amazon, revenue per book without AI fell in seven of eight genres \\citep{chakrabarty2026generative}."
  },
  {
   "chapter": "Competition pushes automation too far, too fast",
@@ -2496,7 +2482,8 @@
   "keys": [
    "shi2026scale",
    "kim2026does"
-  ]
+  ],
+  "why_tex": "On Kuaishou's local-life channel the recommender gave AI-made videos less exposure while overall engagement did not fall, but the AI videos were identified from the platform's own tool metadata, not detected \\citep{shi2026scale}; Pixiv's flag rests on self-report \\citep{kim2026does}."
  },
  {
   "chapter": "Competition pushes automation too far, too fast",
@@ -2507,7 +2494,8 @@
   "reason": "Close proxy, rank among bestsellers: in 1,577 Amazon reviews of 78 bestselling books, 4.4% of critical reviews flagged AI authorship, and flagged books ranked no lower than unflagged ones (median 5.5 against 7.0, p = 0.604) (dibia2026is, pp. 6, 8–9). One snapshot of bestsellers only, with no sales data.",
   "keys": [
    "dibia2026is"
-  ]
+  ],
+  "why_tex": "Among 78 bestselling books, those whose reviews flagged AI authorship ranked no lower than the others (median rank 5.5 against 7.0, p = 0.604), on one snapshot with no sales data \\citep{dibia2026is}."
  },
  {
   "chapter": "Competition pushes automation too far, too fast",
@@ -2969,19 +2957,19 @@
   "aspect": "Every exponential bends",
   "index": 3,
   "test_start": "The time horizon passes 1,000 hours on verifiable tasks by 2",
-  "status": "partly met",
+  "status": "untested",
   "reason": "The doubling time (3.6 months; 1.65 on verifiable tasks) is under six months, but horizons stand at about 40 hours, far from 1,000, with the 2029 deadline still ahead; the current suites top out at 200 hours, so a new suite is needed to measure 1,000 (METR Q4 2026, pp. 30-32, 69).",
   "keys": [
    "kinniment2026ai"
   ],
-  "why_tex": "The doubling-time leg holds: 3.6 months overall and 1.65 on verifiable tasks, under six. The horizon leg does not yet: about 40 hours against 1,000, and the suites' longest task is 200 hours, so 1,000 cannot be measured on them \\citep{kinniment2026ai}."
+  "why_tex": "Untested until the period the test names ends, in 2029; so far, the doubling-time leg holds: 3.6 months overall and 1.65 on verifiable tasks, under six. The horizon leg does not yet: about 40 hours against 1,000, and the suites' longest task is 200 hours, so 1,000 cannot be measured on them \\citep{kinniment2026ai}."
  },
  {
   "chapter": "Will capability itself stall?",
   "aspect": "New ways of framing a problem come from people",
   "index": 1,
   "test_start": "An AI system, without a human choosing the direction, propos",
-  "status": "not met",
+  "status": "untested",
   "reason": "Close proxy: the dependency analysis of the hardest checked AI-originated result (the Lean RH proof) finds every examined step uses an earlier technique, and a human chose its direction. OpenAI's claimed disproof of the smooth 4D Poincare conjecture (4 Dec 2026) had no full outside check by 7 Dec, its Lean proof covers only existence of one exotic sphere by a different (monopole) route, and it works in existing frameworks (skein lasagna modules, gauge theory); adoption in ten papers cannot yet be counted.",
   "keys": [
    "askianakis2026recombining",
@@ -2991,7 +2979,7 @@
    "alon2026remarks",
    "feng2026towards"
   ],
-  "why_tex": "In the Lean proof of the Riemann hypothesis \\citep{banks2026alpoge}, the hardest checked case, a proxy dependency analysis found every one of 58 examined steps uses an earlier technique \\citep{askianakis2026recombining}; the unit-distance disproof ``relies crucially on'' three earlier lines of work \\citep{alon2026remarks}; DeepMind's authors credit manipulation or retrieval, not creativity \\citep{feng2026towards}. OpenAI's claimed Poincar\\'e disproof works in existing frameworks \\citep{openai2026exotic} and was unchecked by 7 December 2026 \\citep{web2026openai}; adoption cannot yet be counted."
+  "why_tex": "Untested: adoption within two years cannot yet be counted for any candidate; so far, in the Lean proof of the Riemann hypothesis \\citep{banks2026alpoge}, the hardest checked case, a proxy dependency analysis found every one of 58 examined steps uses an earlier technique \\citep{askianakis2026recombining}; the unit-distance disproof ``relies crucially on'' three earlier lines of work \\citep{alon2026remarks}; DeepMind's authors credit manipulation or retrieval, not creativity \\citep{feng2026towards}. OpenAI's claimed Poincar\\'e disproof works in existing frameworks \\citep{openai2026exotic} and was unchecked by 7 December 2026 \\citep{web2026openai}; adoption cannot yet be counted."
  },
  {
   "chapter": "Will capability itself stall?",
@@ -3133,13 +3121,13 @@
   "aspect": "A model is not a brain",
   "index": 4,
   "test_start": "Experiments rule out objective reduction of the kind that or",
-  "status": "partly met",
+  "status": "untested",
   "reason": "",
   "keys": [
    "donadi2020underground",
    "arnquist2022search",
    "hameroff2013consciousness"
   ],
-  "why_tex": "An underground experiment has ruled out the simplest version of the collapse mechanism \\citep{donadi2020underground,arnquist2022search}; the version Orch OR needs has not been tested, and its proponents put such tests several years away \\citep{hameroff2013consciousness}."
+  "why_tex": "Untested: only the simplest version has been ruled out. An underground experiment has ruled out the simplest version of the collapse mechanism \\citep{donadi2020underground,arnquist2022search}; the version Orch OR needs has not been tested, and its proponents put such tests several years away \\citep{hameroff2013consciousness}."
  }
 ]

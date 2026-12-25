@@ -4,7 +4,7 @@ title: Shared models make everyone alike
 labels:
 - ch:same
 ---
-What feeds the models also makes them alike. When everyone uses the same few models, everyone gets similar answers and makes similar mistakes.
+Shared models make their users alike. When everyone uses the same few models, everyone gets similar answers and makes similar mistakes.
 
 {{entry models-lean-towards-the-typical}}
 

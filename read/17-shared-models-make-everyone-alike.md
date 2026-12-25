@@ -2,7 +2,7 @@
 
 *Part VI. Worth it?*
 
-What feeds the models also makes them alike.
+Shared models make their users alike.
 When everyone uses the same few models, everyone gets similar answers and makes similar mistakes.
 
 **Entries**

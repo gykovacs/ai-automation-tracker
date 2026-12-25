@@ -360,7 +360,7 @@ Where liability is strict, a firm is enough to answer, and the law has started t
 Where duties of care or reserved decisions apply, a person is still required, except in driving, where US robotaxis already run without one and Britain has named a firm to answer; elsewhere the rules are being written with deadlines that keep moving.
 Ownership and risk stay with people as a legal fact.
 So a firm, not a person, can be the one who answers, with people behind it as owners and principals (*Someone must own the risk of the venture*).
-This is where the atlas’s limits have given way: both of its met tests are in this chapter.
+This is where the atlas’s limits have given way most clearly: two of the three met tests of the reasons are in this chapter.
 Answering for the work before anything goes wrong is untested for AI-made work; so far people understand code they generated with AI less well than code they wrote.
 And when many firms fail together through the same models, the loss can end with the public: no AI loss has yet been carried by the state, and the first responses are private caps and exclusions.
 

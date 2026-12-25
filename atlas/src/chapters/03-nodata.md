@@ -4,7 +4,7 @@ title: Decisions no data can settle
 labels:
 - ch:nodata
 ---
-Even where the target is clear and holds still, some decisions have no data behind them: the options were never tried, the outcomes come too late or too rarely, or the evidence about a person was never written down. Here nobody, human or machine, can show in advance who decides better.
+Even where the target is clear and holds still, some decisions have no data behind them: the options were never tried, the outcomes come too late or too rarely, or the evidence about a person was never written down. Here nobody, human or machine, can show in advance who decides better. Even where data exist, they do not say how many false alarms to accept to avoid a miss, and for the economy as a whole they come too late for the decisions that depend on them.
 
 {{entry a-vision-is-a-bet-against-the-data}}
 
@@ -20,7 +20,7 @@ Even where the target is clear and holds still, some decisions have no data behi
 
 ## Where the chapter stands
 
-This is among the least measured chapters, by construction. Decisions that are rare and scored late leave too few cases to compare AI with people, and no long-horizon test is under way. Short-horizon forecasting results, where AI does well, leave the core of the chapter untouched. The human role this chapter argues for is the one of Chapter [[ch:account]]: where no learner can do better, the decision goes to whoever answers for it. What the chapter adds is that no track record lets that party hand the decision on. Even where data exist, one choice remains that no data make: how many false alarms to accept to avoid a miss. A model carries one such setting, chosen by its makers, and so far follows a setting it is told only in part, so the balance must be set for each use by those who bear its costs, and set again as those costs move: screening advice, lending standards and an emergency approval all moved within ten years, two of them within a year, so no fixed setting meets the new test.
+This is among the least measured chapters, by construction. Decisions that are rare and scored late leave too few cases to compare AI with people, and no long-horizon test is under way. Short-horizon forecasting results, where AI does well, leave the core of the chapter untouched. The human role this chapter argues for is the one of Chapter [[ch:account]]: where no learner can do better, the decision goes to whoever answers for it. What the chapter adds is that no track record lets that party hand the decision on. Even where data exist, one choice remains that no data make: how many false alarms to accept to avoid a miss. A model carries one such setting, chosen by its makers, and so far follows a setting it is told only in part, so the balance must be set for each use by those who bear its costs, and set again as those costs move: screening advice, lending standards and an emergency approval all moved within ten years, two of them within a year, so no fixed setting meets the new test. And for the economy as a whole the data come too late: two years into chatbot use, Danish registers show no effect on earnings, and forecasts for the same decade differ twentyfold, so taxes, training and welfare are set on judgement.
 
 ## Where the ideas come from
 
